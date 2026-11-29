@@ -1,0 +1,26 @@
+{
+  "slug": "shared-home-office-work-zones",
+  "title": "Shared Home Office Layouts: Keeping Work Zones Separate in One Room",
+  "meta_description": "Learn how to design a shared home office that keeps two work zones separate, covering desk placement, power planning, lighting, noise control, and reset.",
+  "template": "editorial",
+  "niche": "home office",
+  "keyword": "shared home office layout",
+  "labels": [
+    "Guides",
+    "Home Office"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 904,
+  "items": [],
+  "html_file": "shared-home-office-work-zones.html",
+  "layout_version": 0,
+  "content_type": "editorial",
+  "editorial_only": true,
+  "product_links_verified": false,
+  "stock_verification_required": false,
+  "review_required": true,
+  "editorial_review_required": true,
+  "draft": true,
+  "publishable": false
+}

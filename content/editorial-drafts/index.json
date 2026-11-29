@@ -1,6 +1,6 @@
 {
   "type": "editorial-drafts-only",
-  "count": 8,
+  "count": 10,
   "posts": [
     {
       "slug": "cable-management-monitor-arm-guide",
@@ -44,6 +44,32 @@
       "words": 1120,
       "items": [],
       "html_file": "check-desk-stability-monitor-support.html",
+      "layout_version": 0,
+      "content_type": "editorial",
+      "editorial_only": true,
+      "product_links_verified": false,
+      "stock_verification_required": false,
+      "review_required": true,
+      "editorial_review_required": true,
+      "draft": true,
+      "publishable": false
+    },
+    {
+      "slug": "laptop-external-monitor-placement",
+      "title": "Laptop and External Monitor Placement: A Comfortable Setup Checklist",
+      "meta_description": "A practical checklist for positioning a laptop, external monitor, keyboard, mouse, cables, webcam and lighting to improve comfort and workflow efficiency.",
+      "template": "editorial",
+      "niche": "electronics",
+      "keyword": "laptop and external monitor placement",
+      "labels": [
+        "Guides",
+        "Electronics"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 771,
+      "items": [],
+      "html_file": "laptop-external-monitor-placement.html",
       "layout_version": 0,
       "content_type": "editorial",
       "editorial_only": true,
@@ -148,6 +174,32 @@
       "words": 984,
       "items": [],
       "html_file": "reduce-screen-glare-home-office.html",
+      "layout_version": 0,
+      "content_type": "editorial",
+      "editorial_only": true,
+      "product_links_verified": false,
+      "stock_verification_required": false,
+      "review_required": true,
+      "editorial_review_required": true,
+      "draft": true,
+      "publishable": false
+    },
+    {
+      "slug": "shared-home-office-work-zones",
+      "title": "Shared Home Office Layouts: Keeping Work Zones Separate in One Room",
+      "meta_description": "Learn how to design a shared home office that keeps two work zones separate, covering desk placement, power planning, lighting, noise control, and reset.",
+      "template": "editorial",
+      "niche": "home office",
+      "keyword": "shared home office layout",
+      "labels": [
+        "Guides",
+        "Home Office"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 904,
+      "items": [],
+      "html_file": "shared-home-office-work-zones.html",
       "layout_version": 0,
       "content_type": "editorial",
       "editorial_only": true,

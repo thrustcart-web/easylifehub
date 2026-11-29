@@ -1,0 +1,26 @@
+{
+  "slug": "laptop-external-monitor-placement",
+  "title": "Laptop and External Monitor Placement: A Comfortable Setup Checklist",
+  "meta_description": "A practical checklist for positioning a laptop, external monitor, keyboard, mouse, cables, webcam and lighting to improve comfort and workflow efficiency.",
+  "template": "editorial",
+  "niche": "electronics",
+  "keyword": "laptop and external monitor placement",
+  "labels": [
+    "Guides",
+    "Electronics"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 771,
+  "items": [],
+  "html_file": "laptop-external-monitor-placement.html",
+  "layout_version": 0,
+  "content_type": "editorial",
+  "editorial_only": true,
+  "product_links_verified": false,
+  "stock_verification_required": false,
+  "review_required": true,
+  "editorial_review_required": true,
+  "draft": true,
+  "publishable": false
+}

@@ -7,7 +7,9 @@
     "reduce-screen-glare-home-office",
     "cable-management-monitor-arm-guide",
     "check-desk-stability-monitor-support",
-    "two-monitors-small-desk-layout"
+    "two-monitors-small-desk-layout",
+    "shared-home-office-work-zones",
+    "laptop-external-monitor-placement"
   ],
   "generated": [
     {
@@ -65,6 +67,20 @@
       "provider": "groq",
       "words": 801,
       "created_at": "2026-11-28T06:55:57.829633+00:00"
+    },
+    {
+      "slug": "shared-home-office-work-zones",
+      "title": "Shared Home Office Layouts: Keeping Work Zones Separate in One Room",
+      "provider": "groq",
+      "words": 904,
+      "created_at": "2026-11-29T06:52:31.715594+00:00"
+    },
+    {
+      "slug": "laptop-external-monitor-placement",
+      "title": "Laptop and External Monitor Placement: A Comfortable Setup Checklist",
+      "provider": "groq",
+      "words": 771,
+      "created_at": "2026-11-29T06:52:38.180126+00:00"
     }
   ]
 }
