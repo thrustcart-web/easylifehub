@@ -1,0 +1,1340 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2026-11-29",
+  "created_at": "2026-11-29T04:22:54.849825+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 82,
+  "unique_products_found": 66,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 1,
+  "external_out_of_stock_signals": 0,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B0FNBV7NG7",
+      "product_name": "View Screwdriver Set on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Power Tools Roundup: 3 Picks With the Trade-Offs Stated",
+          "url": "https://www.honesttrove.com/2026/11/power-tools-roundup-3-picks-with-trade.html",
+          "published": "2026-11-13T09:44:19.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "ca.camelcamelcamel.com",
+          "title": "Amazon Basics 32-Piece Electronics Repair Screwdriver Set",
+          "url": "https://ca.camelcamelcamel.com/product/B07V3TDP49",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_OUT_OF_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Amazon Basics 32-Piece Electronics Repair Screwdriver Set, $23.37 Amazon Price as of Jun 19, 2026 05:30 AM Out of Stock 3rd Party. List price $23.37"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0FQM6QB48",
+      "product_name": "How to Set Up a Monitor Arm: Screen Height, Viewing Distance, and Desk Position",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "How to Set Up a Monitor Arm: Screen Height, Viewing Distance, and Desk Position",
+          "url": "https://www.honesttrove.com/2026/11/how-to-set-up-monitor-arm-screen-height.html",
+          "published": "2026-11-16T01:45:11.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.humanex.uk",
+          "title": "How to set the ideal viewing distance and height for your monitor",
+          "url": "https://www.humanex.uk/blogs/news/how-to-set-the-ideal-viewing-distance-and-height-for-your-monitor",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- Common Consensus: A distance of 1.2 to 1.5 times the screen's diagonal size is often cited as the comfort sweet spot (e.g., a 27-inch monitor needs approximately 32–40 inches of distance). - The Arm's Value: Articulating monitor arms provide the necessary reach and flexibility to achieve and maintain these specific distances, especially critical on deep desktops. [...] - The 20-20-20 Rule: Highlight the widely acce"
+        },
+        {
+          "domain": "ergozenithguide.com",
+          "title": "Monitor Height and Distance: 8 Proven Rules for Best Vision",
+          "url": "https://ergozenithguide.com/monitor-height-and-distance",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Manufacturer example · monitor arm ### Ergotron LX Desk Monitor Arm (45-241-224) Ergotron’s product documentation lists the 45-241-224 configuration with a 3.2–11.3 kg (7–25 lbs) monitor load range, 75 × 75 mm and 100 × 100 mm VESA patterns, 33 cm vertical lift, and a desk-clamp thickness range of 10–60 mm to adjust monitor height and distance. Other attachment options and exact SKUs may differ, so verify the current"
+        },
+        {
+          "domain": "onkron.us",
+          "title": "Monitor Height in the Office: How to Set Up an Ergonomic Workspace – Onkron US",
+          "url": "https://onkron.us/blogs/onkron-articles/monitor-height-in-the-office-how-to-set-up-an-ergonomic-workspace",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "In these situations, a monitor arm allows you to adjust the screen’s height, depth, and tilt more precisely. This is particularly useful when multiple employees share the same desk or when a workstation is used in a hybrid office. Another benefit is that a monitor arm frees up desk space that would otherwise be occupied by a wide monitor base. ## Optimal Viewing Distance from a Monitor [...] In most cases, a monitor "
+        },
+        {
+          "domain": "eezee.sg",
+          "title": "Startech ARMPIVOTHDB Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size - Eezee",
+          "url": "https://eezee.sg/product/startech-armpivothdb-desk-mounting-monitor-arm-for-1-x-screen-34in-screen-size-c4eb94184c",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Startech ARMPIVOTHDB Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size - Eezee Search Keyword, Item or Model. Startech ARMPIVOTHDB Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size. Startech ARMPIVOTHDB Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size. ### **Startech ARMPIVOTHDB Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size**. This desk-mount monitor arm makes it easy t"
+        },
+        {
+          "domain": "www.ergowerken.nl",
+          "title": "Ergoblog: the blog about ergonomic working - Find the correct monitor height: how to set up your screen properly - Ergowerken",
+          "url": "https://www.ergowerken.nl/en/blogs/ergo-blog/find-the-correct-monitor-height-how-to-set-up-your",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Ergoblog: the blog about ergonomic working - Find the correct monitor height: how to set up your screen properly - Ergowerken * Monitor arms & TV wall mounts. * With your own top or desk. * EN 1335 compliant office chairs. * Built-in sockets with USB. * Built-in sockets for the kitchen. * Built-in sockets with pin earth BE/FR. * Cool vests with H²O technology. How long should you stand at a sit-stand desk? Fin"
+        },
+        {
+          "domain": "www.makerstations.io",
+          "title": "How to Set Up Your Desk with a Monitor and Laptop for Optimal WFH Productivity",
+          "url": "https://www.makerstations.io/how-to-set-up-desk-with-monitor-and-laptop",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: How to Set Up Your Desk with a Monitor and Laptop for Optimal WFH Productivity # How to Set Up Your Desk with a Monitor and Laptop for Optimal WFH Productivity. Having a well-organised desk setup with a monitor and laptop can make a huge difference to your productivity and comfort when working from home. Here are some detailed tips to help you get everything just right. Positioning your monitor and laptop. ###"
+        },
+        {
+          "domain": "eezee.sg",
+          "title": "Startech ARMTRIO Desk Mounting Monitor Arm for 3 X Screen, 27in Screen Size - Eezee",
+          "url": "https://eezee.sg/product/startech-armtrio-desk-mounting-monitor-arm-for-3-x-screen-27in-screen-size-fe2d2c4495",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Startech ARMTRIO Desk Mounting Monitor Arm for 3 X Screen, 27in Screen Size - Eezee Search Keyword, Item or Model. Startech ARMTRIO Desk Mounting Monitor Arm for 3 X Screen, 27in Screen Size. Startech ARMTRIO Desk Mounting Monitor Arm for 3 X Screen, 27in Screen Size. ### **Startech ARMTRIO Desk Mounting Monitor Arm for 3 X Screen, 27in Screen Size**. Create the ultimate ergonomic workstation and free up desk "
+        },
+        {
+          "domain": "eurekaergonomic.com",
+          "title": "How Desk Depth Affects Monitor Viewing Distance & Ergonomics",
+          "url": "https://eurekaergonomic.com/blogs/eureka-ergonomic-blog/desk-depth-monitor-viewing-distance-ergonomics",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "An adjustable monitor arm is one of the single most impactful ergonomic investments you can make. By decoupling the display from its stock factory stand, a monitor arm gives you independent control over height, depth, and tilt. On a 36-inch deep desk, a monitor arm allows you to effortlessly pull the screen forward to an exact 28-inch viewing distance for typing, then push it clear to the back when reviewing paper bl"
+        }
+      ]
+    },
+    {
+      "asin": "B0FS1JXJZJ",
+      "product_name": "View Table Lamp on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "3 Home Decor Picks Reviewed Against the Criteria That Matter",
+          "url": "https://www.honesttrove.com/2026/11/3-home-decor-picks-reviewed-against.html",
+          "published": "2026-11-17T05:42:37.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0FW493N2S",
+      "product_name": "Paper Shredder",
+      "verified_product_title": "Bonsaii 240-Sheet Auto Feed Micro Cut Heavy Duty Paper Shredder for Office",
+      "posts": [
+        {
+          "title": "Paper Shredder Explained: What You Are Really Paying For",
+          "url": "https://www.honesttrove.com/2026/11/paper-shredder-explained-what-you-are.html",
+          "published": "2026-11-22T03:22:45.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "tavily.com",
+          "title": "Bonsaii",
+          "url": "https://tavily.com/knowledge/company/UN9Rz64DYHdx",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Bonsaii ID: UN9Rz64DYHdx Website: www.bonsaii.com Legal name: Bonsaii, Inc. Headquarters: Norcross, Georgia, United States LinkedIn: www.linkedin.com/company/bosen-electronics-inc · 23 followers Industry: Computers and Electronics Manufacturing Industry codes: SIC 59, 594, NAICS 45, 453 Company type: Privately Held Business model: B2B SaaS: no Social profiles: www.facebook.com/bonsaiiusa#, www.twitter.com/bonsaiiof"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Bonsaii Micro-Cut 200-Sheet Auto Feed Shredder, 60 Min/8 Gals Bin",
+          "url": "https://www.walmart.com/ip/Bonsaii-Commercial-Grade-200-Sheet-Auto-Feed-Micro-Cut-Paper-Shredder-60-Minute-8-Gals-Bin/19096105311",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Upgrade your office efficiency with the Bonsaii 200-Sheet Auto Feed Shredder, a heavy-duty shredding solution designed for high-demand workplaces."
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Bonsaii 200-Sheet Auto Feed Micro Cut Heavy Duty Paper Shredder ...",
+          "url": "https://www.youtube.com/watch?v=iW3vMhgcjYU",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Bonsaii 200-Sheet Auto Feed Micro Cut Heavy Duty Paper Shredder Review: - This Bonsaii shredder has proven reliable for my office needs."
+        },
+        {
+          "domain": "bonsaiishop.com",
+          "title": "Bonsaii 150-Sheet Auto Feed Micro-Cut Paper Shredder, 60-Minute Nonsto",
+          "url": "https://bonsaiishop.com/products/bonsaii-150-sheet-auto-feed-micro-cut-paper-shredder-60-minute-nonstop-heavy-duty-shredder-for-office-6-gallon-bin-c290-a",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "### PRODUCT DETAILS High Performance for High Security Don't settle for basic security. The heavy duty papaer shredder utilizes advanced micro-cut technology to shred paper into over 5/32\" x 15/32\" tiny pieces, ensuring your confidential business contracts and identity are fully protected. With its 60-minute nonstop run time, it is designed to keep up with the demands of a high-volume office without the frustration o"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Bonsaii 110-Sheet Autofeed Heavy Duty Shredder | Demo And Review",
+          "url": "https://www.youtube.com/watch?v=VGxinTNP3Ok",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The Bonsaii Paper Shredder offers both auto (110 sheets) and manual (12 sheets) shredding modes, capable of handling paper, mail, cards, and staples. It delivers P-4 level micro-cut security, shredding documents into tiny 5/32\" x 15/32\" pieces to protect your privacy. Designed for continuous use, it operates for 30 minutes (auto) or 10 minutes (manual) before needing a cooldown. With a 6-gallon pullout bin and 360° c"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Review Bonsaii 200-Sheet Auto Feed Micro Cut Heavy Duty Paper ...",
+          "url": "https://www.youtube.com/watch?v=G4HPLUUIyYA",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Review Bonsaii 200-Sheet Auto Feed Micro Cut Heavy Duty Paper Shredder: - The Bonsaii C283-A has simplified shredding in my workspace."
+        },
+        {
+          "domain": "bonsenshop.com",
+          "title": "BONSEN 300-Sheet Auto Feed Paper Shredder, 60 Minutes Non-Stop Commerc – Bonsen Shop",
+          "url": "https://bonsenshop.com/products/bonsen-300-sheet-auto-feed-paper-shredder-60-minutes-non-stop-commercial-grade-heavy-duty-shredders-for-office-8-1-gallon-micro-cut-document-shredder-p-4-security-level-58db-super-quiet-s3113",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Yes ##### Casters for Mobility： Yes ##### Power： 120V/60 HZ [...] No Products in the Cart ##### Media Types： Papers/staples/clips/cards ##### Sheet Shred Capacity： 300 sheets (Auto) / 12 sheets (Manual) ##### Paper Shred Size： 5/32\" x 15/32\" (4 x 12 mm) ##### Security Rating： P-4 Level ##### Basket Type： Pull-out bin with visible window ##### Basket Volume： 8.1 Gallons ##### Continuous Run Time： 60 minutes (Auto) / 3"
+        }
+      ]
+    },
+    {
+      "asin": "B0GKYHVDNQ",
+      "product_name": "Drip Irrigation Kit",
+      "verified_product_title": "RAINPOINT Easy-Setup Solar Drip Irrigation System Outdoor & Indoor, Automatic Plant Waterer Device Kit Beginner-Friendly Garden Raised Bed Grow Tent Water 10-15 Plants",
+      "posts": [
+        {
+          "title": "Before You Buy Drip Irrigation Kit for Beginners: Read This",
+          "url": "https://www.honesttrove.com/2026/11/before-you-buy-drip-irrigation-kit-for.html",
+          "published": "2026-11-22T01:23:44.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.rainpoint.com",
+          "title": "Drip Irrigation Systems & Kits | RainPoint",
+          "url": "https://www.rainpoint.com/collections/drip-irrigation-system",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "RAINPOINT Compact Programmable Solar Automatic Drip Irrigation Pump Kits Support Up to 20 Plants (4) $44.99 RAINPOINT Compact Programmable Solar Automatic Drip Irrigation Pump Kits Support Up to 20 Plants (4) $44.99 1 ## More to Explore 2026 New Arrivals 2026 New Arrivals Insider Collection Insider Collection ### Join the RainPoint Garden Community Share your garden, discover real watering setups, and exchange practi"
+        },
+        {
+          "domain": "greenstoreus.com",
+          "title": "RAINPOINT Easy-Setup Solar Drip Irrigation System ... - Green Store",
+          "url": "https://greenstoreus.com/products/b0gkyhvdnq",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Regular price $65.69 USD … ‌Set watering duration and frequency simply by turning the knobs. No complex programming"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "RainPoint",
+          "url": "https://tavily.com/knowledge/company/Md1vPRHJXX9D",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# RainPoint ID: Md1vPRHJXX9D Website: www.rainpoint.com Headquarters: Walnut, California, United States LinkedIn: www.linkedin.com/company/rainpoint · 88 followers Industry: Farming Company type: Partnership Business model: B2C SaaS: no [...] Description: RainPoint is an online platform that provides drip irrigation complete kits, water savings, and the best irrigation Timer. [...] ## Products and services Business a"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Honest Review: Indoor Auto Drip Irrigation Kit by RainPoint!   #gardeningtricks",
+          "url": "https://www.youtube.com/watch?v=WEPBAVaDYnU",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "So, this right here is everything that is in the kit. This kit, I can definitely say, packs a lot of bang for your buck. So, you've got your tubing here, 3mm and 4mm. And then you've got all of your spiles and attachments to get all the water to your plants. Then, you've got the actual rainpoint piece yourself. This is where you can set all of your settings to water it. On the back, there are these spots where the ho"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "🌱 Is the RainPoint Smart Watering System Worth It? Honest Review & Test!",
+          "url": "https://www.youtube.com/watch?v=-l77rbT9DoU",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "If you're looking for a smarter way to water your vegetable garden, raised beds, containers, flowers, or even your greenhouse, this review may help you decide if RainPoint is right for you. RAINPOINT Solar WiFi Drip Watering System & WiFi Moisture Sensor Combo Pack | App Control Smart Indoor/Outdoor Automatic Drip Irrigation Waterer & Visual Gauge WiFi Plant Soil Moisture Meter: [...] Words are hard for me lately. So"
+        },
+        {
+          "domain": "www.facebook.com",
+          "title": "RainPoint Indoor Automatic Irrigation System for Starting Seeds ...",
+          "url": "https://www.facebook.com/100063037971785/videos/the-best-automatic-irrigation-system-for-starting-seeds-indoors-under-40-i-love/1036201649576019",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "I love this irrigation system from @Rainpoint! It's simple, effective and inexpensive! It's a must have if you forget to water your indoor seed"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "How to Setup a Solar Powered Self-Watering Garden System (Beginner's Guide)",
+          "url": "https://www.youtube.com/watch?v=gBgYWAOu1WU&vl=en-US",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "[1:55] them water and see them grow. And as you can see, the solar drip irrigation kit did a fantastic job. A solar kit like this is very easy to set up. You just [2:03] get your solar panel out and it really only needs ambient lighting conditions. [2:07] So no worries about making sure it's in direct sunlight all the time. And you can pretty much set it up and forget it because it has a timer that can automate [...]"
+        }
+      ]
+    },
+    {
+      "asin": "B0GQLNKVYN",
+      "product_name": "View Dashboard Mat on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Which Car Accessories for Long Drives Is Right for You? 3 Compared",
+          "url": "https://www.honesttrove.com/2026/11/which-car-accessories-for-long-drives.html",
+          "published": "2026-11-17T03:44:59.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "dashcare.com",
+          "title": "DashCare Custom Dash Covers",
+          "url": "https://dashcare.com",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Diana H I ordered monday and got it thursday. I was worried how a dash cover was gonna look in my lexus. Looked at website pics. Took a chance liked how pattern looked. It fits like a glove looks beautiful... More Info » David W I just wanted to let you know I got the dash mat I ordered from you Sat 24. It was a perfect fit for my 2018 Subaru Outback. My husband and I had it on and tacked down it about ten minutes. E"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0GR9NLSQZ",
+      "product_name": "View Tool Set on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Power Tools Roundup: 3 Picks With the Trade-Offs Stated",
+          "url": "https://www.honesttrove.com/2026/11/power-tools-roundup-3-picks-with-trade.html",
+          "published": "2026-11-13T09:44:19.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.gearplant.com",
+          "title": "\"Helium 10 Keyword Research 2026 Heated Apparel Amazon (Wholesale Buyer-Retailer View)\" - heated Clothing Manufacturer",
+          "url": "https://www.gearplant.com/helium-10-keyword-research-2026-heated-apparel-amazon-wholesale-buyer-retailer-view-2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "\\\\Brand Registry 2.0 artifact packaging\\\\: 9-artifact set including USPTO Class 009+011+025 filing receipt, Vietnam NOIP house mark, NNN agreement, tooling ownership Schedule A/B, anti-counterfeit CBP IPR recordation, design patent filing, brand logo, product images, brand story. [...] This pillar is the wholesale-buyer-side companion to the supplier-side Vietnam OEM Cerebro + Magnet + Frankenstein pipeline and the e"
+        },
+        {
+          "domain": "babycarrierindustryalliance.org",
+          "title": "Amazon is a product distributor, rules CPSC - Baby Carrier Industry Alliance",
+          "url": "https://babycarrierindustryalliance.org/2024/08/12/amazon-is-a-product-distributor-rules-cpsc",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "For years, Amazon has fought efforts to classify them as a retailer or distributor. Their argument has been that their business model is unique – that they are merely a “logistics provider” for third-party sellers in their Fulfilled by Amazon program. [...] The laws governing product hazards are outlined on the CPSC website: If you are a manufacturer, importer, distributor, and/or retailer of consumer products, you h"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "quattrolifts.com",
+          "title": "Quattrolifts vs Diamond Tool Store: Manufacturer vs Distributor | Quattrolifts",
+          "url": "https://quattrolifts.com/compare/diamond-tool-store",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Distributor route US-based distributors like Diamond Tool Store may hold stock for some models they carry, which can mean fast delivery for those specific items. If you need a stocked item quickly and the distributor carries it, that availability is a genuine advantage. Confirm stock levels for your specific model before ordering. ### After-Sales and Ongoing Support What to look for [...] Distributor route Distributo"
+        },
+        {
+          "domain": "smartspecscheck.co.uk",
+          "title": "RayNeo iO availability by country",
+          "url": "https://smartspecscheck.co.uk/availability/rayneo-io",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "## Retailers, prices and prescription fitting \"Fits Rx\" means the retailer glazes or supplies prescription lenses for this model. Prices carry the date they were checked; Amazon prices are never shown here, only on Amazon. Affiliate links are marked Ad and carry no weight in the order. On sale United Kingdom From £429 checked 11 September 2026 RayNeo UK official store £429 checked 11 September 2026 [...] Dated status"
+        },
+        {
+          "domain": "www.waredock.com",
+          "title": "Retailer vs Wholesaler vs Distributor vs Reseller – What’s the Difference? - Waredock",
+          "url": "https://www.waredock.com/magazine/retailer-vs-wholesaler-vs-distributor-vs-reseller",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Now let’s tackle the other big question. At first glance, a reseller and a distributor might sound similar – both buy products and then resell them. However, the key difference lies in the relationship with the original manufacturer and the target customer. A distributor typically has a direct link to the manufacturer and often an official capacity (sometimes exclusive) to distribute the product, whereas a reseller i"
+        },
+        {
+          "domain": "smartspecscheck.co.uk",
+          "title": "Brilliant Labs Halo availability by country",
+          "url": "https://smartspecscheck.co.uk/availability/brilliant-labs-halo",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "## Retailers, prices and prescription fitting \"Fits Rx\" means the retailer glazes or supplies prescription lenses for this model. Prices carry the date they were checked; Amazon prices are never shown here, only on Amazon. Affiliate links are marked Ad and carry no weight in the order. On sale United Kingdom List price not verified checked 10 November 2026 Brilliant Labs (US dollars, ships to the UK) [...] | Country "
+        },
+        {
+          "domain": "teslamotorsclub.com",
+          "title": "Vendor - System Motorsports - Authorized Master Distributor + Retailer for Rays Engineering / Volk Racing / Advan / BBS / Work / SSR - Official Product Thread | Tesla Motors Club",
+          "url": "https://teslamotorsclub.com/tmc/threads/system-motorsports-authorized-master-distributor-retailer-for-rays-engineering-volk-racing-advan-bbs-work-ssr-official-product-thread.267888",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Below is a list of all of our in-stock sets catered for the Model 3, Model Y, Model S. For fitment consultation, product inquiries, and general questions regarding order status/availability, please reach out via PM or email/call directly. www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com Contact us for the full l"
+        }
+      ]
+    },
+    {
+      "asin": "B0GSZLLR39",
+      "product_name": "View USB Charger on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "USB C Hub or USB Charger? The Honest Comparison",
+          "url": "https://www.honesttrove.com/2026/11/usb-c-hub-or-usb-charger-honest.html",
+          "published": "2026-11-24T05:23:10.018-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.gdwecent.com",
+          "title": "USB-C Charger Manufacturer: OEM/ODM Partner for Global Brands With Low MOQ and Certifications (June 2026) - Wecent",
+          "url": "https://www.gdwecent.com/usb-c-charger-manufacturer-oem-odm-partner-for-global-brands-with-low-moq-and-certifications-june-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: USB-C Charger Manufacturer: OEM/ODM Partner for Global Brands With Low MOQ and Certifications (June 2026) - Wecent # USB-C Charger Manufacturer: OEM/ODM Partner for Global Brands With Low MOQ and Certifications (June 2026). The USB-C charger category has become one of the most competitive and fast-moving segments in consumer electronics. With the European Commission’s USB-C common charger directive now in full"
+        },
+        {
+          "domain": "www.webedia-afilia.com",
+          "title": "Belkin BoostCharge Dual USB-C Wall Charger with PPS 60W, USB Charger for iPhone 16, 15 and iPad, Samsung Galaxy and Google Pixel, Compatible with USB-C to Lightning Cables and USB-C to USB-C Cables : Amazon.es: Electronics",
+          "url": "https://www.webedia-afilia.com/redirect?pivot=1&site=xataka&url=https%3A%2F%2Fwww.amazon.es%2Fdp%2FB0C4FYH4YM%3Ftag%3Dxataka-21%26linkCode%3Dogi%26th%3D1%26psc%3D1&affiliate_id=&ecomPostExpiration=everlasting&postId=334485",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Belkin BoostCharge Dual USB-C Wall Charger with PPS 60W, USB Charger for iPhone 16, 15 and iPad, Samsung Galaxy and Google Pixel, Compatible with USB-C to Lightning Cables and USB-C to USB-C Cables : Amazon.es: Electronics Details In stock Shipper / Seller Amazon Returns The product can be returned within 30 days from the date it was received Gift options Available at checkout Payment Secure transaction Delive"
+        },
+        {
+          "domain": "www.globalsources.com",
+          "title": "Bulk Buy China Wholesale 2025 Factory Oem,odm 100w 3c1a Gan Fast Charger For Mobile & Laptop For Retailer & Brand & Distributor Pd-099ptl $14.7 from Shenzhen Vina International Holdings Limited | Global Sources Exhibitions",
+          "url": "https://www.globalsources.com/AC-DC-adapter/GAN-Charger-1221173091p.htm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Title: Bulk Buy China Wholesale 2025 Factory Oem,odm 100w 3c1a Gan Fast Charger For Mobile & Laptop For Retailer & Brand & Distributor Pd-099ptl $14.7 from Shenzhen Vina International Holdings Limited | Global Sources Exhibitions Better Online and Trade Show Sourcing Experiences.Scan the QR code to download. Home / Electronic Components / Batteries & Power Supplies / Power Supplies & Chargers / AC/DC adapters /. 2025"
+        },
+        {
+          "domain": "9to5toys.com",
+          "title": "Grab a spare official Apple Watch USB-C fast charger at $22 (Reg. $29), USB-A at $20",
+          "url": "https://9to5toys.com/2024/02/02/grab-a-spare-official-apple-watch-usb-c-fast-charger-at-22-reg-29-usb-a-at-20",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Title: Grab a spare official Apple Watch USB-C fast charger at $22 (Reg. $29), USB-A at $20 # Grab a spare official Apple Watch USB-C fast charger at $22 (Reg. Woot is now offering Apple’s official Apple Watch USB-C Fast Charger for**$21.99**. Down from the usual $29 going rate, today’s offer is now landing as the second-best offer of the year. It’s matching our previous mention from back in September, and is also la"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0GWCXW55N",
+      "product_name": "View Circular Saw on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Power Tools for Curved Cuts: 3 Picks, Ranked by What Matters",
+          "url": "https://www.honesttrove.com/2026/11/best-power-tools-for-curved-cuts-3.html",
+          "published": "2026-11-23T05:26:04.458-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.alibaba.com",
+          "title": "Electric Circular Saw Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/electric-circular-saw-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Electric Circular Saw Suppliers, Manufacturer, Distributor, Factories, Alibaba # electric circular saw suppliers. ## Ronix (Zhangjiagang Bonded Area) Trading Co., Ltd. Trading Co., Ltd.\"). 4318 Ronix Electric Power Tool 180mm High Speed Circular Saw Premium Quality. RONIX POWER TOOLS HIGH QUALITY ELECTRIC CIRCULAR SAW 235MM 2000W MODEL 4320. Ronix Portable Electric180mm Circular Saw For sale Model 4318. ## Jin"
+        },
+        {
+          "domain": "www.underonerooof.com",
+          "title": "Makita 5008MG Circular Saw Specs & Availability | UnderOneRoof",
+          "url": "https://www.underonerooof.com/product/3211-makita-5008mg-circular-saw",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Makita 5008MG Circular Saw is part of Makita's Saws & Cutting Tools range. Key recorded details include Model code: 5008MG; Product family: Circular Saw; Continuous Input Power 240V: 1800 W; No load speed: 5200 min⁻¹. No numeric manufacturer or Pakistan retail price is currently recorded; the price status was checked 21 Aug 2026. Specifications are attributed to Official Makita product page. [...] Confirm the exact M"
+        },
+        {
+          "domain": "searspartsdirect.com",
+          "title": "Official Circular saw parts | Sears PartsDirect",
+          "url": "https://searspartsdirect.com/category/1234689/circular-saw-parts",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Tips to find your model number. * **Kenmore Elite** refrigerator water filters. * **GE Profile** refrigerator water filters. ###### Top DIY repair help. * Riding mower won't start. * Water in bottom of fridge. * Air compressor not building pressure. * Air compressor won't turn on. * Pressure washer pull cord locked up. ### Appliances. ### Lawn & Garden. ### Power Tools. ### Home Improvement. ### Sports & Leisure. ###"
+        },
+        {
+          "domain": "www.searspartsdirect.com",
+          "title": "Official Circular saw parts | Sears PartsDirect",
+          "url": "https://www.searspartsdirect.com/category/1234689/circular-saw-parts",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Tips to find your model number. * **Kenmore Elite** refrigerator water filters. * **GE Profile** refrigerator water filters. ###### Top DIY repair help. * Riding mower won't start. * Water in bottom of fridge. * Air compressor not building pressure. * Air compressor won't turn on. * Pressure washer pull cord locked up. ### Appliances. ### Lawn & Garden. ### Power Tools. ### Home Improvement. ### Sports & Leisure. ###"
+        },
+        {
+          "domain": "searspartsdirect.com",
+          "title": "Official Craftsman 315114233 circular saw parts | Sears PartsDirect",
+          "url": "https://searspartsdirect.com/model/1awr3oowwl-000247/craftsman-315114233-circular-saw-parts",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Official Craftsman 315114233 circular saw parts | Sears PartsDirect Get **free shipping** on your order, with any water filter subscription. Tips to find your model number. * **Kenmore Elite** refrigerator water filters. * **GE Profile** refrigerator water filters. * Water in bottom of fridge. * Air compressor not building pressure. * Air compressor won't turn on. * Pressure washer pull cord locked up. ### Pow"
+        },
+        {
+          "domain": "www.searspartsdirect.com",
+          "title": "Official Skil 825 TYPE 11 circular saw parts | Sears PartsDirect",
+          "url": "https://www.searspartsdirect.com/model/6240rodus4-000981/skil-825-type-11-circular-saw-parts",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Official Skil 825 TYPE 11 circular saw parts | Sears PartsDirect Please enable javascript to view the website .. ###### Top DIY repair help. ### Appliances. ### Lawn & Garden. ### Power Tools. ### Home Improvement. ### Sports & Leisure. ### Heating & Cooling. # Model # 825 TYPE 11 Official Skil power saw - 77-type 13 367-type 5 & 825-type 11. Here are the diagrams and repair parts for Official Skil 825 TYPE 11"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0GYMS143S",
+      "product_name": "Cutting Board",
+      "verified_product_title": "4 Piece Checkerboard Wood Cutting Boards Set 12.6x9 Inch with Holder Label",
+      "posts": [
+        {
+          "title": "Cutting Board for Families of Four: Judging Dishwasher Safe Parts Honestly",
+          "url": "https://www.honesttrove.com/2026/11/cutting-board-for-families-of-four.html",
+          "published": "2026-11-14T07:45:25.000-08:00"
+        }
+      ],
+      "external_summary": "SINGLE_EXTERNAL_IN_STOCK_SIGNAL",
+      "positive_external_domains": [
+        "www.brandsmartusa.com"
+      ],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "slickdeals.net",
+          "title": "Astercook 4-Piece Bamboo Cutting Board Set with Holder, Deep Carbonized Wood Chopping Boards for Kitchen $22.49 - 2026-10-05",
+          "url": "https://slickdeals.net/f/20103669-astercook-4-piece-bamboo-cutting-board-set-with-holder-deep-carbonized-wood-chopping-boards-for-kitchen-22-49",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Title: Astercook 4-Piece Bamboo Cutting Board Set with Holder, Deep Carbonized Wood Chopping Boards for Kitchen $22.49 - 2026-10-05 Image 1: Slickdeals LogomarkImage 2: Slickdeals Logotype. * Help Me Find A Deal. Image 4Astercook 4-Piece Bamboo Cutting Board Set with Holder, Deep Carbonized Wood Chopping Boards for Kitchen $22.49. Help the community know if this is a good deal. # Astercook 4-Piece Bamboo Cutting Boar"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Cutting Board Set Stand for Kitchen Use",
+          "url": "https://www.walmart.com/c/kp/cutting-board-set-stand",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Title: Cutting Board Set Stand for Kitchen Use ## Cutting Board Set Stand(354). ### NULAS 4-Piece Wood Cutting Board Set, Bamboo Chopping Board for Kitchen with Holder, Juice Grooves & Easy-Grip Handles, Charcuterie Board for Chopping Meat, Vegetables & Fruits $24.98 Was $51.98. ### Best seller, Astercook 4-Pieces Wood Cutting Board, Bamboo Chopping Board for Kitchen with Holder, Cutting Boards Set with Juice Groove "
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Farberware Cutting Boards - Walmart.com",
+          "url": "https://www.walmart.com/browse/home/cutting-boards/farberware/4044_623679_3923430/YnJhbmQ6RmFyYmVyd2FyZQieie",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Title: Farberware Cutting Boards - Walmart.com ### Astercook 4-Piece Bamboo Cutting Board Set with Holder, Natural Wood Cutting Boards with Juice Grooves and Easy-Grip Handles, Kitchen Chopping Boards for Prep and Serving $22.69 Was $49.98. ### Astercook 4-Pieces Wood Cutting Board, Bamboo Chopping Board for Kitchen with Holder, Cutting Boards Set with Juice Groove and Handles, Charcuterie Board for Chopping Meat, Ve"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Creative Co-Op 3-Piece Round Mango Wood Cutting Boards in Various Sizes with Stand, Natural - Walmart.com",
+          "url": "https://www.walmart.com/ip/Creative-Co-Op-3-Piece-Round-Mango-Wood-Cutting-Boards-in-Various-Sizes-with-Stand-Natural/17213651435?wmlspartner=wlpa&selectedSellerId=101004964&selectedOfferId=845A59F7304832C18F42534645AE73A4&conditionGroupCode=1",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Creative Co-Op 3-Piece Round Mango Wood Cutting Boards in Various Sizes with Stand, Natural - Walmart.com | Material | Mango WoodCreative Co-Op 3-Piece Round Mango Wood Cutting Boards in Various Sizes with Stand, Natural | BambooAstercook 4-Pieces Wood Cutting Board, Bamboo Chopping Board for Kitchen with Holder, Cutting Boards Set with Juice Groove and Handles, Charcuterie Board for Chopping Meat, Vegetables "
+        },
+        {
+          "domain": "xmchichomeware.com",
+          "title": "3-Piece Acacia Wood Cutting Board Set | CHIC — Wooden Expert",
+          "url": "https://xmchichomeware.com/products/3-piece-acacia-wood-cutting-board-set-checkerboard-pattern-with-juice-grooves-large-medium-small",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: 3-Piece Acacia Wood Cutting Board Set | CHIC — Wooden Expert 3-Piece Acacia Wood Cutting Board Set - Checkerboard Pattern with Juice Grooves (Large, Medium, Small). * + **Complete 3-Piece Set:** Includes three versatile sizes (Large: 16.8\", Medium: 14\", Small: 10\") to handle every kitchen task from carving roasts to slicing limes. + **Unique Checkerboard Design:** Features a stunning mosaic-style construction "
+        },
+        {
+          "domain": "www.brandsmartusa.com",
+          "title": "3-piece Wood Utility Cutting Boards Set with Perimeter Juice Well - Na – BrandsMart USA",
+          "url": "https://www.brandsmartusa.com/products/housewares-food-prep-cutting-boards-3-piece-wood-utility-cutting-boards-set-with-perimeter-juice-well-natural-wood",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Farberware ## 3-piece Wood Utility Cutting Boards Set with Perimeter Juice Well - Natural Wood In stock A lower price is available.Sign in / Join to unlock it. Now$19.99 $29.99 Save $10.00 our shop(s) Ship to me Available for delivery ###### Delayed delivery Delivery typically takes 2-4 weeks. We will contact you to schedule delivery at your convenience. Questions? Ask the expert - Call 800-802-6641 Pickup available "
+        },
+        {
+          "domain": "www.made-of-bamboo.com",
+          "title": "Bamboo Cutting Boards Wholesale | OEM Custom Manufacturer China",
+          "url": "https://www.made-of-bamboo.com/products-item/bamboo-cutting-board",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "### Factory Household Solid Wood Cutting Board Rectangle Bamboo Chopping Board for Fruit Vegetable Kitchen Factory Household Solid Wood Cutting Board Rectangle Bamboo Chopping Board for Fruit Vegetable Kitchen [...] +86 18150011679 ## Hot Product Category ## Hot Products ### Wholesale Checkerboard Bamboo Cutting Board with Juice Groove Wholesale Checkerboard Bamboo Cutting Board with Juice Groove ### Direct Factory M"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Elama 3 Piece 8 Inch, 11 Inch, and 13 Inch Bamboo Wood Cutting Board Set - Walmart.com",
+          "url": "https://www.walmart.com/ip/Elama-3-Piece-8-Inch-11-Inch-and-13-Inch-Bamboo-Wood-Cutting-Board-Set/16645224804",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Elama 3 Piece 8 Inch, 11 Inch, and 13 Inch Bamboo Wood Cutting Board Set - Walmart.com thumbnail image 1 of Elama 3 Piece 8 Inch, 11 Inch, and 13 Inch Bamboo Wood Cutting Board Set, 1 of 4. Elama 3 Piece 8 Inch, 11 Inch, and 13 Inch Bamboo Wood Cutting Board Set. Elama 3 Piece 8 Inch, 11 Inch, and 13 Inch Bamboo Wood Cutting Board Set. # Elama 3 Piece 8 Inch, 11 Inch, and 13 Inch Bamboo Wood Cutting Board Set."
+        }
+      ]
+    },
+    {
+      "asin": "B0GYRQ5SG1",
+      "product_name": "Hub Bridge",
+      "verified_product_title": "Smart Bridge Hub compatible with Alexa, Google Home, Tuya App, Home Automation Controller for Motorized Blinds Shades",
+      "posts": [
+        {
+          "title": "A Hub Bridge Review: What I Would Check Before Buying",
+          "url": "https://www.honesttrove.com/2026/11/a-hub-bridge-review-what-i-would-check.html",
+          "published": "2026-11-23T09:24:27.136-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.walmart.com",
+          "title": "Motorized Blinds Smart Bridge Hub, Compatible with Tuya, Alexa ...",
+          "url": "https://www.walmart.com/ip/Motorized-Blinds-Smart-Bridge-HUB/8380566995",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "This smart bridge supports voice control and is compatible with Alexa and Google Assistant. This means you can easily control blinds or curtains without having"
+        },
+        {
+          "domain": "gosmartblinds.com",
+          "title": "Go Smart Bridge Automation Hub For Motorized Blinds | Go Smart Blinds",
+          "url": "https://gosmartblinds.com/products/smart-hub-neo-smart-controller",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The Go Smart smart bridge was specially engineered for automatic blind and curtain control. Using our designed mobile app, you can open and close the blinds, set schedules or control the blind position as you see fit, whether with a simple touch on your mobile phone or a voice command.The smart hub is compatible with Alexa and Google Assistant but also with other smart home automation systems that ensure complete con"
+        },
+        {
+          "domain": "www.facebook.com",
+          "title": "What type of hub is needed to integrate Motorized Automatic Blinds ...",
+          "url": "https://www.facebook.com/groups/HomeAssistant/posts/4006796269591713",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "\"If you have Broadlink RM4 Pro or Smart TUYA key at home, you can control our shades and set timer through all models of Alexa and Google Home."
+        },
+        {
+          "domain": "www.smartblindsshop.com",
+          "title": "Control Your Smart Blinds with Alexa | Setup Guide",
+          "url": "https://www.smartblindsshop.com/how-to-connect-and-control-your-smart-blinds-using-alexa",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- Motorized shades compatible with the Bond Bridge hub. - A Bond Bridge hub to bridge your shades into the Alexa ecosystem. - The Bond Home app (iOS and Android). - An Alexa device such as an Echo Dot or Echo Show. ## Step-by-step setup with Bond Bridge [...] - Install the motorized shades per the manufacturer's instructions, and make sure they're powered and within range of the hub. - Download the Bond Home app, plu"
+        },
+        {
+          "domain": "manuals.plus",
+          "title": "Smart Hub for Automatic Blinds User Manual",
+          "url": "https://manuals.plus/asin/B0C68W1SYN",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The DONGFXK Smart Hub is designed to seamlessly integrate your automatic blinds with popular smart home ecosystems such as Amazon Alexa and Google Home. This"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "MySmartBlinds Bridge Unlocks Google Assistant & Amazon Alexa Support",
+          "url": "https://www.youtube.com/watch?v=QIkd4iJFDPg",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# MySmartBlinds Bridge Unlocks Google Assistant & Amazon Alexa Support The MySmartBlinds Bridge lets you control your smart blinds from anywhere and gives your voice control from Google Assistant & Amazon Alexa. This video will show you how to set up the Bridge and link it in the Amazon Alexa & Google Home app. MySmartBlinds Bridge: MySmartBlinds Automation Kit: [...] there I had a much smaller command and was able t"
+        },
+        {
+          "domain": "community.smartthings.com",
+          "title": "How to connect Tuya Zigbee Control Smart Blinds to Smartthings? - Connected Things - SmartThings Community",
+          "url": "https://community.smartthings.com/t/how-to-connect-tuya-zigbee-control-smart-blinds-to-smartthings/231660",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "nofollow ugc\"&gt;Zigbee Handler Download&lt;/a&gt;&lt;br&gt; \\\\I used “Zigbee Roller Shade by tuya / alexa / Google home”&lt;/li&gt; &lt;li&gt;Publish the DH “For Me”&lt;/li&gt; &lt;li&gt;Use the Simulator to create the device (default name = “Thing”)&lt;/li&gt; &lt;li&gt;Go to Device List and confirm “Thing” added with Type = ZemiSmart Vertical Blind&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;My Alex App then pinged to notify "
+        }
+      ]
+    },
+    {
+      "asin": "B0GZNM5WBW",
+      "product_name": "LED Strip Lights",
+      "verified_product_title": "Smart Plug-in Dual Motion Sensor COB LED Strip Light for Under Bed, Under Cabinet, Hallway, Closet, 19.6ft APP Control, 3000K Warm White",
+      "posts": [
+        {
+          "title": "Choosing LED Strip Lights for Dark Hallways: Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/choosing-led-strip-lights-for-dark.html",
+          "published": "2026-11-17T09:43:44.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "ameistor.com",
+          "title": "Ameistor 19.6ft Smart COB LED Strip Light with Dual Motion Sensors, 3000K Warm White",
+          "url": "https://ameistor.com/products/ameistor-smart-plug-in-dual-motion-sensor-cob-led-strip-light-19-6ft-app-controlled-motion-activated-dimmable-night-lighting-for-under-bed-under-cabinet-hallway-closet-3000k-warm-white",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Experience seamless, automatic lighting with the Ameistor Smart COB LED Strip Light. Featuring dual PIR motion sensors, this 19.6ft warm white strip light activates from both directions — perfect for under-bed, hallways, cabinets, and closets. Imagine waking up at midnight and having a gentle, warm glow guide your way without ever touching a switch. [...] SMOOTH WARM LIGHT WITH DUAL SENSORS: Automatically activates f"
+        }
+      ]
+    },
+    {
+      "asin": "B0H3KSXC25",
+      "product_name": "View Storage Bins on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Under Bed Storage or Storage Bins? The Honest Comparison",
+          "url": "https://www.honesttrove.com/2026/11/under-bed-storage-or-storage-bins.html",
+          "published": "2026-11-16T07:46:03.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Storage Bins for 2026: Organize Your Space Efficiently",
+          "url": "https://www.youtube.com/watch?v=l884dF8T2Jw",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "alk Show 1150 subscribers 2 views 14 Aug 2026 Looking for the best Storage Bins in 2026? In this video, we compare top-rated Storage Bins picks available on Amazon so you can quickly check the features, value, customer reviews, and current deals before buying. We selected these options based on practical everyday use, value for money, ease of use, customer feedback, and overall usefulness for buyers who want a reliab"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Outdoor Storage Bins 2026 - Maximize Space and Keep Items Dry",
+          "url": "https://www.youtube.com/watch?v=dGLArZWotRI",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Top 5 Best Outdoor Storage Bins 2026 - Maximize Space and Keep Items Dry # Top 5 Best Outdoor Storage Bins 2026 - Maximize Space and Keep Items Dry. Looking for the best outdoor storage bins in 2026? In this video, we compare top-rated outdoor storage bins picks available on Amazon so you can quickly check the features, value, customer reviews, and current deals before buying. We selected these options based o"
+        },
+        {
+          "domain": "garagespaceguide.com",
+          "title": "Best Stackable Storage Bins for Garage Organization (2026)",
+          "url": "https://garagespaceguide.com/best-stackable-storage-bins-for-garage",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "View on Amazon Short verdict: The Akro-Mils 30210 is the tenured clear AkroBin (5″×4″×3″) with anti-slide stops, 10 lb manufacturer-listed capacity per bin, 6-pack. Industrial one-piece plastic. Pick this for organizing small parts where you need to see what’s inside without flipping a bin around. [...] View on Amazon Short verdict: IRIS USA’s Heavy-Duty Open Front Jumbo bin (30.88×15.88×14.5″) is the strongest inter"
+        },
+        {
+          "domain": "flapen.com",
+          "title": "Model Y Trunk Storage Bins — $89K/yr Amazon US Niche (2026) - Flapen",
+          "url": "https://flapen.com/research/us/automotive/model-y-trunk-storage-bins",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Title: Model Y Trunk Storage Bins — $89K/yr Amazon US Niche (2026) - Flapen # model y trunk storage bins. Shows no brand lock-in (top 5 brands take 41% of clicks), but a failed launch gate (market size, growth, or returns) keeps it on the watch list. top-5 brand share — no brand owns this niche. The top 5 brands hold 41% of demand. ## model y trunk storage bins market data. ## Top model y trunk storage bins search te"
+        },
+        {
+          "domain": "www.indianyellowpages.com",
+          "title": "Storage Bins Dealers in Pune | Storage Bins Suppliers & Manufacturer List | IndianYellowPages",
+          "url": "https://www.indianyellowpages.com/pune/storage-bins.htm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Storage Bins Dealers in Pune | Storage Bins Suppliers & Manufacturer List | IndianYellowPages # Storage Bins Dealers in Pune. ### Potato Storage Bins. We are offering potato storage bins fabricated in m. ### Plastic Medicine Storage Bin. + We offer a high-quality Plastic Medicine Storage Bin manufactured in India. This rectangular bin is made of durable 2mm thick plastic, providing a storage capacity of up to "
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0H4H9TRD7",
+      "product_name": "View Knee Brace on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Health & Wellness for Gym Goers: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-health-wellness-for-gym-goers-3.html",
+          "published": "2026-11-16T05:44:01.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "bareformbrace.com",
+          "title": "Bareform Meniscus Brace (Official Retailer) 2026",
+          "url": "https://bareformbrace.com/product/bareform-meniscus-brace",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Bareform™ Meniscus Brace is a next-generation knee support designed for real, everyday knee pain relief. It combines reinforced stability springs, dual patella comfort pads, and adjustable cross‑wrap compression to support meniscus tears, osteoarthritis, bone‑on‑bone grinding, and general joint instability. The breathable, low‑profile design stays comfortably in place under clothing, at work, or during light exercise"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Knee Support Brace Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/knee-support-brace-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Knee Support Brace Suppliers, Manufacturer, Distributor, Factories, Alibaba ## Shanghai Jumpermed Medical Industries Co., Ltd. Health Care Medical Knee Brace Angle Adjustable Knee Support Brace Orthosis knee brace. ### Health Care Medical **Knee** **Brace** Angle Adjustable **Knee** **Support** **Brace** Orthosis **knee** **brace**. Joint Support Knee Pads Patella Strap Non-slip Power knee stabilizer Lift Spri"
+        },
+        {
+          "domain": "thecloudix.net",
+          "title": "Cloudix Knee Brace (Updated Version) - Official Retailer",
+          "url": "https://thecloudix.net/product/cloudix-knee-brace",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Cloudix Knee Brace (Updated Version) - Official Retailer Cloudix Knee Brace is an advanced knee relief device designed to alleviate chronic knee pain, reduce swelling, and enhance mobility. Utilizing a unique “Triple Method” approach, Cloudix Knee Brace combines heat therapy, therapeutic massage, and dynamic compression to provide effective and long-lasting relief. Backed by clinical trials and a 90-day money-"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Knee Brace Price Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/knee-brace-price-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Knee Brace Price Suppliers, Manufacturer, Distributor, Factories, Alibaba : post-op knee brace Suppliers warm knee brace Suppliers surgical knee brace Suppliers sport knee brace Suppliers knee brace products Suppliers knee brace and support Suppliers suppliers knee brace Suppliers knee braces in south africa Suppliers the best knee braces Suppliers More...;). Suppliers › Sports & Entertainment › Sports Safety "
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Knee Sleeve Brace Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/knee-sleeve-brace-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Knee Sleeve Brace Suppliers, Manufacturer, Distributor, Factories, Alibaba ## Wuxi Wemade Healthcare Products Co., Ltd. Compression Knee Sleeve Best Knee Brace for Men & Women Knee Support. ### Compression **Knee** **Sleeve** Best **Knee** **Brace** for Men & Women **Knee** Support. Athletics Knee Compression Knee Sleeve Support and Injury Recovery Brace for Joint Pain Relief. Compression knitting knee brace s"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Cheap Knee Brace Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/cheap-knee-brace-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Cheap Knee Brace Suppliers, Manufacturer, Distributor, Factories, Alibaba # cheap knee brace suppliers. ## Shijiazhuang Aofeite Medical Device Co., Ltd. 2018 new arrival sporting goods knee supporter , customized logo basketball kneepads , cheap knee braces. ### 2018 new arrival sporting goods **knee** supporter , customized logo basketball kneepads , **cheap** **knee** **braces**. Factory Cheap Professional P"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0H5V6KWF5",
+      "product_name": "View Jigsaw on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Power Tools Roundup: 3 Picks With the Trade-Offs Stated",
+          "url": "https://www.honesttrove.com/2026/11/power-tools-roundup-3-picks-with-trade.html",
+          "published": "2026-11-13T09:44:19.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "babycarrierindustryalliance.org",
+          "title": "Amazon is a product distributor, rules CPSC - Baby Carrier Industry Alliance",
+          "url": "https://babycarrierindustryalliance.org/2024/08/12/amazon-is-a-product-distributor-rules-cpsc",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "For years, Amazon has fought efforts to classify them as a retailer or distributor. Their argument has been that their business model is unique – that they are merely a “logistics provider” for third-party sellers in their Fulfilled by Amazon program. [...] The laws governing product hazards are outlined on the CPSC website: If you are a manufacturer, importer, distributor, and/or retailer of consumer products, you h"
+        },
+        {
+          "domain": "www.gearplant.com",
+          "title": "\"Helium 10 Keyword Research 2026 Heated Apparel Amazon (Wholesale Buyer-Retailer View)\" - heated Clothing Manufacturer",
+          "url": "https://www.gearplant.com/helium-10-keyword-research-2026-heated-apparel-amazon-wholesale-buyer-retailer-view-2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Cluster 2 (manufacturer) is embedded in title + bullet 1 — the wholesale buyer writes “Manufactured by Vietnam OEM Factory with NNN Agreement” in bullet 1 to signal wholesale-buyer sourcing intent. Cluster 3 (OEM) is embedded in title + bullet 5 — the wholesale buyer writes “Custom OEM Logo Private Label Available for Bulk Orders 500+ Units” in bullet 5 to signal OEM/private-label sourcing intent. [...] inventory at "
+        },
+        {
+          "domain": "www.waredock.com",
+          "title": "Retailer vs Wholesaler vs Distributor vs Reseller – What’s the Difference? - Waredock",
+          "url": "https://www.waredock.com/magazine/retailer-vs-wholesaler-vs-distributor-vs-reseller",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Another difference is scope of products: wholesalers often carry a wide range of products within a category to serve their clients’ needs (e.g. a toy wholesaler might stock puzzles, dolls, and action figures from multiple brands). Retailers might carry a more curated selection aimed at a specific consumer demographic. Also, business registration and structure can differ – wholesalers might require their customers to "
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "smartspecscheck.co.uk",
+          "title": "RayNeo iO availability by country",
+          "url": "https://smartspecscheck.co.uk/availability/rayneo-io",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "## Retailers, prices and prescription fitting \"Fits Rx\" means the retailer glazes or supplies prescription lenses for this model. Prices carry the date they were checked; Amazon prices are never shown here, only on Amazon. Affiliate links are marked Ad and carry no weight in the order. On sale United Kingdom From £429 checked 11 September 2026 RayNeo UK official store £429 checked 11 September 2026 [...] Dated status"
+        },
+        {
+          "domain": "smartspecscheck.co.uk",
+          "title": "Brilliant Labs Halo availability by country",
+          "url": "https://smartspecscheck.co.uk/availability/brilliant-labs-halo",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "## Retailers, prices and prescription fitting \"Fits Rx\" means the retailer glazes or supplies prescription lenses for this model. Prices carry the date they were checked; Amazon prices are never shown here, only on Amazon. Affiliate links are marked Ad and carry no weight in the order. On sale United Kingdom List price not verified checked 10 November 2026 Brilliant Labs (US dollars, ships to the UK) [...] | Country "
+        },
+        {
+          "domain": "natlawreview.com",
+          "title": "B Futurist appointed as official distributor for Lador Rotterdam",
+          "url": "https://natlawreview.com/press-releases/b-futurist-appointed-official-distributor-lador-rotterdam-netherlands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "La'dor develops and manufactures a range of haircare products focused on scalp maintenance, hair repair, and protein based formulas. The company distributes its assortment through domestic and international channels, including Olive Young Global, YesStyle, Amazon, and various regional e-commerce platforms. [...] We will integrate La'dor into our logistics and sales systems to facilitate market entry and regional avai"
+        },
+        {
+          "domain": "teslamotorsclub.com",
+          "title": "Vendor - System Motorsports - Authorized Master Distributor + Retailer for Rays Engineering / Volk Racing / Advan / BBS / Work / SSR - Official Product Thread | Tesla Motors Club",
+          "url": "https://teslamotorsclub.com/tmc/threads/system-motorsports-authorized-master-distributor-retailer-for-rays-engineering-volk-racing-advan-bbs-work-ssr-official-product-thread.267888",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "IMG_3250 2.JPG IMG_1921 2.JPG IMG_3890.JPG IMG_1898 2.JPG IMG_4039.JPG [...] To view all Tesla Model 3 + Model Y applications and wheelsets: Click Here To view our #systemspec TE37 Ultra M-Spec 19x9.5 +28 5x114.3 Master Threadlist + wheelsets: [...] Below is a list of all of our in-stock sets catered for the Model 3, Model Y, Model S. For fitment consultation, product inquiries, and general questions regarding order "
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
