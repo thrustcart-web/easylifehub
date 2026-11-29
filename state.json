@@ -1685,7 +1685,13 @@
     "{P} for {AUD}: An Honest Buying Guide",
     "{F}: {N} Candidates Judged on the Same Criteria",
     "{A} or {B}? The Honest Comparison",
-    "Is {A} {P} Worth It for {AUD}? The Honest Answer"
+    "Is {A} {P} Worth It for {AUD}? The Honest Answer",
+    "{A} {P} Review: What I Would Check Before Buying",
+    "Which {F}{AUD} Is Right for You? {N} Compared",
+    "Choosing Between {A} and {B}: A Practical Comparison",
+    "{P} for {AUD}: Five Things Listings Skip",
+    "{N} {F} Compared: Where Each One Wins and Loses",
+    "Choosing {A} {P} for {AUD}: Trade-Offs Included"
   ],
   "last_publish_ts": null,
   "failures": {
