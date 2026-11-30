@@ -1697,7 +1697,13 @@
     "{A} or {B}? The Honest Comparison",
     "{P}: Judging {FEAT} Against Real Use",
     "Best {F}{AUD}: {N} Picks, Ranked by What Matters",
-    "Before You Buy {A} {P}: The Honest Version"
+    "Before You Buy {A} {P}: The Honest Version",
+    "Best {P} for {AUD}: What Actually Matters",
+    "{N} {F}{AUD}: Honest Comparisons, No Sponsored Picks",
+    "{A} vs {B}: Deciding Between Two Good Options",
+    "Does {FEAT} Matter in {A} {P}? An Honest Look",
+    "{F}: {N} Candidates Judged on the Same Criteria",
+    "{P}: The Questions Worth Asking First"
   ],
   "last_publish_ts": null,
   "failures": {
