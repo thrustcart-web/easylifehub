@@ -1,0 +1,26 @@
+{
+  "slug": "compact-desk-layout-daily-tasks",
+  "title": "How to Plan a Compact Desk Layout Around Your Daily Tasks",
+  "meta_description": "Learn a practical method to design a compact desk layout that matches your daily tasks, reach zones, lighting and storage while staying ergonomic.",
+  "template": "editorial",
+  "niche": "home office",
+  "keyword": "compact desk layout planning",
+  "labels": [
+    "Guides",
+    "Home Office"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 977,
+  "items": [],
+  "html_file": "compact-desk-layout-daily-tasks.html",
+  "layout_version": 0,
+  "content_type": "editorial",
+  "editorial_only": true,
+  "product_links_verified": false,
+  "stock_verification_required": false,
+  "review_required": true,
+  "editorial_review_required": true,
+  "draft": true,
+  "publishable": false
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "home-office-shared-bedroom",
+  "title": "How to Set Up a Home Office in a Shared Bedroom",
+  "meta_description": "Learn practical strategies to create a home office setup in a shared bedroom, balancing privacy, sound control, cable routing, and workday boundaries.",
+  "template": "editorial",
+  "niche": "home office",
+  "keyword": "home office setup in a shared bedroom",
+  "labels": [
+    "Guides",
+    "Home Office"
+  ],
+  "source": "ai:gemini",
+  "provider": "gemini",
+  "words": 996,
+  "items": [],
+  "html_file": "home-office-shared-bedroom.html",
+  "layout_version": 0,
+  "content_type": "editorial",
+  "editorial_only": true,
+  "product_links_verified": false,
+  "stock_verification_required": false,
+  "review_required": true,
+  "editorial_review_required": true,
+  "draft": true,
+  "publishable": false
+}
