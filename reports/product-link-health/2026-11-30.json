@@ -1,0 +1,1284 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2026-11-30",
+  "created_at": "2026-11-30T04:42:36.420855+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 82,
+  "unique_products_found": 66,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 1,
+  "external_out_of_stock_signals": 0,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B0H74TG1JX",
+      "product_name": "Slow Feeder Bowl",
+      "verified_product_title": "Elevated Slow Feeder Dog Bowl, 6.1” Dog Food and Water Bowl Set with Stand",
+      "posts": [
+        {
+          "title": "Slow Feeder Bowl for Apartments: Judging Noise Level Honestly",
+          "url": "https://www.honesttrove.com/2026/11/slow-feeder-bowl-for-apartments-judging.html",
+          "published": "2026-11-24T23:22:33.811-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.lewondr.com",
+          "title": "Lewondr Elevated Slow Feeder Dog Bowls, Raised Dog Food Bowls with 3 Heights (6.1″, 7.7″, 9.3″) Adjustable Raised Dog Slow Feeder Bowl Non-Slip Dog Bowl Stand for Small to Large Breed, Dishwasher Safe – lewondr",
+          "url": "https://www.lewondr.com/product/lewondr-elevated-dog-bowl-slow-feeder-stainless-dog-water-bowl-3-heights-adjustable-non-slip-raised-dog-bowl-stand-detachable-dishwasher-safe-black-1l-water-bowl1-1l-slow-feeder-bowl",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Category: Pet Supplies Description ## Description Lewondr Elevated Dog Bowl with 1 Slow Feeder Features: 🐶3 adjustable height. Suitable for small to large size dogs. 🐕1L stainless food bowl for dogs to drink or eat a whole day. 🐶Comes with a 1.1L slow feeder bowl to replace if your pet needs to control eating speed. 🐕 The slow feeder and stainless dog food bowl can be worked as 2 bowls set with food and water. 🔍Size:"
+        },
+        {
+          "domain": "weewag.com",
+          "title": "XIAZ Elevated Dog Bowls Slow Feeder Dog Bowl Stand Food and Water Bowl – Weewag",
+          "url": "https://weewag.com/products/xiaz-elevated-dog-bowls-slow-feeder-dog-bowl-stand-food-and-water-bowl-set-for-large-medium-sized-4-heights-adjustable-non-slip-durable-prevents-bloating-improves-digestion",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Material: Acrylonitrile Butadiene Styrene, Plastic Target Species: Dog Brand: XiaZ Recommended Uses For Product: Camping, Hiking, Indoor, Multiple Pets, Outdoor Special Feature: Adjustable [...] • Elevated Feeding Design Ergonomically elevated bowl stand for medium or large breed dogs reduces strain on your dog's neck and promotes healthier digestion by aligning the eating posture. Reduces strain on neck and shoulder"
+        }
+      ]
+    },
+    {
+      "asin": "B0H7HFCZJW",
+      "product_name": "Stand Mixer",
+      "verified_product_title": "Kitchen in the box Stand Mixer 8.5 QT, 900 Watt Heavy Dough Mixer Black",
+      "posts": [
+        {
+          "title": "Stand Mixer: Judging Easy Cleaning Against Real Use",
+          "url": "https://www.honesttrove.com/2026/11/stand-mixer-judging-easy-cleaning.html",
+          "published": "2026-11-21T01:25:31.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Kitchen in the box Stand Mixer 8.5 QT Review 2026 - Does 900W Handle Heavy Dough?",
+          "url": "https://www.youtube.com/watch?v=BtkmKdAu1ys",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Kitchen in the box. Stand mixer 8.5 QT is aimed at households that bake heavy dough more than once a week. The listing opens with a 900 W motor and a 8.5Q [music] bowl, which is the kind of pairing that usually signals real capacity rather than wishful sizing. Before you buy, the number to settle first is how much dough you actually run through in a single batch. Amp's 900 W pure copper motor is stated to deliver rob"
+        },
+        {
+          "domain": "pricehistory.app",
+          "title": "Kitchen in the box Stand Mixer 8.5 QT, 900 Watt Heavy Dough Mixer ...",
+          "url": "https://pricehistory.app/p/kitchen-box-stand-mixer-8-5-qt-pGm7Rvce",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Kitchen in the box Stand Mixer 8.5 QT, 900 Watt Heavy Dough Mixer Black. Price may vary by location, shipping cost, and availability. 60% Off. $159.99. $399.99."
+        },
+        {
+          "domain": "kitcheninthebox.com",
+          "title": "Stand Mixers | Multi-Functional, Easy to Clean",
+          "url": "https://kitcheninthebox.com/collections/stand-mixer",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Vendor: Kitchen in the box 8.5QT Electric Stand Mixer, 900W Power, 6-Speed, Includes Egg Whisk, Dough Hook & Flat Beater, KSM85 (2) Sale price$189.99Regular price $259.99 (2) Save 25% [...] White 8.5-quart electric stand mixer, 900W power, 6-speed, includes egg whisk, dough hook, and flat beater, KSM85 Black 8.5-quart electric stand mixer, 900W power, 6-speed, includes egg whisk, dough hook, and flat beater, KSM85 Re"
+        },
+        {
+          "domain": "www.redvest.neads.org",
+          "title": "Kitchen in the box Stand Mixer 8.5 QT, 900 Watt Heavy Dough Mixer ...",
+          "url": "https://www.redvest.neads.org/products/kitchen-in-the-box-stand-mixer-85-qt-900-watt-heavy-dough-mi/249848479",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "8.5 Quart Stainless Steel Bowl for Family Daily Use - Our Household Stand Mixer ideal for family gatherings or hosting friends, meet needs of 2 - 6 people."
+        },
+        {
+          "domain": "www.facebook.com",
+          "title": "Kitchen in the Box 8.5qt Stand Mixer Review: I Didn't Believe It",
+          "url": "https://www.facebook.com/61580793913849/videos/kitchen-in-the-box-stand-mixer-has-an-85qt-bowl-and-it-so-good-adhttpswwwamazonc/1627062291705250",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The creator demonstrates its features, including its automatic 8.5-quart bowl, its 900- watt motor, and a simple tilt head for easy ingredient"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Can this CHEAP stand mixer beat my KitchenAid?",
+          "url": "https://www.youtube.com/watch?v=q_EktCorDSk",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "[16:33] a lot I also think it's safe to assume though that if you're using this mixer to mix high yield doughs several times per month then over time you're going to [16:42] run into the danger of pushing it a little bit too far who knows though this mixer might last for many years but it's unknown and seems unlikely one thing I [16:50] can say for certain though is that this KitchenAid mixer shows up for work every "
+        }
+      ]
+    },
+    {
+      "asin": "B0HDJ496DX",
+      "product_name": "Cabinet Locks with Width Range: Does It Matter or Is It Marketing?",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Cabinet Locks with Width Range: Does It Matter or Is It Marketing?",
+          "url": "https://www.honesttrove.com/2026/11/cabinet-locks-with-width-range-does-it.html",
+          "published": "2026-11-14T05:42:51.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.makelocks.com",
+          "title": "Cabinet Lock Manufacturer, China Furniture Locks | MAKE",
+          "url": "https://www.makelocks.com/cabinet-locks.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "MAKE, a professional cabinet lock manufacturer, highlights the importance of choosing strong and durable cabinet locks designed to meet diverse needs. By providing a wide range of lock types and offering both OEM and ODM services, MAKE helps customers across industries ensure their storage systems remain secure. [...] Their wide range of cabinet locks includes designs in various materials, shapes, and finishes, ensur"
+        },
+        {
+          "domain": "www.homedepot.com",
+          "title": "Cabinet Locks - The Home Depot",
+          "url": "https://www.homedepot.com/b/Hardware-Cabinet-Hardware-Cabinet-Accessories-Cabinet-Locks/N-5yc1vZc865",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Secure important documents, personal belongings, office supplies, and storage compartments with this Drawer and Cabinet Lock. Designed for use on wood and metal"
+        },
+        {
+          "domain": "www.primelineparts.com",
+          "title": "5/16 in. Cabinet Lock | Chrome Finish | Keyed Different - Prime-Line",
+          "url": "https://www.primelineparts.com/u-9941-drawer-and-cabinet-lock",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Ideal Use: Designed to secure file cabinets, desk drawers, storage compartments, and cabinet doors in home or office environments · Dimensions: Features a three"
+        },
+        {
+          "domain": "www.uscabinetdepot.com",
+          "title": "FRAMED CABINETS",
+          "url": "https://www.uscabinetdepot.com/media/wysiwyg/PDF/sales_materials/Capital_Collection_PA_V4.2026.2.pdf",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "U.S. Cabinet Depot email: info@uscabinetdepot.com Framed Pricing & Availability (Effective April 2026) uscabinetdepot.com phone: (844) 660-9889 FRAMED CABINETS pricing & availability Cabinet Weight Shaker White (SW) Shaker Antique White (SA) Shaker Dove (SD) Shaker Grey (SG) Shaker Ivy, Navy, Black (SI)(SN)(SB) Shaker Honey, Cinder (SH)(SC) Edgeline White (EW) Oxford White, Sage (OW)(OS) Casselberry Antique White (CW"
+        },
+        {
+          "domain": "woodmarkcabinetry.com",
+          "title": "SPECIFICATION GUIDE",
+          "url": "https://woodmarkcabinetry.com/content/dam/sites/woodmark-site/documents/catalogs-guides-and-planning-documents/SWP_digital_spec_guide-2025.pdf",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Cabinet requires a minimum of 29” to fit through doorway (removal of cabinet door recommended) • Additional space recommended if appliance is installed on the hinge side of this cabinet for proper door operation - decorative hardware should be taken into consideration for the overall depth of ap-pliance • Stile width and outside profile of both doors at door-to-door hinge may vary from standard dimen-sion and profile"
+        },
+        {
+          "domain": "cabinetlockguide.com",
+          "title": "Cabinet Lock Size Guide",
+          "url": "https://cabinetlockguide.com",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Measure the cabinet door or drawer thickness where the lock passes through. 1) Select units. Inches Millimeters. 2) Select application. Door"
+        },
+        {
+          "domain": "hdicabinetry.com",
+          "title": "HDI Cabinetry – Crafted for Modern Living. Timeless by Design.",
+          "url": "https://hdicabinetry.com",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Every HDI cabinet starts with 1/2″ or 3/4″ box construction in plywood or premium melamine, your choice. Solid hardwood dovetail drawer boxes, full-extension"
+        }
+      ]
+    },
+    {
+      "asin": "B0HN2BBK86",
+      "product_name": "View Power Rack on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Home Fitness Gear: 3 Picks Compared Honestly",
+          "url": "https://www.honesttrove.com/2026/11/best-home-fitness-gear-3-picks-compared.html",
+          "published": "2026-11-15T07:45:57.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "jiangsusenfengsports.com",
+          "title": "Power Rack Manufacturer in China – SENFENG SPORTS",
+          "url": "https://jiangsusenfengsports.com/products/power-rack",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "### B2C retail route For retail or ecommerce channels, power rack needs clearer carton presentation, user-facing feature notes, manual language, product photos, and after-sales communication. ### Category position Inside racks, rigs, and barbell stations, this power rack should be positioned by use case first: squat training, barbell work, attachment-based training, and commercial strength zone planning. That keeps t"
+        },
+        {
+          "domain": "taixinautoparts.com",
+          "title": "Power Steering Rack Supplier and Manufacturer in China",
+          "url": "https://taixinautoparts.com/search-power-steering-rack-k8115282.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Power Steering Rack Supplier and Manufacturer in China Guangzhou Taixin Auto parts Trading Co., Ltd. Guangzhou Taixin Auto parts Trading Co., Ltd. Guangzhou Taixin Auto parts Trading Co., Ltd. Guangzhou Taixin Auto parts Trading Co., Ltd. Guangzhou Taixin Auto parts Trading Co., Ltd. Business Type:Trade Company , Distributor/Wholesaler , Manufacturer. Copyright © 2026 Guangzhou Taixin Auto parts Trading Co., L"
+        },
+        {
+          "domain": "www.taixinautoparts.com",
+          "title": "Power Steering Rack Supplier and Manufacturer in China",
+          "url": "https://www.taixinautoparts.com/search-power-steering-rack-k8115282.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Power Steering Rack Supplier and Manufacturer in China Guangzhou Taixin Auto parts Trading Co., Ltd. Guangzhou Taixin Auto parts Trading Co., Ltd. Guangzhou Taixin Auto parts Trading Co., Ltd. Guangzhou Taixin Auto parts Trading Co., Ltd. Guangzhou Taixin Auto parts Trading Co., Ltd. Business Type:Trade Company , Distributor/Wholesaler , Manufacturer. Copyright © 2026 Guangzhou Taixin Auto parts Trading Co., L"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "smartspecscheck.co.uk",
+          "title": "RayNeo iO availability by country",
+          "url": "https://smartspecscheck.co.uk/availability/rayneo-io",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Dated status for every market we track. A status only changes when a manufacturer or retailer page says so; rumours go in the notes, never in the status. Subscribe to the RSS feed to be told when anything here moves. Prescription support and sources for this model · Check my prescription ## Status by country [...] ## Retailers, prices and prescription fitting \"Fits Rx\" means the retailer glazes or supplies prescripti"
+        },
+        {
+          "domain": "teslamotorsclub.com",
+          "title": "Vendor - System Motorsports - Authorized Master Distributor + Retailer for Rays Engineering / Volk Racing / Advan / BBS / Work / SSR - Official Product Thread | Tesla Motors Club",
+          "url": "https://teslamotorsclub.com/tmc/threads/system-motorsports-authorized-master-distributor-retailer-for-rays-engineering-volk-racing-advan-bbs-work-ssr-official-product-thread.267888",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "IMG_3250 2.JPG IMG_1921 2.JPG IMG_3890.JPG IMG_1898 2.JPG IMG_4039.JPG [...] Below is a list of all of our in-stock sets catered for the Model 3, Model Y, Model S. For fitment consultation, product inquiries, and general questions regarding order status/availability, please reach out via PM or email/call directly. www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com "
+        },
+        {
+          "domain": "www.linkedin.com",
+          "title": "Anvol Appointed as Official Hasbro Distributor in Finland, Expanding 30-Year Partnership   Anvol OÜ, a leading toy distributor and retailer in the Baltic Sea region, is now the official distributor… | Anvol Ltd.",
+          "url": "https://www.linkedin.com/posts/anvol-ltd-_anvol-appointed-as-official-hasbro-distributor-activity-7382329612086788096-UOGi",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "+ No alternative text description for this image 26 Like Comment To view or add a comment, sign in Mark Austin + Report this post [...] + PLAYMOBIL x Funhouse Nordic 90 3 Comments Like Comment To view or add a comment, sign in GamesMarket 10,421 followers + Report this post Hasbro Closes German Warehouse and Donates Board Games Hasbro's German board game warehouse has been closed in Q1 2026, but the games in there ar"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B001HN5H4S",
+      "product_name": "Lens Pen",
+      "verified_product_title": "Leupold Lens Pen, Matte",
+      "posts": [
+        {
+          "title": "Lens Pen: Judging Lint Free Wipes Against Real Use",
+          "url": "https://www.honesttrove.com/2026/11/lens-pen-judging-lint-free-wipes.html",
+          "published": "2026-11-18T01:45:33.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "globalordnance.com",
+          "title": "Leupold Lens Pen, Retractable Natural Hair Brush, Microfiber Cleaning Tip With Compound 48807, UPC : 030317488079",
+          "url": "https://globalordnance.com/leupold-lens-pen-retractable-natural-hair-brush-microfiber-cleaning-tip-with-compound-48807-upc-030317488079",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Leupold Lens Pen, Retractable Natural Hair Brush, Microfiber Cleaning Tip With Compound 48807, UPC : 030317488079 ## Sidebar. ### Popular Brands. ##### Leupold. # Leupold 48807 Optic Lens Pen Black UPC: 030317488079. ## Write a Review. Leupold 48807 Optic Lens Pen Black UPC: 030317488079. ###### Leupold. Leupold 48807 Optic Lens Pen Black UPC: 030317488079. ##### Leupold 48807 Optic Lens Pen Black UPC: 0303174"
+        },
+        {
+          "domain": "www.impactguns.com",
+          "title": "Leupold Scopesmith Lens Pen Cleaner, Retractable, 5\", Black - Impact Guns",
+          "url": "https://www.impactguns.com/Rings-and-Bases/Leupold-Scopesmith-Lens-Pen-Cleaner-5-030317488079-48807",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Leupold Scopesmith Lens Pen Cleaner, Retractable, 5\", Black - Impact Guns # Leupold Scopesmith Lens Pen Cleaner, Retractable, 5\", Black. ## Write a Review. ###### Leupold. ### Most popular accessories & related items... ### RELATED PRODUCTS. #### Leupold Scopesmith Mounting Tool. Leupold Scopesmith Scope Covers, Large. Leupold Scopesmith Scope Cover Matte Black Neoprene Size XL Slip On. #### Leupold Scopesmith"
+        },
+        {
+          "domain": "nexgenof.com",
+          "title": "Buy Leupold Scope Smith Lens Shade - Lens Shade 2.5\" 50mm Matte Black at Nexgen Outfitters | www.nexgenof.com",
+          "url": "https://nexgenof.com/leupold-scope-smith-lens-shade-lens-shade-2-5-50mm-matte-black",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Buy Leupold Scope Smith Lens Shade - Lens Shade 2.5\" 50mm Matte Black at Nexgen Outfitters | www.nexgenof.com Leupold Scope Smith Lens Shade - Lens Shade 2.5. * Leupold Scope Smith Lens Shade - Lens Shade 2.5. * Leupold Scope Smith Lens Shade - Lens Shade 2.5. * Leupold Scope Smith Lens Shade - Lens Shade 2.5. # Leupold Scope Smith Lens Shade - Lens Shade 2.5\" 50mm Matte Black. ## Write a Review. Leupold Scope"
+        },
+        {
+          "domain": "www.eurooptic.com",
+          "title": "Leupold Lens Pen 48807 For Sale - EuroOptic",
+          "url": "https://www.eurooptic.com/leupold-lens-pen-48807",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Leupold Lens Pen 48807 For Sale - EuroOptic # Leupold Lens Pen 48807. ## Additional Payment Options. ## Specifications. ### SKU. ### UPC. ### MPN. ### Add Bundle to Cart. Add all 0 items in this product bundle to your cart with one click. Vortex Lens Pen LP-2. Vortex Lens Pen MPN LP1. Leupold 56mm Lens Shade, VX-6 Matte. Leupold Alumina 2.5\" 50mm Lens Shade 52350. Leupold Golden Ring w/ HD lens system. ## Desc"
+        },
+        {
+          "domain": "gritroutdoors.com",
+          "title": "LEUPOLD Lens Pen 48807",
+          "url": "https://gritroutdoors.com/leupold-lens-pen-48807",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Title: LEUPOLD Lens Pen 48807 ##### Leupold. # LEUPOLD Lens Pen (48807). Original price $26.99, sale price $18.99. ### Features of LEUPOLD Lens Pen 48807. * The Leupold Optic Lens Cleaning Pen features a high-quality natural hair brush. * A clean brush is crucial because it is the first tool to make contact with the lens, ensuring that no additional scratches or debris are introduced during cleaning. * The lens clean"
+        },
+        {
+          "domain": "www.thegunnys.com",
+          "title": "Leupold Refuge Sunglasses Matte Black with Shadow Gray Flash Lens",
+          "url": "https://www.thegunnys.com/product/481056/leupold-refuge-sunglasses-matte-black-wi",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "CONFLICTING",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Leupold Refuge Sunglasses Matte Black with Shadow Gray Flash Lens Welcome to Gunny's Firearms! # Leupold Refuge Sunglasses Matte Black with Shadow Gray Flash Lens. Be the first to leave a review! **availability:**Currently out of Stock. TO ORDER THIS ITEM , PLEASE CALL (865) 233-3471 OR EMAIL. jamie@thegunnys.com ,misty@crappiecove.com , or jeff@thegunnys.com. Notify me when this product comes back in stock. B"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Leupold + Stevens, Inc.",
+          "url": "https://tavily.com/knowledge/company/5mPooXHKkj7z",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Leupold + Stevens, Inc. ID: 5mPooXHKkj7z Website: www.leupold.com Headquarters: Beaverton, OR, United States LinkedIn: www.linkedin.com/company/leupold-%26-stevens-inc- · 48,822 followers Industry: Sporting Goods Manufacturing Industry codes: SIC 34, 348, NAICS 33, 332 Company type: Privately Held Founded: 1907 Business model: B2C SaaS: no [...] ## Products and services Business areas: Optical Equipment Manufacturi"
+        },
+        {
+          "domain": "www.opticsplanet.com",
+          "title": "Q&A for Leupold Lens Pen Cleaner",
+          "url": "https://www.opticsplanet.com/questions/questions-leupold-lens-pen-cleaner.html",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Title: Q&A for Leupold Lens Pen Cleaner Shop now and get Free Value Shipping on most orders over $49 to the contiguous 48 states, DC, and to all U.S. Military APO/FPO/DPO addresses. ### Enjoy our FREE RETURNS. We want to ensure that making a return is as easy and hassle-free as possible! If for any reason you are not satisfied with your purchase, simply return the item within 30 days of receipt, and we'll cover the c"
+        }
+      ]
+    },
+    {
+      "asin": "B004L1W56G",
+      "product_name": "MOSECYOU Deadbolt Lockout Device : What It Blocks and How It Works",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "MOSECYOU Deadbolt Lockout Device Review: What It Blocks and How It Works",
+          "url": "https://www.honesttrove.com/2026/11/before-you-buy-deadbolt-for-key-losing.html",
+          "published": "2026-11-16T09:43:33.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": []
+    },
+    {
+      "asin": "B0092L64M6",
+      "product_name": "View Travel Yoga Mat on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Home Fitness Gear: 3 Picks Compared Honestly",
+          "url": "https://www.honesttrove.com/2026/11/best-home-fitness-gear-3-picks-compared.html",
+          "published": "2026-11-15T07:45:57.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "wellfitinsider.com",
+          "title": "Best Foldable Yoga Mat for Travel, Home, and Small Spaces (2026 Guide)",
+          "url": "https://wellfitinsider.com/yoga/best-foldable-yoga-mat",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "| Model | Key Features | Ideal For | Buy on Amazon | ------| | 1. Manduka eKO SuperLite | 1.5mm, natural rubber, ultra-packable | Frequent travelers | View on Amazon | | 2. JadeYoga Voyager | ~1/16″, natural rubber, strong grip | Grip-first travelers | View on Amazon | | 3. PAIDU Foldable Mat | 10mm, extra-wide, cushioned | Joint support at home | View on Amazon | | 4. Soul Star Retreats Lite | 1.5mm, suede grip, car"
+        },
+        {
+          "domain": "www.everychina.com",
+          "title": "best yoga mat for traveling, best yoga mat for travel, best travel yoga mat - potesri-com",
+          "url": "https://www.everychina.com/p-z52fd2d2-110550417-best-yoga-mat-for-traveling-best-yoga-mat-for-travel-best-travel-yoga-mat.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Rizhao Potesri Fitness Equipment Co.,LTD is a leading manufacturer, supplier and distributor of exercise machines for the home and commercial facilities. We are always dedicated to offering clients one-stop purchasing service of commercial gym equipment, home fitness equipment and functional fitness products. [...] praise this mat for giving them the option to practice yoga wherever they go: “I’m a flight attendant a"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Eco Friendly Tpe Yoga Mat Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/eco-friendly-tpe-yoga-mat-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "91.2%Response Rate ### Eco Friendly Durable Private Label Organic Custom Logo Print Tpe Yoga Mat,Cheap Thick Fitness Foldable Travel Exercise Yoga Mat Eco FriendlyDurable Private Label Organic Custom Logo Print Tpe Yoga Mat,Cheap Thick Fitness Foldable Travel Exercise Yoga Mat ### Custom Anti-slip 4-10mm Manufacturer Custom Eco Friendly Tpe Yoga Mat Eco Friendly Tpe Yoga Mat ### Amazon best sale eco-friendly cork TPE"
+        },
+        {
+          "domain": "www.yanrefitness.com",
+          "title": "Natural Rubber Yoga Mat Manufacturer",
+          "url": "https://www.yanrefitness.com/natural-rubber-yoga-mat-manufacturer",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- If necessary, request a video chat to confirm the details of your requested sample. [...] There are several ways where you can find a natural rubber yoga mat manufacturer. But find those that are looking for distributors themselves. They will be more than happy to accommodate you and check your compliances. Also, find time to verify them one by one. You would avoid a whole lot of trouble if you did your homework di"
+        },
+        {
+          "domain": "fdmsport.com",
+          "title": "Top 9 Yoga Mat Manufacturer & Supplier In The Usa - FDM Yoga Mat",
+          "url": "https://fdmsport.com/top-9-yoga-mat-manufacturer-supplier-in-the-usa",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Aurorae’s make-to-order structure fits this mindset well. No MOQ on standard private label orders. Sample runs start at accessible price points. Production lead times run 7 days for new orders, 3 days on repurchase. You test before you scale. Capital stays flexible. Dead stock risk stays low. Best fit: Amazon FBA sellers, independent e-commerce operators, and dropship resellers building a custom logo yoga mat listing"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Yoga Mat Strap Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/yoga-mat-strap-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Top 3 Markets: North America 50% , Western Europe 20% , Western Europe 20% Tags: 95.2%Response Rate ### Wellshow Sport OEM Home Gym TRXI For Amazon Seller Suspension Trainer Pull Up Resistance Bands Suspension Straps Sling Trainer StrapsSling Trainer ### Wellshow Sport OEM Door Mounted Doorway Pull Up Bar Doorway Chin Up Bar With Dip Bar Dip Stand Dip Station Sling Trainer [...] 86.2%Response Rate - Haven't found the"
+        },
+        {
+          "domain": "www.yanrefitness.com",
+          "title": "PVC Yoga Mat Factory",
+          "url": "https://www.yanrefitness.com/pvc-yoga-mat-factory",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Two-level channel As with its name, two-level channel distribution systems use two intermediaries before the product gets to the consumer. In this case, the two go-betweens are the distributor or wholesaler and the retailer. The PVC yoga mat factory sells its goods to the distributor or the wholesaler. These two bulk buying businesses will trade the PVC yoga mats to the retailers. Retailers eventually sell it to cust"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        }
+      ]
+    },
+    {
+      "asin": "B00BAGTNAQ",
+      "product_name": "View Pet Hair Remover on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Lint Remover vs Pet Hair Remover: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/lint-remover-vs-pet-hair-remover.html",
+          "published": "2026-11-21T03:24:09.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Pet Hair Remover 2026 - Effortless Cleanup for Pet Owners",
+          "url": "https://www.youtube.com/watch?v=NkmfUh1RLhw",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Top 5 Best Pet Hair Remover 2026 - Effortless Cleanup for Pet Owners # Top 5 Best Pet Hair Remover 2026 - Effortless Cleanup for Pet Owners. Looking for the best pet hair remover in 2026? In this video, we compare top-rated pet hair remover picks available on Amazon so you can quickly check the features, value, customer reviews, and current deals before buying. We selected these options based on practical ever"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Pet Hair Scraper: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/pet-hair-scraper",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Selling Pet Hair Scraper: Top 10 Ranked by Real Sales 2026 # Best Selling Pet Hair Scraper: See Top Product Rankings by Sales Volume & Market Trends. Looking for the most popular pet hair scraper products in the market? Our report leverages real Amazon monthly sales data to identify the best-performing products and the fastest-growing opportunities within the search results for the keyword \"pet hair scrap"
+        },
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "ChomChom Roller Pet Hair Remover – Original Size Reusable Lint Roller for Cat & Dog Hair on Furniture, Couch, Carpet, Car, Rugs & Bedding – Portable, Eco-Friendly (White) | Amazon price tracker / tracking, Amazon price history charts, Amazo",
+          "url": "https://camelcamelcamel.com/product/B00BAGTNAQ",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "| | | | | | | | | | | | | | | | | | | | | | | --- --- --- --- --- --- --- --- --- --- --- | | Product group | Pet Products || Category | Hair Removal Mitts & Rollers | | Manufacturer | ChomChom Roller || Model | 2323445 | | Locale | US || List price | $24.99 | | EAN | 0641517551892 || UPC | 641517551892 | | SKU | B00BAGTNAQ || Last update scan | 1 day ago | | Last tracked | 1 day ago | ### Your Amazon Price Watches ["
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Reusable Pet Hair Remover: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/reusable-pet-hair-remover",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Selling Reusable Pet Hair Remover: Top 10 Ranked by Real Sales 2026 # Best Selling Reusable Pet Hair Remover: See Top Product Rankings by Sales Volume & Market Trends. Looking for the most popular reusable pet hair remover products in the market? Our report leverages real Amazon monthly sales data to identify the best-performing products and the fastest-growing opportunities within the search results for "
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Pet Roller Hair Remover: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/pet-roller-hair-remover",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Selling Pet Roller Hair Remover: Top 10 Ranked by Real Sales 2026 # Best Selling Pet Roller Hair Remover: See Top Product Rankings by Sales Volume & Market Trends. Looking for the most popular pet roller hair remover products in the market? Our report leverages real Amazon monthly sales data to identify the best-performing products and the fastest-growing opportunities within the search results for the ke"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Uproot Pet Hair Remover: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/uproot-pet-hair-remover",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Selling Uproot Pet Hair Remover: Top 10 Ranked by Real Sales 2026 # Best Selling Uproot Pet Hair Remover: See Top Product Rankings by Sales Volume & Market Trends. Looking for the most popular uproot pet hair remover products in the market? Our report leverages real Amazon monthly sales data to identify the best-performing products and the fastest-growing opportunities within the search results for the ke"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B00GSFSFF8",
+      "product_name": "View Cutting Mat on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Crafts & Hobbies for Electronics Hobbies: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-crafts-hobbies-for-electronics.html",
+          "published": "2026-11-23T03:25:52.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B00JDI2ER2",
+      "product_name": "View Derma Roller on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Personal Care Shortlist: 3 Options, Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/personal-care-shortlist-3-options-trade.html",
+          "published": "2026-11-21T23:23:33.855-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.seaheartbj.com",
+          "title": "Wholesale Derma Roller for Face | Professional Microneedling Rollers Manufacturer",
+          "url": "https://www.seaheartbj.com/collections/derma-roller",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "As a leading manufacturer, SEAHEART provides the highest quality derma roller for face treatments, designed for both professional clinic use and retail distribution. Our microneedling rollers utilize medical-grade titanium or stainless steel needles to create precise micro-channels in the skin. This stimulates natural collagen production and dramatically increases the absorption of topical serums. Whether you are loo"
+        },
+        {
+          "domain": "www.dermaroller.com",
+          "title": "Original Dermaroller Microneedling Skin Roller",
+          "url": "https://www.dermaroller.com/en",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- Precision Needle Arrangement High-Quality Stainless Steel Triple Quality Control Check Made in Germany - Ergonomic Grip Sleek and Timeless Design Compact and Travel-Friendly Clinically Proven Results - Ergonomic Grip Sleek and Timeless Design Compact and Travel-Friendly Clinically Proven Results - For All Skin Types Gentle Skin Puncture CE Certified Durable Product - Precision Needle Arrangement High-Quality Stainl"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B00OW16ZR0",
+      "product_name": "View Blender on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Blender vs Personal Blender: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/blender-vs-personal-blender-deciding.html",
+          "published": "2026-11-13T03:42:40.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "yld-home.com",
+          "title": "2026 Hand Blender Manufacturer in China: Complete OEM &amp",
+          "url": "https://yld-home.com/hand-blender-manufacturer-in-china-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "| | | | --- | Model | What you get | Best for | | Wholesale | Existing models, factory price, mixed containers | Distributors and importers | | OEM | Your logo, color and packaging on existing designs | Brands entering a category fast | | ODM / Private Label | Custom design, tooling and full branding | Brands with a specific product vision | [...] Always request the current certificate documents from the manufacturer"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "TOP 5 Best Glass Blender For Smoothies 2026",
+          "url": "https://www.youtube.com/watch?v=f-6GSlRv2zQ",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "🛒 5. Amazon: . [...] product. Product number four, Black Plus Decker Countertop Blender. Next, we've got another Black Plus Decker option, the Countertop Blender. Also [music] priced at $59.77. This model offers 12 speed settings with a pulse function. If you want precise [music] control over your blending, this is worth considering. The 552 watts of blending power allows for everything from smoothies [music] to soup"
+        },
+        {
+          "domain": "smartspecscheck.co.uk",
+          "title": "RayNeo iO availability by country",
+          "url": "https://smartspecscheck.co.uk/availability/rayneo-io",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Dated status for every market we track. A status only changes when a manufacturer or retailer page says so; rumours go in the notes, never in the status. Subscribe to the RSS feed to be told when anything here moves. Prescription support and sources for this model · Check my prescription ## Status by country [...] ## Retailers, prices and prescription fitting \"Fits Rx\" means the retailer glazes or supplies prescripti"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "www.linkedin.com",
+          "title": "Anvol Appointed as Official Hasbro Distributor in Finland, Expanding 30-Year Partnership   Anvol OÜ, a leading toy distributor and retailer in the Baltic Sea region, is now the official distributor… | Anvol Ltd.",
+          "url": "https://www.linkedin.com/posts/anvol-ltd-_anvol-appointed-as-official-hasbro-distributor-activity-7382329612086788096-UOGi",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "+ No alternative text description for this image 26 Like Comment To view or add a comment, sign in Mark Austin + Report this post [...] Hasbro is firing on all cylinders, reporting a 16% jump in Q2 revenue to $1.14 billion. 🚀 This impressive growth was largely fuelled by a 27% surge in the Wizards and Digital Gaming segment, anchored by a 32% increase from Magic: The Gathering. The toy giant has responded to this str"
+        },
+        {
+          "domain": "teslamotorsclub.com",
+          "title": "Vendor - System Motorsports - Authorized Master Distributor + Retailer for Rays Engineering / Volk Racing / Advan / BBS / Work / SSR - Official Product Thread | Tesla Motors Club",
+          "url": "https://teslamotorsclub.com/tmc/threads/system-motorsports-authorized-master-distributor-retailer-for-rays-engineering-volk-racing-advan-bbs-work-ssr-official-product-thread.267888",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "IMG_3250 2.JPG IMG_1921 2.JPG IMG_3890.JPG IMG_1898 2.JPG IMG_4039.JPG [...] To view all Tesla Model 3 + Model Y applications and wheelsets: Click Here To view our #systemspec TE37 Ultra M-Spec 19x9.5 +28 5x114.3 Master Threadlist + wheelsets: [...] We are authorized in-house stockists of the very products we work with, and work directly with the manufacturer and US distributor to provide availability and stellar ser"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B00WBMQ89C",
+      "product_name": "Money Belt",
+      "verified_product_title": "VENTURE 4TH Travel Money Belt, RFID Blocking Passport Holder - Black",
+      "posts": [
+        {
+          "title": "Money Belt for Business Trips: An Honest Buying Guide",
+          "url": "https://www.honesttrove.com/2026/11/money-belt-for-business-trips-honest.html",
+          "published": "2026-11-20T21:30:07.000-08:00"
+        }
+      ],
+      "external_summary": "SINGLE_EXTERNAL_IN_STOCK_SIGNAL",
+      "positive_external_domains": [
+        "store.venture4th.co"
+      ],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.ebay.com",
+          "title": "VENTURE 4TH Travel Money Belt RFID Blocking Black Passport ...",
+          "url": "https://www.ebay.com/itm/336792697040",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Features RFID blocking protection, multiple pockets, water-resistant material, breathable mesh backing, and an adjustable strap. Designed to securely carry cash"
+        },
+        {
+          "domain": "store.venture4th.co",
+          "title": "Travel Money Belt – RFID, Fits 14-56in Waist – VENTURE 4TH",
+          "url": "https://store.venture4th.co/products/travel-money-belt",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Carry everything. Show nothing. A flat, RFID-blocking belt that sits under your shirt and holds a passport, cash, cards and a phone. 210D ripstop nylon, a breathable mesh back, and an elastic waistband that goes from 14 to 56 inches. RFIDBlocking layer 14–56\"Elasticated waist 11 × 5.5\"Flat against you 8Colours VENTURE 4TH Travel Money Belt in Sleek Black ✓210D ripstop nylon ✓Two zipped pockets ✓Inner mesh divider ✓"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "A Closer Look at the VENTURE 4TH Travel Money Belt",
+          "url": "https://www.youtube.com/watch?v=xtdhwG1tZZ8",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# A Closer Look at the VENTURE 4TH Travel Money Belt You can purchase this product here: This product review VENTURE 4TH Travel Money Belt, RFID Blocking Passport Holder - Black by VENTURE 4TH has been done to help you know/understand/see the product before possibly purchasing it. These are affiliate links, I may receive a small commission if you choose to help out and purchase this product! - Author: Entreprenuer Fi"
+        },
+        {
+          "domain": "store.venture4th.co",
+          "title": "RFID Money Belt – Hidden Travel Waist Wallet – VENTURE 4TH",
+          "url": "https://store.venture4th.co/products/venture4th-rfid-safe-money-belt",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "✓RFID blocking ## Undercover, all day How it sits, how it hides, and how much it actually holds. Add to Cart — $24.95 ✓RFID-blocking lining ✓Rip-stop nylon, double-stitched ✓Invisible under clothing ✓Lifetime replacement guarantee VENTURE 4TH RFID Safe Money Belt ## RFID Safe Money Belt Black ✓ Lifetime guarantee Replaced if it ever fails you ✓ 30-day returns No questions asked ✓ Ships in 24 hours From our US warehou"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Reviewed:  VENTURE 4TH Travel Money Belt - Slim Passport Holder RFID Blocking",
+          "url": "https://www.youtube.com/watch?v=g_w0tu-o-oE",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "✅ WEAR ALL DAY LONG, WHATEVER THE WEATHER Fully adjustable elastic strap ensures a comfortable fit for men and women up to 56-inch waist. Soft , breathable , mesh material wicks away moisture to eliminate sweating so you stay cool and dry . Also prevents any discomfort or irritation to your skin so wallet can be worn on your body discreetly and comfortably under clothing Nylon lining Zipper closure Wipe it down with "
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Venture Corporation Limited",
+          "url": "https://tavily.com/knowledge/company/1uAoinHOJkmc",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Venture Corporation Limited ID: 1uAoinHOJkmc Website: www.venture.com.sg Headquarters: Ang Mo Kio, Singapore LinkedIn: www.linkedin.com/company/venturecorporation · 46,150 followers Industry: Appliances, Electrical, and Electronics Manufacturing Company type: Public Company Business model: B2B SaaS: no Social profiles: www.facebook.com/pages/venture-corporation-limited/152932781431084, www.twitter.com/venturesg, ww"
+        }
+      ]
+    },
+    {
+      "asin": "B01H2NVSG2",
+      "product_name": "View Under Bed Storage on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Under Bed Storage or Storage Bins? The Honest Comparison",
+          "url": "https://www.honesttrove.com/2026/11/under-bed-storage-or-storage-bins.html",
+          "published": "2026-11-16T07:46:03.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "homedecorworldfx.com",
+          "title": "Top 10 Under-Bed Storage Solutions on Amazon (2026)",
+          "url": "https://homedecorworldfx.com/top-under-bed-storage-amazon",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Under-bed storage is one of the smartest, cheapest, and easiest ways to reclaim square footage in a bedroom, dorm room, apartment, or tiny house. Instead of letting that space collect dust bunnies, you can turn it into a fully functional storage zone for shoes, seasonal clothing, extra bedding, books, or even holiday decorations. [...] If you’re storing soft items like blankets, pillows, or seasonal clothes, a fabric"
+        },
+        {
+          "domain": "cleverhomestorage.com",
+          "title": "Best Under-Bed Storage Containers with Wheels in 2026",
+          "url": "https://cleverhomestorage.com/best-under-bed-storage-containers-with-wheels",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Under-Bed Storage Containers with Wheels in 2026 # Best Under-Bed Storage Containers with Wheels in 2026. Picks are researched from product listings, specifications, and buyer feedback; we do not test products ourselves. When you buy through our links we may earn a commission at no extra cost to you.Full disclosure. Sterilite 56 Qt. Wheeled Latching Box 1498. Compare wheeled under-bed storage containers b"
+        },
+        {
+          "domain": "howtogetorganizedathome.com",
+          "title": "10 Under Bed Storage Ideas To Keep Your Bedroom Tidy",
+          "url": "https://howtogetorganizedathome.com/under-bed-storage-ideas",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Fokyfok 2 pack Under the Bed Storage Containers,36″ Underbed Storage with Wheels,Under Bed Shoe Storage,Under Bed Rolling Storage,Large Under Bed Storage,Underbed Drawers,Underbed Storage with Lid Prices pulled from the Amazon Product Advertising API on: Product prices and availability are accurate as of the date/time indicated and are subject to change. VECELO Under Bed Storage with Wheels, 2 Pack Stackable Under Be"
+        },
+        {
+          "domain": "pricehistory.app",
+          "title": "for Under Bed Storage Bins- Pack of 4 Under The Bed Storage Containers for Cloth... - Price History",
+          "url": "https://pricehistory.app/p/under-bed-storage-bins-pack-4-under-XIymZz2h",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "| Product Name | for Under Bed Storage Bins- Pack of 4 Under The Bed Storage Containers for Cloth... | ---| | Store Product Code | B0GCPWPFWM | | Store Name | amazon.com | | Brand | FIXED UP FINDS | | Rating | 10 / 10 | | Category | Under-Bed Storage | | Product Manufacturer | FIXED UP FINDS | | Model Number | Description | | Color | Multicolor | | Size | Large | for Under Bed Storage Bins- Pack of has 10 rating out "
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        },
+        {
+          "domain": "teslamotorsclub.com",
+          "title": "Vendor - System Motorsports - Authorized Master Distributor + Retailer for Rays Engineering / Volk Racing / Advan / BBS / Work / SSR - Official Product Thread | Tesla Motors Club",
+          "url": "https://teslamotorsclub.com/tmc/threads/system-motorsports-authorized-master-distributor-retailer-for-rays-engineering-volk-racing-advan-bbs-work-ssr-official-product-thread.267888",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "IMG_3250 2.JPG IMG_1921 2.JPG IMG_3890.JPG IMG_1898 2.JPG IMG_4039.JPG [...] We are authorized in-house stockists of the very products we work with, and work directly with the manufacturer and US distributor to provide availability and stellar service to both our retailer and wholesale clients. We offer fulfillment and will-call services and are headquarted in the San Francisco Bay Area, and serve all 50 states + int"
+        }
+      ]
+    },
+    {
+      "asin": "B01N4TZOHE",
+      "product_name": "Smart Fan",
+      "verified_product_title": "Vornado 683DC Energy Smart Medium Pedestal Air Circulator Fan with Variable Speed Control,White",
+      "posts": [
+        {
+          "title": "Before You Buy A Smart Fan for Energy Savers: Read This",
+          "url": "https://www.honesttrove.com/2026/11/before-you-buy-smart-fan-for-energy.html",
+          "published": "2026-11-13T05:44:55.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Vornado 683DC Energy Smart Medium Pedestal Air Circulator Fan with Variable Speed Control,White | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts | camelcamelcamel.com",
+          "url": "https://camelcamelcamel.com/product/B01N4TZOHE",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "| | | ---| | Product group | Ho | | Category | Kit | | Manufacturer | Vor | | Model | CR1-0 | | Locale | U | | List price | $99 | | EAN | 004376 | | UPC | 043765 | | SKU | B01N4 | | Last update scan | 4 days ago | | Last tracked | 6 days ago | Amazon Price as of Oct 31, 2026 10:20 AM Walmart Price as of Sep 11, 2026 07:33 PM ### Your Amazon Price Watches We'll notify you when the price drops to your desired price. + "
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Review Vornado 683DC Energy Smart Medium Pedestal Air ...",
+          "url": "https://www.youtube.com/watch?v=UxG9eENbwxs",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Vornado 683DC Energy Smart Medium Pedestal Air Circulator Fan with Variable Speed Control,White"
+        },
+        {
+          "domain": "vornado.com.au",
+          "title": "Vornado 683DC Energy Smart™ Medium Pedestal Air Circulator – Vornado Australia",
+          "url": "https://vornado.com.au/products/683dc-energy-smart%E2%84%A2-medium-pedestal-air-circulator",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The Vornado 683DC comes with a variable speed control knob to adjust airflow from whisper quiet on low to powerful whole room air circulation on high. Maintaining the 683DC is simple with a detachable grill that provides easy access to the blades for cleaning. The 683DC is backed by a 5-year replacement warranty, and is supported by our customer service team based in Western Australia. [...] Couldn't load pickup avai"
+        },
+        {
+          "domain": "vornado.com",
+          "title": "683DC Energy Smart Medium Pedestal Air Circulator – Vornado Air",
+          "url": "https://vornado.com/products/683dc-energy-smart-medium-pedestal-air-circulator",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "## 683DC Energy Smart Medium Pedestal Air Circulator $99.99 ### Key Features - Whole Room Circulation - Moves Air Up To 80 Feet - Up To 80% More Energy-Efficient - More Powerful Airflow - Precise Control – Variable Speed - Adjustable Height 32-38″ - 5-Year Warranty ### Product Specifications ### Owner's Guide and Safety Specifications for product 683DC Energy Smart Medium Pedestal Air Circulator Warranty Length (Year"
+        },
+        {
+          "domain": "vornado.com",
+          "title": "683DC Energy Smart Medium Pedestal Air Circulator",
+          "url": "https://vornado.com/products/683dc-energy-smart-medium-pedestal-air-circulator?bvstate=pg%3A3%2Fct%3Ar",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "With the Vornado 683DC Energy Smart™ pedestal circulator you experience powerful airflow (moves air up to 80 feet), and up to 80 percent energy efficiency"
+        },
+        {
+          "domain": "www.brandclub.com",
+          "title": "Vornado 683DC Energy Smart Medium Pedestal Air Circulator Fan ...",
+          "url": "https://www.brandclub.com/Vornado-683DC-Energy-Smart-Medium-Pedest/p/M1NP13JZ/product",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "ADJUSTABLE HEIGHT DESIGN — This tall fan adjusts from 32 in to 38 in tall, providing flexible positioning to direct cooling air exactly where you need it in"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Vornado Air, LLC",
+          "url": "https://tavily.com/knowledge/company/g8pvbRYsb9U5",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Vornado Air, LLC ID: g8pvbRYsb9U5 Website: www.vornado.com Legal name: Vornado Air, LLC. Headquarters: Andover, Kansas, United States LinkedIn: www.linkedin.com/company/vornado · 1,519 followers Industry: Computers and Electronics Manufacturing Industry codes: SIC 36, 363, NAICS 33, 335 Company type: Privately Held Parent company: ThreeSixty Group (thethreesixtygroup.com/) Founded: 1945 Business model: B2C SaaS: no"
+        }
+      ]
+    },
+    {
+      "asin": "B071DQSZB8",
+      "product_name": "Hydration Bladder",
+      "verified_product_title": "Hydration Bladder, 1.5-2-3L Water Bladder for Hiking Backpack, BPA-Free Leak Proof Water Reservoir Storage Bag, Water Pouch Hydration Pack for Camping Cycling Running",
+      "posts": [
+        {
+          "title": "Choosing A Hydration Bladder for Backpacking: Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/choosing-hydration-bladder-for.html",
+          "published": "2026-11-24T07:23:53.898-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.pacifiko.com",
+          "title": "Hydration Bladder, 1.5-2-3L Water Bladder for Hiking Backpack, BPA-Free Leak Proof Water Reservoir Storage Bag, Water Pouch Hydration Pack for Camping Cycling Running - Color 2L Military Green | Pacifiko Guatemala",
+          "url": "https://www.pacifiko.com/compras-en-linea/hydration-bladder-1-5-2-3l-water-bladder-for-hiking-backpack-bpa-free-leak-proof-water-reservoir-storage-bag-water-pouch-hydration-pack-for-camping-cycling-running-color-2l-water-bladder-military-green&pid=NjQyMDg5ZD",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Precio y unidades sujetos a revisión de Pacifiko Q180.00 Disponible. Garantía:Verifica las políticas de Tienda Mundial 100% de Compra Protegida. Productos originales | Pagos seguros Productos originales | Pagos seguros ### Información del producto | | | ---| | PID | NjQyMDg5ZD | | Número de modelo | B071DQSZB8 | | Garantía | 7 días sujeto a las políticas de Tienda Mundial | ### Garantía y Soporte [...] - Remain hydra"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Adventure-Ready Hydration - Leakproof Backpack Water Bladder",
+          "url": "https://www.youtube.com/watch?v=5oPNOF4WF7k",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "... Proof Water Reservoir Storage Bag, BPA-Free Water Pouch Hydration Pack for Camping Cycling Running, Military Green 1.5 - 2 - 3 Liter Buy"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Hydration Bladder, 1.5-2-3L Water Bladder for Hiking Backpack, Bpa ...",
+          "url": "https://www.ebay.com/itm/307137783283",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The water bladder is BPA free, with no plastic taste or weird flavors, just provide you with a pure and clean drinking experience."
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Hydration Bladder 1.5L/3L - BPA Free Leakproof Water Reservoir for ...",
+          "url": "https://www.walmart.com/ip/1-5L-3L-Hydration-Bladder-Backpacks-BPA-Free-Leakproof-Water-Reservoir-Drinking-Tube-Ideal-Hiking-Cycling-Running-Fits-Hydration-Packs-Tactical-Backp/16733923487",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "【Multi-Sport Performance】 - Perfect for marathon training, cycling centuries, hiking the PCT, or military exercises - stays put during vigorous movement."
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "I Tested the Top Hydration Packs — Here's the Winner",
+          "url": "https://www.youtube.com/watch?v=1ugR0eDTCf8",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "for desert trekers, search and rescue personnel, or winterday hikers who operate in aid environments or freezing conditions where water sources are completely non-existent and packing [music] extra base layers is non-negotiable. Its defining 2026 characteristic is this sheer uncompromised durability paired with an overflow cargo extension sleeve, ensuring that even when stuffed to its absolute volutric limit, the pac"
+        },
+        {
+          "domain": "www.hydrapak.com",
+          "title": "HydraPak Hydration Reservoirs | Premium Water Bladders & Accessories",
+          "url": "https://www.hydrapak.com/collections/hydration-reservoirs",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Yes. HydraPak reservoirs are made from BPA- and PVC-free TPU and can be frozen, which is useful for keeping water cold on hot days or for clearing lingering tastes. You can also fill one with warm water up to 60C / 140F. Avoid freezing a reservoir completely full, since water expands as it freezes – this could damage your reservoir. [...] Choosing a selection results in a full page refresh. - Bundles for How You Trai"
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
