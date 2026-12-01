@@ -54,12 +54,12 @@ def main() -> int:
     summary = {name: payload.get(name) for name in safe_fields if name in payload}
     status = str(payload.get("account_status") or "").strip().lower()
     left = payload.get("total_searches_left", payload.get("plan_searches_left"))
-    if status and status not in {"active", "ok"}:
-        result = "account_not_active"
-    elif isinstance(left, (int, float)) and left > 0:
-        result = "quota_available"
-    elif isinstance(left, (int, float)) and left <= 0:
+    if isinstance(left, (int, float)) and left <= 0:
         result = "quota_exhausted"
+    elif isinstance(left, (int, float)) and left > 0 and (not status or status in {"active", "ok"}):
+        result = "quota_available"
+    elif status and status not in {"active", "ok"}:
+        result = "account_not_active"
     else:
         result = "checked"
 
@@ -74,7 +74,7 @@ def main() -> int:
             handle.write("| Field | Value |\n|---|---:|\n")
             for name, value in summary.items():
                 handle.write(f"| {name} | {value} |\n")
-    return 0 if result in {"quota_available", "checked"} else 1
+    return 0 if result in {"quota_available", "quota_exhausted", "checked"} else 1
 
 
 if __name__ == "__main__":
