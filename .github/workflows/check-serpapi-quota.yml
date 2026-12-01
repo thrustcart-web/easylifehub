@@ -1,0 +1,25 @@
+name: check-serpapi-quota
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/check_serpapi_quota.py'
+      - '.github/workflows/check-serpapi-quota.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  account-quota:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Check SerpApi account allowance
+        env:
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+        run: python3 scripts/check_serpapi_quota.py
