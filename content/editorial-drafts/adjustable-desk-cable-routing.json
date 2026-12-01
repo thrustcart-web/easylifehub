@@ -1,0 +1,26 @@
+{
+  "slug": "adjustable-desk-cable-routing",
+  "title": "How to Route Cables Around an Adjustable Desk",
+  "meta_description": "Learn how to manage cables on an adjustable desk, handling slack, pinch points, strain relief, power access, separation, and testing after height changes.",
+  "template": "editorial",
+  "niche": "electronics",
+  "keyword": "cable management for an adjustable desk",
+  "labels": [
+    "Guides",
+    "Electronics"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 884,
+  "items": [],
+  "html_file": "adjustable-desk-cable-routing.html",
+  "layout_version": 0,
+  "content_type": "editorial",
+  "editorial_only": true,
+  "product_links_verified": false,
+  "stock_verification_required": false,
+  "review_required": true,
+  "editorial_review_required": true,
+  "draft": true,
+  "publishable": false
+}

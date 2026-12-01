@@ -1,0 +1,26 @@
+{
+  "slug": "desk-lighting-screen-reflections",
+  "title": "Desk Lighting and Screen Reflections: A Practical Home Office Guide",
+  "meta_description": "Learn how to balance ambient and task lighting, position windows, adjust screen orientation, and manage reflective surfaces to keep desk glare low all day.",
+  "template": "editorial",
+  "niche": "home office",
+  "keyword": "desk lighting to reduce screen reflections",
+  "labels": [
+    "Guides",
+    "Home Office"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 864,
+  "items": [],
+  "html_file": "desk-lighting-screen-reflections.html",
+  "layout_version": 0,
+  "content_type": "editorial",
+  "editorial_only": true,
+  "product_links_verified": false,
+  "stock_verification_required": false,
+  "review_required": true,
+  "editorial_review_required": true,
+  "draft": true,
+  "publishable": false
+}

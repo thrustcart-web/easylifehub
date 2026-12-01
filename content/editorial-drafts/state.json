@@ -11,7 +11,9 @@
     "shared-home-office-work-zones",
     "laptop-external-monitor-placement",
     "compact-desk-layout-daily-tasks",
-    "home-office-shared-bedroom"
+    "home-office-shared-bedroom",
+    "adjustable-desk-cable-routing",
+    "desk-lighting-screen-reflections"
   ],
   "generated": [
     {
@@ -97,6 +99,20 @@
       "provider": "gemini",
       "words": 996,
       "created_at": "2026-11-30T07:14:04.426514+00:00"
+    },
+    {
+      "slug": "adjustable-desk-cable-routing",
+      "title": "How to Route Cables Around an Adjustable Desk",
+      "provider": "groq",
+      "words": 884,
+      "created_at": "2026-12-01T08:08:30.835011+00:00"
+    },
+    {
+      "slug": "desk-lighting-screen-reflections",
+      "title": "Desk Lighting and Screen Reflections: A Practical Home Office Guide",
+      "provider": "groq",
+      "words": 864,
+      "created_at": "2026-12-01T08:08:38.520392+00:00"
     }
   ]
 }
