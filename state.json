@@ -1703,7 +1703,13 @@
     "{A} vs {B}: Deciding Between Two Good Options",
     "Does {FEAT} Matter in {A} {P}? An Honest Look",
     "{F}: {N} Candidates Judged on the Same Criteria",
-    "{P}: The Questions Worth Asking First"
+    "{P}: The Questions Worth Asking First",
+    "Choosing {A} {P} for {AUD}: Trade-Offs Included",
+    "{N} {F} Options Worth Your Money (and the Ones to Skip)",
+    "{A} {P} Review: What I Would Check Before Buying",
+    "{A} vs {B}: Deciding Between Two Good Options",
+    "{N} {F} Compared: Where Each One Wins and Loses",
+    "{P} Review: What I Would Check Before Buying"
   ],
   "last_publish_ts": null,
   "failures": {
