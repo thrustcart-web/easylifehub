@@ -1121,6 +1121,14 @@ def resolve_items(
             and str(cached.get("availability_type") or "").upper() in STOCK_ALLOWED
             and str(cached.get("stock_source") or "").lower() in {"serpapi", "apify"}
             and _stock_check_fresh(cached)
+            and (
+                item.get("selection_override") is True
+                or (
+                    _parse_usd_price(cached.get("price_usd")) is not None
+                    and _stock_check_fresh({"stock_checked_at": cached.get("price_checked_at")})
+                    and str(cached.get("price_source") or cached.get("stock_source") or "").lower() in {"serpapi", "apify"}
+                )
+            )
             and cached_asin not in used_asins
             and cached_parent not in used_parents
         )
