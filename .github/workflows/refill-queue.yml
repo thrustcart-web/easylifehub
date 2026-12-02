@@ -26,6 +26,7 @@ on:
         options:
           - general
           - monitor_arm
+          - manual_products
         default: general
 
 permissions:
@@ -68,7 +69,13 @@ jobs:
           COUNT="${{ github.event.inputs.count }}"
           MODE="${{ github.event.inputs.mode }}"
           FOCUS="${{ github.event.inputs.focus || 'general' }}"
-          if [ "$FOCUS" = "monitor_arm" ]; then
+          if [ "$FOCUS" = "manual_products" ]; then
+            # User-supplied ASINs are trusted as manually checked. Keep both automated
+            # Amazon lookup spend guards OFF and never fall through to keywords.
+            export SERPAPI_SPEND_ENABLED=false
+            export APIFY_SPEND_ENABLED=false
+            python3 main.py --count "$COUNT" --mode "$MODE" --focus manual_products --no-seed --verbose
+          elif [ "$FOCUS" = "monitor_arm" ]; then
             # The run-level approval still applies; each provider also checks its own spend variable.
             python3 main.py --count "$COUNT" --mode "$MODE" --focus "$FOCUS" --no-seed --verbose
           elif [ -n "$COUNT" ]; then
