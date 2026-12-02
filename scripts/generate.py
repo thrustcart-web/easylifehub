@@ -185,10 +185,71 @@ def _content_config_for_topic(cfg: dict, topic: dict) -> dict:
     return article_cfg
 
 
+class ProductSelectionError(ProductResolutionError):
+    """A candidate does not satisfy Honest Trove's commission/price policy."""
+
+
+def _selection_number(value) -> float:
+    try:
+        return float(str(value or "").replace(",", "").strip())
+    except (TypeError, ValueError):
+        return 0.0
+
+
+def _product_selection_problem(topic: dict, cfg: dict, require_live_price: bool) -> str:
+    selection = cfg.get("product_selection", {})
+    min_commission = float(selection.get("min_commission_rate_percent", 3))
+    min_price = float(selection.get("min_price_usd_exclusive", 50))
+    max_age = max(1, int(selection.get("price_max_age_hours", 24))) * 3600
+    items = topic.get("items") or []
+    if not items:
+        return "article has no product records to qualify"
+    now = datetime.now(timezone.utc).timestamp()
+
+    for item in items:
+        name = str(item.get("display_name") or item.get("name") or "unnamed product")
+        commission = _selection_number(item.get("commission_rate_percent"))
+        if commission < min_commission:
+            return (
+                f"{name}: explicit Associates commission rate is missing or below "
+                f"{min_commission:g}%"
+            )
+        if item.get("selection_override") is True:
+            # User-curated 10% products are an explicit price-threshold exception;
+            # exact ASIN and fresh in-stock checks still run in product_resolver.
+            continue
+
+        price = _selection_number(
+            item.get("price_usd") if require_live_price else item.get("price")
+        )
+        if price <= min_price:
+            source_text = "verified live Amazon price" if require_live_price else "catalogue price"
+            return f"{name}: {source_text} must be strictly above ${min_price:.2f}"
+        if require_live_price:
+            checked_at = _selection_number(item.get("price_checked_at"))
+            age = now - checked_at
+            source = str(item.get("price_source") or "").strip().lower()
+            if (
+                checked_at <= 0 or age < 0 or age > max_age
+                or source not in {"serpapi", "apify"}
+            ):
+                return f"{name}: no fresh verified Amazon.com price within {max_age // 3600} hours"
+    return ""
+
+
 def generate_one(cfg: dict, state: dict, topic: dict, mode: str = "auto") -> dict | None:
+    # A product must have an explicit commission rate and meet the catalog
+    # price floor before any paid product lookup is attempted.
+    issue = _product_selection_problem(topic, cfg, require_live_price=False)
+    if issue:
+        raise ProductSelectionError(issue)
+
     # A post cannot enter the automatic publishing queue until every named
     # product has a verified Amazon ASIN and a direct detail-page URL.
     resolve_topic_items(topic)
+    issue = _product_selection_problem(topic, cfg, require_live_price=True)
+    if issue:
+        raise ProductSelectionError(issue)
     article_cfg = _content_config_for_topic(cfg, topic)
     aff = Affiliate(cfg)
     keyword = topic["keyword"]
@@ -334,6 +395,14 @@ def run(count: int | None = None, mode: str = "auto", publish: str = "none",
                 result = generate_one(cfg, state, topic, mode=mode)
                 if result:
                     made.append(result)
+            except ProductSelectionError as exc:
+                for item in topic.get("items", []):
+                    name = str(item.get("display_name") or item.get("name") or "").strip()
+                    if name:
+                        state.setdefault("keywords_used", {})[name] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+                save_state(state)
+                log.warning("  product selection skipped %s: %s", topic["slug"], str(exc)[:200])
+                continue
             except ProductResolutionError as exc:
                 log.warning("  product resolution skipped %s: %s", topic["slug"], str(exc)[:200])
                 continue
