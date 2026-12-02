@@ -806,9 +806,21 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
         p for p in eligible_products
         if _cooled(p["name"], used, cooldown)
     ]
+    if require_explicit_rate and not fresh_products:
+        log.info("No unused catalogue products currently meet the commission and price rules; skipping unqualified keyword-only topics.")
+        return []
 
     rng = random.Random(int(today().replace("-", "")) + len(generated_slugs) * 7)
-    rng.shuffle(fresh_products)
+    fresh_products.sort(key=lambda p: int(p.get("selection_priority", 0)), reverse=True)
+    # Shuffle only within equal-priority groups so the supplied priority order is preserved.
+    grouped = defaultdict(list)
+    for product in fresh_products:
+        grouped[int(product.get("selection_priority", 0))].append(product)
+    fresh_products = []
+    for priority in sorted(grouped, reverse=True):
+        group = grouped[priority]
+        rng.shuffle(group)
+        fresh_products.extend(group)
 
     # flat list of (niche, family) pairs, shuffled, so niches rotate naturally
     pairs = [(niche, fam) for niche, fams in families.items() for fam in fams]
