@@ -386,11 +386,39 @@ function productItemStockReady_(item) {
     age <= AMAZON_STOCK_MAX_AGE_SECONDS;
 }
 
-/** A product link is eligible only with a fresh SerpApi or Apify stock check. */
+/** Enforce the current commission and price policy for newly generated articles.
+ * Legacy queue entries are grandfathered; the new policy applies only to metadata
+ * explicitly marked with selection_policy_version=1.
+ */
+function productSelectionReady_(meta) {
+  var version = Number(meta && meta.selection_policy_version || 0);
+  if (version < 1) return true;
+  var items = (meta && meta.items) || [];
+  if (!items.length) return false;
+  var minPrice = 50;
+  var minCommission = 3;
+  var maxAge = 24 * 60 * 60;
+  var now = Math.floor(Date.now() / 1000);
+  return items.every(function (item) {
+    if (!item || Number(item.commission_rate_percent || 0) < minCommission) return false;
+    if (item.selection_override === true) return true;
+    var price = Number(item.price_usd || 0);
+    var checkedAt = Number(item.price_checked_at || 0);
+    var age = now - checkedAt;
+    var source = String(item.price_source || '').toLowerCase();
+    return price > minPrice &&
+      checkedAt > 0 &&
+      age >= 0 &&
+      age <= maxAge &&
+      (source === 'serpapi' || source === 'apify');
+  });
+}
+
+/** A product link is eligible only with fresh stock and selection-policy evidence. */
 function productLinksReady_(meta) {
   if (!meta || meta.product_links_verified !== true) return false;
   var items = meta.items || [];
-  if (!items.length) return false;
+  if (!items.length || !productSelectionReady_(meta)) return false;
   var seenAsins = {};
   var seenParents = {};
   return items.every(function (item) {
@@ -636,6 +664,9 @@ function publishNext_(howMany) {
 
   var index = fetchJson_(cfg('RAW_BASE') + '/' + cfg('QUEUE_DIR') + '/index.json');
   var posts = index.posts || [];
+  posts.sort(function (a, b) {
+    return Number(b && b.selection_priority || 0) - Number(a && a.selection_priority || 0);
+  });
   Logger.log('Queue size: ' + posts.length);
 
   var reserved = reservedProductSets_(posts);
