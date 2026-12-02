@@ -886,6 +886,87 @@ function refillQueueIfLow() {
   }
 }
 
+/**
+ * Start a dedicated generation run for the 29 user-supplied, manually verified
+ * products. This bypasses the normal queue-refill cooldown, disables paid
+ * Amazon lookups, and only writes new articles into the GitHub queue.
+ * It does not publish to Blogger or change existing triggers.
+ */
+function startManualProductGeneration() {
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(5000)) {
+    Logger.log('Manual product generation was not started: another script execution is active.');
+    return;
+  }
+
+  try {
+    var token = getGitHubPAT_();
+    var repo = String(cfg('GITHUB_REPO', 'thrustcart-web/easylifehub')).trim();
+    var headers = {
+      Authorization: 'Bearer ' + token,
+      Accept: 'application/vnd.github+json',
+      'X-GitHub-Api-Version': '2022-11-28'
+    };
+
+    // Prevent duplicate dispatches while a refill workflow is already running.
+    var runsResponse = UrlFetchApp.fetch(
+      'https://api.github.com/repos/' + repo + '/actions/runs?branch=main&per_page=20',
+      { method: 'get', headers: headers, muteHttpExceptions: true }
+    );
+    var runsCode = runsResponse.getResponseCode();
+    if (runsCode !== 200) {
+      throw new Error('Could not check active GitHub workflows (HTTP ' + runsCode + '): ' +
+        runsResponse.getContentText().slice(0, 300));
+    }
+
+    var runsData = JSON.parse(runsResponse.getContentText() || '{}');
+    var runs = runsData.workflow_runs || [];
+    var activeRun = runs.some(function (run) {
+      var workflowPath = String(run.path || '').toLowerCase();
+      return workflowPath.indexOf('refill-queue.yml') !== -1 &&
+        run.event === 'workflow_dispatch' &&
+        (run.status === 'queued' || run.status === 'in_progress');
+    });
+    if (activeRun) {
+      Logger.log('Manual product generation was not dispatched: refill-queue.yml is already queued or running.');
+      return;
+    }
+
+    var url = 'https://api.github.com/repos/' + repo +
+      '/actions/workflows/refill-queue.yml/dispatches';
+    var response = UrlFetchApp.fetch(url, {
+      method: 'post',
+      contentType: 'application/json',
+      headers: headers,
+      payload: JSON.stringify({
+        ref: 'main',
+        inputs: {
+          count: '6',
+          mode: 'auto',
+          allow_paid_lookup: false,
+          focus: 'manual_products'
+        }
+      }),
+      muteHttpExceptions: true
+    });
+
+    var statusCode = response.getResponseCode();
+    if (statusCode !== 204) {
+      throw new Error('Manual product generation dispatch failed (HTTP ' + statusCode + '): ' +
+        response.getContentText().slice(0, 500));
+    }
+
+    Logger.log('MANUAL PRODUCT GENERATION DISPATCHED: up to 6 articles.');
+    Logger.log('Source: data/products.csv | manual_verified=true | 10% commission as supplied.');
+    Logger.log('Automated Amazon lookups: DISABLED (SerpApi and Apify).');
+    Logger.log('Blogger publishing: NOT requested; articles will be added to the GitHub queue only.');
+  } catch (err) {
+    Logger.log('MANUAL PRODUCT GENERATION FAILED: ' + err);
+  } finally {
+    lock.releaseLock();
+  }
+}
+
 /** Connectivity + permission check (run once after setup). */
 function testConnection() {
   try {
