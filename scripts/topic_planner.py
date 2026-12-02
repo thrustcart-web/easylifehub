@@ -991,6 +991,120 @@ def mark_used(state: dict, topic: dict) -> None:
         used[item.get("search_term", "")] = stamp
 
 
+
+def manual_product_topics(state: dict | None = None, count: int = 6) -> list[dict]:
+    """Plan review articles exclusively from the user's manually verified catalogue.
+
+    This path intentionally ignores the normal keyword cooldown and never falls
+    through to keyword-only topics. Existing queue/live ASIN reservations remain
+    authoritative, and the per-run catalogue cap is still enforced.
+    """
+    from util import load_config
+    from product_resolver import _load_product_registry
+
+    cfg = load_config()
+    selection_cfg = cfg.get("product_selection", {})
+    batch_cap = max(1, min(6, int(selection_cfg.get("max_catalogue_products_per_run", 6))))
+    limit = max(0, min(int(count), batch_cap, 6))
+    if not limit:
+        return []
+
+    state = state or load_state()
+    generated_slugs = {
+        str(row.get("slug") or "")
+        for row in state.get("generated", [])
+        if isinstance(row, dict)
+    }
+    used_titles = state.setdefault("titles_used", [])
+    seen_titles = {
+        str(row.get("title") or "").strip().lower()
+        for row in state.get("generated", [])
+        if isinstance(row, dict) and row.get("title")
+    }
+    seen_titles.update(
+        str(title).strip().lower()
+        for title in state.get("blogger_titles", [])
+        if str(title).strip()
+    )
+
+    reserved_asins, reserved_parents = _load_product_registry()
+    queue_dir = ROOT / "content" / "queue"
+    for meta_path in queue_dir.glob("*.json"):
+        if meta_path.name in {"index.json", "product-audit.json"}:
+            continue
+        try:
+            meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if meta.get("title"):
+            seen_titles.add(str(meta["title"]).strip().lower())
+
+    seen_title_keys = {_title_key(title) for title in seen_titles if _title_key(title)}
+    for title in used_titles:
+        key = _title_key(title)
+        if key:
+            seen_title_keys.add(key)
+
+    products = [
+        product for product in load_products()
+        if product.get("manual_verified") is True
+        and product.get("strict_asin") is True
+        and re.fullmatch(r"[A-Z0-9]{10}", str(product.get("asin") or "").upper())
+    ]
+    products.sort(key=lambda product: int(product.get("selection_priority", 0)), reverse=True)
+
+    rng = random.Random(int(today().replace("-", "")) + len(generated_slugs) * 7)
+    topics: list[dict] = []
+    for product in products:
+        asin = str(product["asin"]).upper()
+        parent_asin = str(product.get("parent_asin") or asin).upper()
+        if asin in reserved_asins or parent_asin in reserved_parents:
+            log.info("Manual catalogue item already reserved; skipping %s | ASIN=%s",
+                     product["name"], asin)
+            continue
+
+        title = review_title(
+            product["name"], rng, used_titles,
+            entry=product, seen_titles=seen_titles,
+        )
+        title_key = _title_key(title)
+        slug = _make_slug(
+            "review",
+            f"{product['name']}|{asin}|{title}",
+            slugify(product["name"], 40),
+        )
+        if slug in generated_slugs or not title_key or title_key in seen_title_keys:
+            log.info("Manual catalogue title already used; skipping %s", product["name"])
+            continue
+
+        item = dict(product)
+        item["asin"] = asin
+        item["display_name"] = product["name"]
+        item["search_term"] = product["name"]
+        topics.append({
+            "template": "review",
+            "title": title,
+            "keyword": product["name"],
+            "niche": product["niche"],
+            "family": kw.head_noun(product["name"]),
+            "items": [item],
+            "subject": product["name"],
+            "slug": slug,
+        })
+        seen_titles.add(title.strip().lower())
+        seen_title_keys.add(title_key)
+        reserved_asins.add(asin)
+        reserved_parents.add(parent_asin)
+        if len(topics) >= limit:
+            break
+
+    log.info(
+        "Manual product planner: selected %d of %d requested topics from %d verified catalogue entries; no keyword fallback.",
+        len(topics), limit, len(products),
+    )
+    return topics
+
+
 def stats() -> dict:
     state = load_state()
     families = load_families()
