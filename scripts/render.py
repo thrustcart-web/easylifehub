@@ -480,6 +480,11 @@ def save_article(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: st
         "source": article.get("_source"),
         "provider": article.get("_provider", ""),
         "words": word_count(html),
+        "selection_policy_version": 1,
+        "selection_priority": max(
+            (int(i.get("selection_priority") or 0) for i in topic.get("items", [])),
+            default=0,
+        ),
         "items": [
             {
             "name": i.get("display_name") or i.get("name"),
@@ -489,6 +494,13 @@ def save_article(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: st
             "parent_asin": i.get("parent_asin", ""),
             "availability_type": i.get("availability_type", "UNKNOWN"),
             "stock_checked_at": int(i.get("stock_checked_at") or 0),
+            "price_usd": i.get("price_usd"),
+            "price_checked_at": int(i.get("price_checked_at") or 0),
+            "price_source": i.get("price_source", ""),
+            "commission_rate_percent": float(i.get("commission_rate_percent") or 0),
+            "selection_override": i.get("selection_override") is True,
+            "strict_asin": i.get("strict_asin") is True,
+            "selection_priority": int(i.get("selection_priority") or 0),
             "search_term": i.get("search_term", ""),
             "url": aff.url_for(i),
         }
