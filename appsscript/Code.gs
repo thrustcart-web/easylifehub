@@ -375,9 +375,14 @@ var AMAZON_STOCK_MAX_AGE_SECONDS = 24 * 60 * 60;
 var AMAZON_STOCK_ALLOWED = { IN_STOCK: true, INSTOCK: true, INSTOCKSCARCE: true };
 
 function productItemStockReady_(item) {
-  var source = String(item && item.stock_source || '').toLowerCase();
-  if (!item || (source !== 'serpapi' && source !== 'apify')) return false;
+  if (!item) return false;
+  var source = String(item.stock_source || '').toLowerCase();
   var status = String(item.availability_type || '').toUpperCase();
+  if (item.manual_verified === true && source === 'manual') {
+    return /^[A-Z0-9]{10}$/.test(String(item.asin || '')) &&
+      !!AMAZON_STOCK_ALLOWED[status];
+  }
+  if (source !== 'serpapi' && source !== 'apify') return false;
   var checkedAt = Number(item.stock_checked_at || 0);
   var age = Math.floor(Date.now() / 1000) - checkedAt;
   return !!AMAZON_STOCK_ALLOWED[status] &&
@@ -400,7 +405,9 @@ function productSelectionReady_(meta) {
   var maxAge = 24 * 60 * 60;
   var now = Math.floor(Date.now() / 1000);
   return items.every(function (item) {
-    if (!item || Number(item.commission_rate_percent || 0) < minCommission) return false;
+    if (!item) return false;
+    if (item.manual_verified === true) return true;
+    if (Number(item.commission_rate_percent || 0) < minCommission) return false;
     if (item.selection_override === true) return true;
     var price = Number(item.price_usd || 0);
     var checkedAt = Number(item.price_checked_at || 0);
@@ -1457,6 +1464,7 @@ function syncPublishedProductLinks() {
       return;
     }
     var stockByAsin = audit.stock_by_asin || {};
+    var manualVerifiedAsins = {};
     var bySlug = {};
     (index.posts || []).forEach(function (meta) {
       if (!meta || !meta.slug) return;
@@ -1468,7 +1476,15 @@ function syncPublishedProductLinks() {
         var checkedAt = Number(item && item.stock_checked_at || 0);
         var stockSource = String(item && item.stock_source || '').toLowerCase();
         var existing = stockByAsin[asin];
-        if (/^[A-Z0-9]{10}$/.test(asin) && (stockSource === 'apify' || stockSource === 'serpapi') &&
+        if (/^[A-Z0-9]{10}$/.test(asin) && item.manual_verified === true && stockSource === 'manual') {
+          manualVerifiedAsins[asin] = true;
+          stockByAsin[asin] = {
+            parent_asin: String(item.parent_asin || asin).toUpperCase(),
+            availability_type: String(item.availability_type || 'IN_STOCK').toUpperCase(),
+            stock_checked_at: checkedAt,
+            stock_source: 'manual'
+          };
+        } else if (/^[A-Z0-9]{10}$/.test(asin) && (stockSource === 'apify' || stockSource === 'serpapi') &&
             checkedAt > Number(existing && existing.stock_checked_at || 0)) {
           stockByAsin[asin] = {
             parent_asin: String(item.parent_asin || asin).toUpperCase(),
@@ -1529,9 +1545,10 @@ function syncPublishedProductLinks() {
         var status = String(stock && stock.availability_type || '').toUpperCase();
         var checkedAt = Number(stock && stock.stock_checked_at || 0);
         var stockSource = String(stock && stock.stock_source || '').toLowerCase();
-        var fresh = (stockSource === 'apify' || stockSource === 'serpapi') &&
-          checkedAt > 0 && now >= checkedAt &&
-          (now - checkedAt) <= AMAZON_STOCK_MAX_AGE_SECONDS;
+        var fresh = manualVerifiedAsins[asin] === true ||
+          ((stockSource === 'apify' || stockSource === 'serpapi') &&
+            checkedAt > 0 && now >= checkedAt &&
+            (now - checkedAt) <= AMAZON_STOCK_MAX_AGE_SECONDS);
         if (AMAZON_STOCK_ALLOWED[status] && fresh) {
           usedAsins[asin] = true;
           usedParents[parent] = true;
