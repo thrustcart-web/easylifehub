@@ -1,0 +1,1272 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2026-12-02",
+  "created_at": "2026-12-02T05:32:24.517578+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 82,
+  "unique_products_found": 66,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 0,
+  "external_out_of_stock_signals": 1,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B09WZ748K1",
+      "product_name": "View Tweezers on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Personal Care Shortlist: 3 Options, Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/personal-care-shortlist-3-options-trade.html",
+          "published": "2026-11-21T23:23:33.855-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.trustedparts.com",
+          "title": "Pliers & Tweezers",
+          "url": "https://www.trustedparts.com/en/part-category/tools-and-supplies/tools/pliers-and-tweezers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Pliers & Tweezers # Pliers & Tweezers. TrustedParts.com is your trusted source for Pliers & Tweezers. We have products from Aven Tools and other manufacturers. Click on one of the manufacturer cards to view their products. Or use the Products list to filter by a variety of criteria and technical specifications. When you find the products you need, click View Price and Availability link to see distributor offer"
+        },
+        {
+          "domain": "tweezerworld.com",
+          "title": "Watchmaking & Jewelry Tweezers Manufacturer | TWEEZER WORLD® - TWEEZER WORLD",
+          "url": "https://tweezerworld.com/pages/precision-watch-service-tweezers-professional-workshops",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "00 items Choosing a selection results in a full page refresh. Someone recently bought a Thanks for subscribing! This email has been registered! ## Shop the look ## Choose Options ##### Edit Option ##### Back In Stock Notification ##### Compare | Product | SKU | Description | Collection | Availability | Product Type | Other Details | --- --- --- ##### Terms & Conditions ## Choose Options this is just a warning Login S"
+        },
+        {
+          "domain": "www.europages.co.uk",
+          "title": "hair tweezers Manufacturer/Producer | B2B companies and suppliers | europages",
+          "url": "https://www.europages.co.uk/companies/manufacturer%20producer/hair-tweezers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: hair tweezers Manufacturer/Producer | B2B companies and suppliers | europages Recently searched Edit Clear all Done Get quotes Request Hub Become a supplier Sign in Companies - Suppliers - Services hair tweezers Filters Supplier country Germany (9) United Kingdom (7) France (5) Turkey (5) Spain (3) Near me Reset Enter your location Use my location Radius(km): 10 25 50 75 100 125 250 Map filter Reset Open map v"
+        },
+        {
+          "domain": "javela.eu",
+          "title": "Rubis Switzerland Classic Slant Tweezer | Official Distributor",
+          "url": "https://javela.eu/shop/rubis-switzerland/classic-slant-tweezers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Rubis Switzerland Classic Slant Tweezer | Official Distributor I’ve never used a tweezer as precise as the Rubis Classic Tweezers. It grabs even the finest hairs with ease, and the quality is unmatched. Tweezers Classic Elegance € 33,04 – € 40,66Price range: € 33,04 through € 40,66. # Slant Tweezers. € 32,02 – € 40,66Price range: € 32,02 through € 40,66. **Free delivery in Europe over 125€**. - All prices incl"
+        },
+        {
+          "domain": "poli-tape.de",
+          "title": "Retailer Distributor – POLI-TAPE GROUP",
+          "url": "https://poli-tape.de/en/retailer-distributor",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Schwaaba Schulstraße 12, 58332 Schwelm Germany Amazon.de Discover our products in our Brand Store #### Austria #### Switzerland #### France Hundlinger Wilhelm Miklas-Platz 1 3580 Horn Austria Jasando Allmendweg 4 5621 Zufikon Switzerland Créadhésif 5 Rue du Parc 95300 Ennery France #### Netherlands De HobbyHoek Kruisstraat 41 D 5341 HA Oss Netherlands Handig Gemaakt Stegel 3 6456 BC Bingelrade Netherlands [...] In ad"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "teslamotorsclub.com",
+          "title": "Vendor - System Motorsports - Authorized Master Distributor + Retailer for Rays Engineering / Volk Racing / Advan / BBS / Work / SSR - Official Product Thread | Tesla Motors Club",
+          "url": "https://teslamotorsclub.com/tmc/threads/system-motorsports-authorized-master-distributor-retailer-for-rays-engineering-volk-racing-advan-bbs-work-ssr-official-product-thread.267888",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "IMG_3250 2.JPG IMG_1921 2.JPG IMG_3890.JPG IMG_1898 2.JPG IMG_4039.JPG [...] Below is a list of all of our in-stock sets catered for the Model 3, Model Y, Model S. For fitment consultation, product inquiries, and general questions regarding order status/availability, please reach out via PM or email/call directly. www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com "
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B09ZRQKGQ3",
+      "product_name": "Key Holder",
+      "verified_product_title": "Lwenki Key Holder for Wall, Decorative Key and Mail Holder with Shelf Has Large Key Hooks for Bags, Coats – Paulownia Wood Key Hanger with Mounting Hardware (9.8”W x 6.7”H x 4.2”D) (Brown)",
+      "posts": [
+        {
+          "title": "Is A Key Holder Worth It for Small Entryways? The Honest Answer",
+          "url": "https://www.honesttrove.com/2026/11/is-key-holder-worth-it-for-small.html",
+          "published": "2026-11-17T01:46:03.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": []
+    },
+    {
+      "asin": "B0BQCWH5KF",
+      "product_name": "View Impact Driver on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Power Tools for Curved Cuts: 3 Picks, Ranked by What Matters",
+          "url": "https://www.honesttrove.com/2026/11/best-power-tools-for-curved-cuts-3.html",
+          "published": "2026-11-23T05:26:04.458-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "toolguyd.com",
+          "title": "Amazon has a Great Deal on this Dewalt XR Impact Driver Kit",
+          "url": "https://toolguyd.com/dewalt-xr-impact-driver-kit-dcf845d1e1-deal-2025",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The Dewalt 20V Max XR brushless motor impact, DCF845, is a compact and speed model with multiple speed (and thus torque) settings. It’s kitted with a compact 2Ah battery, compact PowerStack pouch cell battery, charger, and tool bag. Advertisement ## Deal Analysis [...] I feel that the DCF845 is a good choice in general. This isn’t one of Dewalt’s many holiday season promos where you get a stripped-down tool with the "
+        },
+        {
+          "domain": "www.dewalt.com",
+          "title": "Unlock Reliable Impact Drivers for Every Need | DEWALT®",
+          "url": "https://www.dewalt.com/en-us/products/power-tools/impact-drivers-wrenches/impact-drivers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Accessibility StatementRead more Photo of DEWALT logo SKU not applicable on white background, bold yellow text in black rectangular box. accessible # Impact Drivers DEWALT Impact Drivers offer fast, powerful fastening with high torque and compact design. Tackle tough jobs with reliable drivers built for speed, precision, and versatility on any jobsite."
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0BQLLB61B",
+      "product_name": "View USB C Hub on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "USB C Hub or USB Charger? The Honest Comparison",
+          "url": "https://www.honesttrove.com/2026/11/usb-c-hub-or-usb-charger-honest.html",
+          "published": "2026-11-24T05:23:10.018-08:00"
+        }
+      ],
+      "external_summary": "SINGLE_EXTERNAL_OUT_OF_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [
+        "camelcamelcamel.com"
+      ],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Mokin Usb C Hub: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/mokin-usb-c-hub",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Selling Mokin Usb C Hub: Top 10 Ranked by Real Sales 2026 # Best Selling Mokin Usb C Hub: See Top Product Rankings by Sales Volume & Market Trends. Looking for the most popular mokin usb c hub products in the market? Our report leverages real Amazon monthly sales data to identify the best-performing products and the fastest-growing opportunities within the search results for the keyword \"mokin usb c hub.\""
+        },
+        {
+          "domain": "bigbangprice.com",
+          "title": "Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display, 1 x Powered USB-C 5Gbps & 2×Powered USB-A 3.0 5Gbps Data Ports for MacBook Pro, MacBook Air, Dell and More (B0BQLLB61B | BigBangPrice | Amazon Price Tracker & History Charts - B",
+          "url": "https://bigbangprice.com/product/B0BQLLB61B",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- Compatibility: Supports USB-C, USB4, and Thunderbolt connections. Compatible with MacBook (macOS 12 and newer), Windows 10 and 11, ChromeOS, and laptops equipped with DP Alt Mode and Power Delivery. Note: This device is not compatible with Linux. [...] - 5-in-1 Connectivity: Equipped with a 4K HDMI port, a 5 Gbps USB-C data port, two 5 Gbps USB-A ports, and a USB C 100W PD-IN port. Note: The USB C 100W PD-IN port s"
+        },
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display",
+          "url": "https://camelcamelcamel.com/product/B0BQLLB61B",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Product groupPersonal Computer CategoryDocking Stations ManufacturerAn ker ModelA835 5011 LocaleU S List price$24.99 EAN019464 4101237 UPC194644 101237 SKUB0BQL LB61B Last update scan10 hours ago Last tracked2 days ago Cancel $17.99 Best Price 3rd Party New Price as of Nov 19, 2026 11:16 AM $24.99 Amazon Price as of Oct 15, 2026 10:47 AM $17.49 3rd Party Used Price as of Nov 26, 2026 10:32 AM View at Amazon ### Your "
+        },
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Anker 332 USB-C Hub (5-in-1)",
+          "url": "https://camelcamelcamel.com/product/B0CMT18QZX",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "EXTERNAL_OUT_OF_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "View at Amazon Image 3: Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display (B0BQLLB61B) Amazon Price History, Amazon Price Tracking Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display Out of Stock Avg: N/A Image 4: Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display (B0CH9JPNZM) Amazon Price History, Amazon Price Tracking Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display Out"
+        },
+        {
+          "domain": "worldpass.m.manufacturer.globalsources.com",
+          "title": "China Usb C Hub Offered by China Manufacturer - Dongguan World Pass Industrial Co.,ltd",
+          "url": "https://worldpass.m.manufacturer.globalsources.com/showroom_6008853278003/usb-c-hub_15645-1.htm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: China Usb C Hub Offered by China Manufacturer - Dongguan World Pass Industrial Co.,ltd Dongguan World Pass Industrial Co.,LTD. Retailer, Agent, Distributor, Exporter, Importer, Manufacturer, Online Seller, Other. Asia, Australasia, Central/South America, Eastern Europe, North America, Western Europe. Main Products: Universal laptop docking stations, HDMI cable assemblies, USB C hubs, USB adapters, USB C to HDM"
+        },
+        {
+          "domain": "www.basenor.com",
+          "title": "Tesla Releases Official USB Hub for Model 3 & Y: What to Know",
+          "url": "https://www.basenor.com/blogs/news/tesla-releases-official-usb-hub-for-model-3-y-what-to-know",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "## 📊 What Changed | Category | Before | After | --- | Official USB hub availability | Third-party only | Official Tesla shop listing | | Compatibility assurance | Varies by manufacturer | Tesla-verified for Model 3 & Y | | Interior fit | Approximate, varies | Designed to OEM spec | | Purchase channel | Amazon, eBay, specialty retailers | Tesla shop (direct) | ## Why This Actually Matters [...] Tesla owners have long "
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0BVV8MTX9",
+      "product_name": "View Yarn on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Crafts & Hobbies: 3 Candidates Judged on the Same Criteria",
+          "url": "https://www.honesttrove.com/2026/11/crafts-hobbies-3-candidates-judged-on.html",
+          "published": "2026-11-24T03:24:13.099-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "charmkeygroup.manufacturer.globalsources.com",
+          "title": "China Cotton Yarn Offered by China Manufacturer - Shanghai Charmkey Group",
+          "url": "https://charmkeygroup.manufacturer.globalsources.com/showroom_6008840343191/cotton-yarn_263331-1.htm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: China Cotton Yarn Offered by China Manufacturer - Shanghai Charmkey Group Agent, Buying Office, Consultant, Distributor, Exporter, Manufacturer, Online Seller, Retailer, Trading Company, Wholesaler. Asia, Australasia, Central/South America, Eastern Europe, Mid East/Africa, North America, Western Europe. Selected Products (0/20) Clear All. Copyright © 2026 Publishers Representatives Limited."
+        },
+        {
+          "domain": "charmkeygroup.m.manufacturer.globalsources.com",
+          "title": "China Cotton Yarn Offered by China Manufacturer - Shanghai Charmkey Group",
+          "url": "https://charmkeygroup.m.manufacturer.globalsources.com/showroom_6008840343191/hilo-de-algod%C3%B3n_263331-1.htm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: China Cotton Yarn Offered by China Manufacturer - Shanghai Charmkey Group Agent, Buying Office, Consultant, Distributor, Exporter, Manufacturer, Online Seller, Retailer, Trading Company, Wholesaler. Asia, Australasia, Central/South America, Eastern Europe, Mid East/Africa, North America, Western Europe. Supplier Homepage / Products / Cotton Yarn /. # Cotton Yarn. Selected Products (0/20) Clear All. Copyright ©"
+        },
+        {
+          "domain": "www.gearplant.com",
+          "title": "\"Helium 10 Keyword Research 2026 Heated Apparel Amazon (Wholesale Buyer-Retailer View)\" - heated Clothing Manufacturer",
+          "url": "https://www.gearplant.com/helium-10-keyword-research-2026-heated-apparel-amazon-wholesale-buyer-retailer-view-2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Cluster 7 (tech differentiator — graphene) is embedded in the title + A+ Content module 3 (cross-section). The cross-section SVG visualizes the graphene yarn layer and the lamination parameter, providing a tech-differentiator signal beyond keyword density. Cluster 8 (spec/feature — 7.4V 11-zone) is embedded in bullet 1 + bullet 5 + backend. The wholesale buyer writes the voltage + capacity + heating-zone combination "
+        },
+        {
+          "domain": "charmkeygroup.m.manufacturer.globalsources.com",
+          "title": "China Cotton Yarn Offered by China Manufacturer - Shanghai Charmkey Group",
+          "url": "https://charmkeygroup.m.manufacturer.globalsources.com/showroom_6008840343191/cotton-yarn_263331-1.htm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Export Markets: Asia, Australasia, Central/South America, Eastern Europe, Mid East/Africa, North America, Western Europe 5yrs Follow - In This Store - On GlobalSources.com Search Orders Total Products: Selected Products (0/20) Clear All - Terms of Use - Privacy Policy - Security Measures - IP Policy - Cookie Policy - Cookie Preferences Copyright © 2026 Publishers Representatives Limited. All rights reserved. [...] Vi"
+        },
+        {
+          "domain": "poli-tape.de",
+          "title": "Retailer Distributor – POLI-TAPE GROUP",
+          "url": "https://poli-tape.de/en/retailer-distributor",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Schwaaba Schulstraße 12, 58332 Schwelm Germany Amazon.de Discover our products in our Brand Store #### Austria #### Switzerland #### France Hundlinger Wilhelm Miklas-Platz 1 3580 Horn Austria Jasando Allmendweg 4 5621 Zufikon Switzerland Créadhésif 5 Rue du Parc 95300 Ennery France #### Netherlands De HobbyHoek Kruisstraat 41 D 5341 HA Oss Netherlands Handig Gemaakt Stegel 3 6456 BC Bingelrade Netherlands [...] In ad"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "teslamotorsclub.com",
+          "title": "Vendor - System Motorsports - Authorized Master Distributor + Retailer for Rays Engineering / Volk Racing / Advan / BBS / Work / SSR - Official Product Thread | Tesla Motors Club",
+          "url": "https://teslamotorsclub.com/tmc/threads/system-motorsports-authorized-master-distributor-retailer-for-rays-engineering-volk-racing-advan-bbs-work-ssr-official-product-thread.267888",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "To view all Tesla Model 3 + Model Y applications and wheelsets: Click Here To view our #systemspec TE37 Ultra M-Spec 19x9.5 +28 5x114.3 Master Threadlist + wheelsets: [...] Click Here - Master ThreadlistClick Here - Blog + Full GalleryClick Here - WheelsetsTo view our #systemspec TE37 Ultra M-Spec 20x9.5 +22 / 20x10.5 +30 / 5x114.3 wheelsets:Click Here - Master ThreadlistClick Here - Blog + Full GalleryClick Here - W"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0C4HKXGQJ",
+      "product_name": "Jump Rope",
+      "verified_product_title": "Jump Rope, Tangle-Free Rapid Speed Jumping Rope Cable with Ball Bearings for Women, Men, and Kids, Adjustable Steel Jump Rope with Foam Handles for Home Gym Exercise Fitness Workout Equipment & Slim Body",
+      "posts": [
+        {
+          "title": "Jump Rope Review: Who It Is For and Who Should Skip It",
+          "url": "https://www.honesttrove.com/2026/11/jump-rope-review-who-it-is-for-and-who.html",
+          "published": "2026-11-16T23:44:18.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "fitzones.net",
+          "title": "Jump Rope, Tangle-Free Rapid Speed Jumping Rope Cable with Ball Bearings for Women, Men, and Kids, Adjustable Steel Jump Rope Workout with Foam Handles for Fitness, Home Exercise & Slim Body – Fitness Zone",
+          "url": "https://fitzones.net/product/jump-rope-tangle-free-rapid-speed-jumping-rope-cable-with-ball-bearings-for-women-men-and-kids-adjustable-steel-jump-rope-workout-with-foam-handles-for-fitness-home-exercise-slim-body",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "About this item Durable & Adjustable Rope / / This jump rope is made of steel wires that are coated with strong PVC material, making it durable even after a long time exercising. Its adjustable length design enables you to customize the length according to your needs, making it suitable for everyone, no matter for kids or adults. Jump Fast, Jump Easily / / Built-in with high-quality ball bearings, the skipping rope p"
+        },
+        {
+          "domain": "m.shein.com",
+          "title": "Jump Rope, Tangle-Free Rapid Speed ...",
+          "url": "https://m.shein.com/us/Jump-Rope-Tangle-Free-Rapid-Speed-Jumping-Rope-Cable-With-Ball-Bearings-For-Women-Men-Kids-Adjustable-Steel-Jump-Rope-With-Foam-Handles-For-Home-Gym-Exercise-Fitness-Workout-Equipment-Slim-Body-p-467133306.html",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Tangle-Free Rapid Speed Jumping Rope Cable With Ball Bearings For Women, Men. Adjustable Steel Jump Rope With Foam. Price: $2.40 Original Price: $4.10"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Jump Rope Tangle-Free Rapid Speed Jumping Rope Cable with Ball ...",
+          "url": "https://www.walmart.com/ip/Jump-Rope-Tangle-Free-Rapid-Speed-Jumping-Rope-Cable-Ball-Bearings-Women-Men-Kids-Adjustable-Steel-Jump-Rope-Foam-Handles-Home-Gym-Exercise-Fitness-W/20319601350",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Adjustable Steel Jump Rope with Foam Handles. Current price is USDNow $11.69$1169 … made of steel wires that are coated with strong PVC material,"
+        },
+        {
+          "domain": "www.gosupps.com",
+          "title": "Loocio Tangle-Free Speed Jump Rope Black",
+          "url": "https://www.gosupps.com/jump-rope-tangle-free-rapid-speed-jumping-rope-cable-with-ball-bearings-for-women-men-and-kids-adjustable-steel-jump-rope-workout-with-foam-handles-for-fitness-home-exercise-slim-body-black.html",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Lightweight, portable jump rope with ergonomic foam handles and high-quality ball bearings for smooth, tangle-free fitness workouts and weight loss."
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "DEGOL Skipping Rope with Ball Bearings Rapid Speed Jump Rope Cable and 6” Memory Foam Handles",
+          "url": "https://www.youtube.com/watch?v=wSsKDw9XLxA",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# DEGOL Skipping Rope with Ball Bearings Rapid Speed Jump Rope Cable and 6” Memory Foam Handles Get it on Amazon: commissioned link This is Skipping Rope with Ball Bearings. Let's open the box. There it is, it comes fully assembled. Unless you want to adjust the length. The grip feels great, this is lightweight. These handles are coated with 6 inch soft memory foam. It comes with 9 feet rope. The rope can be adjusted"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top Speed Jump Ropes Compared — Which One Is Right for You? | Elite Jumps",
+          "url": "https://www.youtube.com/watch?v=nL3PtXVMlao&vl=en",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "to notice it's a lot smaller. And the reason is as people progress in their speed jumping double unders. They want something that uh weighs less in their hands. So this only weighs an ounce. Still an incredible spin. It's made of aluminum stainless steel ball bearings, but it doesn't have as much weight in the handle, so your hands won't get fatigued when you're doing longer sets. And then what sets this rope apart f"
+        }
+      ]
+    },
+    {
+      "asin": "B0CDW6J1W8",
+      "product_name": "View Personal Blender on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Blender vs Personal Blender: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/blender-vs-personal-blender-deciding.html",
+          "published": "2026-11-13T03:42:40.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Portable Blender 2026 - Convenience for Smoothies on the Go",
+          "url": "https://www.youtube.com/watch?v=DqbW6kUotHM",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "in the description for current prices, and don't forget to subscribe for more great content. [music] Neutra Bullet Personal Blender. The Neutra Bullet Personal Blender is an excellent choice for anyone seeking a quick and efficient way to make smoothies with its powerful 600 W motor and simple one-button operation. This blender can effortlessly pulverize fruits and vegetables, [music] delivering smoothies packed with"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "KOIOS 850W Blender on Amazon - Is It Worth It?",
+          "url": "https://www.youtube.com/watch?v=aK1guaJCitc",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# KOIOS 850W Blender on Amazon - Is It Worth It? KOIOS 850W Blender on Amazon - Is It Worth It? Smoothie Bullet Blender for Shakes and Smoothies, 11 Pieces Personal Blenders for Kitchen Ice, Small Cup Grinder with 17 oz (2) and 10 oz To-Go Cups and Spout Lids, BPA Free, Pulse Technology (Black or White) KOIOS 850W Blender (Black) on Amazon: KOIOS 850W Blender (White) on Amazon: [...] ## Related - - - - - - - - - - - "
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0CF586TH4",
+      "product_name": "View Storage Baskets on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "3 Home Decor Picks Reviewed Against the Criteria That Matter",
+          "url": "https://www.honesttrove.com/2026/11/3-home-decor-picks-reviewed-against.html",
+          "published": "2026-11-17T05:42:37.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Aebeky A4 Size Plastic Paper Storage Trays,Desktop File Organizer Baskets,6-Packs (Black) | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts | camelcamelcamel.com",
+          "url": "https://camelcamelcamel.com/product/B08K8GZGMG?cpf=amazon-used",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Aebeky A4 Size Plastic Paper Storage Trays,Desktop File Organizer Baskets,6-Packs (Black) | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts | camelcamelcamel.com ## Aebeky A4 Size Plastic Paper Storage Trays, Desktop File Organizer Baskets, 6-Packs (Black). **ID**: 156038843 **UPC**: 759838064288 **EAN**: 075983806428 **PRODUCT GROUP**: Office Produc"
+        },
+        {
+          "domain": "greatshine07.com",
+          "title": "How to Choose a Custom Storage Baskets Manufacturer",
+          "url": "https://greatshine07.com/blog/how-to-choose-custom-storage-baskets-manufacturer",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: How to Choose a Custom Storage Baskets Manufacturer # How to Choose a Manufacturer for Custom Storage Baskets. Choosing the right **custom storage baskets manufacturer** is mainly about reducing sourcing risk before you commit to samples, packaging artwork, and a bulk order. A good supplier should help you define the basket structure, material, size, logo method, retail packaging, and QC points clearly enough "
+        },
+        {
+          "domain": "www.facebook.com",
+          "title": "🌟... - Hebei AAA-Long Tech. Crochet Baskets Manufacturer",
+          "url": "https://www.facebook.com/aaalongtech/posts/-proud-to-share-another-amazon-ratingthis-crochet-moses-basket-set-produced-by-o/886387143905246",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: 🌟... - Hebei AAA-Long Tech. Crochet Baskets Manufacturer ## Hebei AAA-Long Tech. Crochet Baskets Manufacturer's Post. 🌟 Proud to share another ⭐⭐⭐⭐⭐ Amazon rating! This Crochet Moses Basket set — produced by our factory — continues to receive excellent customer feedback. Our Amazon client has been selling this model for a while, and their customers love:. ✔ Safe, soft, newborn-friendly design. ✔ Beautiful aest"
+        },
+        {
+          "domain": "www.luckyweave.com",
+          "title": "China China Woven Gift Baskets Factory Manufacturer and Supplier, Factory | LUCKYWEAVE",
+          "url": "https://www.luckyweave.com/china-woven-gift-baskets-factory",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: China China Woven Gift Baskets Factory Manufacturer and Supplier, Factory | LUCKYWEAVE * China Woven Gift Baskets Factory. # High-Quality Woven Gift Baskets from China Factory , Shop Now! Welcome to Linyi Lucky Woven Handicraft Factory, a leading China woven gift baskets manufacturer and supplier. We specialize in producing high-quality woven gift baskets that are perfect for all occasions. Our factory is loca"
+        },
+        {
+          "domain": "poli-tape.de",
+          "title": "Retailer Distributor – POLI-TAPE GROUP",
+          "url": "https://poli-tape.de/en/retailer-distributor",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Schwaaba Schulstraße 12, 58332 Schwelm Germany Amazon.de Discover our products in our Brand Store #### Austria #### Switzerland #### France Hundlinger Wilhelm Miklas-Platz 1 3580 Horn Austria Jasando Allmendweg 4 5621 Zufikon Switzerland Créadhésif 5 Rue du Parc 95300 Ennery France #### Netherlands De HobbyHoek Kruisstraat 41 D 5341 HA Oss Netherlands Handig Gemaakt Stegel 3 6456 BC Bingelrade Netherlands [...] In ad"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        },
+        {
+          "domain": "teslamotorsclub.com",
+          "title": "Vendor - System Motorsports - Authorized Master Distributor + Retailer for Rays Engineering / Volk Racing / Advan / BBS / Work / SSR - Official Product Thread | Tesla Motors Club",
+          "url": "https://teslamotorsclub.com/tmc/threads/system-motorsports-authorized-master-distributor-retailer-for-rays-engineering-volk-racing-advan-bbs-work-ssr-official-product-thread.267888",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Below is a list of all of our in-stock sets catered for the Model 3, Model Y, Model S. For fitment consultation, product inquiries, and general questions regarding order status/availability, please reach out via PM or email/call directly. www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com Contact us for the full l"
+        }
+      ]
+    },
+    {
+      "asin": "B0CHXY8WQW",
+      "product_name": "View Blood Pressure Monitor on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Health & Wellness Buying Guide: 3 Picks Ranked by Real Criteria",
+          "url": "https://www.honesttrove.com/2026/11/health-wellness-buying-guide-3-picks.html",
+          "published": "2026-11-15T03:45:17.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "The Best Blood Pressure Monitor 2026 | Five Smart Choices for Travel, Seniors, and Families",
+          "url": "https://www.youtube.com/watch?v=W7nhGlyqagQ",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: The Best Blood Pressure Monitor 2026 | Five Smart Choices for Travel, Seniors, and Families # The Best Blood Pressure Monitor 2026 | Five Smart Choices for Travel, Seniors, and Families. Amazon: https://www.amazon.com/dp/B01C5QS1T8?... Amazon: https://www.amazon.com/dp/B0CHXY8WQW?... Amazon: https://www.amazon.com/dp/B0DD46HGC9?... Amazon: https://www.amazon.com/dp/B07PWYGRVG?... Amazon: https://www.amazon.com"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Blood Pressure Monitor: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/blood-pressure-monitor",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Selling Blood Pressure Monitor: Top 10 Ranked by Real Sales 2026 # Best Selling Blood Pressure Monitor: See Top Product Rankings by Sales Volume & Market Trends. Looking for the most popular blood pressure monitor products in the market? Our report leverages real Amazon monthly sales data to identify the best-performing products and the fastest-growing opportunities within the search results for the keywo"
+        },
+        {
+          "domain": "www.pricebefore.com",
+          "title": "Price History of Dr. Morepen Blood Pressure Monitor Model BP-02",
+          "url": "https://www.pricebefore.com/dr-morepen-bp02-automatic-blood-pressure-monitor-p213884.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Price History of Dr. Morepen Blood Pressure Monitor Model BP-02 Never miss a deal again! ## Price History of. # Dr. Morepen Blood Pressure Monitor Model BP-02. Dr. Morepen Blood Pressure Monitor Model BP-02. Roll over image to zoom in. | **Current Price**\\* | * ₹930 32% OFF |. | **Shop Now** | * Buy on Amazon |. ## Amazon Price History. Roll over the chart for price information. The highest was **₹1,450** on 2"
+        },
+        {
+          "domain": "www.indiamart.com",
+          "title": "Blood Pressure Monitor - Dr. Morepen Blood Pressure Monitor Model BP-14 Exporter & Trader - Wholesaler / Distributor from New Delhi",
+          "url": "https://www.indiamart.com/globaltrade-linksdelhi/blood-pressure-monitor.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Feature: - Simple, reliable and easy to use - Irregular heartbeat detection - Who classification bp indicator - 60 memory with date & time [...] Description Dr. Morepen Fully Automatic Blood Pressure Monitor Model BP-02 is an upper-arm BP Monitor with Comfort Inflation Technology to measure BP accurately and comfortably. It is equipped with Hypertension Indication, Irregular Heartbeat Detection, Memory & Average Func"
+        },
+        {
+          "domain": "pricehistory.app",
+          "title": "Dr. Morepen Blood Pressure Monitor Model BP-02 - Price History",
+          "url": "https://pricehistory.app/p/dr-morepen-blood-pressure-monitor-model-bp-NpakNdmb",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Dr. Morepen Blood Pressure Monitor Model BP-02 - Price History 📈 Amazon Price Tracker 📈 Flipkart Price Tracker 🏷️ Price History Deals 🔎 Amazon Deal Finder 📉 Price Drop 📉 Amazon Price Drop 📉 Flipkart Price Drop 📈 Amazon US Price Tracker 💬 Price History Telegram 💬 Price History Whatsapp 🌐 Price History Extension 📈 Price History Android App 📱 Price History iOS App. Dr. # Dr. Morepen Blood Pressure Monitor Model B"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0CJRM936N",
+      "product_name": "View Lint Remover on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Lint Remover vs Pet Hair Remover: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/lint-remover-vs-pet-hair-remover.html",
+          "published": "2026-11-21T03:24:09.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "shop.tiktok.com",
+          "title": "Amazon Lint Remover: Lint Removers | TikTok Shop",
+          "url": "https://shop.tiktok.com/us/k/amazon-lint-remover",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Amazon Lint Remover: Lint Removers | TikTok Shop Lint Removers results for Amazon Lint Remover differ by what actually ships. Match the product type first. Then use one printed spec so you are not buying a lookalike from another category. - A refill or compatible part later. - What ships in the box vs lifestyle photo. - One printed spec (size, count, format, model). Save the listing only after the spec line an"
+        },
+        {
+          "domain": "www.everychina.com",
+          "title": "Lint Remover , Lint Remover Products, COMER Aluminium Easy operate mini pocket detacher, eyeglass tag detacher, hard tags remover Manufacturers, UL817 Tensile Strength Testing Machine Abrupt Removals Test Apparatus Suppliers and Exporters D",
+          "url": "https://www.everychina.com/cd-lint-remover-200610",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Time :Aug,11,2026 Min. Order : 1 set Supply Ability : 10 set per month Payment Terms : T/T Business Type : Manufacturer Min. Order : 1 Supply Ability : 200pcs Payment Terms : T/T or Western Union Min. Order : Negotiable Supply Ability : 300000PCS Delivery Time : 40 Days Province: Zhejiang, China Business Type : Manufacturer Exporter Trading Company Min. Order : 50000 Supply Ability : 200000 Payment Terms : T/T,L/C, W"
+        },
+        {
+          "domain": "www.toshinegroup.com",
+          "title": "Lint remover Manufacturer | OEM & ODM | TOSHINE",
+          "url": "https://www.toshinegroup.com/lint-remover-manufacturer",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Timing depends on sample availability, design changes, tooling, packaging and order quantity. Request a project-specific schedule and confirm it before placing an order. Request documents for the exact model and electrical version you intend to purchase. Confirm their scope, validity and suitability for your destination market with our team. Looking for ready-to-order options? Explore selected in-stock products. Let’"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Lint Remover Machine Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/lint-remover-machine-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "| | | | --- | | We found ... Suppliers who can match your search. | Buying Request Hub | Suppliers› Home & Garden› Household Cleaning Tools & Accessories› Lint Remover› # lint remover machine suppliers 416 Supplier(s) Hot Sale Portable electric clothing lint pill lint remover sweater substances shaver machine to remove the pellets ### Hot Sale Portable electric clothing lint pill lint remover sweater substances shave"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Electric Lint Remover Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/electric-lint-remover-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Electric Lint Remover Suppliers, Manufacturer, Distributor, Factories, Alibaba # electric lint remover suppliers. 396 Supplier(s) Home Use Electric Lint Ball Remover USB Electric Portable Fur Lint Remover For Cloth. ### Home Use **Electric** **Lint** Ball **Remover** USB **Electric** Portable Fur **Lint** **Remover** For Cloth. Western Europe 51.0% , Eastern Europe 10.0% , South America 10.0%. PRITECH Export P"
+        },
+        {
+          "domain": "pricehistory.app",
+          "title": "AGARO LR2007 Lint Remover, Rechargeable, for Woolen Sweaters, Blankets, Jackets, Lint Roller - Price History",
+          "url": "https://pricehistory.app/p/agaro-lr2007-lint-remover-rechargeable-woolen-sweaters-OsvrgHyp",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: AGARO LR2007 Lint Remover, Rechargeable, for Woolen Sweaters, Blankets, Jackets, Lint Roller - Price History 📈 Amazon Price Tracker 📈 Flipkart Price Tracker 🏷️ Price History Deals 🔎 Amazon Deal Finder 📉 Price Drop 📉 Amazon Price Drop 📉 Flipkart Price Drop 📈 Amazon US Price Tracker 💬 Price History Telegram 💬 Price History Whatsapp 🌐 Price History Extension 📈 Price History Android App 📱 Price History iOS App. AG"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0CK2MTXXK",
+      "product_name": "View Lifting Straps on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Lifting Straps vs Weight Lifting Gloves: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/lifting-straps-vs-weight-lifting-gloves.html",
+          "published": "2026-11-15T23:46:17.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.mcguckin.com",
+          "title": "# Lifting Straps | McGuckin Hardware",
+          "url": "https://www.mcguckin.com/181713/category/Lifting-Straps",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "5 results for \"Lifting Straps\" · Shoulderdolly LD2000 · Shoulderdolly · ShoulderDolly LD2000 Moving Strap, 5 in W, 144 in L, Polypropylene. Model Number: LD2000"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Motox Weight Lilting Straps, Brand New Pair. Numerous Pairs. | eBay",
+          "url": "https://www.ebay.com/itm/317657099831",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The MotoX Weight Lifting Straps are a brand new pair designed for unisex adults. Made by MotoX fitness, these red straps are 18 inches in length and"
+        },
+        {
+          "domain": "schiek.com",
+          "title": "Model 1000BLS2 - Basic Lifting Straps - 2 - Schiek Sports",
+          "url": "https://schiek.com/products/model-1000bls2-basic-lifting-straps-2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The Schiek Model 1000BLS2 Basic Lifting Straps feature a wider 2-inch profile for lifters who want additional coverage and a secure connection around the wrist"
+        },
+        {
+          "domain": "catalog.baxter.com",
+          "title": "LIFT STRAP WITH STRAP GUIDE | Accessories & Others | Parts",
+          "url": "https://catalog.baxter.com/baxterUS/en/Parts/Accessories-%26-Others/LIFT-STRAP-WITH-STRAP-GUIDE/p/C5558B12-AF63-4BDF-9E8B-7B77DC847200",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Need part installation or repair? Call Tech Support (800) 445-3720, Option 2. Item Number: 33090016. List Price: $125.02."
+        },
+        {
+          "domain": "discountcontractorsupply.com",
+          "title": "8' Lifting Strap, 2\" Wide | Discount Contractor Supply",
+          "url": "https://discountcontractorsupply.com/products/8-lifting-strap-2-wide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "8' lifting strap, 2\" wide, built tough for heavier loads. Provides secure, dependable lifting strength for contractors and construction sites."
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0CP2XN8N3",
+      "product_name": "View Cutting Mat on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Crafts & Hobbies: 3 Candidates Judged on the Same Criteria",
+          "url": "https://www.honesttrove.com/2026/11/crafts-hobbies-3-candidates-judged-on.html",
+          "published": "2026-11-24T03:24:13.099-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": []
+    },
+    {
+      "asin": "B0CSZ7WBYW",
+      "product_name": "Air Fryer",
+      "verified_product_title": "Ninja Air Fryer Pro, 5 Qt, 4-in-1, Grey, AF141",
+      "posts": [
+        {
+          "title": "Choosing An Air Fryer for Meal Preppers: Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/choosing-air-fryer-for-meal-preppers.html",
+          "published": "2026-11-22T23:25:32.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Ninja Air Fryer Pro, 5 Qt, 4-in-1, Grey, AF141",
+          "url": "https://camelcamelcamel.com/product/B0CSZ7WBYW",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Product groupKit chen CategoryAir F ryers ManufacturerNi nja ModelAF 141 LocaleU S List price$12 9.99 EAN062235 6635042 UPC622356 635042 SKUB0CSZ 7WBYW Last update scan1 day ago Last tracked12 hours ago Cancel $78.98 Walmart Price as of Nov 24, 2026 10:31 AM $0.01 (0%) cheaper than Amazon! View at Walmart $78.99 Best Price Amazon Price as of Nov 22, 2026 06:04 AM $78.99 Best Price 3rd Party New Price as of Nov 22, 20"
+        },
+        {
+          "domain": "www.target.com",
+          "title": "Ninja Pro 4-in-1 Air Fryer Gray: 5-Quart, 1750W, Dishwasher-Safe Parts, Metal & Plastic : Target",
+          "url": "https://www.target.com/p/ninja-air-fryer-pro-4-in-1-af141/-/A-90569368",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Sponsored Skip images # Ninja Pro 4-in-1 Air Fryer Gray: 5-Quart, 1750W, Dishwasher-Safe Parts, Metal & Plastic Rarely returned Eligible for registries and wish lists ## At a glance Sponsored ## About this item ## Additional product information and recommendations Sponsored ## Find the perfect way to style it Build a complete look with our inspiration boards"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "NEW! Ninja AF141 Max XL 4-in-1 5QT Air Fryer REVIEW",
+          "url": "https://www.youtube.com/watch?v=S7XSQPuUgj4",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "top of this heating element that's what cooks the food Round back the cord is a two-prong it's 30 inches long hot air is going to blow out here so you got to keep about 5 in you can't put this right up against the wall it's very simple to operate it's got a power switch you're going to turn it on we can adjust the temperature up to 400° we can adjust the time and you simply just hit the start button and it's got a pa"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Ninja Air Fryer Pro 4-in-1 How to Use and Review",
+          "url": "https://www.youtube.com/watch?v=JQTJoI3nA04",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Ninja Air Fryer Pro 4-in-1 How to Use and Review 30 Day Review: • What Happens When You Use the Ninja Air Fr... Ninja Air Fryer Pro 4-in-1 How to Use and Review. A full review of the Ninja Air Fryer Pro 4-in-1 Review. Model# AF141. How to use, comparisons, testing, unboxing, and actual cooks are all performed. [...] the width side to side however front to back the handle on the air fryer Pro makes it longer front t"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Ninja Air Fryer Pro Review: 5lbs of Wings? Really??",
+          "url": "https://www.youtube.com/watch?v=T5ACebdPjmI",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Ninja Air Fryer Pro Review: 5lbs of Wings? Really?? ➡️ BUY THE AVERAGE KITCHEN SILICONE KITCHEN TONGS! ➡️ BUY THE NINJA AIR FRYER PRO 4-in-1 USA: Canada: UK: ➡️ CHECK OUT OUR MERCH! Our review of the Ninja Air Fryer Pro 4-in-1. ➡️ MARC'S DALSTRONG KNIFE USA: Canada: UK: ➡️ MARC'S MEAT THERMOMETER USA: Canada: UK: ➡️ SUBSCRIBE HERE FOR MORE VIDEOS! ➡️BUY THE NINJA AIR FRYER PRO 4-in-1! USA: CANADA: [...] $119 Americ"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Ninja 🥷🏽 نينجا",
+          "url": "https://tavily.com/knowledge/company/60PQppoC6dNe",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Ninja 🥷🏽 نينجا ID: 60PQppoC6dNe Website: www.ananinja.com Legal name: Advanced Information Technology LLC Headquarters: Riyadh, Saudi Arabia LinkedIn: www.linkedin.com/company/ninja-app · 251,533 followers Industry: Internet Marketplace Platforms Company type: Privately Held Founded: 2022 Business model: B2C SaaS: no Social profiles: www.facebook.com/ninjaappksa, www.twitter.com/ninjaappksa, www.crunchbase.com/orga"
+        }
+      ]
+    },
+    {
+      "asin": "B0CXPWMSX6",
+      "product_name": "View Protein Shaker on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Health & Wellness for Gym Goers: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-health-wellness-for-gym-goers-3.html",
+          "published": "2026-11-16T05:44:01.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.shakesphere.com",
+          "title": "Best Protein Shaker Bottles & Shaker Cups | ShakeSphere USA",
+          "url": "https://www.shakesphere.com",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "## Effortless ## Perfection ## in one motion # Effortless Perfection in one motion The next-generation protein shaker engineered for flawless results — no clumps, no mess, no compromise. Shop now Designed by athletes. Perfected by physics. Shakespeare Shaker Precision-engineered with a patented round shape that creates a natural vortex, blending ingredients perfectly without blades or strain. [...] The ultra-smooth, "
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0CYSY6MDR",
+      "product_name": "View Walking Cane on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Health & Wellness Buying Guide: 3 Picks Ranked by Real Criteria",
+          "url": "https://www.honesttrove.com/2026/11/health-wellness-buying-guide-3-picks.html",
+          "published": "2026-11-15T03:45:17.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "readywalkercane.net",
+          "title": "Ready Walker Cane (Official Retailer) 2026",
+          "url": "https://readywalkercane.net/product/ready-walker-cane",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- Wide Quad-Base: The cane’s anti-slip, 360°-rotating quad base keeps it upright on any surface, providing solid support and grip even on uneven ground like grass, gravel, or pavement. - Folding Travel Design: In one quick motion, the cane folds flat for easy travel and storage, fitting into bags, suitcases, or car trunks. Setup is just as fast—simply unfold and go. [...] - Enhanced Stability and Confidence: The stur"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Walking Canes Wholesalers Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/walking-canes-wholesalers-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "walkingstick Country/Region: China Main Products: Walking cane,crutch,shower chair,Aluminum table,Folding chair Total Revenue: US$2.5 Million - US$5 Million Top 3 Markets: North America 40% , Western Europe 30% , South America 10% Tags: 84.3%Response Rate [...] cane Wholesale Made In China Colorful A Cane For Old People ### Wholesale Made In China Colorful A Cane For Old People WholesaleMade In China Colorful A CaneF"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "10 Cane Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/10-cane-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: 10 Cane Suppliers, Manufacturer, Distributor, Factories, Alibaba # 10 cane suppliers. 1,088 Supplier(s) Cheap 10 gears adjustable aluminum Elbow Crutch. ### Cheap **10** gears adjustable aluminum Elbow Crutch. **10**gears adjustable aluminum Elbow Crutch. Walking Crutch or Crutches, Support Cane, Walking Stick and Hiking Stick for the Old and Disabled. **Cane**, Walking Stick and Hiking Stick for the Old and D"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Cane Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/cane-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "### Kinggear Supplies Smart Walking Cane For Elders CaneFor Elders ### Tri-Based 5 Section Foldable Aluminum Walking Cane With Led Flashlight For Elderly Old CaneWith Led Flashlight For Elderly Old Country/Region: China Main Products: Trekking poles,Walking canes,Camping Chairs,Camping tables Total Revenue: US$1 Million - US$2.5 Million Top 3 Markets: North America 60.0% , Eastern Asia 25.0% , Western Europe 13.0% 97"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Cane Professional Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/cane-professional-manufacturers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Cane Professional Suppliers, Manufacturer, Distributor, Factories, Alibaba # cane professional suppliers. 391 Supplier(s) Smart cane outdoor self stand walking stick, sit to stand cane professional. ### Smart **cane** outdoor self stand walking stick, sit to stand **cane** **professional**. **cane**outdoor self stand walking stick, sit to stand. North America 20% , Eastern Europe 20% , Northern Europe 10%. woo"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Malacca Cane Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/malacca-cane-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Malacca Cane Suppliers, Manufacturer, Distributor, Factories, Alibaba Suppliers who can match your search. # malacca cane suppliers. 22 Supplier(s) Malacca Cane Walking Sticks. ### **Malacca** **Cane** Walking Sticks. Armed Forces Clothing Uniforms,Sports Wears Clothing,Masonic Regalia,Religious Garments,Textile Garments. Africa 8% , Southeast Asia 8% , Eastern Europe 8%. Drum Major Mace Pole Stick - Malacca C"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
