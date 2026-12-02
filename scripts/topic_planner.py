@@ -133,6 +133,7 @@ def load_products() -> list[dict]:
                 "selection_priority": int(_safe_number(row.get("selection_priority")) or 0),
                 "selection_override": str(row.get("selection_override", "")).strip().lower() in {"1", "true", "yes"},
                 "strict_asin": str(row.get("strict_asin", "")).strip().lower() in {"1", "true", "yes"},
+                "manual_verified": str(row.get("manual_verified", "")).strip().lower() in {"1", "true", "yes"},
                 "_origin": "products.csv",
             }
         )
@@ -797,8 +798,13 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
     eligible_products = [
         p for p in products
         if p.get("asin")
-        and p.get("commission_rate_percent", 0) >= min_commission
-        and (p.get("selection_override") or _safe_number(p.get("price")) > min_price)
+        and (
+            p.get("manual_verified")
+            or (
+                p.get("commission_rate_percent", 0) >= min_commission
+                and (p.get("selection_override") or _safe_number(p.get("price")) > min_price)
+            )
+        )
     ]
     if require_explicit_rate and not eligible_products:
         log.info("No catalogue products meet the explicit commission and price-selection rules; keyword-only topics are disabled.")
