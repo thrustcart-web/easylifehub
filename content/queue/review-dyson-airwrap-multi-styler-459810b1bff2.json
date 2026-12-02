@@ -1,0 +1,45 @@
+{
+  "slug": "review-dyson-airwrap-multi-styler-459810b1bff2",
+  "title": "Dyson Airwrap Multi-Styler: An Honest Look at the Trade-Offs",
+  "meta_description": "Explore the Dyson Airwrap Multi-Styler features, attachment considerations, and styling functions to see if this premium hair tool fits your routine.",
+  "template": "review",
+  "niche": "hair styling",
+  "keyword": "Dyson Airwrap Multi-Styler",
+  "labels": [
+    "Reviews",
+    "Hair Styling"
+  ],
+  "source": "ai:gemini",
+  "provider": "gemini",
+  "words": 556,
+  "selection_policy_version": 1,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "Dyson Airwrap Multi-Styler",
+      "asin": "B0HDVVDGZW",
+      "asin_verified": true,
+      "verified_product_title": "Dyson Airwrap Multi-Styler",
+      "parent_asin": "B0HDVVDGZW",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796215276,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 10.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "Dyson Airwrap Multi-Styler",
+      "url": "https://www.amazon.com/dp/B0HDVVDGZW?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-dyson-airwrap-multi-styler-459810b1bff2.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

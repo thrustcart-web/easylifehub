@@ -962,6 +962,51 @@
       "ts": "2026-12-02T12:22:33Z",
       "source": "ai:groq",
       "words": 1196
+    },
+    {
+      "slug": "review-dr-dennis-gross-vitamin-c-lactic-dewy-de-3cda69f0836a",
+      "title": "Does Moisturizer Format and Skincare-routine Compatibility Matter in Dr. Dennis Gross Vitamin C",
+      "template": "review",
+      "keyword": "Dr. Dennis Gross Vitamin C Lactic Dewy Deep Cream (2 oz)",
+      "ts": "2026-12-02T12:36:32Z",
+      "source": "ai:gemini",
+      "words": 584
+    },
+    {
+      "slug": "review-dr-dennis-gross-hyaluronic-marine-oil-fr-e92996df0d61",
+      "title": "Dr. Dennis Gross Hyaluronic Marine Oil-Free Moisture Cushion (1.7 fl oz) for Buyers Comparing L",
+      "template": "review",
+      "keyword": "Dr. Dennis Gross Hyaluronic Marine Oil-Free Moisture Cushion (1.7 fl oz)",
+      "ts": "2026-12-02T12:36:44Z",
+      "source": "ai:groq",
+      "words": 620
+    },
+    {
+      "slug": "review-dr-dennis-gross-derminfusions-fill-repai-dbb290a56e6c",
+      "title": "Dr. Dennis Gross DermInfusions Fill + Repair Serum (1 fl oz) Review: What I Would Check Before ",
+      "template": "review",
+      "keyword": "Dr. Dennis Gross DermInfusions Fill + Repair Serum (1 fl oz)",
+      "ts": "2026-12-02T12:40:12Z",
+      "source": "ai:gemini",
+      "words": 552
+    },
+    {
+      "slug": "review-dr-dennis-gross-advanced-retinol-ferulic-2aeabda56fbf",
+      "title": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz) for Buyers Comparin",
+      "template": "review",
+      "keyword": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz)",
+      "ts": "2026-12-02T12:41:16Z",
+      "source": "ai:gemini",
+      "words": 519
+    },
+    {
+      "slug": "review-dyson-airwrap-multi-styler-459810b1bff2",
+      "title": "Dyson Airwrap Multi-Styler: An Honest Look at the Trade-Offs",
+      "template": "review",
+      "keyword": "Dyson Airwrap Multi-Styler",
+      "ts": "2026-12-02T12:49:53Z",
+      "source": "ai:gemini",
+      "words": 556
     }
   ],
   "published": [],
@@ -1072,7 +1117,12 @@
     "review-dr-dennis-gross-drx-spectralite-eyecare-e8704e8419ed",
     "review-dr-dennis-gross-alpha-beta-extra-strengt-c3cb588ba351",
     "review-dr-dennis-gross-all-is-calm-holiday-gift-0fc12d2ef382",
-    "review-dr-dennis-gross-drx-blemish-solutions-ac-8da7d767d764"
+    "review-dr-dennis-gross-drx-blemish-solutions-ac-8da7d767d764",
+    "review-dr-dennis-gross-vitamin-c-lactic-dewy-de-3cda69f0836a",
+    "review-dr-dennis-gross-hyaluronic-marine-oil-fr-e92996df0d61",
+    "review-dr-dennis-gross-derminfusions-fill-repai-dbb290a56e6c",
+    "review-dr-dennis-gross-advanced-retinol-ferulic-2aeabda56fbf",
+    "review-dyson-airwrap-multi-styler-459810b1bff2"
   ],
   "keywords_used": {
     "Electronics": "2026-11-04",
@@ -1501,7 +1551,12 @@
     "Dr. Dennis Gross DRx SpectraLite EyeCare Max Pro LED Device": "2026-12-02",
     "Dr. Dennis Gross Alpha Beta Extra Strength Daily Peel (60 Treatments)": "2026-12-02",
     "Dr. Dennis Gross All is Calm Holiday Gift Set": "2026-12-02",
-    "Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl oz)": "2026-12-02"
+    "Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl oz)": "2026-12-02",
+    "Dr. Dennis Gross Vitamin C Lactic Dewy Deep Cream (2 oz)": "2026-12-02",
+    "Dr. Dennis Gross Hyaluronic Marine Oil-Free Moisture Cushion (1.7 fl oz)": "2026-12-02",
+    "Dr. Dennis Gross DermInfusions Fill + Repair Serum (1 fl oz)": "2026-12-02",
+    "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz)": "2026-12-02",
+    "Dyson Airwrap Multi-Styler": "2026-12-02"
   },
   "titles_used": [
     "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
@@ -1776,7 +1831,13 @@
     "Before You Buy {A} {P}: The Honest Version",
     "Is {A} {P} Worth It for {AUD}? The Honest Answer",
     "{P}: The Questions Worth Asking First",
-    "Choosing {A} {P}: Six Things That Actually Matter"
+    "Choosing {A} {P}: Six Things That Actually Matter",
+    "Does {FEAT} Matter in {A} {P}? An Honest Look",
+    "{P} for {AUD}: Five Things Listings Skip",
+    "{P} Explained: What You Are Really Paying For",
+    "{A} {P} Review: What I Would Check Before Buying",
+    "{P} for {AUD}: An Honest Buying Guide",
+    "{P}: An Honest Look at the Trade-Offs"
   ],
   "last_publish_ts": null,
   "failures": {
@@ -1785,7 +1846,7 @@
     "last_error": null
   },
   "counters": {
-    "total_generated": 107,
+    "total_generated": 112,
     "total_published": 0
   },
   "blogger_titles": [

@@ -1,6 +1,6 @@
 {
   "repo_raw_base": "https://raw.githubusercontent.com/thrustcart-web/easylifehub/main",
-  "count": 64,
+  "count": 69,
   "posts": [
     {
       "slug": "bestof-gaming-monitor-0b2f14aa12ad",
@@ -539,6 +539,51 @@
       "product_review_required": false
     },
     {
+      "slug": "review-dr-dennis-gross-advanced-retinol-ferulic-2aeabda56fbf",
+      "title": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz) for Buyers Comparin",
+      "meta_description": "Explore the Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz) through a careful buyer lens. Compare premium skincare options today.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz)",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare"
+      ],
+      "source": "ai:gemini",
+      "provider": "gemini",
+      "words": 519,
+      "selection_policy_version": 1,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz)",
+          "asin": "B0H3XNGXQ4",
+          "asin_verified": true,
+          "verified_product_title": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz)",
+          "parent_asin": "B0H3XNGXQ4",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796215212,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 10.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz)",
+          "url": "https://www.amazon.com/dp/B0H3XNGXQ4?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-dr-dennis-gross-advanced-retinol-ferulic-2aeabda56fbf.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
+    },
+    {
       "slug": "review-dr-dennis-gross-all-is-calm-holiday-gift-0fc12d2ef382",
       "title": "Dr. Dennis Gross All is Calm Holiday Gift Set: The Questions Worth Asking First",
       "meta_description": "Consider the Dr. Dennis Gross All is Calm Holiday Gift Set’s contents, routine steps and upkeep to determine if it aligns with your skincare needs.",
@@ -622,6 +667,51 @@
         }
       ],
       "html_file": "review-dr-dennis-gross-alpha-beta-extra-strengt-c3cb588ba351.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
+    },
+    {
+      "slug": "review-dr-dennis-gross-derminfusions-fill-repai-dbb290a56e6c",
+      "title": "Dr. Dennis Gross DermInfusions Fill + Repair Serum (1 fl oz) Review: What I Would Check Before ",
+      "meta_description": "Explore the Dr. Dennis Gross DermInfusions Fill + Repair Serum (1 fl oz) through a buyer's perspective. Check routine compatibility and key features first.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "Dr. Dennis Gross DermInfusions Fill + Repair Serum (1 fl oz)",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare"
+      ],
+      "source": "ai:gemini",
+      "provider": "gemini",
+      "words": 552,
+      "selection_policy_version": 1,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Dr. Dennis Gross DermInfusions Fill + Repair Serum (1 fl oz)",
+          "asin": "B0D9ZXCNFV",
+          "asin_verified": true,
+          "verified_product_title": "Dr. Dennis Gross DermInfusions Fill + Repair Serum (1 fl oz)",
+          "parent_asin": "B0D9ZXCNFV",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796215144,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 10.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Dr. Dennis Gross DermInfusions Fill + Repair Serum (1 fl oz)",
+          "url": "https://www.amazon.com/dp/B0D9ZXCNFV?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-dr-dennis-gross-derminfusions-fill-repai-dbb290a56e6c.html",
       "layout_version": 4,
       "draft": false,
       "product_links_verified": true,
@@ -764,6 +854,96 @@
       "review_required": false
     },
     {
+      "slug": "review-dr-dennis-gross-hyaluronic-marine-oil-fr-e92996df0d61",
+      "title": "Dr. Dennis Gross Hyaluronic Marine Oil-Free Moisture Cushion (1.7 fl oz) for Buyers Comparing L",
+      "meta_description": "Key facts about Dr. Dennis Gross Hyaluronic Marine Oil-Free Moisture Cushion, a 1.7 fl oz oil‑free moisturizer, plus tips for buyers comparing facial moisturizers.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "Dr. Dennis Gross Hyaluronic Marine Oil-Free Moisture Cushion (1.7 fl oz)",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 620,
+      "selection_policy_version": 1,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Dr. Dennis Gross Hyaluronic Marine Oil-Free Moisture Cushion (1.7 fl oz)",
+          "asin": "B074JCCQC6",
+          "asin_verified": true,
+          "verified_product_title": "Dr. Dennis Gross Hyaluronic Marine Oil-Free Moisture Cushion (1.7 fl oz)",
+          "parent_asin": "B074JCCQC6",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796214992,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 10.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Dr. Dennis Gross Hyaluronic Marine Oil-Free Moisture Cushion (1.7 fl oz)",
+          "url": "https://www.amazon.com/dp/B074JCCQC6?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-dr-dennis-gross-hyaluronic-marine-oil-fr-e92996df0d61.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
+    },
+    {
+      "slug": "review-dr-dennis-gross-vitamin-c-lactic-dewy-de-3cda69f0836a",
+      "title": "Does Moisturizer Format and Skincare-routine Compatibility Matter in Dr. Dennis Gross Vitamin C",
+      "meta_description": "Explore the Dr. Dennis Gross Vitamin C Lactic Dewy Deep Cream (2 oz) format and skincare routine compatibility to make an informed buying decision.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "Dr. Dennis Gross Vitamin C Lactic Dewy Deep Cream (2 oz)",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare"
+      ],
+      "source": "ai:gemini",
+      "provider": "gemini",
+      "words": 584,
+      "selection_policy_version": 1,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Dr. Dennis Gross Vitamin C Lactic Dewy Deep Cream (2 oz)",
+          "asin": "B0B5FQ3VYK",
+          "asin_verified": true,
+          "verified_product_title": "Dr. Dennis Gross Vitamin C Lactic Dewy Deep Cream (2 oz)",
+          "parent_asin": "B0B5FQ3VYK",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796214904,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 10.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Dr. Dennis Gross Vitamin C Lactic Dewy Deep Cream (2 oz)",
+          "url": "https://www.amazon.com/dp/B0B5FQ3VYK?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-dr-dennis-gross-vitamin-c-lactic-dewy-de-3cda69f0836a.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
+    },
+    {
       "slug": "review-drip-irrigation-kit-46846b19bbd3",
       "title": "Before You Buy Drip Irrigation Kit for Beginners: Read This",
       "meta_description": "Learn what the 100FT Drip Irrigation Kit offers beginners, including features, setup steps, maintenance tips, and who will benefit most before purchasing.",
@@ -800,6 +980,51 @@
       "product_review_required": false,
       "products_audited_at": 1795515513,
       "stock_check_max_age_seconds": 86400
+    },
+    {
+      "slug": "review-dyson-airwrap-multi-styler-459810b1bff2",
+      "title": "Dyson Airwrap Multi-Styler: An Honest Look at the Trade-Offs",
+      "meta_description": "Explore the Dyson Airwrap Multi-Styler features, attachment considerations, and styling functions to see if this premium hair tool fits your routine.",
+      "template": "review",
+      "niche": "hair styling",
+      "keyword": "Dyson Airwrap Multi-Styler",
+      "labels": [
+        "Reviews",
+        "Hair Styling"
+      ],
+      "source": "ai:gemini",
+      "provider": "gemini",
+      "words": 556,
+      "selection_policy_version": 1,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Dyson Airwrap Multi-Styler",
+          "asin": "B0HDVVDGZW",
+          "asin_verified": true,
+          "verified_product_title": "Dyson Airwrap Multi-Styler",
+          "parent_asin": "B0HDVVDGZW",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796215276,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 10.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Dyson Airwrap Multi-Styler",
+          "url": "https://www.amazon.com/dp/B0HDVVDGZW?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-dyson-airwrap-multi-styler-459810b1bff2.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
     },
     {
       "slug": "review-foldable-daypack-2da57045820c",
