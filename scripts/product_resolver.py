@@ -908,6 +908,16 @@ def _trusted_item(item: dict) -> bool:
     verified_title = str(item.get("verified_product_title") or "")
     name = str(item.get("display_name") or item.get("name") or "").strip()
     availability = str(item.get("availability_type") or "").strip().upper()
+    if item.get("manual_verified") is True:
+        # The user has explicitly confirmed this listing and its availability.
+        # Keep structural ASIN/link checks, but do not re-query Amazon or expire
+        # the user's manual confirmation on the automated 24-hour stock timer.
+        return (
+            item.get("asin_verified") is True
+            and bool(ASIN_RE.fullmatch(asin))
+            and availability in STOCK_ALLOWED
+            and str(item.get("stock_source") or "").lower() == "manual"
+        )
     return (
         item.get("asin_verified") is True
         and bool(ASIN_RE.fullmatch(asin))
@@ -1104,6 +1114,29 @@ def resolve_items(
         asin = str(item.get("asin") or "").strip().upper()
         parent = str(item.get("parent_asin") or asin).strip().upper()
         duplicate = bool(asin and (asin in used_asins or parent in used_parents))
+
+        if item.get("manual_verified") is True:
+            if not ASIN_RE.fullmatch(asin):
+                errors.append(f"{name}: manually verified item has an invalid ASIN")
+                continue
+            if duplicate:
+                errors.append(f"{name}: manually verified ASIN {asin} is already reserved by another article")
+                continue
+            item.update({
+                "asin": asin,
+                "parent_asin": parent if ASIN_RE.fullmatch(parent) else asin,
+                "asin_verified": True,
+                "verified_product_title": str(item.get("verified_product_title") or name),
+                "availability_type": "IN_STOCK",
+                "stock_checked_at": int(time.time()),
+                "stock_source": "manual",
+                "manual_verified": True,
+            })
+            used_asins.add(asin)
+            used_parents.add(item["parent_asin"])
+            log.info("  MANUALLY VERIFIED PRODUCT: %s | ASIN=%s | automated Amazon lookup skipped", name, asin)
+            continue
+
         if _trusted_item(item) and not duplicate:
             used_asins.add(asin)
             used_parents.add(parent)
@@ -1428,10 +1461,6 @@ def audit_queue_products() -> dict:
     # Bulk stock audits are intentionally handled by Apify product-page details;
     # this uses a separate token and spending gate from the SerpApi discovery path.
     audit_api_token = _provider_api_key("apify")
-    if not audit_api_token or not _provider_spending_enabled("apify"):
-        raise ProductResolutionError(
-            "Apify stock audit is disabled. Set TEST_API/APIFY_API_TOKEN and APIFY_SPEND_ENABLED=true for this audit."
-        )
 
     # Audit Blogger-managed posts first; live, scheduled and draft slugs are protected.
     state = load_state()
@@ -1470,12 +1499,22 @@ def audit_queue_products() -> dict:
     for meta in metadata_by_path.values():
         for item in meta.get("items") or []:
             asin = str(item.get("asin") or "").strip().upper()
-            if ASIN_RE.fullmatch(asin):
+            if ASIN_RE.fullmatch(asin) and item.get("manual_verified") is not True:
                 all_existing_asins.add(asin)
 
-    # Recheck existing ASINs through product-page stock fields from Apify.
-    # Requests are split into small batches and protected by the actor's $0.015 run cap.
-    stock_by_asin = _apify_get_items_by_asin(sorted(all_existing_asins), audit_api_token)
+    # User-verified ASINs are deliberately excluded from Apify bulk lookups.
+    # Only non-manual and external ASINs consume the automated audit allowance.
+    if all_existing_asins and (
+        not audit_api_token or not _provider_spending_enabled("apify")
+    ):
+        raise ProductResolutionError(
+            "Apify stock audit is required for non-manual products. "
+            "Set TEST_API/APIFY_API_TOKEN and APIFY_SPEND_ENABLED=true, or keep the affected items manually verified."
+        )
+    stock_by_asin = (
+        _apify_get_items_by_asin(sorted(all_existing_asins), audit_api_token)
+        if all_existing_asins else {}
+    )
     if all_existing_asins and not stock_by_asin:
         raise ProductResolutionError(
             "Apify returned zero readable product-detail records. "
@@ -1520,6 +1559,7 @@ def audit_queue_products() -> dict:
             parent = str((official or {}).get("parent_asin") or old_item.get("parent_asin") or old_asin).strip().upper()
 
             candidate = None
+            manual_verified = old_item.get("manual_verified") is True
             can_keep = (
                 bool(official)
                 and official.get("availability_type") in STOCK_ALLOWED
@@ -1528,7 +1568,25 @@ def audit_queue_products() -> dict:
                 and old_asin not in used_asins
                 and parent not in used_parents
             )
-            if can_keep:
+            if manual_verified:
+                if ASIN_RE.fullmatch(old_asin) and old_asin not in used_asins and parent not in used_parents:
+                    candidate = dict(old_item)
+                    candidate.update({
+                        "asin": old_asin,
+                        "parent_asin": parent if ASIN_RE.fullmatch(parent) else old_asin,
+                        "asin_verified": True,
+                        "verified_product_title": str(old_item.get("verified_product_title") or name),
+                        "availability_type": "IN_STOCK",
+                        "stock_checked_at": int(old_item.get("stock_checked_at") or now),
+                        "stock_source": "manual",
+                        "manual_verified": True,
+                    })
+                    kept_existing += 1
+                    log.info("  MANUAL PRODUCT PRESERVED: %s | ASIN=%s | no automated recheck", name, old_asin)
+                else:
+                    duplicate_or_oos += 1
+                    log.warning("  MANUAL PRODUCT DUPLICATE/INVALID: %s | ASIN=%s", name, old_asin)
+            elif can_keep:
                 candidate = dict(old_item)
                 candidate.update({
                     "asin": old_asin,
