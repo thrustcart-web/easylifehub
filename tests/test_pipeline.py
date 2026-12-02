@@ -119,6 +119,14 @@ class TestTopicPlanner(unittest.TestCase):
     def test_title_key_is_empty_for_empty_title(self):
         self.assertEqual(topic_planner._title_key(""), "")
 
+    def test_curated_catalogue_products_are_marked_manual_and_keep_supplied_asins(self):
+        products = topic_planner.load_products()
+        manual = [p for p in products if p.get("manual_verified")]
+        self.assertEqual(len(manual), 29)
+        self.assertTrue(all(p.get("strict_asin") for p in manual))
+        t3 = next(p for p in manual if p["name"] == "T3 Featherweight 2 Hair Dryer")
+        self.assertEqual(t3["asin"], "B00BIGARH6")
+
     def test_topics_are_valid_and_unique(self):
         topics = topic_planner.next_topics(state=util.load_state(), count=25)
         self.assertEqual(len(topics), 25)
@@ -188,10 +196,11 @@ class TestProductSelectionRules(unittest.TestCase):
             "price_max_age_hours": 24,
         }
 
-    def test_curated_override_keeps_commission_requirement_but_skips_price_floor(self):
+    def test_manually_verified_product_skips_commission_and_price_rechecks(self):
         item = {
             "name": "Curated premium product",
-            "commission_rate_percent": 10,
+            "manual_verified": True,
+            "commission_rate_percent": 0,
             "selection_override": True,
         }
         topic = {"items": [item]}
@@ -288,6 +297,46 @@ class TestProductResolution(unittest.TestCase):
         )
         self.assertIsNone(product_resolver._parse_usd_price("$49.99 - $59.99"))
         self.assertIsNone(product_resolver._parse_usd_price({"value": "€89.99", "currency": "EUR"}))
+
+    def test_manually_verified_asin_skips_search_and_stock_provider_calls(self):
+        asin = "B0HDVVDGZW"
+        item = {
+            "name": "Dyson Airwrap Multi-Styler",
+            "display_name": "Dyson Airwrap Multi-Styler",
+            "search_term": "Dyson Airwrap Multi-Styler",
+            "asin": asin,
+            "parent_asin": asin,
+            "manual_verified": True,
+            "strict_asin": True,
+        }
+        with patch.object(product_resolver, "_load_product_registry", return_value=(set(), set())):
+            with patch.object(product_resolver, "_search_amazon") as search:
+                resolved = product_resolver.resolve_items([item], cache={})
+        search.assert_not_called()
+        self.assertEqual(resolved[0]["asin"], asin)
+        self.assertTrue(resolved[0]["asin_verified"])
+        self.assertTrue(resolved[0]["manual_verified"])
+        self.assertEqual(resolved[0]["stock_source"], "manual")
+        self.assertEqual(resolved[0]["availability_type"], "IN_STOCK")
+        self.assertTrue(product_resolver._trusted_item(resolved[0]))
+
+    def test_duplicate_manual_asin_is_rejected_without_fallback_search(self):
+        asin = "B0HDVVDGZW"
+        item = {
+            "name": "Dyson Airwrap Multi-Styler",
+            "display_name": "Dyson Airwrap Multi-Styler",
+            "asin": asin,
+            "manual_verified": True,
+        }
+        with patch.object(product_resolver, "_search_amazon") as search:
+            with self.assertRaisesRegex(product_resolver.ProductResolutionError, "already reserved"):
+                product_resolver.resolve_items(
+                    [item],
+                    cache={},
+                    reserved_asins={asin},
+                    reserved_parent_asins={asin},
+                )
+        search.assert_not_called()
 
     def test_strict_asin_catalogue_item_cannot_be_replaced_by_similar_result(self):
         item = {
