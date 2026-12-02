@@ -1,0 +1,45 @@
+{
+  "slug": "review-dr-dennis-gross-drx-blemish-solutions-ac-8da7d767d764",
+  "title": "Choosing Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl oz): Six Things That",
+  "meta_description": "Evaluate the Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl oz) by checking active concentrations, texture compatibility, and routine placement.",
+  "template": "review",
+  "niche": "beauty & skincare",
+  "keyword": "Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl oz)",
+  "labels": [
+    "Reviews",
+    "Beauty & Skincare"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 1196,
+  "selection_policy_version": 1,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl oz)",
+      "asin": "B07CT6C6CR",
+      "asin_verified": true,
+      "verified_product_title": "Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl oz)",
+      "parent_asin": "B07CT6C6CR",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796214136,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 10.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl oz)",
+      "url": "https://www.amazon.com/dp/B07CT6C6CR?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-dr-dennis-gross-drx-blemish-solutions-ac-8da7d767d764.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

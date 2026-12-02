@@ -917,6 +917,51 @@
       "ts": "2026-11-24T18:56:12Z",
       "source": "ai:groq",
       "words": 596
+    },
+    {
+      "slug": "review-dr-dennis-gross-drx-spectralite-faceware-2f54eb31d264",
+      "title": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro: Judging LED Skincare Device Use and Feature Cons",
+      "template": "review",
+      "keyword": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro",
+      "ts": "2026-12-02T12:18:40Z",
+      "source": "ai:groq",
+      "words": 706
+    },
+    {
+      "slug": "review-dr-dennis-gross-drx-spectralite-eyecare-e8704e8419ed",
+      "title": "Dr. Dennis Gross DRx SpectraLite EyeCare Max Pro LED Device for Buyers Comparing Targeted At-ho",
+      "template": "review",
+      "keyword": "Dr. Dennis Gross DRx SpectraLite EyeCare Max Pro LED Device",
+      "ts": "2026-12-02T12:18:58Z",
+      "source": "ai:groq",
+      "words": 837
+    },
+    {
+      "slug": "review-dr-dennis-gross-alpha-beta-extra-strengt-c3cb588ba351",
+      "title": "Before You Buy Dr. Dennis Gross Alpha Beta Extra Strength Daily Peel (60 Treatments): The Hones",
+      "template": "review",
+      "keyword": "Dr. Dennis Gross Alpha Beta Extra Strength Daily Peel (60 Treatments)",
+      "ts": "2026-12-02T12:20:07Z",
+      "source": "ai:gemini",
+      "words": 525
+    },
+    {
+      "slug": "review-dr-dennis-gross-all-is-calm-holiday-gift-0fc12d2ef382",
+      "title": "Dr. Dennis Gross All is Calm Holiday Gift Set: The Questions Worth Asking First",
+      "template": "review",
+      "keyword": "Dr. Dennis Gross All is Calm Holiday Gift Set",
+      "ts": "2026-12-02T12:22:16Z",
+      "source": "ai:groq",
+      "words": 656
+    },
+    {
+      "slug": "review-dr-dennis-gross-drx-blemish-solutions-ac-8da7d767d764",
+      "title": "Choosing Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl oz): Six Things That",
+      "template": "review",
+      "keyword": "Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl oz)",
+      "ts": "2026-12-02T12:22:33Z",
+      "source": "ai:groq",
+      "words": 1196
     }
   ],
   "published": [],
@@ -1022,7 +1067,12 @@
     "review-moka-pot-2973dd7ad9a9",
     "comparison-red-light-panel-vs-light-therapy-lamp-8788a20ff21d",
     "bestof-travel-lock-26e00aa295a2",
-    "review-plant-cages-1d5ea3b57ef8"
+    "review-plant-cages-1d5ea3b57ef8",
+    "review-dr-dennis-gross-drx-spectralite-faceware-2f54eb31d264",
+    "review-dr-dennis-gross-drx-spectralite-eyecare-e8704e8419ed",
+    "review-dr-dennis-gross-alpha-beta-extra-strengt-c3cb588ba351",
+    "review-dr-dennis-gross-all-is-calm-holiday-gift-0fc12d2ef382",
+    "review-dr-dennis-gross-drx-blemish-solutions-ac-8da7d767d764"
   ],
   "keywords_used": {
     "Electronics": "2026-11-04",
@@ -1446,7 +1496,12 @@
     "eye mask for long drives": "2026-11-24",
     "plant cages": "2026-11-24",
     "Plant Cages": "2026-11-24",
-    "plant cages for raised beds": "2026-11-24"
+    "plant cages for raised beds": "2026-11-24",
+    "Dr. Dennis Gross DRx SpectraLite FaceWare Pro": "2026-12-02",
+    "Dr. Dennis Gross DRx SpectraLite EyeCare Max Pro LED Device": "2026-12-02",
+    "Dr. Dennis Gross Alpha Beta Extra Strength Daily Peel (60 Treatments)": "2026-12-02",
+    "Dr. Dennis Gross All is Calm Holiday Gift Set": "2026-12-02",
+    "Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl oz)": "2026-12-02"
   },
   "titles_used": [
     "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
@@ -1715,7 +1770,13 @@
     "Before You Buy {A} {P} for {AUD}: Read This",
     "Choosing Between {A} and {B}: A Practical Comparison",
     "{F} Roundup: {N} Picks With the Trade-Offs Stated",
-    "{P} Buying Guide: The Details Listings Leave Out"
+    "{P} Buying Guide: The Details Listings Leave Out",
+    "{P}: Judging {FEAT} Against Real Use",
+    "{P} for {AUD}: Which Specs Actually Change Anything",
+    "Before You Buy {A} {P}: The Honest Version",
+    "Is {A} {P} Worth It for {AUD}? The Honest Answer",
+    "{P}: The Questions Worth Asking First",
+    "Choosing {A} {P}: Six Things That Actually Matter"
   ],
   "last_publish_ts": null,
   "failures": {
@@ -1724,7 +1785,7 @@
     "last_error": null
   },
   "counters": {
-    "total_generated": 102,
+    "total_generated": 107,
     "total_published": 0
   },
   "blogger_titles": [

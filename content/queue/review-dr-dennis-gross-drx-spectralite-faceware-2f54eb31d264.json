@@ -1,0 +1,45 @@
+{
+  "slug": "review-dr-dennis-gross-drx-spectralite-faceware-2f54eb31d264",
+  "title": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro: Judging LED Skincare Device Use and Feature Cons",
+  "meta_description": "Review the Dr. Dennis Gross DRx SpectraLite FaceWare Pro mask, its FDA‑cleared red/blue light therapy, design, operation, and care to see if it suits routine.",
+  "template": "review",
+  "niche": "beauty & skincare",
+  "keyword": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro",
+  "labels": [
+    "Reviews",
+    "Beauty & Skincare"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 706,
+  "selection_policy_version": 1,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro",
+      "asin": "B0H3XHRCXT",
+      "asin_verified": true,
+      "verified_product_title": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro",
+      "parent_asin": "B0H3XHRCXT",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796213906,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 10.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro",
+      "url": "https://www.amazon.com/dp/B0H3XHRCXT?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-dr-dennis-gross-drx-spectralite-faceware-2f54eb31d264.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}
