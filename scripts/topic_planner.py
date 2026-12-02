@@ -27,7 +27,7 @@ from collections import defaultdict
 from datetime import datetime, timedelta
 
 import keywords as kw
-from util import ROOT, load_state, read_csv_rows, slugify, stable_id, today
+from util import ROOT, load_state, read_csv_rows, slugify, stable_id, today, log
 
 PRODUCTS_CSV = ROOT / "data" / "products.csv"
 KEYWORDS_CSV = ROOT / "data" / "keywords.csv"
