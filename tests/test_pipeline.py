@@ -128,6 +128,80 @@ class TestTopicPlanner(unittest.TestCase):
         t3 = next(p for p in manual if p["name"] == "T3 Featherweight 2 Hair Dryer")
         self.assertEqual(t3["asin"], "B00BIGARH6")
 
+    def test_manual_product_topics_only_uses_curated_asins_and_caps_batch_at_six(self):
+        products = [
+            {
+                "name": f"Manually Verified Product {i}",
+                "display_name": f"Manually Verified Product {i}",
+                "search_term": f"Manually Verified Product {i}",
+                "asin": f"B0MANUAL{i:03d}",
+                "niche": "personal care",
+                "feature": "specific product features",
+                "audience": "buyers comparing premium products",
+                "commission_rate_percent": 10,
+                "selection_priority": 100,
+                "selection_override": True,
+                "strict_asin": True,
+                "manual_verified": True,
+            }
+            for i in range(1, 9)
+        ]
+        products.append({
+            "name": "Automatic Product Must Not Be Selected",
+            "display_name": "Automatic Product Must Not Be Selected",
+            "search_term": "Automatic Product Must Not Be Selected",
+            "asin": "B0AUTOMAT01",
+            "niche": "personal care",
+            "commission_rate_percent": 10,
+            "selection_priority": 100,
+            "manual_verified": False,
+        })
+        with tempfile.TemporaryDirectory(prefix="manual-products-test-") as tmp:
+            queue_dir = Path(tmp) / "content" / "queue"
+            queue_dir.mkdir(parents=True)
+            state = {"generated": [], "titles_used": [], "blogger_titles": []}
+            with patch.object(topic_planner, "ROOT", Path(tmp)), \
+                 patch.object(topic_planner, "load_products", return_value=products), \
+                 patch("util.load_config", return_value={
+                     "product_selection": {"max_catalogue_products_per_run": 6}
+                 }), \
+                 patch.object(product_resolver, "_load_product_registry", return_value=(set(), set())):
+                topics = topic_planner.manual_product_topics(state=state, count=20)
+
+        self.assertEqual(len(topics), 6)
+        self.assertTrue(all(topic["template"] == "review" for topic in topics))
+        self.assertTrue(all(len(topic["items"]) == 1 for topic in topics))
+        self.assertTrue(all(topic["items"][0]["manual_verified"] is True for topic in topics))
+        self.assertNotIn(
+            "Automatic Product Must Not Be Selected",
+            [topic["items"][0]["name"] for topic in topics],
+        )
+        self.assertEqual(len({topic["items"][0]["asin"] for topic in topics}), 6)
+
+    def test_manual_product_topics_do_not_fall_back_to_keyword_products(self):
+        automatic = [{
+            "name": "Automatic Product",
+            "display_name": "Automatic Product",
+            "search_term": "Automatic Product",
+            "asin": "B0AUTOMAT01",
+            "niche": "personal care",
+            "manual_verified": False,
+            "strict_asin": True,
+        }]
+        with tempfile.TemporaryDirectory(prefix="manual-products-empty-test-") as tmp:
+            (Path(tmp) / "content" / "queue").mkdir(parents=True)
+            with patch.object(topic_planner, "ROOT", Path(tmp)), \
+                 patch.object(topic_planner, "load_products", return_value=automatic), \
+                 patch("util.load_config", return_value={
+                     "product_selection": {"max_catalogue_products_per_run": 6}
+                 }), \
+                 patch.object(product_resolver, "_load_product_registry", return_value=(set(), set())):
+                topics = topic_planner.manual_product_topics(
+                    state={"generated": [], "titles_used": [], "blogger_titles": []},
+                    count=6,
+                )
+        self.assertEqual(topics, [])
+
     def test_topics_are_valid_and_unique(self):
         topics = topic_planner.next_topics(state=util.load_state(), count=25)
         self.assertEqual(len(topics), 25)
