@@ -73,7 +73,7 @@ from affiliate import Affiliate
 from ai_writer import AIError, write_article
 from images import hero_html
 from product_resolver import ProductResolutionError, resolve_topic_items
-from topic_planner import mark_used, next_topics
+from topic_planner import manual_product_topics, mark_used, next_topics
 from util import (QUEUE_DIR, SEED_DIR, load_config, load_state, log, save_state,
                   setup_logging, utcnow_iso)
 
@@ -387,6 +387,10 @@ def run(count: int | None = None, mode: str = "auto", publish: str = "none",
             log.info("Focused monitor-arm series: selected %d of %d requested topics.", len(topics), remaining)
         elif focus == "general":
             topics = next_topics(state, count=remaining)
+        elif focus == "manual_products":
+            topics = manual_product_topics(state, count=remaining)
+            log.info("Manual-only mode: selected %d verified catalogue products; no keyword-only fallback.",
+                     len(topics))
         else:
             raise ValueError(f"Unsupported content focus: {focus}")
         if not topics:
@@ -499,7 +503,7 @@ def main(argv: list[str]) -> int:
     parser.add_argument("--publish", choices=["none", "blogger"], default="none")
     parser.add_argument("--dry-run", action="store_true", help="generate only, no state/publish side effects on Blogger")
     parser.add_argument("--no-seed", action="store_true", help="skip the bundled hand-written articles")
-    parser.add_argument("--focus", choices=["general", "monitor_arm"], default="general",
+    parser.add_argument("--focus", choices=["general", "monitor_arm", "manual_products"], default="general",
                         help="optional curated topic focus; monitor_arm produces long-form articles")
     parser.add_argument("--stats", action="store_true")
     parser.add_argument("--ramp", action="store_true",
