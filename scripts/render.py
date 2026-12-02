@@ -500,6 +500,7 @@ def save_article(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: st
             "commission_rate_percent": float(i.get("commission_rate_percent") or 0),
             "selection_override": i.get("selection_override") is True,
             "strict_asin": i.get("strict_asin") is True,
+            "manual_verified": i.get("manual_verified") is True,
             "selection_priority": int(i.get("selection_priority") or 0),
             "search_term": i.get("search_term", ""),
             "url": aff.url_for(i),
