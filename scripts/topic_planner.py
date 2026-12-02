@@ -101,6 +101,13 @@ _PRODUCTS_CACHE: list[dict] | None = None
 _FAMILIES_CACHE: dict | None = None
 
 
+def _safe_number(value) -> float:
+    try:
+        return float(str(value or "").replace(",", "").strip())
+    except (TypeError, ValueError):
+        return 0.0
+
+
 def load_products() -> list[dict]:
     global _PRODUCTS_CACHE
     if _PRODUCTS_CACHE is not None:
@@ -122,6 +129,10 @@ def load_products() -> list[dict]:
                 "price": row.get("price", ""),
                 "rating": row.get("rating", ""),
                 "notes": row.get("notes", ""),
+                "commission_rate_percent": _safe_number(row.get("commission_rate_percent")),
+                "selection_priority": int(_safe_number(row.get("selection_priority")) or 0),
+                "selection_override": str(row.get("selection_override", "")).strip().lower() in {"1", "true", "yes"},
+                "strict_asin": str(row.get("strict_asin", "")).strip().lower() in {"1", "true", "yes"},
                 "_origin": "products.csv",
             }
         )
@@ -778,7 +789,23 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
     products = load_products()
     families = load_families()
     by_niche = niche_index(families)
-    fresh_products = [p for p in products if p.get("asin") and _cooled(p["name"], used, cooldown)]
+    selection_cfg = cfg.get("product_selection", {})
+    min_commission = float(selection_cfg.get("min_commission_rate_percent", 3))
+    min_price = float(selection_cfg.get("min_price_usd_exclusive", 50))
+    require_explicit_rate = bool(selection_cfg.get("require_explicit_commission_rate", True))
+    eligible_products = [
+        p for p in products
+        if p.get("asin")
+        and p.get("commission_rate_percent", 0) >= min_commission
+        and (p.get("selection_override") or _safe_number(p.get("price")) > min_price)
+    ]
+    if require_explicit_rate and not eligible_products:
+        log.info("No catalogue products meet the explicit commission and price-selection rules; keyword-only topics are disabled.")
+        return []
+    fresh_products = [
+        p for p in eligible_products
+        if _cooled(p["name"], used, cooldown)
+    ]
 
     rng = random.Random(int(today().replace("-", "")) + len(generated_slugs) * 7)
     rng.shuffle(fresh_products)
