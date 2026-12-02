@@ -494,6 +494,7 @@ def save_article(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: st
             "parent_asin": i.get("parent_asin", ""),
             "availability_type": i.get("availability_type", "UNKNOWN"),
             "stock_checked_at": int(i.get("stock_checked_at") or 0),
+            "stock_source": i.get("stock_source", ""),
             "price_usd": i.get("price_usd"),
             "price_checked_at": int(i.get("price_checked_at") or 0),
             "price_source": i.get("price_source", ""),
