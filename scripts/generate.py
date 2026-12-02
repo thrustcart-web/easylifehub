@@ -208,6 +208,8 @@ def _product_selection_problem(topic: dict, cfg: dict, require_live_price: bool)
 
     for item in items:
         name = str(item.get("display_name") or item.get("name") or "unnamed product")
+        if item.get("manual_verified") is True:
+            continue
         commission = _selection_number(item.get("commission_rate_percent"))
         if commission < min_commission:
             return (
@@ -215,8 +217,7 @@ def _product_selection_problem(topic: dict, cfg: dict, require_live_price: bool)
                 f"{min_commission:g}%"
             )
         if item.get("selection_override") is True:
-            # User-curated 10% products are an explicit price-threshold exception;
-            # exact ASIN and fresh in-stock checks still run in product_resolver.
+            # Non-manual catalogue overrides may waive the price floor only.
             continue
 
         price = _selection_number(
