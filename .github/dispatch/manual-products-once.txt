@@ -1,0 +1,1 @@
+One-shot request: generate up to 6 articles exclusively from data/products.csv entries marked manual_verified=true. Do not publish to Blogger.
