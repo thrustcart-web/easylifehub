@@ -8,7 +8,7 @@
   },
   "schedule": {
     "daily_posts": 6,
-    "max_queue_size": 60,
+    "max_queue_size": 100,
     "publish_hours_local": [
       9,
       11,
@@ -128,6 +128,13 @@
     "page_title": "Browse All Categories",
     "related_limit": 4,
     "show_chips_in_posts": false
+  },
+  "product_selection": {
+    "_comment": "Future products require a live Amazon.com price strictly above the minimum and an explicit Associates commission rate at or above the minimum. User-curated products may carry a price override but still require exact-ASIN and fresh in-stock verification.",
+    "min_price_usd_exclusive": 50,
+    "min_commission_rate_percent": 3,
+    "price_max_age_hours": 24,
+    "require_explicit_commission_rate": true
   },
   "product_discovery": {
     "provider": "serpapi",
