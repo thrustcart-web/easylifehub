@@ -52,6 +52,53 @@ class ProductResolutionError(RuntimeError):
     pass
 
 
+def _parse_usd_price(value, currency: str = "") -> float | None:
+    """Parse one unambiguous USD product price; reject ranges and foreign currencies."""
+    if isinstance(value, dict):
+        currency = str(
+            value.get("currency") or value.get("currencyCode") or
+            value.get("currency_code") or currency or ""
+        ).strip().upper()
+        candidate = None
+        for key in ("extracted", "value", "amount", "raw", "formattedPrice", "displayValue", "text"):
+            if value.get(key) not in (None, ""):
+                candidate = value.get(key)
+                break
+        if candidate is None:
+            return None
+        return _parse_usd_price(candidate, currency)
+    if currency and currency not in {"USD", "US$", "US DOLLAR", "US DOLLARS"}:
+        return None
+    if isinstance(value, (int, float)) and not isinstance(value, bool):
+        amount = float(value)
+        return amount if amount > 0 else None
+    text = str(value or "").strip()
+    if not text or re.search(r"[€£¥]|\b(?:EUR|GBP|CAD|AUD|JPY)\b", text, re.I):
+        return None
+    # A price range is not a dependable single price for the selected variant.
+    matches = re.findall(r"(?<![\w.])(?:\$\s*)?((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d{1,2})?)(?!\w)", text)
+    if len(matches) != 1:
+        return None
+    try:
+        amount = float(matches[0].replace(",", ""))
+    except ValueError:
+        return None
+    return amount if amount > 0 else None
+
+
+def _extract_usd_price(row: dict) -> float | None:
+    """Read the currently displayed Amazon.com price from a provider result."""
+    if not isinstance(row, dict):
+        return None
+    for key in ("price", "priceValue", "price_value", "priceAmount", "price_amount", "priceWithCurrency"):
+        if row.get(key) not in (None, ""):
+            currency = str(row.get("currency") or row.get("currencyCode") or "")
+            parsed = _parse_usd_price(row.get(key), currency)
+            if parsed is not None:
+                return parsed
+    return None
+
+
 def _normal_tokens(value: str) -> set[str]:
     stop = {"a", "an", "and", "the", "for", "with", "of", "to", "from", "best", "buying", "guide"}
     out = set()
@@ -244,7 +291,7 @@ def _apify_product_rows(items: list[dict], include_unavailable: bool = False) ->
         parent = str(item.get("parentAsin") or item.get("parent_asin") or item.get("parentASIN") or asin).strip().upper()
         if not ASIN_RE.fullmatch(parent):
             parent = asin
-        rows.append({
+        row = {
             "title": title,
             "asin": asin,
             "parent_asin": parent,
@@ -252,7 +299,15 @@ def _apify_product_rows(items: list[dict], include_unavailable: bool = False) ->
             "stock_checked_at": checked_at,
             "stock_source": "apify",
             "url": str(item.get("url") or ""),
-        })
+        }
+        price_usd = _extract_usd_price(item)
+        if price_usd is not None:
+            row.update({
+                "price_usd": price_usd,
+                "price_checked_at": checked_at,
+                "price_source": "apify",
+            })
+        rows.append(row)
     return rows
 
 
@@ -396,7 +451,7 @@ def _search_amazon_serpapi(product_name: str, api_key: str) -> list[dict]:
         asin = str(item.get("asin") or "").strip().upper()
         availability = _serpapi_availability(item.get("stock"))
         if title and ASIN_RE.fullmatch(asin) and availability in STOCK_ALLOWED:
-            rows.append({
+            row = {
                 "title": title,
                 "asin": asin,
                 "parent_asin": asin,
@@ -404,7 +459,15 @@ def _search_amazon_serpapi(product_name: str, api_key: str) -> list[dict]:
                 "stock_checked_at": checked_at,
                 "stock_source": "serpapi",
                 "url": str(item.get("link_clean") or item.get("link") or ""),
-            })
+            }
+            price_usd = _extract_usd_price(item)
+            if price_usd is not None:
+                row.update({
+                    "price_usd": price_usd,
+                    "price_checked_at": checked_at,
+                    "price_source": "serpapi",
+                })
+            rows.append(row)
     return rows
 
 
@@ -956,11 +1019,15 @@ def _apply_candidate(
     used_asins = used_asins if used_asins is not None else set()
     used_parent_asins = used_parent_asins if used_parent_asins is not None else set()
 
+    requested_asin = str(item.get("asin") or "").strip().upper()
+    strict_asin = item.get("strict_asin") is True
     for row in rows:
         title = str(row.get("title") or "").strip()
         asin = _extract_asin(row)
         parent_asin = str(row.get("parent_asin") or asin).strip().upper()
         availability = str(row.get("availability_type") or "").strip().upper()
+        if strict_asin and (not requested_asin or asin != requested_asin):
+            continue
         if not (
             asin and title and availability in STOCK_ALLOWED
             and str(row.get("stock_source") or "").lower() in {"serpapi", "apify"}
@@ -992,6 +1059,15 @@ def _apply_candidate(
             result["stock_checked_at"] = int(row.get("stock_checked_at") or time.time())
             result["stock_source"] = str(row.get("stock_source") or "apify").lower()
             result["url"] = str(row.get("url") or "")
+            price_usd = _extract_usd_price(row)
+            if price_usd is not None:
+                result["price_usd"] = price_usd
+                result["price_checked_at"] = int(row.get("price_checked_at") or row.get("stock_checked_at") or time.time())
+                result["price_source"] = str(row.get("price_source") or row.get("stock_source") or "").lower()
+            else:
+                result.pop("price_usd", None)
+                result.pop("price_checked_at", None)
+                result.pop("price_source", None)
             return result
     return None
 
@@ -1041,6 +1117,7 @@ def resolve_items(
             isinstance(cached, dict)
             and bool(ASIN_RE.fullmatch(cached_asin))
             and title_matches(name, str(cached.get("title") or ""))
+            and (not item.get("strict_asin") or cached_asin == asin)
             and str(cached.get("availability_type") or "").upper() in STOCK_ALLOWED
             and str(cached.get("stock_source") or "").lower() in {"serpapi", "apify"}
             and _stock_check_fresh(cached)
@@ -1057,6 +1134,10 @@ def resolve_items(
                 "stock_checked_at": int(cached["stock_checked_at"]),
                 "stock_source": str(cached.get("stock_source") or "").lower(),
             })
+            if _parse_usd_price(cached.get("price_usd")) is not None:
+                resolved[index]["price_usd"] = float(cached["price_usd"])
+                resolved[index]["price_checked_at"] = int(cached.get("price_checked_at") or 0)
+                resolved[index]["price_source"] = str(cached.get("price_source") or cached.get("stock_source") or "").lower()
             used_asins.add(cached_asin)
             used_parents.add(cached_parent)
             continue
@@ -1099,6 +1180,9 @@ def resolve_items(
                 "availability_type": candidate["availability_type"],
                 "stock_checked_at": candidate["stock_checked_at"],
                 "stock_source": str(candidate.get("stock_source") or provider).lower(),
+                "price_usd": candidate.get("price_usd"),
+                "price_checked_at": candidate.get("price_checked_at"),
+                "price_source": candidate.get("price_source"),
                 "verified_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
             }
         return remaining
