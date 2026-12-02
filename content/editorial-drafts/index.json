@@ -1,6 +1,6 @@
 {
   "type": "editorial-drafts-only",
-  "count": 14,
+  "count": 16,
   "posts": [
     {
       "slug": "adjustable-desk-cable-routing",
@@ -159,6 +159,32 @@
       "publishable": false
     },
     {
+      "slug": "kitchen-counter-prep-zones",
+      "title": "How to Plan Kitchen Counter Zones for Everyday Meal Prep",
+      "meta_description": "Optimize your kitchen workflow by defining washing, prep, cooking, and serving zones. Learn practical tips for safe movement and efficient layout.",
+      "template": "editorial",
+      "niche": "kitchen",
+      "keyword": "kitchen counter zones for meal prep",
+      "labels": [
+        "Guides",
+        "Kitchen"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 1325,
+      "items": [],
+      "html_file": "kitchen-counter-prep-zones.html",
+      "layout_version": 0,
+      "content_type": "editorial",
+      "editorial_only": true,
+      "product_links_verified": false,
+      "stock_verification_required": false,
+      "review_required": true,
+      "editorial_review_required": true,
+      "draft": true,
+      "publishable": false
+    },
+    {
       "slug": "laptop-external-monitor-placement",
       "title": "Laptop and External Monitor Placement: A Comfortable Setup Checklist",
       "meta_description": "A practical checklist for positioning a laptop, external monitor, keyboard, mouse, cables, webcam and lighting to improve comfort and workflow efficiency.",
@@ -304,6 +330,32 @@
       "words": 904,
       "items": [],
       "html_file": "shared-home-office-work-zones.html",
+      "layout_version": 0,
+      "content_type": "editorial",
+      "editorial_only": true,
+      "product_links_verified": false,
+      "stock_verification_required": false,
+      "review_required": true,
+      "editorial_review_required": true,
+      "draft": true,
+      "publishable": false
+    },
+    {
+      "slug": "small-kitchen-appliance-counter-space",
+      "title": "How to Keep Small Kitchen Appliances From Blocking Prep Space",
+      "meta_description": "Ways to organize small kitchen appliances on the counter, protect ventilation, keep prep zones clear, and decide what stays on the countertop versus in storage.",
+      "template": "editorial",
+      "niche": "kitchen",
+      "keyword": "organize small kitchen appliances on a counter",
+      "labels": [
+        "Guides",
+        "Kitchen"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 855,
+      "items": [],
+      "html_file": "small-kitchen-appliance-counter-space.html",
       "layout_version": 0,
       "content_type": "editorial",
       "editorial_only": true,

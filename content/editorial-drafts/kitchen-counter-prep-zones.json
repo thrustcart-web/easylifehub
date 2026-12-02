@@ -1,0 +1,26 @@
+{
+  "slug": "kitchen-counter-prep-zones",
+  "title": "How to Plan Kitchen Counter Zones for Everyday Meal Prep",
+  "meta_description": "Optimize your kitchen workflow by defining washing, prep, cooking, and serving zones. Learn practical tips for safe movement and efficient layout.",
+  "template": "editorial",
+  "niche": "kitchen",
+  "keyword": "kitchen counter zones for meal prep",
+  "labels": [
+    "Guides",
+    "Kitchen"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 1325,
+  "items": [],
+  "html_file": "kitchen-counter-prep-zones.html",
+  "layout_version": 0,
+  "content_type": "editorial",
+  "editorial_only": true,
+  "product_links_verified": false,
+  "stock_verification_required": false,
+  "review_required": true,
+  "editorial_review_required": true,
+  "draft": true,
+  "publishable": false
+}

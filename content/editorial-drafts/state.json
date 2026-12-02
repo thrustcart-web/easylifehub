@@ -13,7 +13,9 @@
     "compact-desk-layout-daily-tasks",
     "home-office-shared-bedroom",
     "adjustable-desk-cable-routing",
-    "desk-lighting-screen-reflections"
+    "desk-lighting-screen-reflections",
+    "kitchen-counter-prep-zones",
+    "small-kitchen-appliance-counter-space"
   ],
   "generated": [
     {
@@ -113,6 +115,20 @@
       "provider": "groq",
       "words": 864,
       "created_at": "2026-12-01T08:08:38.520392+00:00"
+    },
+    {
+      "slug": "kitchen-counter-prep-zones",
+      "title": "How to Plan Kitchen Counter Zones for Everyday Meal Prep",
+      "provider": "groq",
+      "words": 1325,
+      "created_at": "2026-12-02T08:03:46.982460+00:00"
+    },
+    {
+      "slug": "small-kitchen-appliance-counter-space",
+      "title": "How to Keep Small Kitchen Appliances From Blocking Prep Space",
+      "provider": "groq",
+      "words": 855,
+      "created_at": "2026-12-02T08:04:00.043074+00:00"
     }
   ]
 }
