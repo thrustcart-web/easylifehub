@@ -179,6 +179,45 @@ def stock_row(title: str, asin: str, parent_asin: str | None = None, status: str
     }
 
 
+class TestProductSelectionRules(unittest.TestCase):
+    def setUp(self):
+        self.cfg = fresh_cfg()
+        self.cfg["product_selection"] = {
+            "min_price_usd_exclusive": 50,
+            "min_commission_rate_percent": 3,
+            "price_max_age_hours": 24,
+        }
+
+    def test_curated_override_keeps_commission_requirement_but_skips_price_floor(self):
+        item = {
+            "name": "Curated premium product",
+            "commission_rate_percent": 10,
+            "selection_override": True,
+        }
+        topic = {"items": [item]}
+        self.assertEqual(generate_mod._product_selection_problem(topic, self.cfg, False), "")
+        self.assertEqual(generate_mod._product_selection_problem(topic, self.cfg, True), "")
+
+    def test_future_products_need_over_50_and_verified_fresh_amazon_price(self):
+        item = {
+            "name": "Future product",
+            "commission_rate_percent": 3,
+            "price": 55,
+            "price_usd": 50,
+            "price_checked_at": int(product_resolver.time.time()),
+            "price_source": "apify",
+        }
+        topic = {"items": [item]}
+        self.assertEqual(generate_mod._product_selection_problem(topic, self.cfg, False), "")
+        self.assertIn("strictly above", generate_mod._product_selection_problem(topic, self.cfg, True))
+        item["price_usd"] = 50.01
+        self.assertEqual(generate_mod._product_selection_problem(topic, self.cfg, True), "")
+
+    def test_future_product_below_3_percent_is_rejected(self):
+        topic = {"items": [{"name": "Low commission item", "commission_rate_percent": 2.99, "price": 100}]}
+        self.assertIn("below 3%", generate_mod._product_selection_problem(topic, self.cfg, False))
+
+
 class TestMonitorArmFocus(unittest.TestCase):
     def test_curated_focus_returns_four_relevant_long_form_topics(self):
         from focused_topics import monitor_arm_topics
@@ -241,6 +280,29 @@ class TestMonitorArmFocus(unittest.TestCase):
 
 
 class TestProductResolution(unittest.TestCase):
+    def test_usd_price_parser_rejects_ranges_and_foreign_currency(self):
+        self.assertEqual(product_resolver._parse_usd_price("$129.99"), 129.99)
+        self.assertEqual(
+            product_resolver._parse_usd_price({"value": "$1,299.00", "currency": "USD"}),
+            1299.00,
+        )
+        self.assertIsNone(product_resolver._parse_usd_price("$49.99 - $59.99"))
+        self.assertIsNone(product_resolver._parse_usd_price({"value": "€89.99", "currency": "EUR"}))
+
+    def test_strict_asin_catalogue_item_cannot_be_replaced_by_similar_result(self):
+        item = {
+            "name": "Dyson Airwrap Multi-Styler",
+            "display_name": "Dyson Airwrap Multi-Styler",
+            "asin": "B0HDVVDGZW",
+            "strict_asin": True,
+        }
+        wrong = stock_row("Dyson Airwrap Multi-Styler", "B000000001")
+        self.assertIsNone(product_resolver._apply_candidate(item, [wrong]))
+        exact = stock_row("Dyson Airwrap Multi-Styler", "B0HDVVDGZW")
+        resolved = product_resolver._apply_candidate(item, [exact])
+        self.assertEqual(resolved["asin"], "B0HDVVDGZW")
+        self.assertTrue(resolved["asin_verified"])
+
     def test_editorial_review_is_separate_from_stock_review(self):
         self.assertFalse(product_resolver._editorial_review_required({
             "source": "ai:gemini",
