@@ -90,7 +90,7 @@ def _extract_usd_price(row: dict) -> float | None:
     """Read the currently displayed Amazon.com price from a provider result."""
     if not isinstance(row, dict):
         return None
-    for key in ("price", "priceValue", "price_value", "priceAmount", "price_amount", "priceWithCurrency"):
+    for key in ("price_usd", "price", "priceValue", "price_value", "priceAmount", "price_amount", "priceWithCurrency"):
         if row.get(key) not in (None, ""):
             currency = str(row.get("currency") or row.get("currencyCode") or "")
             parsed = _parse_usd_price(row.get(key), currency)
