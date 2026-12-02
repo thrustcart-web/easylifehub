@@ -793,6 +793,7 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
     min_commission = float(selection_cfg.get("min_commission_rate_percent", 3))
     min_price = float(selection_cfg.get("min_price_usd_exclusive", 50))
     require_explicit_rate = bool(selection_cfg.get("require_explicit_commission_rate", True))
+    max_catalogue_per_run = max(1, int(selection_cfg.get("max_catalogue_products_per_run", 6)))
     eligible_products = [
         p for p in products
         if p.get("asin")
@@ -839,7 +840,7 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
 
         # ---- 1) products.csv items get the first slots (finite, best converting)
         product = None
-        if fresh_products and slot < len(fresh_products):
+        if fresh_products and slot < min(len(fresh_products), max_catalogue_per_run):
             product = fresh_products[slot]
         if product:
             used[product["name"]] = today()          # never review one ASIN twice
