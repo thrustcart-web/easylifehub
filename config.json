@@ -134,7 +134,8 @@
     "min_price_usd_exclusive": 50,
     "min_commission_rate_percent": 3,
     "price_max_age_hours": 24,
-    "require_explicit_commission_rate": true
+    "require_explicit_commission_rate": true,
+    "max_catalogue_products_per_run": 6
   },
   "product_discovery": {
     "provider": "serpapi",
