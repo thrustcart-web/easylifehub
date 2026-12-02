@@ -52,6 +52,36 @@ var DEFAULTS = {
 
 var P = PropertiesService.getScriptProperties();
 
+// GitHub automation uses ONLY the verified GITHUB_PAT property.
+// Legacy GITHUB_ACTIONS_TOKEN and GITHUB_TOKEN are intentionally ignored.
+var GITHUB_PAT_PROPERTY_ = 'GITHUB_PAT';
+
+function githubPatPropertyName_() {
+  var value = P.getProperty(GITHUB_PAT_PROPERTY_);
+  return value && String(value).trim() ? GITHUB_PAT_PROPERTY_ : '';
+}
+
+function getGitHubPAT_() {
+  var token = String(P.getProperty(GITHUB_PAT_PROPERTY_) || '').trim();
+  if (!token) {
+    throw new Error('GITHUB_PAT is missing. Add the verified PAT under Script Properties.');
+  }
+  return token;
+}
+
+function githubPATFingerprint_(token) {
+  var bytes = Utilities.computeDigest(
+    Utilities.DigestAlgorithm.SHA_256,
+    String(token || ''),
+    Utilities.Charset.UTF_8
+  );
+  return bytes.map(function (b) {
+    var unsigned = b < 0 ? b + 256 : b;
+    return ('0' + unsigned.toString(16)).slice(-2);
+  }).join('').toUpperCase();
+}
+
+
 function setup() {
   Object.keys(DEFAULTS).forEach(function (k) {
     if (!P.getProperty(k)) P.setProperty(k, String(DEFAULTS[k]));
@@ -729,7 +759,7 @@ function installTrigger() {
  * Automatically dispatches the GitHub refill workflow when fewer than
  * REFILL_MIN_PENDING unpublished, approved v4 articles remain.
  *
- * Requires Script Property GITHUB_ACTIONS_TOKEN (legacy GITHUB_TOKEN is also accepted) with a fine-grained GitHub token
+ * Requires the verified Script Property GITHUB_PAT with a fine-grained GitHub token
  * that has Actions: Read and write on the Honest Trove automation repository.
  */
 function refillQueueIfLow() {
@@ -772,9 +802,9 @@ function refillQueueIfLow() {
       return;
     }
 
-    var token = String(P.getProperty('GITHUB_ACTIONS_TOKEN') || P.getProperty('GITHUB_TOKEN') || '').trim();
+    var token = getGitHubPAT_();
     if (!token) {
-      Logger.log('GITHUB_ACTIONS_TOKEN is missing. Add a GitHub fine-grained token under Project Settings > Script Properties.');
+      Logger.log('GITHUB_PAT is missing. Add the verified fine-grained token under Script Properties.');
       return;
     }
 
@@ -1230,8 +1260,8 @@ function auditAmazonProducts() {
     return;
   }
   try {
-    var token = String(P.getProperty('GITHUB_ACTIONS_TOKEN') || P.getProperty('GITHUB_TOKEN') || '').trim();
-    if (!token) throw new Error('GITHUB_ACTIONS_TOKEN is missing; cannot dispatch the product audit workflow.');
+    var token = getGitHubPAT_();
+    if (!token) throw new Error('GITHUB_PAT is missing; cannot dispatch the product audit workflow.');
 
     var index = fetchJson_(cfg('RAW_BASE') + '/' + cfg('QUEUE_DIR') + '/index.json');
     var queuePosts = index.posts || [];
@@ -1524,11 +1554,7 @@ function syncPublishedProductLinks() {
  * are never sent in the update request.
  */
 function enhancementGitHubToken_() {
-  var token = String(P.getProperty('GITHUB_ACTIONS_TOKEN') || P.getProperty('GITHUB_TOKEN') || '').trim();
-  if (!token) {
-    throw new Error('GITHUB_ACTIONS_TOKEN is missing from Apps Script Project Settings > Script Properties.');
-  }
-  return token;
+  return getGitHubPAT_();
 }
 
 function enhancementGitHubRequest_(method, path, payload, allowNotFound) {
@@ -1553,7 +1579,7 @@ function enhancementGitHubRequest_(method, path, payload, allowNotFound) {
   if (allowNotFound && code === 404) return null;
   if (code === 403) {
     throw new Error('GitHub API 403 for ' + path +
-      ': GITHUB_ACTIONS_TOKEN in Apps Script needs Contents: Read and write and Actions: Read and write permissions on ' +
+      ': GITHUB_PAT in Apps Script needs Contents: Read and write and Actions: Read and write permissions on ' +
       repo + '. ' + body.slice(0, 300));
   }
   if (code < 200 || code >= 300) {
@@ -1568,35 +1594,38 @@ function enhancementGitHubRequest_(method, path, payload, allowNotFound) {
  * stored in Apps Script. This function never logs or returns the token value.
  */
 function diagnoseGitHubEnhancementToken() {
-  var keyName = P.getProperty('GITHUB_ACTIONS_TOKEN')
-    ? 'GITHUB_ACTIONS_TOKEN'
-    : (P.getProperty('GITHUB_TOKEN') ? 'GITHUB_TOKEN' : '');
+  var keyName = githubPatPropertyName_();
   if (!keyName) {
-    Logger.log('TOKEN PROPERTY: MISSING. Add GITHUB_ACTIONS_TOKEN under Script Properties.');
-    return { ok: false, reason: 'missing_token_property' };
+    Logger.log('GITHUB PAT PROPERTY: MISSING');
+    Logger.log('Legacy GITHUB_ACTIONS_TOKEN/GITHUB_TOKEN values are ignored.');
+    return { ok: false, reason: 'GITHUB_PAT_missing' };
   }
 
-  var token = String(P.getProperty(keyName) || '').trim();
+  var token = getGitHubPAT_();
   var headers = {
     Authorization: 'Bearer ' + token,
     Accept: 'application/vnd.github+json',
     'X-GitHub-Api-Version': '2022-11-28'
   };
-  Logger.log('TOKEN PROPERTY SELECTED: ' + keyName);
+
+  Logger.log('TOKEN PROPERTY: GITHUB_PAT');
+  Logger.log('TOKEN LENGTH: ' + token.length);
+  Logger.log('TOKEN FINGERPRINT: ' + githubPATFingerprint_(token));
 
   var userResponse = UrlFetchApp.fetch('https://api.github.com/user', {
     method: 'get', headers: headers, muteHttpExceptions: true
   });
   var userCode = userResponse.getResponseCode();
+  Logger.log('GITHUB AUTHENTICATION: HTTP ' + userCode);
   if (userCode !== 200) {
-    Logger.log('TOKEN AUTHENTICATION: FAILED (HTTP ' + userCode + '). The saved value is expired, revoked, malformed, or not a valid GitHub PAT.');
+    Logger.log('GitHub rejected GITHUB_PAT. No repository or workflow changes were made.');
     Logger.log('GitHub response: ' + userResponse.getContentText().slice(0, 250));
     return { ok: false, reason: 'authentication_failed', status: userCode, property: keyName };
   }
 
   var user = JSON.parse(userResponse.getContentText() || '{}');
   var login = String(user.login || '');
-  Logger.log('TOKEN AUTHENTICATED GITHUB ACCOUNT: ' + (login || '(not returned)'));
+  Logger.log('AUTHENTICATED ACCOUNT: ' + (login || '(not returned)'));
 
   var repo = String(cfg('GITHUB_REPO', 'thrustcart-web/easylifehub')).trim();
   var repoResponse = UrlFetchApp.fetch('https://api.github.com/repos/' + repo, {
@@ -1605,44 +1634,51 @@ function diagnoseGitHubEnhancementToken() {
   var repoCode = repoResponse.getResponseCode();
   Logger.log('REPOSITORY ACCESS: HTTP ' + repoCode);
   if (repoCode !== 200) {
-    Logger.log('The token cannot access this repository. Confirm that Resource owner is thrustcart-web and easylifehub is selected.');
+    Logger.log('Check that the PAT resource owner is thrustcart-web and easylifehub is selected.');
     Logger.log('GitHub response: ' + repoResponse.getContentText().slice(0, 250));
     return { ok: false, reason: 'repository_not_accessible', status: repoCode, property: keyName, login: login };
   }
-
-  var repoData = JSON.parse(repoResponse.getContentText() || '{}');
-  var canPush = !!(repoData.permissions && repoData.permissions.push);
-  Logger.log('REPOSITORY ACCOUNT: ' + String(repoData.full_name || repo));
-  Logger.log('GITHUB ACCOUNT MATCHES REPOSITORY OWNER: ' + (login.toLowerCase() === 'thrustcart-web'));
-  Logger.log('ACCOUNT PUSH ACCESS: ' + canPush);
 
   var contentsResponse = UrlFetchApp.fetch(
     'https://api.github.com/repos/' + repo + '/contents/README_AR.md?ref=main',
     { method: 'get', headers: headers, muteHttpExceptions: true }
   );
-  Logger.log('CONTENTS READ TEST: HTTP ' + contentsResponse.getResponseCode());
+  var contentsCode = contentsResponse.getResponseCode();
+  Logger.log('CONTENTS READ TEST: HTTP ' + contentsCode);
 
   var workflowResponse = UrlFetchApp.fetch(
     'https://api.github.com/repos/' + repo + '/actions/workflows/enhance-published-articles.yml',
     { method: 'get', headers: headers, muteHttpExceptions: true }
   );
-  Logger.log('ACTIONS WORKFLOW READ TEST: HTTP ' + workflowResponse.getResponseCode());
+  var workflowCode = workflowResponse.getResponseCode();
+  Logger.log('ACTIONS WORKFLOW READ TEST: HTTP ' + workflowCode);
+  Logger.log('Required fine-grained PAT permissions: Contents=Read and write; Actions=Read and write.');
+  Logger.log('GET tests do not independently prove write permission; a future approved dispatch/write confirms that.');
 
-  Logger.log('REQUIRED TOKEN SETTINGS: Resource owner=thrustcart-web; Repository=easylifehub; Contents=Read and write; Actions=Read and write.');
-  Logger.log('IMPORTANT: GitHub GET tests do not prove the token has Contents write scope; they identify account/repository mismatch before the next write attempt.');
+  var ok = login.toLowerCase() === 'thrustcart-web' &&
+    repoCode === 200 && contentsCode === 200 && workflowCode === 200;
+  Logger.log('DIAGNOSTIC RESULT: ' + (ok ? 'PASS' : 'CHECK ACCOUNT/REPOSITORY/PERMISSIONS'));
 
   return {
-    ok: repoCode === 200 && login.toLowerCase() === 'thrustcart-web' && canPush &&
-      contentsResponse.getResponseCode() === 200,
+    ok: ok,
     property: keyName,
     login: login,
-    repository: String(repoData.full_name || repo),
-    accountMatchesOwner: login.toLowerCase() === 'thrustcart-web',
-    canPush: canPush,
-    contentsReadStatus: contentsResponse.getResponseCode(),
-    actionsReadStatus: workflowResponse.getResponseCode()
+    repository: repo,
+    repositoryStatus: repoCode,
+    contentsReadStatus: contentsCode,
+    actionsReadStatus: workflowCode
   };
 }
+
+function inspectGitHubPATStatus() {
+  if (!githubPatPropertyName_()) {
+    Logger.log('GITHUB PAT PROPERTY: MISSING');
+    Logger.log('Legacy GITHUB_ACTIONS_TOKEN/GITHUB_TOKEN values are ignored.');
+    return { ok: false, reason: 'GITHUB_PAT_missing' };
+  }
+  return diagnoseGitHubEnhancementToken();
+}
+
 
 function enhancementGitHubPutJson_(path, value, message) {
   var encodedPath = String(path).split('/').map(encodeURIComponent).join('/');
@@ -2068,3 +2104,145 @@ function installDigestTrigger() {
   ScriptApp.newTrigger('weeklyDigest').timeBased().onWeekDay(ScriptApp.WeekDay.SUNDAY).atHour(20).create();
   Logger.log('Weekly digest trigger installed.');
 }
+
+
+/**
+ * Temporary owner-only GitHub PAT setup page.
+ * Deploy as Web App: Execute as Me; access Only myself. Remove after setup.
+ */
+function doGet() {
+  var html = `<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Honest Trove - GitHub setup</title>
+  <style>
+    body{font-family:Arial,sans-serif;background:#f5f6f8;margin:0;padding:28px;color:#20242a}
+    main{max-width:540px;margin:30px auto;background:#fff;padding:26px;border-radius:12px;box-shadow:0 3px 18px #00000012}
+    input{box-sizing:border-box;width:100%;padding:13px;border:1px solid #bbb;border-radius:7px;font-size:15px;direction:ltr}
+    button{margin-top:14px;padding:12px 18px;border:0;border-radius:7px;background:#245f37;color:white;font-size:15px;cursor:pointer}
+    button:disabled{opacity:.6;cursor:wait}
+    #result{margin-top:18px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.7}
+    .note{font-size:13px;color:#555;line-height:1.7}
+  </style>
+</head>
+<body>
+  <main>
+    <h2>إعداد توكن GitHub لموقع Honest Trove</h2>
+    <p>الصق Fine-grained PAT الجديد، ثم اضغط تحقق واحفظ.</p>
+    <input id="pat" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_...">
+    <button id="save" onclick="submitPAT()">تحقق واحفظ</button>
+    <div id="result" role="status"></div>
+    <p class="note">لا تشارك رابط هذه الصفحة. انشرها بصلاحية Only myself فقط، واحذف النشر بعد نجاح الحفظ.</p>
+  </main>
+  <script>
+    function submitPAT(){
+      var input=document.getElementById('pat');
+      var button=document.getElementById('save');
+      var result=document.getElementById('result');
+      var value=input.value;
+      if(!value.trim()){result.textContent='من فضلك الصق التوكن أولاً.';return;}
+      button.disabled=true;
+      result.textContent='جارٍ التحقق من GitHub...';
+      google.script.run
+        .withSuccessHandler(function(r){
+          result.textContent=r.message||'انتهى الاختبار.';
+          result.style.color=r.ok?'#176b35':'#a12622';
+          if(r.ok) input.value='';
+          button.disabled=false;
+        })
+        .withFailureHandler(function(e){
+          result.textContent='تعذر إكمال الاختبار: '+(e&&e.message?e.message:'Unknown error');
+          result.style.color='#a12622';
+          button.disabled=false;
+        })
+        .verifyAndSaveGitHubPAT(value);
+    }
+  </script>
+</body>
+</html>`;
+  return HtmlService.createHtmlOutput(html).setTitle('Honest Trove GitHub setup');
+}
+
+/** Verify the submitted PAT before saving it. Never log or return the secret. */
+function verifyAndSaveGitHubPAT(input) {
+  var token = String(input || '').trim();
+  var length = token.length;
+  var fingerprint = githubPATFingerprint_(token);
+
+  function fail(message, status) {
+    return {
+      ok: false,
+      message: message + '\nLength: ' + length + '\nSHA-256: ' + fingerprint +
+        (status ? '\nGitHub HTTP: ' + status : '')
+    };
+  }
+
+  if (!token || !/^(github_pat_|ghp_)/.test(token)) {
+    return fail('صيغة التوكن غير صحيحة. لم يتم حفظ أي تغيير.');
+  }
+
+  var headers = {
+    Authorization: 'Bearer ' + token,
+    Accept: 'application/vnd.github+json',
+    'X-GitHub-Api-Version': '2022-11-28'
+  };
+
+  var userResponse = UrlFetchApp.fetch('https://api.github.com/user', {
+    method: 'get', headers: headers, muteHttpExceptions: true
+  });
+  var userCode = userResponse.getResponseCode();
+  if (userCode !== 200) {
+    return fail('GitHub لم يقبل التوكن. لم يتم حفظه. قارن البصمة مع اختبار PowerShell.', userCode);
+  }
+
+  var user = JSON.parse(userResponse.getContentText() || '{}');
+  var login = String(user.login || '');
+  if (login.toLowerCase() !== 'thrustcart-web') {
+    return fail('التوكن صالح لكنه تابع لحساب مختلف: ' + login + '. لم يتم حفظه.');
+  }
+
+  var repo = String(cfg('GITHUB_REPO', 'thrustcart-web/easylifehub')).trim();
+  var repoResponse = UrlFetchApp.fetch('https://api.github.com/repos/' + repo, {
+    method: 'get', headers: headers, muteHttpExceptions: true
+  });
+  if (repoResponse.getResponseCode() !== 200) {
+    return fail('تمت المصادقة، لكن التوكن لا يستطيع الوصول إلى المستودع ' + repo + '. لم يتم حفظه.', repoResponse.getResponseCode());
+  }
+
+  var contentsResponse = UrlFetchApp.fetch(
+    'https://api.github.com/repos/' + repo + '/contents/README_AR.md?ref=main',
+    { method: 'get', headers: headers, muteHttpExceptions: true }
+  );
+  if (contentsResponse.getResponseCode() !== 200) {
+    return fail('اختبار قراءة Contents لم ينجح. راجع صلاحية Contents: Read and write.', contentsResponse.getResponseCode());
+  }
+
+  var workflowResponse = UrlFetchApp.fetch(
+    'https://api.github.com/repos/' + repo + '/actions/workflows/enhance-published-articles.yml',
+    { method: 'get', headers: headers, muteHttpExceptions: true }
+  );
+  if (workflowResponse.getResponseCode() !== 200) {
+    return fail('اختبار قراءة GitHub Actions لم ينجح. راجع صلاحية Actions: Read and write.', workflowResponse.getResponseCode());
+  }
+
+  P.setProperty(GITHUB_PAT_PROPERTY_, token);
+  var saved = String(P.getProperty(GITHUB_PAT_PROPERTY_) || '').trim();
+  if (saved !== token) {
+    return fail('GitHub قبل التوكن، لكن التحقق من حفظه في Script Properties فشل.');
+  }
+
+  Logger.log('GITHUB_PAT verified and saved.');
+  Logger.log('GitHub account: ' + login);
+  Logger.log('Repository checks passed: ' + repo);
+  Logger.log('Token length: ' + saved.length);
+
+  return {
+    ok: true,
+    message: 'تم التحقق والحفظ بنجاح.\nالحساب: ' + login +
+      '\nالمستودع: ' + repo +
+      '\nاختبار Contents: PASS\nاختبار Actions: PASS\nتم الحفظ في GITHUB_PAT.'
+  };
+}
+
