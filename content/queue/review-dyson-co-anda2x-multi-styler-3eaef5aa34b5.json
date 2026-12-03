@@ -1,0 +1,45 @@
+{
+  "slug": "review-dyson-co-anda2x-multi-styler-3eaef5aa34b5",
+  "title": "Dyson Co-anda2x Multi-Styler: The Questions Worth Asking First",
+  "meta_description": "Explore the Dyson Co-anda2x Multi-Styler features, specs, and setup requirements. Learn what to verify before adding this premium tool to your routine.",
+  "template": "review",
+  "niche": "hair styling",
+  "keyword": "Dyson Co-anda2x Multi-Styler",
+  "labels": [
+    "Reviews",
+    "Hair Styling"
+  ],
+  "source": "ai:gemini",
+  "provider": "gemini",
+  "words": 524,
+  "selection_policy_version": 1,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "Dyson Co-anda2x Multi-Styler",
+      "asin": "B0H5FZ1G48",
+      "asin_verified": true,
+      "verified_product_title": "Dyson Co-anda2x Multi-Styler",
+      "parent_asin": "B0H5FZ1G48",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796321626,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 10.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "Dyson Co-anda2x Multi-Styler",
+      "url": "https://www.amazon.com/dp/B0H5FZ1G48?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-dyson-co-anda2x-multi-styler-3eaef5aa34b5.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

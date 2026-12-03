@@ -1,0 +1,45 @@
+{
+  "slug": "review-nuface-trinity-facial-toning-device-star-4e697aa4bb0d",
+  "title": "NuFACE Trinity Facial Toning Device (Starter Kit): Judging Facial Toning Device Setup and Usage",
+  "meta_description": "Review the NuFACE Trinity Facial Toning Device (Starter Kit) setup, design, and care tips to decide if this at‑home micro‑current tool fits your skincare routine.",
+  "template": "review",
+  "niche": "beauty devices",
+  "keyword": "NuFACE Trinity Facial Toning Device (Starter Kit)",
+  "labels": [
+    "Reviews",
+    "Beauty Devices"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 579,
+  "selection_policy_version": 1,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "NuFACE Trinity Facial Toning Device (Starter Kit)",
+      "asin": "B09BGHVQQP",
+      "asin_verified": true,
+      "verified_product_title": "NuFACE Trinity Facial Toning Device (Starter Kit)",
+      "parent_asin": "B09BGHVQQP",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796321905,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 10.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "NuFACE Trinity Facial Toning Device (Starter Kit)",
+      "url": "https://www.amazon.com/dp/B09BGHVQQP?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-nuface-trinity-facial-toning-device-star-4e697aa4bb0d.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

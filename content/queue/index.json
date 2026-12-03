@@ -1,6 +1,6 @@
 {
   "repo_raw_base": "https://raw.githubusercontent.com/thrustcart-web/easylifehub/main",
-  "count": 73,
+  "count": 76,
   "posts": [
     {
       "slug": "bestof-gaming-monitor-0b2f14aa12ad",
@@ -567,7 +567,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -612,7 +612,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -657,7 +657,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -667,6 +667,51 @@
         }
       ],
       "html_file": "review-dr-dennis-gross-alpha-beta-extra-strengt-c3cb588ba351.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
+    },
+    {
+      "slug": "review-dr-dennis-gross-alpha-beta-pore-perfecti-b6f8e7528f15",
+      "title": "Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel (7.5 fl oz) Review: What I Would Chec",
+      "meta_description": "Review of Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel (7.5 fl oz) with daily usage tips and care advice for facial cleanser shoppers.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel (7.5 fl oz)",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 594,
+      "selection_policy_version": 1,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel (7.5 fl oz)",
+          "asin": "B09BG54WLW",
+          "asin_verified": true,
+          "verified_product_title": "Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel (7.5 fl oz)",
+          "parent_asin": "B09BG54WLW",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796321613,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 10.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel (7.5 fl oz)",
+          "url": "https://www.amazon.com/dp/B09BG54WLW?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-dr-dennis-gross-alpha-beta-pore-perfecti-b6f8e7528f15.html",
       "layout_version": 4,
       "draft": false,
       "product_links_verified": true,
@@ -702,7 +747,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -747,7 +792,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -792,7 +837,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -837,7 +882,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -882,7 +927,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -927,7 +972,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -1010,7 +1055,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -1020,6 +1065,51 @@
         }
       ],
       "html_file": "review-dyson-airwrap-multi-styler-459810b1bff2.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
+    },
+    {
+      "slug": "review-dyson-co-anda2x-multi-styler-3eaef5aa34b5",
+      "title": "Dyson Co-anda2x Multi-Styler: The Questions Worth Asking First",
+      "meta_description": "Explore the Dyson Co-anda2x Multi-Styler features, specs, and setup requirements. Learn what to verify before adding this premium tool to your routine.",
+      "template": "review",
+      "niche": "hair styling",
+      "keyword": "Dyson Co-anda2x Multi-Styler",
+      "labels": [
+        "Reviews",
+        "Hair Styling"
+      ],
+      "source": "ai:gemini",
+      "provider": "gemini",
+      "words": 524,
+      "selection_policy_version": 1,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Dyson Co-anda2x Multi-Styler",
+          "asin": "B0H5FZ1G48",
+          "asin_verified": true,
+          "verified_product_title": "Dyson Co-anda2x Multi-Styler",
+          "parent_asin": "B0H5FZ1G48",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796321626,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 10.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Dyson Co-anda2x Multi-Styler",
+          "url": "https://www.amazon.com/dp/B0H5FZ1G48?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-dyson-co-anda2x-multi-styler-3eaef5aa34b5.html",
       "layout_version": 4,
       "draft": false,
       "product_links_verified": true,
@@ -1055,7 +1145,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -1786,6 +1876,51 @@
       "product_review_required": false
     },
     {
+      "slug": "review-nuface-trinity-facial-toning-device-star-4e697aa4bb0d",
+      "title": "NuFACE Trinity Facial Toning Device (Starter Kit): Judging Facial Toning Device Setup and Usage",
+      "meta_description": "Review the NuFACE Trinity Facial Toning Device (Starter Kit) setup, design, and care tips to decide if this at‑home micro‑current tool fits your skincare routine.",
+      "template": "review",
+      "niche": "beauty devices",
+      "keyword": "NuFACE Trinity Facial Toning Device (Starter Kit)",
+      "labels": [
+        "Reviews",
+        "Beauty Devices"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 579,
+      "selection_policy_version": 1,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "NuFACE Trinity Facial Toning Device (Starter Kit)",
+          "asin": "B09BGHVQQP",
+          "asin_verified": true,
+          "verified_product_title": "NuFACE Trinity Facial Toning Device (Starter Kit)",
+          "parent_asin": "B09BGHVQQP",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796321905,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 10.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "NuFACE Trinity Facial Toning Device (Starter Kit)",
+          "url": "https://www.amazon.com/dp/B09BGHVQQP?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-nuface-trinity-facial-toning-device-star-4e697aa4bb0d.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
+    },
+    {
       "slug": "review-paint-brush-set-8ac3cfa92ba1",
       "title": "Paint Brush Set: Judging Surface Priming Against Real Use",
       "meta_description": "Evaluate if this 12-piece professional artist paint brush set suits large canvases. Check bristle stiffness and ferrule construction for surface priming.",
@@ -2207,7 +2342,7 @@
       "review_required": true,
       "product_review_required": true,
       "manual_title_resolution_required": true,
-      "review_note": "ASIN supplied; exact product title remains unresolved. Hold publication until the title and content are corrected."
+      "review_note": "The ASIN was supplied, but the exact product title has not yet been resolved. Do not publish until the product identity and article wording are corrected."
     },
     {
       "slug": "review-skincare-add-on-asin-b093w7cdwd-fa96abeee220",
@@ -2255,7 +2390,7 @@
       "review_required": true,
       "product_review_required": true,
       "manual_title_resolution_required": true,
-      "review_note": "ASIN supplied; exact product title remains unresolved. Hold publication until the title and content are corrected."
+      "review_note": "The ASIN was supplied, but the exact product title has not yet been resolved. Do not publish until the product identity and article wording are corrected."
     },
     {
       "slug": "review-skincare-add-on-asin-b0bs9zr6h6-0a405095f1d0",
@@ -2303,7 +2438,7 @@
       "review_required": true,
       "product_review_required": true,
       "manual_title_resolution_required": true,
-      "review_note": "ASIN supplied; exact product title remains unresolved. Hold publication until the title and content are corrected."
+      "review_note": "The ASIN was supplied, but the exact product title has not yet been resolved. Do not publish until the product identity and article wording are corrected."
     },
     {
       "slug": "review-slow-feeder-bowl-87dbdc1c3f34",
