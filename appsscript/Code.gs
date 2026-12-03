@@ -40,6 +40,8 @@ var DEFAULTS = {
   MIN_GAP_HOURS: '2',
   GITHUB_REPO: 'thrustcart-web/easylifehub',
   REFILL_MIN_PENDING: '24',
+  REFILL_MIN_MANUAL: '8',
+  REFILL_MIN_REGULAR: '16',
   REFILL_COUNT: '12',
   REFILL_COOLDOWN_HOURS: '12',
   AUTOMATION_ENABLED: 'false',   // keep scheduled publishing/refill off until explicitly approved
@@ -109,6 +111,8 @@ function apply12PostDailyPlan() {
     MANUAL_PER_DAY: '4',
     MIN_GAP_HOURS: '2',
     REFILL_MIN_PENDING: '24',
+    REFILL_MIN_MANUAL: '8',
+    REFILL_MIN_REGULAR: '16',
     REFILL_COUNT: '12',
     REFILL_COOLDOWN_HOURS: '12'
   };
@@ -894,22 +898,34 @@ function refillQueueIfLow() {
   try {
     var index = fetchJson_(cfg('RAW_BASE') + '/' + cfg('QUEUE_DIR') + '/index.json');
     var posts = index.posts || [];
-    var pending = posts.filter(function (p) {
+    var pendingPosts = posts.filter(function (p) {
       return p && p.slug &&
         Number(p.layout_version || 0) >= 4 &&
         p.review_required !== true &&
         productLinksReady_(p) &&
         !isPublished_(p.slug);
-    }).length;
+    });
+    var pending = pendingPosts.length;
+    var pendingManual = pendingPosts.filter(isManualArticle_).length;
+    var pendingRegular = pending - pendingManual;
 
     var threshold = Math.max(1, Number(cfg('REFILL_MIN_PENDING', '24')));
+    var manualThreshold = Math.max(1, Number(cfg('REFILL_MIN_MANUAL', '8')));
+    var regularThreshold = Math.max(1, Number(cfg('REFILL_MIN_REGULAR', '16')));
     var refillCount = Math.max(1, Math.min(12, Number(cfg('REFILL_COUNT', '12'))));
-    Logger.log('Automatic refill check: pending=' + pending + ', threshold=' + threshold);
+    Logger.log(
+      'Automatic refill check: total=' + pending + '/' + threshold +
+      ', manual=' + pendingManual + '/' + manualThreshold +
+      ', regular=' + pendingRegular + '/' + regularThreshold
+    );
 
-    if (pending >= threshold) {
-      Logger.log('Queue is healthy. No refill needed.');
+    if (pending >= threshold &&
+        pendingManual >= manualThreshold &&
+        pendingRegular >= regularThreshold) {
+      Logger.log('Queue is healthy in both article streams. No refill needed.');
       return;
     }
+    Logger.log('Refill required: total or one article stream is below its safety buffer.');
 
     var cooldownMs = Math.max(1, Number(cfg('REFILL_COOLDOWN_HOURS', '12'))) * 3600 * 1000;
     var lastDispatch = Number(P.getProperty('REFILL_LAST_DISPATCH_MS') || 0);
@@ -2278,9 +2294,14 @@ function status() {
     var index = fetchJson_(cfg('RAW_BASE') + '/' + cfg('QUEUE_DIR') + '/index.json');
     var allPosts = index.posts || [];
     Logger.log('Manual published today: ' + countPublishedManualToday_(allPosts) + ' / ' + cfg('MANUAL_PER_DAY', '4'));
-    var pending = allPosts.filter(function (p) {
-      return p && p.slug && Number(p.layout_version || 0) >= 4 && p.review_required !== true && productLinksReady_(p) && !isPublished_(p.slug);
-    }).length;
+    var approvedPendingPosts = allPosts.filter(function (p) {
+      return p && p.slug && Number(p.layout_version || 0) >= 4 &&
+        p.review_required !== true && productLinksReady_(p) && !isPublished_(p.slug);
+    });
+    var pending = approvedPendingPosts.length;
+    var pendingManual = approvedPendingPosts.filter(isManualArticle_).length;
+    var pendingRegular = pending - pendingManual;
+    Logger.log('Approved queue: total=' + pending + ', manual=' + pendingManual + ', regular=' + pendingRegular);
     var needsReview = allPosts.filter(function (p) {
       return p && p.slug && p.review_required === true && !isPublished_(p.slug);
     }).length;
