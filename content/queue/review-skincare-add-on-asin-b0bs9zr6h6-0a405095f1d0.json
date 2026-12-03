@@ -1,0 +1,45 @@
+{
+  "slug": "review-skincare-add-on-asin-b0bs9zr6h6-0a405095f1d0",
+  "title": "Is Skincare add-on ASIN B0BS9ZR6H6 Worth It? A Buyer's Assessment",
+  "meta_description": "Assess the Skincare add-on ASIN B0BS9ZR6H6 for routine fit, ingredient clarity, packaging, and upkeep to decide if it meets your skin‑care needs.",
+  "template": "review",
+  "niche": "beauty & skincare",
+  "keyword": "Skincare add-on ASIN B0BS9ZR6H6",
+  "labels": [
+    "Reviews",
+    "Beauty & Skincare"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 520,
+  "selection_policy_version": 1,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "Skincare add-on ASIN B0BS9ZR6H6",
+      "asin": "B0BS9ZR6H6",
+      "asin_verified": true,
+      "verified_product_title": "Skincare add-on ASIN B0BS9ZR6H6",
+      "parent_asin": "B0BS9ZR6H6",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796264201,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "Skincare add-on ASIN B0BS9ZR6H6",
+      "url": "https://www.amazon.com/dp/B0BS9ZR6H6?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-skincare-add-on-asin-b0bs9zr6h6-0a405095f1d0.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

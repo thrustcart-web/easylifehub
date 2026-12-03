@@ -1,0 +1,45 @@
+{
+  "slug": "review-skincare-add-on-asin-b093w7cdwd-fa96abeee220",
+  "title": "Skincare add-on ASIN B093W7CDWD Review: Who It Is For and Who Should Skip It",
+  "meta_description": "Find out if the Skincare add‑on ASIN B093W7CDWD matches your routine, what to verify before buying, and who should consider or skip this beauty supplement.",
+  "template": "review",
+  "niche": "beauty & skincare",
+  "keyword": "Skincare add-on ASIN B093W7CDWD",
+  "labels": [
+    "Reviews",
+    "Beauty & Skincare"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 538,
+  "selection_policy_version": 1,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "Skincare add-on ASIN B093W7CDWD",
+      "asin": "B093W7CDWD",
+      "asin_verified": true,
+      "verified_product_title": "Skincare add-on ASIN B093W7CDWD",
+      "parent_asin": "B093W7CDWD",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796264336,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "Skincare add-on ASIN B093W7CDWD",
+      "url": "https://www.amazon.com/dp/B093W7CDWD?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-skincare-add-on-asin-b093w7cdwd-fa96abeee220.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "review-estee-lauder-multi-effect-tri-peptide-co-8d946de6e63a",
+  "title": "Estee Lauder Multi Effect Tri Peptide Combination for Buyers Comparing Facial Moisturizers: Whi",
+  "meta_description": "Methodical review of Estee Lauder Multi Effect Tri Peptide Combination, showing which moisturizer specs matter and how to verify key details before purchase.",
+  "template": "review",
+  "niche": "beauty & skincare",
+  "keyword": "Estee Lauder Multi Effect Tri Peptide Combination",
+  "labels": [
+    "Reviews",
+    "Beauty & Skincare"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 630,
+  "selection_policy_version": 1,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "Estee Lauder Multi Effect Tri Peptide Combination",
+      "asin": "B07K1BYHFL",
+      "asin_verified": true,
+      "verified_product_title": "Estee Lauder Multi Effect Tri Peptide Combination",
+      "parent_asin": "B07K1BYHFL",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796264325,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "Estee Lauder Multi Effect Tri Peptide Combination",
+      "url": "https://www.amazon.com/dp/B07K1BYHFL?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-estee-lauder-multi-effect-tri-peptide-co-8d946de6e63a.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

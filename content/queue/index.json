@@ -1,6 +1,6 @@
 {
   "repo_raw_base": "https://raw.githubusercontent.com/thrustcart-web/easylifehub/main",
-  "count": 69,
+  "count": 73,
   "posts": [
     {
       "slug": "bestof-gaming-monitor-0b2f14aa12ad",
@@ -1020,6 +1020,51 @@
         }
       ],
       "html_file": "review-dyson-airwrap-multi-styler-459810b1bff2.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
+    },
+    {
+      "slug": "review-estee-lauder-multi-effect-tri-peptide-co-8d946de6e63a",
+      "title": "Estee Lauder Multi Effect Tri Peptide Combination for Buyers Comparing Facial Moisturizers: Whi",
+      "meta_description": "Methodical review of Estee Lauder Multi Effect Tri Peptide Combination, showing which moisturizer specs matter and how to verify key details before purchase.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "Estee Lauder Multi Effect Tri Peptide Combination",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 630,
+      "selection_policy_version": 1,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Estee Lauder Multi Effect Tri Peptide Combination",
+          "asin": "B07K1BYHFL",
+          "asin_verified": true,
+          "verified_product_title": "Estee Lauder Multi Effect Tri Peptide Combination",
+          "parent_asin": "B07K1BYHFL",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796264325,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 0.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Estee Lauder Multi Effect Tri Peptide Combination",
+          "url": "https://www.amazon.com/dp/B07K1BYHFL?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-estee-lauder-multi-effect-tri-peptide-co-8d946de6e63a.html",
       "layout_version": 4,
       "draft": false,
       "product_links_verified": true,
@@ -2115,6 +2160,141 @@
       "product_review_required": false,
       "products_audited_at": 1795515513,
       "stock_check_max_age_seconds": 86400
+    },
+    {
+      "slug": "review-skincare-add-on-asin-b00yp3x5uu-96ed3a0fe996",
+      "title": "Skincare add-on ASIN B00YP3X5UU for Buyers Comparing Skincare Products: Judging Skincare Produc",
+      "meta_description": "Evaluate Skincare add-on ASIN B00YP3X5UU by reviewing skincare product format and routine compatibility before making a purchasing decision on your beauty items.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "Skincare add-on ASIN B00YP3X5UU",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare"
+      ],
+      "source": "ai:gemini",
+      "provider": "gemini",
+      "words": 679,
+      "selection_policy_version": 1,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Skincare add-on ASIN B00YP3X5UU",
+          "asin": "B00YP3X5UU",
+          "asin_verified": true,
+          "verified_product_title": "Skincare add-on ASIN B00YP3X5UU",
+          "parent_asin": "B00YP3X5UU",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796264205,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 0.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Skincare add-on ASIN B00YP3X5UU",
+          "url": "https://www.amazon.com/dp/B00YP3X5UU?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-skincare-add-on-asin-b00yp3x5uu-96ed3a0fe996.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
+    },
+    {
+      "slug": "review-skincare-add-on-asin-b093w7cdwd-fa96abeee220",
+      "title": "Skincare add-on ASIN B093W7CDWD Review: Who It Is For and Who Should Skip It",
+      "meta_description": "Find out if the Skincare add‑on ASIN B093W7CDWD matches your routine, what to verify before buying, and who should consider or skip this beauty supplement.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "Skincare add-on ASIN B093W7CDWD",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 538,
+      "selection_policy_version": 1,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Skincare add-on ASIN B093W7CDWD",
+          "asin": "B093W7CDWD",
+          "asin_verified": true,
+          "verified_product_title": "Skincare add-on ASIN B093W7CDWD",
+          "parent_asin": "B093W7CDWD",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796264336,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 0.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Skincare add-on ASIN B093W7CDWD",
+          "url": "https://www.amazon.com/dp/B093W7CDWD?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-skincare-add-on-asin-b093w7cdwd-fa96abeee220.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
+    },
+    {
+      "slug": "review-skincare-add-on-asin-b0bs9zr6h6-0a405095f1d0",
+      "title": "Is Skincare add-on ASIN B0BS9ZR6H6 Worth It? A Buyer's Assessment",
+      "meta_description": "Assess the Skincare add-on ASIN B0BS9ZR6H6 for routine fit, ingredient clarity, packaging, and upkeep to decide if it meets your skin‑care needs.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "Skincare add-on ASIN B0BS9ZR6H6",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 520,
+      "selection_policy_version": 1,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Skincare add-on ASIN B0BS9ZR6H6",
+          "asin": "B0BS9ZR6H6",
+          "asin_verified": true,
+          "verified_product_title": "Skincare add-on ASIN B0BS9ZR6H6",
+          "parent_asin": "B0BS9ZR6H6",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796264201,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 0.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Skincare add-on ASIN B0BS9ZR6H6",
+          "url": "https://www.amazon.com/dp/B0BS9ZR6H6?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-skincare-add-on-asin-b0bs9zr6h6-0a405095f1d0.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
     },
     {
       "slug": "review-slow-feeder-bowl-87dbdc1c3f34",

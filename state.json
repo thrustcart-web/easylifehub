@@ -1007,6 +1007,42 @@
       "ts": "2026-12-02T12:49:53Z",
       "source": "ai:gemini",
       "words": 556
+    },
+    {
+      "slug": "review-skincare-add-on-asin-b0bs9zr6h6-0a405095f1d0",
+      "title": "Is Skincare add-on ASIN B0BS9ZR6H6 Worth It? A Buyer's Assessment",
+      "template": "review",
+      "keyword": "Skincare add-on ASIN B0BS9ZR6H6",
+      "ts": "2026-12-03T02:16:45Z",
+      "source": "ai:groq",
+      "words": 520
+    },
+    {
+      "slug": "review-skincare-add-on-asin-b00yp3x5uu-96ed3a0fe996",
+      "title": "Skincare add-on ASIN B00YP3X5UU for Buyers Comparing Skincare Products: Judging Skincare Produc",
+      "template": "review",
+      "keyword": "Skincare add-on ASIN B00YP3X5UU",
+      "ts": "2026-12-03T02:18:45Z",
+      "source": "ai:gemini",
+      "words": 679
+    },
+    {
+      "slug": "review-estee-lauder-multi-effect-tri-peptide-co-8d946de6e63a",
+      "title": "Estee Lauder Multi Effect Tri Peptide Combination for Buyers Comparing Facial Moisturizers: Whi",
+      "template": "review",
+      "keyword": "Estee Lauder Multi Effect Tri Peptide Combination",
+      "ts": "2026-12-03T02:18:56Z",
+      "source": "ai:groq",
+      "words": 630
+    },
+    {
+      "slug": "review-skincare-add-on-asin-b093w7cdwd-fa96abeee220",
+      "title": "Skincare add-on ASIN B093W7CDWD Review: Who It Is For and Who Should Skip It",
+      "template": "review",
+      "keyword": "Skincare add-on ASIN B093W7CDWD",
+      "ts": "2026-12-03T02:19:02Z",
+      "source": "ai:groq",
+      "words": 538
     }
   ],
   "published": [],
@@ -1122,7 +1158,11 @@
     "review-dr-dennis-gross-hyaluronic-marine-oil-fr-e92996df0d61",
     "review-dr-dennis-gross-derminfusions-fill-repai-dbb290a56e6c",
     "review-dr-dennis-gross-advanced-retinol-ferulic-2aeabda56fbf",
-    "review-dyson-airwrap-multi-styler-459810b1bff2"
+    "review-dyson-airwrap-multi-styler-459810b1bff2",
+    "review-skincare-add-on-asin-b0bs9zr6h6-0a405095f1d0",
+    "review-skincare-add-on-asin-b00yp3x5uu-96ed3a0fe996",
+    "review-estee-lauder-multi-effect-tri-peptide-co-8d946de6e63a",
+    "review-skincare-add-on-asin-b093w7cdwd-fa96abeee220"
   ],
   "keywords_used": {
     "Electronics": "2026-11-04",
@@ -1556,7 +1596,13 @@
     "Dr. Dennis Gross Hyaluronic Marine Oil-Free Moisture Cushion (1.7 fl oz)": "2026-12-02",
     "Dr. Dennis Gross DermInfusions Fill + Repair Serum (1 fl oz)": "2026-12-02",
     "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz)": "2026-12-02",
-    "Dyson Airwrap Multi-Styler": "2026-12-02"
+    "Dyson Airwrap Multi-Styler": "2026-12-02",
+    "Tata Harper Retinoic Nutrient Face": "2026-12-03",
+    "Skincare add-on ASIN B0BS9ZR6H6": "2026-12-03",
+    "Skincare add-on ASIN B00YP3X5UU": "2026-12-03",
+    "Estee Lauder Multi Effect Tri Peptide Combination": "2026-12-03",
+    "Skincare add-on ASIN B093W7CDWD": "2026-12-03",
+    "Skincare add-on ASIN B0C34XVJBY": "2026-12-03"
   },
   "titles_used": [
     "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
@@ -1837,7 +1883,13 @@
     "{P} Explained: What You Are Really Paying For",
     "{A} {P} Review: What I Would Check Before Buying",
     "{P} for {AUD}: An Honest Buying Guide",
-    "{P}: An Honest Look at the Trade-Offs"
+    "{P}: An Honest Look at the Trade-Offs",
+    "Choosing {A} {P} for {AUD}: Trade-Offs Included",
+    "Is {A} {P} Worth It? A Buyer's Assessment",
+    "{P} for {AUD}: Judging {FEAT} Honestly",
+    "{P} for {AUD}: Which Specs Actually Change Anything",
+    "{P} Review: Who It Is For and Who Should Skip It",
+    "Is {A} {P} Worth It for {AUD}? The Honest Answer"
   ],
   "last_publish_ts": null,
   "failures": {
@@ -1846,7 +1898,7 @@
     "last_error": null
   },
   "counters": {
-    "total_generated": 112,
+    "total_generated": 116,
     "total_published": 0
   },
   "blogger_titles": [
