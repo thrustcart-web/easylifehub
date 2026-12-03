@@ -125,6 +125,11 @@ class TestTopicPlanner(unittest.TestCase):
         self.assertEqual(topic_planner.standard_commission_for_niche("baby & kids"), ("Baby Products", 3.0))
         self.assertEqual(topic_planner.standard_commission_for_niche("electronics"), ("", 0.0))
 
+    def test_manual_placeholder_titles_are_not_used_for_article_topics(self):
+        self.assertTrue(topic_planner._is_unresolved_manual_product_name("Skincare add-on ASIN B001234567"))
+        self.assertTrue(topic_planner._is_unresolved_manual_product_name("Face Serum ASIN B001234567"))
+        self.assertFalse(topic_planner._is_unresolved_manual_product_name("Dr. Dennis Gross Vitamin C Cream"))
+
     def test_curated_catalogue_products_are_marked_manual_and_keep_supplied_asins(self):
         products = topic_planner.load_products()
         manual = [p for p in products if p.get("manual_verified")]
@@ -1432,6 +1437,12 @@ class TestAIPath(unittest.TestCase):
                 item["asin"] = f"B0TEST{index:04d}"
                 item["asin_verified"] = True
                 item["verified_product_title"] = item.get("display_name") or item.get("name")
+                item["availability_type"] = "IN_STOCK"
+                item["stock_source"] = "serpapi"
+                item["stock_checked_at"] = int(product_resolver.time.time())
+                item["price_usd"] = 75.0
+                item["price_checked_at"] = int(product_resolver.time.time())
+                item["price_source"] = "serpapi"
             return topic
 
         gen.resolve_topic_items = attach_verified_test_asins

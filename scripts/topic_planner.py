@@ -1032,7 +1032,7 @@ def mark_used(state: dict, topic: dict) -> None:
 def _is_unresolved_manual_product_name(value: str) -> bool:
     """Reject spreadsheet placeholders where the ASIN has no resolved title yet."""
     name = str(value or "").strip()
-    return bool(re.search(r"\\bASIN\\s+[A-Z0-9]{10}\\b", name, re.I))
+    return bool(re.search(r"\bASIN\s+[A-Z0-9]{10}\b", name, re.I))
 
 
 def manual_product_topics(state: dict | None = None, count: int = 6) -> list[dict]:
