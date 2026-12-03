@@ -902,7 +902,7 @@ function refillQueueIfLow() {
         !isPublished_(p.slug);
     }).length;
 
-    var threshold = Math.max(1, Number(cfg('REFILL_MIN_PENDING', '6')));
+    var threshold = Math.max(1, Number(cfg('REFILL_MIN_PENDING', '24')));
     var refillCount = Math.max(1, Math.min(12, Number(cfg('REFILL_COUNT', '12'))));
     Logger.log('Automatic refill check: pending=' + pending + ', threshold=' + threshold);
 
