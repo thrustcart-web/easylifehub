@@ -7,21 +7,28 @@
     "name": "Honest Trove"
   },
   "schedule": {
-    "daily_posts": 6,
+    "daily_posts": 12,
     "max_queue_size": 100,
     "publish_hours_local": [
-      9,
-      11,
-      13,
-      15,
-      17,
-      19
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22
     ],
     "jitter_minutes": 25,
-    "timezone": "Africa/Cairo"
+    "timezone": "Africa/Cairo",
+    "manual_posts_per_day": 4
   },
   "ramp": {
-    "_comment": "Immediate six-article generation target; staged ramp is disabled because the requested daily target is 6.",
+    "_comment": "Immediate 12-article daily target; staged ramp is disabled.",
     "enabled": false,
     "stages": [
       {
@@ -119,7 +126,7 @@
     "max_consecutive_failures": 3,
     "cooldown_hours": 24,
     "min_seconds_between_posts": 7200,
-    "max_posts_per_day_hard_cap": 6
+    "max_posts_per_day_hard_cap": 12
   },
   "categories": {
     "_comment": "Category hub page generation and publishing are disabled.",

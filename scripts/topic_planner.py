@@ -34,6 +34,34 @@ KEYWORDS_CSV = ROOT / "data" / "keywords.csv"
 
 TEMPLATES = ("review", "bestof", "comparison")
 
+# Conservative Amazon.com standard rates, based on the public Associates
+# Commission Income Statement. Only niches that map to an eligible standard
+# category at >=3% are enabled for the automatic (non-manual) path.
+# Source: https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ
+AMAZON_STANDARD_COMMISSION_BY_NICHE = {
+    "kitchen": ("Kitchen", 4.5),
+    "coffee & espresso": ("Kitchen", 4.5),
+    "car": ("Automotive", 4.5),
+    "baby & kids": ("Baby Products", 3.0),
+    "fitness": ("Sports", 3.0),
+    "garden": ("Lawn & Garden", 3.0),
+    "pets": ("Pets Products", 3.0),
+    "outdoor": ("Outdoors", 3.0),
+    "tools": ("Tools", 3.0),
+    "home cleaning": ("Home", 3.0),
+    "home decor": ("Home", 3.0),
+    "sleep": ("Home", 3.0),
+    "laundry & storage": ("Home", 3.0),
+    "fashion & accessories": ("Apparel & Accessories", 4.0),
+}
+
+
+def standard_commission_for_niche(niche: str) -> tuple[str, float]:
+    """Return a conservative published Amazon category rate, or (empty, 0)."""
+    return AMAZON_STANDARD_COMMISSION_BY_NICHE.get(
+        str(niche or "").strip().lower(), ("", 0.0)
+    )
+
 REVIEW_TITLE_PATTERNS = [
     # unqualified (only used when the row carries no audience/budget/feature)
     "{A} {P} Review: What I Would Check Before Buying",
@@ -289,6 +317,7 @@ def _item(variants: list[dict], base: str, niche: str, rng: random.Random,
         rng.choice(variants) if variants else {})
     pick = lambda key: next((v[key] for v in variants if v.get(key)), "")  # noqa: E731
     audience = variant.get("audience") or pick("audience")
+    commission_category, commission_rate = standard_commission_for_niche(niche)
     return {
         "name": kw.title_base(base),
         "display_name": kw.title_base(base),
@@ -301,6 +330,9 @@ def _item(variants: list[dict], base: str, niche: str, rng: random.Random,
         "feature": variant.get("feature") or pick("feature"),
         "audience": audience,
         "budget": variant.get("budget") or "",
+        "commission_rate_percent": commission_rate,
+        "commission_category": commission_category,
+        "commission_source": "Amazon.com Associates Standard Commission Income Statement",
         "_origin": "keywords.csv",
     }
 
@@ -798,24 +830,21 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
     eligible_products = [
         p for p in products
         if p.get("asin")
-        and (
-            p.get("manual_verified")
-            or (
-                p.get("commission_rate_percent", 0) >= min_commission
-                and (p.get("selection_override") or _safe_number(p.get("price")) > min_price)
-            )
-        )
+        and p.get("manual_verified") is not True
+        and p.get("commission_rate_percent", 0) >= min_commission
+        and (p.get("selection_override") or _safe_number(p.get("price")) > min_price)
     ]
     if require_explicit_rate and not eligible_products:
-        log.info("No catalogue products meet the explicit commission and price-selection rules; keyword-only topics are disabled.")
-        return []
+        log.info(
+            "No non-manual catalogue products qualify; continuing only with keyword niches "
+            "whose published Amazon standard commission is at least the configured minimum."
+        )
     fresh_products = [
         p for p in eligible_products
         if _cooled(p["name"], used, cooldown)
     ]
-    if require_explicit_rate and not fresh_products:
-        log.info("No unused catalogue products currently meet the commission and price rules; skipping unqualified keyword-only topics.")
-        return []
+    if require_explicit_rate and eligible_products and not fresh_products:
+        log.info("No unused non-manual catalogue products currently meet the price and commission rules; continuing with eligible keyword topics.")
 
     rng = random.Random(int(today().replace("-", "")) + len(generated_slugs) * 7)
     fresh_products.sort(key=lambda p: int(p.get("selection_priority", 0)), reverse=True)
@@ -970,6 +999,14 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
             }
             topic["slug"] = _make_slug("review", f"{base}|{entry['search_term']}|{title}", slugify(base, 40))
 
+        # Keyword topics are allowed only when their real Amazon category has
+        # a published standard commission rate at or above the configured floor.
+        if any(
+            _safe_number(item.get("commission_rate_percent")) < min_commission
+            for item in topic.get("items", [])
+        ):
+            continue
+
         title_key = _title_key(topic["title"])
         if topic["slug"] in generated_slugs or not title_key or title_key in seen_title_keys:
             continue
@@ -990,6 +1027,12 @@ def mark_used(state: dict, topic: dict) -> None:
         used[item.get("display_name") or item.get("name", "")] = stamp
         used[item.get("search_term", "")] = stamp
 
+
+
+def _is_unresolved_manual_product_name(value: str) -> bool:
+    """Reject spreadsheet placeholders where the ASIN has no resolved title yet."""
+    name = str(value or "").strip()
+    return bool(re.search(r"\\bASIN\\s+[A-Z0-9]{10}\\b", name, re.I))
 
 
 def manual_product_topics(state: dict | None = None, count: int = 6) -> list[dict]:
@@ -1050,6 +1093,7 @@ def manual_product_topics(state: dict | None = None, count: int = 6) -> list[dic
         if product.get("manual_verified") is True
         and product.get("strict_asin") is True
         and re.fullmatch(r"[A-Z0-9]{10}", str(product.get("asin") or "").upper())
+        and not _is_unresolved_manual_product_name(product.get("name", ""))
     ]
     products.sort(key=lambda product: int(product.get("selection_priority", 0)), reverse=True)
 

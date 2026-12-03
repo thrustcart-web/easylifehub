@@ -223,6 +223,10 @@ def _product_selection_problem(topic: dict, cfg: dict, require_live_price: bool)
         price = _selection_number(
             item.get("price_usd") if require_live_price else item.get("price")
         )
+        # Keyword-derived candidates do not have a price until the ASIN resolver
+        # finds the exact Amazon offer. Enforce the floor after that lookup.
+        if not require_live_price and price <= 0:
+            continue
         if price <= min_price:
             source_text = "verified live Amazon price" if require_live_price else "catalogue price"
             return f"{name}: {source_text} must be strictly above ${min_price:.2f}"
@@ -391,6 +395,22 @@ def run(count: int | None = None, mode: str = "auto", publish: str = "none",
             topics = manual_product_topics(state, count=remaining)
             log.info("Manual-only mode: selected %d verified catalogue products; no keyword-only fallback.",
                      len(topics))
+        elif focus == "mixed":
+            schedule_cfg = cfg.get("schedule", {})
+            daily_target = max(1, int(schedule_cfg.get("daily_posts", 12)))
+            daily_manual = max(0, min(daily_target, int(schedule_cfg.get("manual_posts_per_day", 4))))
+            manual_count = min(
+                remaining,
+                (remaining * daily_manual + daily_target // 2) // daily_target,
+            )
+            regular_count = max(0, remaining - manual_count)
+            manual_topics = manual_product_topics(state, count=manual_count) if manual_count else []
+            regular_topics = next_topics(state, count=regular_count) if regular_count else []
+            topics = manual_topics + regular_topics
+            log.info(
+                "Mixed batch plan: requested %d total = %d manual + %d regular; selected %d manual + %d regular.",
+                remaining, manual_count, regular_count, len(manual_topics), len(regular_topics),
+            )
         else:
             raise ValueError(f"Unsupported content focus: {focus}")
         if not topics:
@@ -503,7 +523,7 @@ def main(argv: list[str]) -> int:
     parser.add_argument("--publish", choices=["none", "blogger"], default="none")
     parser.add_argument("--dry-run", action="store_true", help="generate only, no state/publish side effects on Blogger")
     parser.add_argument("--no-seed", action="store_true", help="skip the bundled hand-written articles")
-    parser.add_argument("--focus", choices=["general", "monitor_arm", "manual_products"], default="general",
+    parser.add_argument("--focus", choices=["general", "monitor_arm", "manual_products", "mixed"], default="general",
                         help="optional curated topic focus; monitor_arm produces long-form articles")
     parser.add_argument("--stats", action="store_true")
     parser.add_argument("--ramp", action="store_true",

@@ -31,15 +31,16 @@ var DEFAULTS = {
   QUEUE_DIR:     'content/queue',
   BLOG_ID:       'PUT_YOUR_BLOGGER_BLOG_ID_HERE',
   SA_JSON:       '',                 // full contents of the service-account .json
-  POST_HOURS:    '9,11,13,15,17,19',          // local hours, comma separated
-  MAX_PER_DAY:   '6',
+  POST_HOURS:    '0,2,4,6,8,10,12,14,16,18,20,22', // every two hours
+  MAX_PER_DAY:   '12',
+  MANUAL_PER_DAY: '4',
   JITTER_MAX:    '240',              // random 0-4 min delay; Utilities.sleep is capped at 5 min
   NOTIFY_EMAIL:  '',                 // blank = your Google account email
   TZ:            'Africa/Cairo',
   MIN_GAP_HOURS: '2',
   GITHUB_REPO: 'thrustcart-web/easylifehub',
-  REFILL_MIN_PENDING: '12',
-  REFILL_COUNT: '6',
+  REFILL_MIN_PENDING: '24',
+  REFILL_COUNT: '12',
   REFILL_COOLDOWN_HOURS: '12',
   AUTOMATION_ENABLED: 'false',   // keep scheduled publishing/refill off until explicitly approved
   // ---- category hub + related posts (topical authority plumbing) ----
@@ -94,6 +95,37 @@ function setup() {
   Logger.log('');
   Logger.log('Next: run testConnection(), then createQueuePreviewDraft() for a Blogger draft.');
   Logger.log('Scheduled publishing/refill remain DISABLED until AUTOMATION_ENABLED is explicitly set to true.');
+}
+
+
+/**
+ * Apply the 12/day publishing plan to existing Script Properties.
+ * Existing hourly publisher and 4-hour refill triggers are reused; none are recreated.
+ */
+function apply12PostDailyPlan() {
+  var values = {
+    POST_HOURS: '0,2,4,6,8,10,12,14,16,18,20,22',
+    MAX_PER_DAY: '12',
+    MANUAL_PER_DAY: '4',
+    MIN_GAP_HOURS: '2',
+    REFILL_MIN_PENDING: '24',
+    REFILL_COUNT: '12',
+    REFILL_COOLDOWN_HOURS: '12'
+  };
+  Object.keys(values).forEach(function (key) {
+    P.setProperty(key, values[key]);
+    Logger.log(key + ' = ' + values[key]);
+  });
+  var triggers = ScriptApp.getProjectTriggers();
+  var publisherExists = triggers.some(function (trigger) {
+    return trigger.getHandlerFunction() === 'publishScheduled';
+  });
+  var refillExists = triggers.some(function (trigger) {
+    return trigger.getHandlerFunction() === 'refillQueueIfLow';
+  });
+  Logger.log('Existing publishScheduled trigger: ' + (publisherExists ? 'FOUND' : 'MISSING'));
+  Logger.log('Existing refillQueueIfLow trigger: ' + (refillExists ? 'FOUND' : 'MISSING'));
+  Logger.log('Daily target set to 12 posts: 4 manual + 8 regular. No triggers were created.');
 }
 
 function cfg(key, fallback) {
@@ -496,6 +528,30 @@ function lastPublishTime_() {
   return list.length ? new Date(list[list.length - 1].ts).getTime() : 0;
 }
 
+/** Classify an article as manual only when every linked product came from the user's ASIN catalogue. */
+function isManualArticle_(meta) {
+  var items = (meta && meta.items) || [];
+  return items.length > 0 && items.every(function (item) {
+    return item && item.manual_verified === true;
+  });
+}
+
+/** Count today's manually curated publications, including legacy rows by queue metadata. */
+function countPublishedManualToday_(queuePosts) {
+  var today = Utilities.formatDate(new Date(), cfg('TZ'), 'yyyy-MM-dd');
+  var bySlug = {};
+  (queuePosts || []).forEach(function (meta) {
+    if (meta && meta.slug) bySlug[String(meta.slug)] = meta;
+  });
+  return getPublished_().filter(function (post) {
+    if (!post || String(post.ts || '').indexOf(today) !== 0) return false;
+    if (post.manual_verified === true) return true;
+    if (post.manual_verified === false) return false;
+    return isManualArticle_(bySlug[String(post.slug || '')]);
+  }).length;
+}
+
+
 function parseJsonArrayProperty_(name) {
   try {
     var value = JSON.parse(P.getProperty(name) || '[]');
@@ -659,7 +715,7 @@ function publishScheduled() {
 }
 
 function publishNext_(howMany) {
-  var maxPerDay = Number(cfg('MAX_PER_DAY') || 3);
+  var maxPerDay = Math.max(1, Math.min(12, Number(cfg('MAX_PER_DAY') || 12)));
   var alreadyToday = countPublishedToday_();
   if (alreadyToday >= maxPerDay) { Logger.log('Daily cap reached (' + alreadyToday + '/' + maxPerDay + ').'); return 0; }
 
@@ -671,7 +727,25 @@ function publishNext_(howMany) {
 
   var index = fetchJson_(cfg('RAW_BASE') + '/' + cfg('QUEUE_DIR') + '/index.json');
   var posts = index.posts || [];
+  var manualPerDay = Math.max(0, Math.min(maxPerDay, Number(cfg('MANUAL_PER_DAY') || 4)));
+  var manualAlreadyToday = countPublishedManualToday_(posts);
+  var manualTargetForNext = Math.min(
+    manualPerDay,
+    Math.ceil((alreadyToday + 1) * manualPerDay / maxPerDay)
+  );
+  var preferManual = manualAlreadyToday < manualTargetForNext;
+  Logger.log(
+    'Daily mix: total=' + alreadyToday + '/' + maxPerDay +
+    ', manual=' + manualAlreadyToday + '/' + manualPerDay +
+    ', next required type=' + (preferManual ? 'MANUAL' : 'REGULAR')
+  );
+
+  // Keep selection priority within each type, but never consume a regular slot
+  // when the next scheduled slot is due for a manual article (or vice versa).
   posts.sort(function (a, b) {
+    var aPreferred = isManualArticle_(a) === preferManual ? 0 : 1;
+    var bPreferred = isManualArticle_(b) === preferManual ? 0 : 1;
+    if (aPreferred !== bPreferred) return aPreferred - bPreferred;
     return Number(b && b.selection_priority || 0) - Number(a && a.selection_priority || 0);
   });
   Logger.log('Queue size: ' + posts.length);
@@ -696,6 +770,10 @@ function publishNext_(howMany) {
     }
     if (meta.review_required === true) {
       Logger.log('Skipping article pending editorial review: ' + meta.slug);
+      continue;
+    }
+    if (isManualArticle_(meta) !== preferManual) {
+      Logger.log('Skipping article to preserve the daily manual/regular mix: ' + meta.slug);
       continue;
     }
     if (!productLinksReady_(meta)) {
@@ -727,8 +805,9 @@ function publishNext_(howMany) {
 
     html = sanitizePostHtml_(html);
     var post = insertPost_(meta.title, html, labels);
-    // bonuses - never allowed to break the publish itself
+    var manualArticle = isManualArticle_(meta);
 
+    // bonuses - never allowed to break the publish itself
     var published = getPublished_();
     published.push({
       slug: meta.slug,
@@ -739,7 +818,8 @@ function publishNext_(howMany) {
       category: meta.category_label || '',
       ts: Utilities.formatDate(new Date(), cfg('TZ'), 'yyyy-MM-dd HH:mm:ss'),
       words: meta.words || 0,
-      source: meta.source || ''
+      source: meta.source || '',
+      manual_verified: manualArticle
     });
     setPublished_(published);
     reserveArticleProducts_(meta, reserved);
@@ -747,18 +827,17 @@ function publishNext_(howMany) {
     if (titleKey) existingTitleKeys[titleKey] = true;
     recordSuccess_();
     done++;
-    Logger.log('PUBLISHED: ' + meta.title + ' -> ' + post.url);
+    Logger.log('PUBLISHED (' + (manualArticle ? 'MANUAL' : 'REGULAR') + '): ' + meta.title + ' -> ' + post.url);
     notifyOnSuccess_(meta, post);
     if (done < howMany) Utilities.sleep(20000 + Math.floor(Math.random() * 40000));
   }
 
   if (done === 0) {
-    Logger.log('Nothing new to publish. Queue may be empty or already fully published.');
+    Logger.log('Nothing eligible to publish in the required daily mix slot.');
     if (posts.length === 0) notify_('queue is empty', 'The GitHub queue has no articles. Check the generate-daily workflow.');
   }
   return done;
 }
-
 function notifyOnSuccess_(meta, post) {
   if (String(cfg('NOTIFY_ON_SUCCESS') || 'false') !== 'true') return;
   notify_('published: ' + meta.title, post.url);
@@ -824,7 +903,7 @@ function refillQueueIfLow() {
     }).length;
 
     var threshold = Math.max(1, Number(cfg('REFILL_MIN_PENDING', '6')));
-    var refillCount = Math.max(1, Math.min(6, Number(cfg('REFILL_COUNT', '6'))));
+    var refillCount = Math.max(1, Math.min(12, Number(cfg('REFILL_COUNT', '12'))));
     Logger.log('Automatic refill check: pending=' + pending + ', threshold=' + threshold);
 
     if (pending >= threshold) {
@@ -864,7 +943,8 @@ function refillQueueIfLow() {
           mode: 'auto',
           // Refill uses SerpApi first. Apify is a separately guarded fallback;
           // the GitHub spend variables must also allow each paid provider.
-          allow_paid_lookup: true
+          allow_paid_lookup: true,
+          focus: 'mixed'
         }
       }),
       muteHttpExceptions: true
@@ -2197,6 +2277,7 @@ function status() {
   try {
     var index = fetchJson_(cfg('RAW_BASE') + '/' + cfg('QUEUE_DIR') + '/index.json');
     var allPosts = index.posts || [];
+    Logger.log('Manual published today: ' + countPublishedManualToday_(allPosts) + ' / ' + cfg('MANUAL_PER_DAY', '4'));
     var pending = allPosts.filter(function (p) {
       return p && p.slug && Number(p.layout_version || 0) >= 4 && p.review_required !== true && productLinksReady_(p) && !isPublished_(p.slug);
     }).length;

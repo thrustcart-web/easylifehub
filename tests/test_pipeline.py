@@ -120,10 +120,16 @@ class TestTopicPlanner(unittest.TestCase):
     def test_title_key_is_empty_for_empty_title(self):
         self.assertEqual(topic_planner._title_key(""), "")
 
+    def test_automatic_keyword_commission_uses_only_supported_standard_categories(self):
+        self.assertEqual(topic_planner.standard_commission_for_niche("kitchen"), ("Kitchen", 4.5))
+        self.assertEqual(topic_planner.standard_commission_for_niche("baby & kids"), ("Baby Products", 3.0))
+        self.assertEqual(topic_planner.standard_commission_for_niche("electronics"), ("", 0.0))
+
     def test_curated_catalogue_products_are_marked_manual_and_keep_supplied_asins(self):
         products = topic_planner.load_products()
         manual = [p for p in products if p.get("manual_verified")]
-        self.assertEqual(len(manual), 29)
+        self.assertEqual(len(manual), 263)
+        self.assertEqual(len({p["asin"] for p in manual}), 263)
         self.assertTrue(all(p.get("strict_asin") for p in manual))
         t3 = next(p for p in manual if p["name"] == "T3 Featherweight 2 Hair Dryer")
         self.assertEqual(t3["asin"], "B00BIGARH6")
@@ -300,6 +306,11 @@ class TestProductSelectionRules(unittest.TestCase):
     def test_future_product_below_3_percent_is_rejected(self):
         topic = {"items": [{"name": "Low commission item", "commission_rate_percent": 2.99, "price": 100}]}
         self.assertIn("below 3%", generate_mod._product_selection_problem(topic, self.cfg, False))
+
+    def test_keyword_candidate_defers_price_floor_until_after_asin_resolution(self):
+        topic = {"items": [{"name": "Kitchen product", "commission_rate_percent": 4.5}]}
+        self.assertEqual(generate_mod._product_selection_problem(topic, self.cfg, False), "")
+        self.assertIn("strictly above", generate_mod._product_selection_problem(topic, self.cfg, True))
 
 
 class TestMonitorArmFocus(unittest.TestCase):
