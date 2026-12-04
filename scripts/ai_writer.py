@@ -328,11 +328,15 @@ def build_prompts(topic: dict, cfg: dict) -> tuple[str, str]:
     planned_title = topic.get("title", "")
     research_notes = topic.get("tavily_research_notes") or []
     research_text = "\n".join(
-        f"- Product: {note.get('matched_product', '')}; source type: external reference; "
-        f"domain: {note.get('source_domain', '')}; supported details: {note.get('facts', '')}"
+        f"- Product: {note.get('matched_product', '')}; source type: {note.get('source_type', 'external reference')}; "
+        f"source title: {note.get('source_title', '')}; domain: {note.get('source_domain', '')}; "
+        f"search excerpt: {note.get('facts', '')}"
         for note in research_notes[:4]
     ) or "No matching supplemental research was returned. Do not infer missing product-specific facts."
     user = f"""{_template_brief(topic['template'], items, topic)}
+
+EDITORIAL STRATEGY (apply this brief to the article; it is a planning aid, not permission to invent facts):
+{build_editorial_brief(topic)}
 
 REQUIRED TITLE (use verbatim as the "title" value): "{planned_title}"
 
@@ -343,9 +347,9 @@ category-selection principles, but clearly distinguish those principles from fac
 If a verified Amazon listing title is supplied, treat its wording as the only confirmed product-specific listing evidence; do not infer materials, dimensions, compatibility, performance, warranty, included accessories, safety, or test results from a name or category. If verified source notes are supplied, rely only on those notes for product-specific claims:
 {chr(10).join(fields)}
 
-SUPPLEMENTAL TAVILY RESEARCH NOTES (third-party context only; never proof of Amazon availability):
+SUPPLEMENTAL TAVILY RESEARCH NOTES (search excerpts; not proof of Amazon availability and not a substitute for reading the complete source):
 {research_text}
-Use these notes only for the exact matching product/model and only for facts stated explicitly. Do not mention source URLs, prices, stock status, ratings, customer reviews, or unsupported details.
+Prioritise potential official/manufacturer/support material over independent references. Use only details clearly tied to the exact product/model. Treat an ambiguous excerpt as a reason to tell the reader what to verify, not as a product fact. Do not mention source URLs, prices, stock status, ratings, customer reviews, or unsupported details.
 
 Niche: {topic.get('niche', 'general')}
 
