@@ -27,6 +27,7 @@ from collections import defaultdict
 from datetime import datetime, timedelta
 
 import keywords as kw
+from review_framework import decorate_topic
 from util import ROOT, load_state, read_csv_rows, slugify, stable_id, today, log
 
 PRODUCTS_CSV = ROOT / "data" / "products.csv"
@@ -894,7 +895,8 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
             title_key = _title_key(topic["title"])
             if topic["slug"] in generated_slugs or not title_key or title_key in seen_title_keys:
                 continue
-            topics.append(topic)
+            topic = decorate_topic(topic)
+        topics.append(topic)
             seen_titles.add(topic["title"].strip().lower())
             seen_title_keys.add(title_key)
             recent_templates.append("review")
@@ -1137,6 +1139,7 @@ def manual_product_topics(state: dict | None = None, count: int = 6) -> list[dic
         })
         seen_titles.add(title.strip().lower())
         seen_title_keys.add(title_key)
+        topics[-1] = decorate_topic(topics[-1])
         reserved_asins.add(asin)
         reserved_parents.add(parent_asin)
         if len(topics) >= limit:
