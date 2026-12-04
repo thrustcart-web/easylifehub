@@ -43,14 +43,13 @@ def decorate_topic(topic: dict) -> dict:
     }.get(template, "supporting-article")
     topic["search_intent"] = intent
     topic["editorial_framework_version"] = FRAMEWORK_VERSION
-    topic.setdefault("editorial_brief", build_editorial_brief(topic))
     return topic
 
 
 def build_editorial_brief(topic: dict) -> str:
     """Create a concise, topic-specific brief using reader-first review principles."""
     template = _text(topic.get("template") or "review").lower()
-    keyword = _text(topic.get("keyword") or "")
+    keyword = _text(topic.get("primary_query") or topic.get("keyword") or "")
     niche = _text(topic.get("niche") or "general")
     family = _text(topic.get("family") or keyword)
     intent = _text(topic.get("search_intent") or "commercial-investigation")
