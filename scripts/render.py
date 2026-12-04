@@ -18,6 +18,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
 from affiliate import Affiliate, inline_affiliate_links
+from review_framework import FRAMEWORK_VERSION, research_source_manifest
 from util import QUEUE_DIR, log, slugify, word_count
 
 
@@ -200,16 +201,22 @@ def _toc(sections: list[dict]) -> str:
 
 
 def _pros_cons(article: dict) -> str:
-    pros = "".join(f"<li>{p}</li>" for p in article.get("pros", []))
-    cons = "".join(f"<li>{c}</li>" for c in article.get("cons", []))
+    pros = "".join(
+        f"<li>{_clean_post_fragment(p)}</li>"
+        for p in article.get("pros", []) if _clean_post_fragment(p)
+    )
+    cons = "".join(
+        f"<li>{_clean_post_fragment(p)}</li>"
+        for p in article.get("cons", []) if _clean_post_fragment(p)
+    )
     if not pros and not cons:
         return ""
-    return (
-        '<div class="pc-grid">'
-        f'<div class="pc-col pros"><div class="pc-title">What works</div><ul>{pros}</ul></div>'
-        f'<div class="pc-col cons"><div class="pc-title">What does not</div><ul>{cons}</ul></div>'
-        "</div>"
-    )
+    columns = []
+    if pros:
+        columns.append(f'<div class="pc-col pros"><div class="pc-title">Potential benefits</div><ul>{pros}</ul></div>')
+    if cons:
+        columns.append(f'<div class="pc-col cons"><div class="pc-title">Points to check</div><ul>{cons}</ul></div>')
+    return '<div class="pc-grid">' + "".join(columns) + "</div>"
 
 
 def _comparison_table(rows: list[dict], items: list[dict]) -> str:
@@ -256,9 +263,16 @@ def _faq_html(article: dict) -> str:
     if not faq:
         return ""
     blocks = "".join(
-        f'<details><summary>{_esc(item["q"])}</summary><p>{item["a"]}</p></details>' for item in faq
+        f'<details><summary>{_esc(item["q"])}</summary><p>{_clean_post_fragment(item["a"])}</p></details>'
+        for item in faq if isinstance(item, dict) and item.get("q") and item.get("a")
     )
-    return f'<section class="faq"><h2>Questions buyers actually ask</h2>{blocks}</section>'
+    return (
+        '<section class="faq">'
+        '<h2 style="background-color: #f1f3f4; padding: 10px 15px; '
+        'border-left: 5px solid #2e7d32; font-size: 20px; color: #202124; '
+        'margin-top: 30px; margin-bottom: 15px;">Questions Buyers Ask</h2>'
+        + blocks + "</section>"
+    ) if blocks else ""
 
 
 def _jsonld(article: dict, topic: dict, aff: Affiliate, cfg: dict) -> str:
@@ -394,6 +408,10 @@ def render_html(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: str
     if not middle_cta_added:
         parts.append(_amazon_cta_block(items, aff))
 
+    pros_cons_html = _pros_cons(article)
+    if pros_cons_html:
+        parts.append(pros_cons_html)
+
     parts.append(
         '<h2 style="background-color: #f1f3f4; padding: 10px 15px; '
         'border-left: 5px solid #2e7d32; font-size: 20px; color: #202124; '
@@ -408,6 +426,10 @@ def render_html(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: str
         ]
     for paragraph in audience_fit[:2]:
         parts.append(f"<p>{paragraph}</p>")
+
+    faq_html = _faq_html(article)
+    if faq_html:
+        parts.append(faq_html)
 
     parts.append(
         '<h2 style="background-color: #f1f3f4; padding: 10px 15px; '
@@ -480,7 +502,15 @@ def save_article(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: st
         "source": article.get("_source"),
         "provider": article.get("_provider", ""),
         "words": word_count(html),
-        "selection_policy_version": 1,
+        "selection_policy_version": 2,
+        "editorial_framework_version": topic.get("editorial_framework_version") or FRAMEWORK_VERSION,
+        "cluster_id": topic.get("cluster_id", ""),
+        "cluster_name": topic.get("cluster_name", ""),
+        "cluster_role": topic.get("cluster_role", ""),
+        "search_intent": topic.get("search_intent", ""),
+        "research_sources": research_source_manifest(topic),
+        "research_note_count": len(topic.get("tavily_research_notes") or []),
+        "faq_count": len(article.get("faq") or []),
         "selection_priority": max(
             (int(i.get("selection_priority") or 0) for i in topic.get("items", [])),
             default=0,
