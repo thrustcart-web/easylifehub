@@ -274,7 +274,24 @@ def build_levoit_official_specs_article() -> dict:
         ],
         "pros": [],
         "cons": [],
-        "faq": [],
+        "faq": [
+            {
+                "q": "What room size should be used when assessing the Core 300-P?",
+                "a": "LEVOIT lists 1,066 square feet at one air change per hour and 222 square feet at 4.8 air changes per hour. The smaller figure is the more relevant reference when frequent air cleaning is the goal."
+            },
+            {
+                "q": "Can the Core 300-P be used with any household electrical outlet?",
+                "a": "The published electrical rating is AC 120 volts at 60 hertz. Check the supply voltage and plug requirements in your country before choosing a location or connecting the purifier."
+            },
+            {
+                "q": "What does the three-stage filter do?",
+                "a": "The pre-filter catches larger particles, the particle-filter stage targets airborne material such as dust and pollen, and the activated-carbon stage helps address selected odours and household gases."
+            },
+            {
+                "q": "How should a replacement filter be selected?",
+                "a": "Confirm that the replacement is specifically listed as compatible with the Core 300-P. Do not assume that a filter for another purifier in the same brand family will fit."
+            }
+        ],
         "_source": "manual:official_specs",
         "_provider": "levoit_official_product_information",
         "_editorial_approved": True
