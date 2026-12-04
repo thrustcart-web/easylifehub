@@ -1,0 +1,45 @@
+{
+  "slug": "review-nuface-hydrating-aqua-gel-activator-10-f-88ee0b5ffa55",
+  "title": "NuFACE Hydrating Aqua Gel Activator (10 fl oz): The Questions Worth Asking First",
+  "meta_description": "Find out if the NuFACE Hydrating Aqua Gel Activator (10 fl oz) suits your skin type, works with your NuFACE device, and fits into your routine before you buy.",
+  "template": "review",
+  "niche": "beauty & skincare",
+  "keyword": "NuFACE Hydrating Aqua Gel Activator (10 fl oz)",
+  "labels": [
+    "Reviews",
+    "Beauty & Skincare"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 555,
+  "selection_policy_version": 1,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "NuFACE Hydrating Aqua Gel Activator (10 fl oz)",
+      "asin": "B0CRXC2V1Q",
+      "asin_verified": true,
+      "verified_product_title": "NuFACE Hydrating Aqua Gel Activator (10 fl oz)",
+      "parent_asin": "B0CRXC2V1Q",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796379510,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 10.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "NuFACE Hydrating Aqua Gel Activator (10 fl oz)",
+      "url": "https://www.amazon.com/dp/B0CRXC2V1Q?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-nuface-hydrating-aqua-gel-activator-10-f-88ee0b5ffa55.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

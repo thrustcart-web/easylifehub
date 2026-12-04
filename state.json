@@ -1070,6 +1070,42 @@
       "ts": "2026-12-03T18:18:38Z",
       "source": "ai:groq",
       "words": 579
+    },
+    {
+      "slug": "review-nuface-fix-line-smoothing-device-cc3033444fd5",
+      "title": "NuFACE FIX Line Smoothing Device Review: What I Would Check Before Buying",
+      "template": "review",
+      "keyword": "NuFACE FIX Line Smoothing Device",
+      "ts": "2026-12-04T10:13:45Z",
+      "source": "ai:groq",
+      "words": 627
+    },
+    {
+      "slug": "review-nuface-super-peptide-booster-serum-1-fl-17507033c9cd",
+      "title": "NuFACE Super Peptide Booster Serum (1 fl oz): An Honest Look at the Trade-Offs",
+      "template": "review",
+      "keyword": "NuFACE Super Peptide Booster Serum (1 fl oz)",
+      "ts": "2026-12-04T10:18:30Z",
+      "source": "ai:gemini",
+      "words": 606
+    },
+    {
+      "slug": "review-nuface-hydrating-aqua-gel-activator-10-f-88ee0b5ffa55",
+      "title": "NuFACE Hydrating Aqua Gel Activator (10 fl oz): The Questions Worth Asking First",
+      "template": "review",
+      "keyword": "NuFACE Hydrating Aqua Gel Activator (10 fl oz)",
+      "ts": "2026-12-04T10:18:38Z",
+      "source": "ai:groq",
+      "words": 555
+    },
+    {
+      "slug": "review-t3-cura-luxe-digital-ionic-professional-020d823ad9e6",
+      "title": "Before You Buy T3 Cura LUXE Digital Ionic Professional Hair Dryer: The Honest Version",
+      "template": "review",
+      "keyword": "T3 Cura LUXE Digital Ionic Professional Hair Dryer",
+      "ts": "2026-12-04T10:19:42Z",
+      "source": "ai:gemini",
+      "words": 625
     }
   ],
   "published": [],
@@ -1192,7 +1228,11 @@
     "review-skincare-add-on-asin-b093w7cdwd-fa96abeee220",
     "review-dr-dennis-gross-alpha-beta-pore-perfecti-b6f8e7528f15",
     "review-dyson-co-anda2x-multi-styler-3eaef5aa34b5",
-    "review-nuface-trinity-facial-toning-device-star-4e697aa4bb0d"
+    "review-nuface-trinity-facial-toning-device-star-4e697aa4bb0d",
+    "review-nuface-fix-line-smoothing-device-cc3033444fd5",
+    "review-nuface-super-peptide-booster-serum-1-fl-17507033c9cd",
+    "review-nuface-hydrating-aqua-gel-activator-10-f-88ee0b5ffa55",
+    "review-t3-cura-luxe-digital-ionic-professional-020d823ad9e6"
   ],
   "keywords_used": {
     "Electronics": "2026-11-04",
@@ -1635,7 +1675,11 @@
     "Skincare add-on ASIN B0C34XVJBY": "2026-12-03",
     "Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel (7.5 fl oz)": "2026-12-03",
     "Dyson Co-anda2x Multi-Styler": "2026-12-03",
-    "NuFACE Trinity Facial Toning Device (Starter Kit)": "2026-12-03"
+    "NuFACE Trinity Facial Toning Device (Starter Kit)": "2026-12-03",
+    "NuFACE FIX Line Smoothing Device": "2026-12-04",
+    "NuFACE Super Peptide Booster Serum (1 fl oz)": "2026-12-04",
+    "NuFACE Hydrating Aqua Gel Activator (10 fl oz)": "2026-12-04",
+    "T3 Cura LUXE Digital Ionic Professional Hair Dryer": "2026-12-04"
   },
   "titles_used": [
     "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
@@ -1944,7 +1988,19 @@
     "{A} vs {B}: Deciding Between Two Good Options",
     "{A} vs {B}: Which One Should You Actually Buy?",
     "Before You Buy {A} {P} for {AUD}: Read This",
-    "{P} for {AUD}: Which Specs Actually Change Anything"
+    "{P} for {AUD}: Which Specs Actually Change Anything",
+    "{P} Review: What I Would Check Before Buying",
+    "{P}: An Honest Look at the Trade-Offs",
+    "{P}: The Questions Worth Asking First",
+    "Before You Buy {A} {P}: The Honest Version",
+    "Best {P} for {AUD}: What Actually Matters",
+    "{N} {F} Tested Against the Same Checklist",
+    "{P} Review: Who It Is For and Who Should Skip It",
+    "{A} or {B}? The Honest Comparison",
+    "Which {F}{AUD} Is Right for You? {N} Compared",
+    "{A} {P} Review: What I Would Check Before Buying",
+    "{F} Roundup: {N} Picks With the Trade-Offs Stated",
+    "Is {A} {P} Worth It? A Buyer's Assessment"
   ],
   "last_publish_ts": null,
   "failures": {
@@ -1953,7 +2009,7 @@
     "last_error": null
   },
   "counters": {
-    "total_generated": 119,
+    "total_generated": 123,
     "total_published": 0
   },
   "blogger_titles": [

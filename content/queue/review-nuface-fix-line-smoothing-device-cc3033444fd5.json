@@ -1,0 +1,45 @@
+{
+  "slug": "review-nuface-fix-line-smoothing-device-cc3033444fd5",
+  "title": "NuFACE FIX Line Smoothing Device Review: What I Would Check Before Buying",
+  "meta_description": "Check the key aspects of the NuFACE FIX Line Smoothing Device—features, design, setup and upkeep—so you know if it fits your skin‑care daily routine.",
+  "template": "review",
+  "niche": "beauty devices",
+  "keyword": "NuFACE FIX Line Smoothing Device",
+  "labels": [
+    "Reviews",
+    "Beauty Devices"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 627,
+  "selection_policy_version": 1,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "NuFACE FIX Line Smoothing Device",
+      "asin": "B08BN5HNH6",
+      "asin_verified": true,
+      "verified_product_title": "NuFACE FIX Line Smoothing Device",
+      "parent_asin": "B08BN5HNH6",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796379214,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 10.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "NuFACE FIX Line Smoothing Device",
+      "url": "https://www.amazon.com/dp/B08BN5HNH6?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-nuface-fix-line-smoothing-device-cc3033444fd5.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "review-nuface-super-peptide-booster-serum-1-fl-17507033c9cd",
+  "title": "NuFACE Super Peptide Booster Serum (1 fl oz): An Honest Look at the Trade-Offs",
+  "meta_description": "Evaluating the NuFACE Super Peptide Booster Serum (1 fl oz). Discover how its conductive formula integrates into microcurrent routines and everyday skincare.",
+  "template": "review",
+  "niche": "beauty & skincare",
+  "keyword": "NuFACE Super Peptide Booster Serum (1 fl oz)",
+  "labels": [
+    "Reviews",
+    "Beauty & Skincare"
+  ],
+  "source": "ai:gemini",
+  "provider": "gemini",
+  "words": 606,
+  "selection_policy_version": 1,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "NuFACE Super Peptide Booster Serum (1 fl oz)",
+      "asin": "B08JRYCR1C",
+      "asin_verified": true,
+      "verified_product_title": "NuFACE Super Peptide Booster Serum (1 fl oz)",
+      "parent_asin": "B08JRYCR1C",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796379225,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 10.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "NuFACE Super Peptide Booster Serum (1 fl oz)",
+      "url": "https://www.amazon.com/dp/B08JRYCR1C?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-nuface-super-peptide-booster-serum-1-fl-17507033c9cd.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}
