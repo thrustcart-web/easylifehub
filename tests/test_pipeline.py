@@ -133,11 +133,29 @@ class TestTopicPlanner(unittest.TestCase):
     def test_curated_catalogue_products_are_marked_manual_and_keep_supplied_asins(self):
         products = topic_planner.load_products()
         manual = [p for p in products if p.get("manual_verified")]
-        self.assertEqual(len(manual), 466)
-        self.assertEqual(len({p["asin"] for p in manual}), 466)
+        self.assertEqual(len(manual), 482)
+        self.assertEqual(len({p["asin"] for p in manual}), 482)
         self.assertTrue(all(p.get("strict_asin") for p in manual))
         t3 = next(p for p in manual if p["name"] == "T3 Featherweight 2 Hair Dryer")
         self.assertEqual(t3["asin"], "B00BIGARH6")
+
+    def test_latest_user_asins_are_recorded_once_and_unresolved_titles_are_held(self):
+        products = {p["asin"]: p for p in topic_planner.load_products()}
+        requested = [
+            "B0DB3WWJD8", "B0FC3M9ZC1", "B0HNKRJ783", "B08NCRHNW9",
+            "B09YW1BN1X", "B0G4Q5285V", "B0HFBFTXBS", "B0DDMY1T5N",
+            "B0GSS87LLZ", "B0BRLFBZCK", "B07BH28VBB", "B0BS4HST6J",
+            "B005NQRPFO", "B0FPT69WY2", "B09YW138WK", "B0CDF3T3JS",
+            "B0CDF3MQKG", "B0DB48HTRX", "B0HGBY1HJ2",
+        ]
+        self.assertTrue(all(asin in products for asin in requested))
+        self.assertEqual(len([asin for asin in requested if products[asin]["manual_verified"]]), 19)
+        self.assertEqual(len([asin for asin in requested if products[asin]["strict_asin"]]), 19)
+        self.assertEqual(products["B07BH28VBB"]["name"], "ELEMIS Dynamic Resurfacing Facial Pads")
+        self.assertEqual(products["B0BS4HST6J"]["name"], "OneSkin OS-01 PREP Facial Cleanser, Gentle Exfoliating Gel (6.76 fl oz)")
+        for asin in ("B0HNKRJ783", "B0GSS87LLZ", "B0HGBY1HJ2"):
+            self.assertTrue(topic_planner._is_unresolved_manual_product_name(products[asin]["name"]))
+            self.assertEqual(products[asin]["selection_priority"], 200)
 
     def test_manual_product_topics_only_uses_curated_asins_and_caps_batch_at_six(self):
         products = [
