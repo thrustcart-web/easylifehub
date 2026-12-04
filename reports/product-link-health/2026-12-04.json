@@ -1,0 +1,1371 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2026-12-04",
+  "created_at": "2026-12-04T04:33:51.678267+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 90,
+  "unique_products_found": 74,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 0,
+  "external_out_of_stock_signals": 0,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B0CP2XN8N3",
+      "product_name": "View Cutting Mat on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Crafts & Hobbies: 3 Candidates Judged on the Same Criteria",
+          "url": "https://www.honesttrove.com/2026/11/crafts-hobbies-3-candidates-judged-on.html",
+          "published": "2026-11-24T03:24:13.099-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Cutting Mat with Dual Measurements is a Great Sewing Partner",
+          "url": "https://www.youtube.com/watch?v=hejayktnqFw",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Choose from five sizes in this line of quality durable cutting mats built tough and built to lay flat on your surface helping you produce"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "teslamotorsclub.com",
+          "title": "Vendor - System Motorsports - Authorized Master Distributor + Retailer for Rays Engineering / Volk Racing / Advan / BBS / Work / SSR - Official Product Thread | Tesla Motors Club",
+          "url": "https://teslamotorsclub.com/tmc/threads/system-motorsports-authorized-master-distributor-retailer-for-rays-engineering-volk-racing-advan-bbs-work-ssr-official-product-thread.267888",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "IMG_3250 2.JPG IMG_1921 2.JPG IMG_3890.JPG IMG_1898 2.JPG IMG_4039.JPG [...] Below is a list of all of our in-stock sets catered for the Model 3, Model Y, Model S. For fitment consultation, product inquiries, and general questions regarding order status/availability, please reach out via PM or email/call directly. www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com "
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0CSZ7WBYW",
+      "product_name": "Air Fryer",
+      "verified_product_title": "Ninja Air Fryer Pro, 5 Qt, 4-in-1, Grey, AF141",
+      "posts": [
+        {
+          "title": "Choosing An Air Fryer for Meal Preppers: Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/choosing-air-fryer-for-meal-preppers.html",
+          "published": "2026-11-22T23:25:32.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Ninja Air Fryer Pro, 5 Qt, 4-in-1, Grey, AF141 - CamelCamelCamel",
+          "url": "https://camelcamelcamel.com/product/B0CSZ7WBYW",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Ninja Air Fryer Pro, 5 Qt, 4-in-1, Grey, AF141, B0CSZ7WBYW, $78.98 Walmart Price as of Nov 24, 2026. New Price as of Nov 22, 2026 06:04 AM $51.34 Good"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "NEW! Ninja AF141 Max XL 4-in-1 5QT Air Fryer REVIEW",
+          "url": "https://www.youtube.com/watch?v=S7XSQPuUgj4",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "top of this heating element that's what cooks the food Round back the cord is a two-prong it's 30 inches long hot air is going to blow out here so you got to keep about 5 in you can't put this right up against the wall it's very simple to operate it's got a power switch you're going to turn it on we can adjust the temperature up to 400° we can adjust the time and you simply just hit the start button and it's got a pa"
+        },
+        {
+          "domain": "www.target.com",
+          "title": "Ninja Pro 4-in-1 Air Fryer Gray: 5-Quart, 1750W, Dishwasher-Safe Parts, Metal & Plastic : Target",
+          "url": "https://www.target.com/p/ninja-air-fryer-pro-4-in-1-af141/-/A-90569368",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Sponsored Skip images # Ninja Pro 4-in-1 Air Fryer Gray: 5-Quart, 1750W, Dishwasher-Safe Parts, Metal & Plastic Rarely returned Eligible for registries and wish lists ## At a glance Sponsored ## About this item ## Additional product information and recommendations Sponsored ## Find the perfect way to style it Build a complete look with our inspiration boards"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Why Everyone Owns This Air Fryer (Ninja AF141 Review)",
+          "url": "https://www.youtube.com/watch?v=Gg7UpFStrBA",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Does the Ninja AF141 have a dehydrate mode? Yes, it is a 4-in-1 (Air Fry, Roast, Reheat, Dehydrate). Is the basket dishwasher safe? Yes, both the basket and plate are safe, though I recommend hand washing. Is 5 Quarts big enough for a family? As seen in the dinner test, it is tight. It is ideal for 1-2 people. For 4 people, look for the XL version. Looking for something else to watch? 👀 Here is a playlist: • Air Frye"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Ninja Air Fryer Pro Review: 5lbs of Wings? Really??",
+          "url": "https://www.youtube.com/watch?v=T5ACebdPjmI",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Ninja Air Fryer Pro Review: 5lbs of Wings? Really?? ➡️ BUY THE AVERAGE KITCHEN SILICONE KITCHEN TONGS! ➡️ BUY THE NINJA AIR FRYER PRO 4-in-1 USA: Canada: UK: ➡️ CHECK OUT OUR MERCH! Our review of the Ninja Air Fryer Pro 4-in-1. ➡️ MARC'S DALSTRONG KNIFE USA: Canada: UK: ➡️ MARC'S MEAT THERMOMETER USA: Canada: UK: ➡️ SUBSCRIBE HERE FOR MORE VIDEOS! ➡️BUY THE NINJA AIR FRYER PRO 4-in-1! USA: CANADA: [...] $119 Americ"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Ninja 🥷🏽 نينجا",
+          "url": "https://tavily.com/knowledge/company/60PQppoC6dNe",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Ninja 🥷🏽 نينجا ID: 60PQppoC6dNe Website: www.ananinja.com Legal name: Advanced Information Technology LLC Headquarters: Riyadh, Saudi Arabia LinkedIn: www.linkedin.com/company/ninja-app · 251,533 followers Industry: Internet Marketplace Platforms Company type: Privately Held Founded: 2022 Business model: B2C SaaS: no Social profiles: www.facebook.com/ninjaappksa, www.twitter.com/ninjaappksa, www.crunchbase.com/orga"
+        }
+      ]
+    },
+    {
+      "asin": "B0CXPWMSX6",
+      "product_name": "View Protein Shaker on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Health & Wellness for Gym Goers: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-health-wellness-for-gym-goers-3.html",
+          "published": "2026-11-16T05:44:01.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Stanley Protein Shaker Bottle: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/stanley-protein-shaker-bottle",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Selling Stanley Protein Shaker Bottle: Top 10 Ranked by Real Sales 2026 # Best Selling Stanley Protein Shaker Bottle: See Top Product Rankings by Sales Volume & Market Trends. Looking for the most popular stanley protein shaker bottle products in the market? Our report leverages real Amazon monthly sales data to identify the best-performing products and the fastest-growing opportunities within the search "
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Stainless Steel Shaker Bottle: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/stainless-steel-shaker-bottle",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Selling Stainless Steel Shaker Bottle: Top 10 Ranked by Real Sales 2026 # Best Selling Stainless Steel Shaker Bottle: See Top Product Rankings by Sales Volume & Market Trends. Looking for the most popular stainless steel shaker bottle products in the market? Our report leverages real Amazon monthly sales data to identify the best-performing products and the fastest-growing opportunities within the search "
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Shaker Bottle: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/shaker-bottle",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Selling Shaker Bottle: Top 10 Ranked by Real Sales 2026 # Best Selling Shaker Bottle: See Top Product Rankings by Sales Volume & Market Trends. Looking for the most popular shaker bottle products in the market? Our report leverages real Amazon monthly sales data to identify the best-performing products and the fastest-growing opportunities within the search results for the keyword \"shaker bottle.\" Whether"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Shaker Bottles For Protein Mixes: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/shaker-bottles-for-protein-mixes",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Selling Shaker Bottles For Protein Mixes: Top 10 Ranked by Real Sales 2026 # Best Selling Shaker Bottles For Protein Mixes: See Top Product Rankings by Sales Volume & Market Trends. Looking for the most popular shaker bottles for protein mixes products in the market? Our report leverages real Amazon monthly sales data to identify the best-performing products and the fastest-growing opportunities within th"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Blender Bottle Shaker: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/blender-bottle-shaker",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Selling Blender Bottle Shaker: Top 10 Ranked by Real Sales 2026 # Best Selling Blender Bottle Shaker: See Top Product Rankings by Sales Volume & Market Trends. Looking for the most popular blender bottle shaker products in the market? Our report leverages real Amazon monthly sales data to identify the best-performing products and the fastest-growing opportunities within the search results for the keyword "
+        },
+        {
+          "domain": "www.exporthub.com",
+          "title": "SHAKER BOTTLE (WITH PROTEIN COMPARTMENT) Buyer from Australia",
+          "url": "https://www.exporthub.com/rfq_detail.html?id=s%3A7%3A%22gahbdhf%22%3B",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: SHAKER BOTTLE (WITH PROTEIN COMPARTMENT) Buyer from Australia Information has been saved successfully. Incorrect data, please correct your data and submit it again. Sign-Up Sign-In 中文. **Posting Limit Reached !** Upgrade to Premium Membership for Unlimited Access. ### Get Quick Quote From Supplier. We have sent your login details on email. A verification email has also been sent to your email address. ### Send"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0CYSY6MDR",
+      "product_name": "View Walking Cane on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Health & Wellness Buying Guide: 3 Picks Ranked by Real Criteria",
+          "url": "https://www.honesttrove.com/2026/11/health-wellness-buying-guide-3-picks.html",
+          "published": "2026-11-15T03:45:17.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "readywalkercane.net",
+          "title": "Ready Walker Cane (Official Retailer) 2026",
+          "url": "https://readywalkercane.net/product/ready-walker-cane",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- Wide Quad-Base: The cane’s anti-slip, 360°-rotating quad base keeps it upright on any surface, providing solid support and grip even on uneven ground like grass, gravel, or pavement. - Folding Travel Design: In one quick motion, the cane folds flat for easy travel and storage, fitting into bags, suitcases, or car trunks. Setup is just as fast—simply unfold and go. [...] - Enhanced Stability and Confidence: The stur"
+        },
+        {
+          "domain": "manufacturers.com.tw",
+          "title": "Walking Cane Manufacturer :B2BManufactures.com For Taiwan and China Walking Cane Manufacturer Manufacturers and Walking Cane Manufacturer Suppliers",
+          "url": "https://manufacturers.com.tw/beauty/cane-manufacturers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Recognized by EEC (Emark), US CPSC, and CE approved accreditations, Ren Jieh Co., Ltd. is one of the leading producers and exporters of innovative electric scooter, _Walking_ _Cane_, electric barrow, electric vehicle, and electric bike, etc. We are dedicated to producing new and fun transportation, which is practical, enjoyable and safe. We believe a great product is a combination of many things. A great idea, the be"
+        },
+        {
+          "domain": "www.manufacturers.com.tw",
+          "title": "Walking Cane Manufacturer :B2BManufactures.com For Taiwan and China Walking Cane Manufacturer Manufacturers and Walking Cane Manufacturer Suppliers",
+          "url": "https://www.manufacturers.com.tw/beauty/cane-manufacturers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Recognized by EEC (Emark), US CPSC, and CE approved accreditations, Ren Jieh Co., Ltd. is one of the leading producers and exporters of innovative electric scooter, _Walking_ _Cane_, electric barrow, electric vehicle, and electric bike, etc. We are dedicated to producing new and fun transportation, which is practical, enjoyable and safe. We believe a great product is a combination of many things. A great idea, the be"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Malacca Cane Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/malacca-cane-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "66.7%Response Rate ### Factory Hot Sale Aluminum Trekking Pole Adjustable Telescopic Stick 4 Section with T Shaped Handle Cane Cane Country/Region: China Main Products: Outdoor Product,Garden Tools,Daily Necessities Total Revenue: US$5 Million - US$10 Million Top 3 Markets: North America 30% , Central America 15% , Western Europe 12% Tags: 88.5%Response Rate ### enamel antique walking cane cane ### custom design wate"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "404-Error",
+          "url": "https://www.alibaba.com/cane-professional-manufacturers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Ready to Ship Bulk &lt;strong&gt;Wholesale&lt;/strong&gt; Sublimation Glass Can Jars $2 48 pieces 2026 Mixed Handbags &lt;strong&gt;Wholesale&lt;/strong&gt; Assorted Tote Shoulder Bag Bulk Fashion Handbags for B2B Sourcing Daily Women Bags for Resale $3.98 50 pieces &lt;strong&gt;Wholesale&lt;/strong&gt; High Borosilicate Glass Bear Cup Designed Adorable 3D Bear Shape Leak Proof Portable Large Capacity Functional $2."
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "404-Error",
+          "url": "https://www.alibaba.com/10-cane-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Ready to Ship Bulk &lt;strong&gt;Wholesale&lt;/strong&gt; Sublimation Glass Can Jars $2 48 pieces 2026 Mixed Handbags &lt;strong&gt;Wholesale&lt;/strong&gt; Assorted Tote Shoulder Bag Bulk Fashion Handbags for B2B Sourcing Daily Women Bags for Resale $3.98 50 pieces &lt;strong&gt;Wholesale&lt;/strong&gt; High Borosilicate Glass Bear Cup Designed Adorable 3D Bear Shape Leak Proof Portable Large Capacity Functional $2."
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0D3D5LKG9",
+      "product_name": "View Mattress Topper on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Mattress Topper or Cooling Mattress Topper? The Honest Comparison",
+          "url": "https://www.honesttrove.com/2026/11/mattress-topper-or-cooling-mattress.html",
+          "published": "2026-11-14T03:45:41.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.europages.co.uk",
+          "title": "mattress toppers Manufacturer/Producer | B2B companies and suppliers | europages",
+          "url": "https://www.europages.co.uk/companies/manufacturer%20producer/mattress%20toppers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: mattress toppers Manufacturer/Producer | B2B companies and suppliers | europages # mattress toppers Manufacturer/Producer. ...Marpur is a European manufacturer and online retailer specializing in high-quality mattresses and upholstered beds. TOP3 Mattress Topper 200x200x3, bed overlay, H3, medium firmness, double-sided, hypoallergenic. TOP3 Mattress Topper 200x200x3, bed overlay, H3, medium firmness, double-si"
+        },
+        {
+          "domain": "uwinfoam.com",
+          "title": "Private Label Mattress Topper Manufacturer & Wholesale",
+          "url": "https://uwinfoam.com/memory-foam-mattress/mattress-topper-manufacturer",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "As a private label home goods manufacturer, Union-win has a professional team of experienced engineers, designers, sales consultants, and production experts dedicated to the research and development of Mattress Topper /Massage Bed and other related products. With state-of-the-art equipment and testing capabilities, we ensure high-quality production and packaging services. Our mission is simple: to turn your ideas int"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Mattress Topper Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/mattress-topper-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "| | | | --- | | We found ... Suppliers who can match your search. | Buying Request Hub | Suppliers› Furniture› Home Furniture› Bedroom Furniture› Mattresses› # mattress topper suppliers 708 Supplier(s) fashionable China memory foam mattress topper ### fashionable China memory foam mattress topper mattress topper mattress topper sleeping ### mattress topper sleeping mattress toppersleeping massage mattress topper ### "
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "The Memory Foam Mattress Topper Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/the-memory-foam-mattress-topper-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "### Polyester Mattress Topper Quilted Polyester Mattress Topper Washable Polyester Bed Mattress Topper Mattress TopperQuilted Polyester Mattress TopperWashable Polyester Bed Mattress Topper polyester high quality firm fitted mattress pad sleep well topper ### polyester high quality firm fitted mattress pad sleep well topper mattresspad sleep well topper Queen Down and Feather Bed Mattress Topper ### Queen Down and Fe"
+        },
+        {
+          "domain": "www.exportersindia.com",
+          "title": "Singhal International in Delhi - Retailer of Mattress & Mattress Topper",
+          "url": "https://www.exportersindia.com/singhal-international-company5707692",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Singhal International in Delhi - Retailer of Mattress & Mattress Topper Manufacturer / Exporter / Supplier / Retailer Of Mattress, Mattress Topper, Mattress Cover, Hard Mattress, HR Foam Mattress, Memory Foam Mattress, PU Foam Mattress, Soft Mattress, Pocket Spring Mattress, Orthopedic Mattress, Pillows & Comforters, Spring Mattress, Mattress Protector, Maroon Single Bed Mattress."
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0D9QLMQB4",
+      "product_name": "Nail Drill",
+      "verified_product_title": "Portable Electric Nail Drill, 35000 RPM Professional Electric Nail File, Cordless Nail Drill with Bits & Base (White & Pink)",
+      "posts": [
+        {
+          "title": "Nail Drill for Travellers: Five Things Listings Skip",
+          "url": "https://www.honesttrove.com/2026/11/nail-drill-for-travellers-five-things.html",
+          "published": "2026-11-14T09:44:41.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.ebay.com",
+          "title": "Portable Nail Drill Electric File: 35000RPM Professional ... - eBay",
+          "url": "https://www.ebay.com/itm/840009903582",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "35000RPM, silver handle, LCD, low vibration, Up to 8-10Hours Work Time … built-in 3600mAh rechargeable Li-ion battery. Being fully charged for about 3-4hours,"
+        },
+        {
+          "domain": "www.newegg.com",
+          "title": "Professional Nail Drill 35000 RPM,Portable Cordless Efile with Bits ...",
+          "url": "https://www.newegg.com/p/0CS-01GJ-000R6",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "35000 RPM,Portable Cordless Efile with Bits Kit for Acrylic Nails Gel Polishing ・ $34.99 ea. 2.4G + Bluetooth, Rechargeable Battery, 4-Key, DPI Wireless ・"
+        },
+        {
+          "domain": "www.gosupps.com",
+          "title": "MOCOWIND Nail Drill 35000 RPM Pink - GoSupps.com",
+          "url": "https://www.gosupps.com/portable-nail-drill-professional-35000-rpm-rechargeable-electric-nail-file-machine-e-file-for-acrylic-nails-gel-polishing-removing-cordless-efile-with-bits-kit-for-manicure-salon-home-pink.html",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "⚡ 35000 RPM Speed — Operates at 35000 RPM for professional-grade nail drilling and filing performance. Rechargeable Cordless — Cordless rechargeable design"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Electric Nail Drill Cordless, 35000RPM Portable Electric Nail File with LCD Display Review",
+          "url": "https://www.youtube.com/watch?v=FdbSh_APkts",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "For Collaboration and Business inquiries, please use the contact information below: 📩 Email: christyscritiques@gmail.com 🔔 Subscribe to Christy's Critiques today & stay tuned to unlock honest reviews, smart shopping tips, and latest trends on gadgets, fashion, beauty & more / @christyscritiques #naildrill #naildrills #naildrillbits #electricnaildrill #nailaccessories #nails #nailtech #nailproducts #amazonfinds #amazo"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Cordless Electric Nail Drill, 35,000 RPM Rechargeable ... - Walmart",
+          "url": "https://www.walmart.com/ip/Miss-Dream-Cordless-35000-RPM-Electric-Nail-Drill-with-LED-Display-Pink/20055851053",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Adjustable Speed and Direction: Features 5 speeds settings ranging from 10,000 to 35,000 RPM, with the fundamental gear ideal for beginners to control."
+        },
+        {
+          "domain": "www.aliexpress.com",
+          "title": "High Quality Electric Nail Drill Machine 35000 RPM Electric File HD ...",
+          "url": "https://www.aliexpress.com/item/1005006860855914.html",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "High Quality Electric Nail Drill Machine 35000 RPM Electric File HD Display Metal Manicure Pen Professional Nail Lathe Sander ; Plugs Type : EU Plug (220-240V)."
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "$11 PINK Nail Drill Tutorial & Review!",
+          "url": "https://www.youtube.com/watch?v=znbbXoqBVuM",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "little thing right here is powerful. So, it was some mixed reviews on Amazon, even though overall it has a pretty good rating. I give this actually like I would say a 4.5 stars. And the reason I give it a 4.5 is because of shortness of the cord. But this is excellent. And it's pink, so that definitely doesn't hurt. Okay. Okay. So, um, I'm going to go ahead and finish my nails off camera, but I'm going to come back an"
+        }
+      ]
+    },
+    {
+      "asin": "B0D9ZXCNFV",
+      "product_name": "Dr. Dennis Gross DermInfusions Fill + Repair Serum (1 fl oz)",
+      "verified_product_title": "Dr. Dennis Gross DermInfusions Fill + Repair Serum (1 fl oz)",
+      "posts": [
+        {
+          "title": "Dr. Dennis Gross DermInfusions Fill + Repair Serum (1 fl oz) Review: What I Would Check Before ",
+          "url": "https://www.honesttrove.com/2026/12/dr-dennis-gross-derminfusions-fill.html",
+          "published": "2026-12-02T23:22:56.429-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "skinsafeproducts.com",
+          "title": "Dr Dennis Gross DermInfusions Fill + Repair Serum, 1 oz/30 mL Ingredients and Reviews",
+          "url": "https://skinsafeproducts.com/dr-dennis-gross-derminfusions-fill-repair-serum-1-oz-30-ml",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Dr Dennis Gross DermInfusions Fill + Repair Serum, 1 oz/30 mL Ingredients and Reviews ### Search Suggestions. ### Product Suggestions. ## Safe For Me. Are you sure you want to delete SFM Code? Are you sure you want to apply changes to SFM Code? We didn't find a code matching . Please check your code and try again. The SFM code is incorrect. # Dr Dennis Gross DermInfusions Fill + Repair Serum, 1 oz/30 mL. #### "
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Dr. Dennis Gross DermInfusions Fill + Repair Serum 1.0 oz New In Box.",
+          "url": "https://www.ebay.com/itm/278320636361",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The Dr. Dennis Gross DermInfusions Fill + Repair Serum is a potent anti-aging skincare product designed for all skin types. This 1.0 oz serum contains a blend"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Dr. Dennis Gross DermInfusions Fill + Repair Hyaluronic Acid Serum - Walmart.com",
+          "url": "https://www.walmart.com/ip/Dr-Dennis-Gross-Derminfusions-Fill-Repair-Serum-1oz/3932968039",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Hero image 0 of Dr. Dennis Gross Derminfusions Fill + Repair Serum - 1oz, 0 of 8. # Dr. Dennis Gross Derminfusions Fill + Repair Serum - 1oz. Dr. Dennis Gross Derminfusions Fill + Repair Serum - 1ozDr Dennis Gross Derminfusions Fill Repair Serum 1oz. Dr. Dennis Gross Derminfusions Fill + Repair Serum - 1oz. ## How you'll get this item:. ## About this item. Dr. Dennis Gross's Derminfusions Fill + Repair Serum refines "
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Dr. Dennis Gross DermInfusions Fill + Repair Serum 1 oz / 30 ml - New",
+          "url": "https://www.ebay.com/itm/227569008982",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Dr. Dennis Gross - Derminfusions Fill + Repair Serum 1.0 Fl Oz/30Ml Condition: Brand new in box, unused, authentic. Free shipping. No returns accepted."
+        },
+        {
+          "domain": "www.spacenk.com",
+          "title": "Dr. Dennis Gross Derminfusions Fill + Repair Serum",
+          "url": "https://www.spacenk.com/us/skincare/treatment/serums/derminfusions-fill-repair-serum-MUK200038467.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The Dr Dennis Gross Derminfusions™ Fill + Repair Serum acts as a needle-free filler that helps to plump, smooth and firm the complexion. 30ML £78.00. TRACKED $"
+        },
+        {
+          "domain": "www.mecca.com",
+          "title": "Dr. Dennis Gross DermInfusions 3D Visible Fill + Repair Serum",
+          "url": "https://www.mecca.com/en-au/dr-dennis-gross/derminfusions-fill-repair-serum-I-059979",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "This doctor-formulated infusion is clinically proven to take your skin on a journey, immediately, in 2 weeks and in 4 weeks for 3D results by restoring the"
+        },
+        {
+          "domain": "www.dermstore.com",
+          "title": "Dr Dennis Gross DermInfusions Fill + Repair Serum 30ml | Dermstore",
+          "url": "https://www.dermstore.com/p/dr-dennis-gross-derminfusions-fill-repair-serum-30ml/14512109",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Acid Copolymer, Leuconostoc/Radish Root Ferment Filtrate, Sodium Citrate, Citric Acid, Sodium Metasilicate, Gluconolactone, Tetrasodium Glutamate Diacetate, Caprylic/Capric Triglyceride, Jasminum Officinale (Jasmine) Flower/Leaf Extract, Vitis Vinifera (Grape) Fruit Extract, Eugenia Caryophyllus (Clove) Flower Extract, Lavandula Angustifolia (Lavender) Flower/Leaf/Stem Extract, Raspberry Ketone, Phenoxyethanol, Potas"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Dr. Dennis Gross Skincare",
+          "url": "https://tavily.com/knowledge/company/lf7sOYLBdV3i",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Skincare ID: lf7sOYLBdV3i Website: www.drdennisgross.com Legal name: Dr. Dennis Gross Skincare™ LLC Headquarters: New York, United States LinkedIn: www.linkedin.com/company/dr--dennis-gross-skincare · 43,039 followers Industry: Personal Care Product Manufacturing Industry codes: SIC 51, 512, NAICS 44, 446 Company type: Privately Held Parent company: Shiseido Co., Ltd (corp.shiseido.com) Business mo"
+        }
+      ]
+    },
+    {
+      "asin": "B0DFRYM7FP",
+      "product_name": "Burn Gel",
+      "verified_product_title": "SILVEX Burn Gel Nano Silver First Aid Topical for 1st & 2nd Degree Burns",
+      "posts": [
+        {
+          "title": "Does Expiry Dates Matter in A Burn Gel? An Honest Look",
+          "url": "https://www.honesttrove.com/2026/11/does-expiry-dates-matter-in-burn-gel.html",
+          "published": "2026-11-23T23:24:58.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.walmart.com",
+          "title": "(3 pack) Silvex Burn Gel 5 Pk by Be Smart Get Prepared - Walmart",
+          "url": "https://www.walmart.com/ip/3-pack-Silvex-Burn-Gel-5-Pk-by-Be-Smart-Get-Prepared/15354874053",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Soothes first and second-degree burns, including sunburns, scalds, and kitchen burns. Stops Infection Fast. Nano Silver technology kills 99.9% of common"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Antibacterial Hydrogel for 1st & 2nd Degree Burns (5 Pack) - eBay",
+          "url": "https://www.ebay.com/itm/257555024017",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Silvex Burn Gel – Antibacterial Hydrogel for 1st & 2nd Degree Burns (5 Pack) ; Condition. New ; Quantity. 1 available ; Item number. 257555024017 ; Brand. silvex."
+        },
+        {
+          "domain": "www.samsclub.com",
+          "title": "SILVEX® First Aid Wound Care Gel, 2 ct. - Samsclub.com",
+          "url": "https://www.samsclub.com/ip/SILVEX-First-Aid-Wound-Care-Gel-2-ct/20576666209",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "SILVEX® First Aid Wound Care Gel, 2 ct. First aid treatment for: minor cuts, lacerations,1st & 2nd degree burns, sunburns, skin irritations, and abrasions."
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Silvex",
+          "url": "https://tavily.com/knowledge/company/mVsMbD7IKNfL",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Silvex ID: mVsMbD7IKNfL Website: www.silvex.pt Legal name: Silvex – Industria de Plásticos e Papéis, S.A. Headquarters: Benavente, Spain LinkedIn: www.linkedin.com/company/silvex · 9,669 followers Industry: Plastics Manufacturing Industry codes: SIC 20, 209, NAICS 31, 311 Company type: Privately Held Founded: 1968 Business model: B2B SaaS: no [...] Description: Silvex is a company that manufactures plastic bags and"
+        },
+        {
+          "domain": "www.walgreens.com",
+          "title": "Be Smart Get Prepared Silvex Burn Care Ointment | Walgreens",
+          "url": "https://www.walgreens.com/store/c/be-smart-get-prepared-silvex-burn-care-ointment/ID=300446568-product",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Trials Health Articles Close main menu Shop Back Shop Shop All Holiday Shop Cough, Cold & Flu Grocery & Beverages Beauty Personal Care Contact Lenses Household & Pet Essentials Medicines & Treatments Sexual Wellness Vitamins & Supplements Baby & Kids Toys, Games & Books Home Health Care Solutions Walgreens Brand Fitness & Nutrition Allergy & Sinus Incontinence First Aid Men's Zone Online Clearance Sale Shop by Brand "
+        },
+        {
+          "domain": "www.cvs.com",
+          "title": "Burn Treatments | Burn Ointment at CVS Pharmacy",
+          "url": "https://www.cvs.com/shop/health-medicine/first-aid/burn-treatment",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Shop burn relief items at CVS! Treat burns properly with cream and gel designed to soothe skin and promote healing. Get instant relief with same day"
+        }
+      ]
+    },
+    {
+      "asin": "B0DHRW819R",
+      "product_name": "View LED Face Mask on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Personal Care Shortlist: 3 Options, Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/personal-care-shortlist-3-options-trade.html",
+          "published": "2026-11-21T23:23:33.855-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.sunsred.com",
+          "title": "Sunsred Led Face Mask Manufacturer Led Face Mask Manufacturer Factory | Sunsred",
+          "url": "https://www.sunsred.com/p-sunsred-led-face-mask-manufacturer-led-face-mask-manufacturer-factory.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "+86 15820465032 Sasa-Shenzhen sunsred red Light Therapy Shenzhen Sunsred Technology Co.,Ltd WhatsApp: +86 15820465032 Address: No22 Building, Hongyuan Technology Park, Shijing Road, Fucheng street, Longhua district, Shenzhen city, Guangdong province, China Copyright © 2026 sunsred.com﻿ | Sitemap |Privacy Policy [...] • Sunsred employs senior experts to provide technical guidance for the R&D and production of products"
+        },
+        {
+          "domain": "www.glowlabreview.co.uk",
+          "title": "Best LED Face Mask UK 2026 | Compared & Ranked",
+          "url": "https://www.glowlabreview.co.uk/led-masks/best",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "| Product | Best for | Session guidance | Wavelengths | Where to buy | ------ | CurrentBody Skin LED Light Therapy Mask Series 2 | Full face and chin coverage with flexible silicone | 10 minutes | 633 / 830 nm | View retailer | | Omnilux Contour Face LED Mask | Flexible silicone design for close, even coverage | 10 minutes | 633 / 830 nm | View retailer | [...] | Dr. Dennis Gross DRx SpectraLite FaceWare Pro | Very s"
+        },
+        {
+          "domain": "www.ideatherapy.com",
+          "title": "LED Face Mask Manufacturer - IDEATHERAPY",
+          "url": "https://www.ideatherapy.com/led-face-mask-manufacturer.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "## LED Face Mask ManufacturerWe specialize in cutting-edge LED face mask manufacturing with complete customization options—wavelengths, logos, packaging, and functions. Backed by 510K/FDA,MDSAP,MDL,TGA,ROSH CE, and other global certifications, we help beauty brands build high-quality, market-ready devices. [...] Red Light Therapy Product Manufacturers Official Site Only: ideatherapy.com | Beware of Counterfeits IDEAT"
+        },
+        {
+          "domain": "beautyfish.com",
+          "title": "LED Face Mask Manufacturer | Private Label | Beautyfish",
+          "url": "https://beautyfish.com/led-face-mask-manufacturer",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "| Sample & production timing | Submit the model, market, customization and quantity. Sample availability, charges and production lead time are confirmed by our team for that scope. | | Documents & approval | Request a model-matched specification, packing list and available reports. Approve the sample, artwork and acceptance requirements before production. | [...] | Package | Mask, controller, USB-C cable, storage pou"
+        },
+        {
+          "domain": "www.led-mask.com",
+          "title": "LED Face Mask Manufacturer | OEM Factory & Private Label",
+          "url": "https://www.led-mask.com",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "### Private Label Your branding on a proven, ready-to-ship product line. View details → 04 WHITE LABEL ### White Label Fast-turn, unbranded product ready for your packaging. View details → Product Categories ## Four product platforms, one manufacturing base Each platform is built on the same certified production line and can be configured for OEM or ODM. Red light LED face mask with 630 and 660nm LEDs illuminated 630"
+        },
+        {
+          "domain": "shomfrs.com",
+          "title": "LED Face Mask Manufacturer | OEM, ODM & Wholesale",
+          "url": "https://shomfrs.com/led-face-mask-wholesale",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Choose from flexible silicone masks, rigid shell designs, rechargeable controllers, multi-color LED masks and face-and-neck treatment sets. Share your target functions, order quantity, price range and certification requirements for a tailored recommendation. Use these current catalog designs to shortlist a sample. Final specifications, accessories, availability and quotation terms must be confirmed for the selected c"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Led Face Mask Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/led-face-mask-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "| | | | --- | | We found ... Suppliers who can match your search. Get Quotation Now | Buying Request Hub | # led face mask suppliers ## Shenzhen Eyco Technology Co., Ltd. Skin rejuvenation/wrinkle remover led face light therapy machine mask ### Skin rejuvenation/wrinkle remover led face light therapy machine mask ## Beijing JAMI Tech Ltd. 7 colors led face mask for acne manufacturers ### 7 colors led face mask for ac"
+        },
+        {
+          "domain": "wakelifebeauty.com",
+          "title": "12 LED Face Mask Manufacturers in Shenzhen: A Sourcing Guide for Beauty Brands | WAKELIFE",
+          "url": "https://wakelifebeauty.com/led-face-mask-manufacturers-shenzhen",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Data Accuracy: This guide is based on publicly available information from each manufacturer’s official website, reviewed as of mid-2026. Founding dates reflect official Chinese business registration records ( where independently verified. All specifications, certifications, capacities, and service terms are subject to change. Buyers should independently verify all information before making procurement decisions. [..."
+        }
+      ]
+    },
+    {
+      "asin": "B0F6LM95F2",
+      "product_name": "View Curtain Rods on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "3 Home Decor Picks Reviewed Against the Criteria That Matter",
+          "url": "https://www.honesttrove.com/2026/11/3-home-decor-picks-reviewed-against.html",
+          "published": "2026-11-17T05:42:37.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "asinsight.com",
+          "title": "Best Selling Curtain Rods: Top 10 Ranked by Real Sales 2026",
+          "url": "https://asinsight.com/report/US/curtain%20rods",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Selling Curtain Rods: Top 10 Ranked by Real Sales 2026 # Best Selling Curtain Rods: See Top Product Rankings by Sales Volume & Market Trends. Looking for the most popular curtain rods products in the market? Our report leverages real Amazon monthly sales data to identify the best-performing products and the fastest-growing opportunities within the search results for the keyword \"curtain rods.\" Whether you"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Curtain Rods: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/curtain-rods",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Selling Curtain Rods: Top 10 Ranked by Real Sales 2026 # Best Selling Curtain Rods: See Top Product Rankings by Sales Volume & Market Trends. Looking for the most popular curtain rods products in the market? Our report leverages real Amazon monthly sales data to identify the best-performing products and the fastest-growing opportunities within the search results for the keyword \"curtain rods.\" Whether you"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling 12 Inch Curtain Rod: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/12-inch-curtain-rod",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Selling 12 Inch Curtain Rod: Top 10 Ranked by Real Sales 2026 # Best Selling 12 Inch Curtain Rod: See Top Product Rankings by Sales Volume & Market Trends. Looking for the most popular 12 inch curtain rod products in the market? Our report leverages real Amazon monthly sales data to identify the best-performing products and the fastest-growing opportunities within the search results for the keyword \"12 in"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Curtain Rods For Windows: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/curtain-rods-for-windows",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Selling Curtain Rods For Windows: Top 10 Ranked by Real Sales 2026 # Best Selling Curtain Rods For Windows: See Top Product Rankings by Sales Volume & Market Trends. Looking for the most popular curtain rods for windows products in the market? Our report leverages real Amazon monthly sales data to identify the best-performing products and the fastest-growing opportunities within the search results for the"
+        },
+        {
+          "domain": "asinsight.com",
+          "title": "Best Selling No Drill Curtain Rods: Top 10 Ranked by Real Sales 2026",
+          "url": "https://asinsight.com/report/US/no-drill-curtain-rods",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Selling No Drill Curtain Rods: Top 10 Ranked by Real Sales 2026 # Best Selling No Drill Curtain Rods: See Top Product Rankings by Sales Volume & Market Trends. Looking for the most popular no drill curtain rods products in the market? Our report leverages real Amazon monthly sales data to identify the best-performing products and the fastest-growing opportunities within the search results for the keyword "
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "TOP 5 Best Shower Curtain Rods 2026",
+          "url": "https://www.youtube.com/watch?v=qOt3eTo971U",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "🛒 4. Amazon: 🛒 5. Amazon: . Shopping for the Best Shower Curtain Rods can feel overwhelming with options that vary in stability, finish, and installation method. This curated buyer's guide cuts through marketing claims to highlight models that actually hold up in daily bathroom use and helps you avoid expensive mistakes like sagging rods or mounts that damage tile. [...] Decisive buying guidance: pick tension rods fo"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0F9Z3H6YG",
+      "product_name": "TV",
+      "verified_product_title": "INSIGNIA 24” Class F20 Series LED HD Smart Fire TV, Voice Remote with Alexa, Free & Live TV",
+      "posts": [
+        {
+          "title": "Does Input Lag Matter in A TV? An Honest Look",
+          "url": "https://www.honesttrove.com/2026/11/does-input-lag-matter-in-tv-honest-look.html",
+          "published": "2026-11-21T09:22:47.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.bestbuy.com",
+          "title": "Insignia™ 24\" Class F20 Series LED HD (720p) Smart Fire TV",
+          "url": "https://www.bestbuy.com/product/insignia-24-class-f20-series-led-hd-720p-smart-fire-tv/J2FPJKSF4R",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Alexa voice control. The Alexa Voice Remote lets you easily control your entertainment, search across apps, switch inputs, and more using just your voice."
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "INSIGNIA 24 inch Class F20 Series Smart HD 720p Fire TV",
+          "url": "https://www.youtube.com/watch?v=_Olx85QY-Iw",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Access to popular streaming apps and services Compact design for smaller rooms Alexa voice remote support on compatible models 🛒 Find the INSIGNIA 24-Inch Fire TV on Amazon: [...] The INSIGNIA F20 Series combines a compact 24-inch display with Amazon's Fire TV platform, providing access to popular streaming services and entertainment without requiring a separate streaming device. In this video, we take a closer look "
+        },
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "INSIGNIA 32\" Class F20 Series LED HD Smart Fire TV, Voice Remote with Alexa, Free & Live TV | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts | camelcamelcamel.com",
+          "url": "https://camelcamelcamel.com/product/B0F7RZ1MS9",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "| | | ---| | Product group | Consumer E | | Category | LED & | | Manufacturer | INSI | | Model | NS-32F | | Locale | U | | List price | $12 | | EAN | 060060 | | UPC | 600603 | | SKU | B0F7R | | Last update scan | 4 days ago | | Last tracked | 8 days ago | 3rd Party New Price as of Nov 29, 2026 06:58 AM ### Your Amazon Price Watches We'll notify you when the price drops to your desired price. + Add Amazon Price Watch "
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "INSIGNIA 24\" HD Fire TV Rapid Review",
+          "url": "https://www.youtube.com/watch?v=BuE0O_fS4jk",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Buy on Amazon: YouTube Review: • INSIGNIA 24 inch F20 Fire TV Review | Your... INSIGNIA 24-inch Class F20 Series Smart HD 720p Fire TV with Alexa Voice Remote (NS-24F201NA23, 2022 Model) 00:00 - Intro 00:26 - Hardware/Ports 01:06 - Menu 02:15 - UFO Tests 02:51 - Screen mirroring 03:31 - Web Browsing 04:10 - Speaker Test 04:41 - Input Lag 05:07 - Gaming #insignia #CommissionsEarned #TV 🔴 FOLLOW US ON AMAZON 🎵 STREAM O"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "INSIGNIA Shoes | Apparel",
+          "url": "https://tavily.com/knowledge/company/kk3BcP5AcmRw",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# INSIGNIA Shoes | Apparel ID: kk3BcP5AcmRw Website: www.insignia.com.pk Legal name: Blue Insignia Ltd Headquarters: Lahore, Punjab, Pakistan LinkedIn: www.linkedin.com/company/insignia-shoes-apparel · 27,159 followers Industry: Retail Industry codes: SIC 51, 513, NAICS 44, 448 Company type: Self-Owned Founded: 2011 Business model: B2C SaaS: no [...] ## Technology - Detected: 6 - microsoft · last seen 2026-09-20 - fa"
+        }
+      ]
+    },
+    {
+      "asin": "B0FNBV7NG7",
+      "product_name": "View Screwdriver Set on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Power Tools Roundup: 3 Picks With the Trade-Offs Stated",
+          "url": "https://www.honesttrove.com/2026/11/power-tools-roundup-3-picks-with-trade.html",
+          "published": "2026-11-13T09:44:19.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0FQM6QB48",
+      "product_name": "How to Set Up a Monitor Arm: Screen Height, Viewing Distance, and Desk Position",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "How to Set Up a Monitor Arm: Screen Height, Viewing Distance, and Desk Position",
+          "url": "https://www.honesttrove.com/2026/11/how-to-set-up-monitor-arm-screen-height.html",
+          "published": "2026-11-16T01:45:11.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.humanex.uk",
+          "title": "How to set the ideal viewing distance and height for your monitor",
+          "url": "https://www.humanex.uk/blogs/news/how-to-set-the-ideal-viewing-distance-and-height-for-your-monitor",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- Common Consensus: A distance of 1.2 to 1.5 times the screen's diagonal size is often cited as the comfort sweet spot (e.g., a 27-inch monitor needs approximately 32–40 inches of distance). - The Arm's Value: Articulating monitor arms provide the necessary reach and flexibility to achieve and maintain these specific distances, especially critical on deep desktops. [...] - The 20-20-20 Rule: Highlight the widely acce"
+        },
+        {
+          "domain": "ergozenithguide.com",
+          "title": "Monitor Height and Distance: 8 Proven Rules for Best Vision",
+          "url": "https://ergozenithguide.com/monitor-height-and-distance",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Manufacturer example · monitor arm ### Ergotron LX Desk Monitor Arm (45-241-224) Ergotron’s product documentation lists the 45-241-224 configuration with a 3.2–11.3 kg (7–25 lbs) monitor load range, 75 × 75 mm and 100 × 100 mm VESA patterns, 33 cm vertical lift, and a desk-clamp thickness range of 10–60 mm to adjust monitor height and distance. Other attachment options and exact SKUs may differ, so verify the current"
+        },
+        {
+          "domain": "www.makerstations.io",
+          "title": "How to Set Up Your Desk with a Monitor and Laptop for Optimal WFH Productivity",
+          "url": "https://www.makerstations.io/how-to-set-up-desk-with-monitor-and-laptop",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "| Setting | Guidance | Source | --- | Position of the main screen | Directly in front of you; screen and keyboard central so you do not twist | OSHA, HSE | | Height | Top line of the screen at or slightly below eye level; the centre of the screen normally 15 to 20 degrees below horizontal eye level | OSHA (HSE: “top of screen level with eyes”) | | Distance | At least 20 inches; preferred range 20 to 40 inches (50 to "
+        },
+        {
+          "domain": "onkron.us",
+          "title": "Monitor Height in the Office: How to Set Up an Ergonomic Workspace – Onkron US",
+          "url": "https://onkron.us/blogs/onkron-articles/monitor-height-in-the-office-how-to-set-up-an-ergonomic-workspace",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "In these situations, a monitor arm allows you to adjust the screen’s height, depth, and tilt more precisely. This is particularly useful when multiple employees share the same desk or when a workstation is used in a hybrid office. Another benefit is that a monitor arm frees up desk space that would otherwise be occupied by a wide monitor base. ## Optimal Viewing Distance from a Monitor [...] In most cases, a monitor "
+        },
+        {
+          "domain": "eezee.sg",
+          "title": "Startech ARMPIVOTHDB Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size - Eezee",
+          "url": "https://eezee.sg/product/startech-armpivothdb-desk-mounting-monitor-arm-for-1-x-screen-34in-screen-size-c4eb94184c",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Startech ARMPIVOTHDB Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size - Eezee Search Keyword, Item or Model. Startech ARMPIVOTHDB Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size. Startech ARMPIVOTHDB Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size. ### **Startech ARMPIVOTHDB Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size**. This desk-mount monitor arm makes it easy t"
+        },
+        {
+          "domain": "eezee.sg",
+          "title": "Startech ARMTRIO Desk Mounting Monitor Arm for 3 X Screen, 27in Screen Size - Eezee",
+          "url": "https://eezee.sg/product/startech-armtrio-desk-mounting-monitor-arm-for-3-x-screen-27in-screen-size-fe2d2c4495",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Startech ARMTRIO Desk Mounting Monitor Arm for 3 X Screen, 27in Screen Size - Eezee Search Keyword, Item or Model. Startech ARMTRIO Desk Mounting Monitor Arm for 3 X Screen, 27in Screen Size. Startech ARMTRIO Desk Mounting Monitor Arm for 3 X Screen, 27in Screen Size. ### **Startech ARMTRIO Desk Mounting Monitor Arm for 3 X Screen, 27in Screen Size**. Create the ultimate ergonomic workstation and free up desk "
+        },
+        {
+          "domain": "screenresolutionchecker.com",
+          "title": "Monitor Desk Depth Calculator vs Desk Height Calculator",
+          "url": "https://screenresolutionchecker.com/monitor-desk-depth-fit-calculator",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Stand depth varies a lot by monitor model and is easy to get wrong — check your monitor's spec sheet for an exact figure if you have it. Leaving the field blank uses a rough estimate based on screen diagonal instead. Screen setback is the distance from the desk's back edge to the screen face with your stand or arm in place (a monitor arm can put the screen in front of or behind the stand base); leave it blank to trea"
+        },
+        {
+          "domain": "eurekaergonomic.com",
+          "title": "How Desk Depth Affects Monitor Viewing Distance & Ergonomics",
+          "url": "https://eurekaergonomic.com/blogs/eureka-ergonomic-blog/desk-depth-monitor-viewing-distance-ergonomics",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "An adjustable monitor arm is one of the single most impactful ergonomic investments you can make. By decoupling the display from its stock factory stand, a monitor arm gives you independent control over height, depth, and tilt. On a 36-inch deep desk, a monitor arm allows you to effortlessly pull the screen forward to an exact 28-inch viewing distance for typing, then push it clear to the back when reviewing paper bl"
+        }
+      ]
+    },
+    {
+      "asin": "B0FS1JXJZJ",
+      "product_name": "View Table Lamp on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "3 Home Decor Picks Reviewed Against the Criteria That Matter",
+          "url": "https://www.honesttrove.com/2026/11/3-home-decor-picks-reviewed-against.html",
+          "published": "2026-11-17T05:42:37.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0FW493N2S",
+      "product_name": "Paper Shredder",
+      "verified_product_title": "Bonsaii 240-Sheet Auto Feed Micro Cut Heavy Duty Paper Shredder for Office",
+      "posts": [
+        {
+          "title": "Paper Shredder Explained: What You Are Really Paying For",
+          "url": "https://www.honesttrove.com/2026/11/paper-shredder-explained-what-you-are.html",
+          "published": "2026-11-22T03:22:45.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.iship.me",
+          "title": "Bonsaii 240-Sheet Auto Feed Micro Cut Heavy Duty Paper Shredder for Of — iShip",
+          "url": "https://www.iship.me/shop/p/6310f9c9-9e1a-47e9-b226-780084638bfc",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "## Specifications ASIN B0FW493N2S Brand bonsaii Color Black Capacity 8.1 gallons Cut Type Micro Cut Unit Count 1 Count Item Weight 33.9 pounds Manufacturer bonsaii Model Number C283-A Power Source Corded Electric Audible Noise 58 db Built-In Media 1 x Bonsaii Paper Shredder, 1 x User Manual Item Highlight 60-Min Nonstop Run, P4 High Security, Anti-Jam, 58dB Ultra-quiet, 8.1-Gal Bin with Casters, Large Commercial Shre"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Review Bonsaii 200-Sheet Auto Feed Micro Cut Heavy Duty Paper Shredder 2026",
+          "url": "https://www.youtube.com/watch?v=G4HPLUUIyYA",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Note: Some of the links used in the description and comments will direct you to Amazon. As an Amazon Associate I earn from qualifying purchases. #BonsaiiShredder #PaperShredderReview #AutoFeedShredder @B0FW493N2S - Author: The Lab Daily - Channel: - Published: 2026-08-09 - View count: 264 views ## Transcript [...] The Bonsaii C283-A has simplified shredding in my workspace. Its auto feed handles 200 sheets effortless"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Bonsaii",
+          "url": "https://tavily.com/knowledge/company/UN9Rz64DYHdx",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Bonsaii ID: UN9Rz64DYHdx Website: www.bonsaii.com Legal name: Bonsaii, Inc. Headquarters: Norcross, Georgia, United States LinkedIn: www.linkedin.com/company/bosen-electronics-inc · 23 followers Industry: Computers and Electronics Manufacturing Industry codes: SIC 59, 594, NAICS 45, 453 Company type: Privately Held Business model: B2B SaaS: no Social profiles: www.facebook.com/bonsaiiusa#, www.twitter.com/bonsaiiof"
+        },
+        {
+          "domain": "bonsaiishop.com",
+          "title": "Bonsaii 150-Sheet Auto Feed Micro-Cut Paper Shredder, 60-Minute Nonsto",
+          "url": "https://bonsaiishop.com/products/bonsaii-150-sheet-auto-feed-micro-cut-paper-shredder-60-minute-nonstop-heavy-duty-shredder-for-office-6-gallon-bin-c290-a",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Bonsaii 150-Sheet Auto Feed Micro-Cut Paper Shredder, 60-Minute Nonsto Bonsaii 150-Sheet Auto Feed Micro-Cut Paper Shredder, 60-Minute Nonstop Heavy Duty Shredder for Office, 6 Gallon Bin, C290-A Bonsaii 150-Sheet Auto Feed Micro-Cut Paper Shredder, 60-Minute Nonstop Heavy Duty Shredder for Office, 6 Gallon Bin, C290-A Bonsaii 150-Sheet Auto Feed Micro-Cut Paper Shredder, 60-Minute Nonstop Heavy Duty Shredder "
+        },
+        {
+          "domain": "www.bonsaiipaper.com",
+          "title": "Bonsaii 100 Sheets Auto Feed Paper Shredder, Up to 30 Minutes Shredders for Home Office Use, Micro-Cut Heavy Duty Shredder / 4.2 Gallons/Security Level P-4 (C231-D)(100 Sheets) - bonsaii",
+          "url": "https://www.bonsaiipaper.com/product/bonsaii-100-sheets-auto-feed-paper-shredder-up-to-30-minutes-shredders-for-home-office-use-micro-cut-heavy-duty-shredder-4-2-gallons-security-level-p-4-c231-d100-sheets",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Micro-cut Shredding: Auto Feed Shred Max 100 sheets. Manual Feed Shred 8 sheets. Bonsaii paper shredder features powerful motor and blades that can turn paper into tiny pieces measuring 5/32” x 15/32″ (4 x 12 mm), which can reach the P-4 high security level and greatly protects user's privacy Non-stop Shredding: Auto: 30 minutes on/40 minutes off. Manual: 10 minutes on/40 minutes off. Office shredder has a shredding "
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Bonsaii 150-Sheet Auto Feed Micro-Cut Shredder, Silver, C290-A - Walmart.com",
+          "url": "https://www.walmart.com/ip/Bonsaii-150-Sheet-Auto-Feed-Micro-Cut-Paper-Shredder-60-Minute-Nonstop-Heavy-Duty-Shredder-for-Office-6-Gallon-Bin-C290-A/19111110566",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Bonsaii 150 Sheet Auto Feed Micro Cut Paper Shredder 60 Minute Nonstop Heavy Duty Shredder for Office 6 Gallon Bin C290 A Bonsaii 110 Sheet Micro Cut Paper Shredder Auto Feed Heavy Duty Paper Shredder Bonsaii 100 Sheet Auto Feed Micro Cut Paper Shredder P 4 High Security Heavy Duty Shredder with 4 2 Gallon Pull Out Bin Black Bonsaii Commercial Grade 200 Sheet Auto Feed Micro Cut Paper Shredder 60 Minute 8 Gals Bin Nu"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Bonsaii, Paper Shredder, Micro Cut, Auto Feed, 110 Sheets - Walmart.com",
+          "url": "https://www.walmart.com/ip/Bonsaii-110-Sheet-Micro-Cut-Paper-Shredder-Auto-Feed-Heavy-Duty-Paper-Shredder/5526713397",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Bonsaii, Paper Shredder, Micro Cut, Auto Feed, 110 Sheets - Walmart.com thumbnail image 1 of Bonsaii 110-Sheet Micro Cut Paper Shredder Auto Feed Heavy Duty Paper Shredder, 1 of 10. Bonsaii 110-Sheet Micro Cut Auto Feed Heavy Duty Paper Shredder Black with 5.8 Gallon Wastebasket. Bonsaii 110-Sheet Micro Cut Paper Shredder Auto Feed Heavy Duty Paper Shredder. ## Key item features. ## Specs. ## Reviews summary. "
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
