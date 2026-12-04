@@ -61,6 +61,18 @@ def quality_gate(html: str, article: dict, cfg: dict, expected_product_count: in
     if words < min_words:
         reasons.append(f"thin content: {words} words (min {min_words})")
 
+    faq = article.get("faq") or []
+    if not 3 <= len(faq) <= 5:
+        reasons.append(f"article must include 3-5 useful FAQs (got {len(faq)})")
+    faq_questions = [
+        re.sub(r"[^a-z0-9]+", " ", str(item.get("q") or "").lower()).strip()
+        for item in faq if isinstance(item, dict)
+    ]
+    if len(faq_questions) != len(faq) or len(set(faq_questions)) != len(faq_questions):
+        reasons.append("FAQ questions must be present and distinct")
+    if '<section class="faq">' not in html:
+        reasons.append("FAQ section is not rendered in the published article")
+
     prose = _prose_only(html)
     prose_lower = prose.lower()
     for phrase in BANNED_PHRASES:
