@@ -12,6 +12,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import review_framework as framework
 import ai_writer
 import render
+import topic_planner
 
 
 class ReviewFrameworkTests(unittest.TestCase):
@@ -80,6 +81,29 @@ class ReviewFrameworkTests(unittest.TestCase):
         self.assertIn("What should be checked before installing it?", html)
         self.assertNotIn("https://example.com", html)
         self.assertNotRegex(html, r"<a\b")
+
+    def test_keyword_variants_are_not_mixed_across_search_intents(self):
+        rows = [
+            {"keyword": "desk lamp review", "intent": "review"},
+            {"keyword": "desk lamp vs floor lamp", "intent": "comparison"},
+            {"keyword": "best desk lamps", "intent": "bestof"},
+            {"keyword": "how to position a desk lamp", "intent": "guide"},
+        ]
+        self.assertEqual(
+            [row["intent"] for row in topic_planner._variants_for(rows, "review")],
+            ["review"],
+        )
+        self.assertEqual(
+            [row["intent"] for row in topic_planner._variants_for(rows, "comparison")],
+            ["comparison"],
+        )
+        self.assertEqual(
+            [row["intent"] for row in topic_planner._variants_for(rows, "bestof")],
+            ["bestof"],
+        )
+        self.assertEqual(topic_planner._variants_for(rows, "guide"), [
+            {"keyword": "how to position a desk lamp", "intent": "guide"}
+        ])
 
     def test_research_source_manifest_is_metadata_not_post_link_markup(self):
         topic = {"tavily_research_notes": [{
