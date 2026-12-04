@@ -896,7 +896,7 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
             if topic["slug"] in generated_slugs or not title_key or title_key in seen_title_keys:
                 continue
             topic = decorate_topic(topic)
-        topics.append(topic)
+            topics.append(topic)
             seen_titles.add(topic["title"].strip().lower())
             seen_title_keys.add(title_key)
             recent_templates.append("review")
@@ -994,6 +994,8 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
                 "template": "review",
                 "title": title,
                 "keyword": entry["search_term"],
+                "primary_query": str(chosen.get("keyword") or entry["search_term"]),
+                "search_intent": "informational" if chosen.get("intent") == "guide" else "commercial-investigation",
                 "niche": niche,
                 "family": family,
                 "items": [entry],
@@ -1012,6 +1014,7 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
         title_key = _title_key(topic["title"])
         if topic["slug"] in generated_slugs or not title_key or title_key in seen_title_keys:
             continue
+        topic = decorate_topic(topic)
         topics.append(topic)
         seen_titles.add(topic["title"].strip().lower())
         seen_title_keys.add(title_key)
