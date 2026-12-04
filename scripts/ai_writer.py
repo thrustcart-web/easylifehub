@@ -374,7 +374,7 @@ category-selection principles, but clearly distinguish those principles from fac
 If a verified Amazon listing title is supplied, treat its wording as the only confirmed product-specific listing evidence; do not infer materials, dimensions, compatibility, performance, warranty, included accessories, safety, or test results from a name or category. If verified source notes are supplied, rely only on those notes for product-specific claims:
 {chr(10).join(fields)}
 
-SUPPLEMENTAL TAVILY RESEARCH NOTES (search excerpts; not proof of Amazon availability and not a substitute for reading the complete source):
+SUPPLEMENTAL TAVILY RESEARCH NOTES (search excerpts; never proof of Amazon availability and not a substitute for reading the complete source):
 {research_text}
 Prioritise potential official/manufacturer/support material over independent references. Use only details clearly tied to the exact product/model. Treat an ambiguous excerpt as a reason to tell the reader what to verify, not as a product fact. Do not mention source URLs, prices, stock status, ratings, customer reviews, or unsupported details.
 
