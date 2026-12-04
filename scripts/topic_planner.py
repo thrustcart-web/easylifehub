@@ -291,18 +291,20 @@ def _make_slug(template: str, identity: str, head: str) -> str:
 
 
 def _variants_for(variants: list[dict], template: str) -> list[dict]:
-    """Only the rows whose search intent matches the article shape.
+    """Never force an informational or different commercial query into a page.
 
-    Without this the planner happily picks the row "gps watch vs trail map
-    case", decides the article is a plain review, and ships a page whose title
-    is "GPS Watch Buying Guide" while its target keyword promises a head-to-head.
-    The reader (and Google) both notice.
+    Each template receives only the matching keyword intent. When no matching
+    keyword exists, callers may still use the clean product noun phrase, but
+    must not borrow a mismatched query from a sibling row.
     """
     if not variants:
-        return variants
-    want_cmp = template == "comparison"
-    matching = [v for v in variants if (v.get("intent") == "comparison") == want_cmp]
-    return matching or variants
+        return []
+    expected = {
+        "review": "review",
+        "comparison": "comparison",
+        "bestof": "bestof",
+    }.get(template, template)
+    return [v for v in variants if v.get("intent") == expected]
 
 
 def _item(variants: list[dict], base: str, niche: str, rng: random.Random,
@@ -994,8 +996,6 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
                 "template": "review",
                 "title": title,
                 "keyword": entry["search_term"],
-                "primary_query": str(chosen.get("keyword") or entry["search_term"]),
-                "search_intent": "informational" if chosen.get("intent") == "guide" else "commercial-investigation",
                 "niche": niche,
                 "family": family,
                 "items": [entry],
