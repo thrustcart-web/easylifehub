@@ -13,7 +13,7 @@ FRAMEWORK_VERSION = "honest-trove-review-framework-2026-12-v1"
 
 
 def _text(value: object) -> str:
-    return re.sub(r"\\s+", " ", str(value or "")).strip()
+    return re.sub(r"\s+", " ", str(value or "")).strip()
 
 
 def decorate_topic(topic: dict) -> dict:
@@ -105,7 +105,7 @@ def build_editorial_brief(topic: dict) -> str:
     lines = common + shape
     if extra and extra not in lines:
         lines.append("ADDITIONAL CURATED BRIEF: " + extra)
-    return "\\n".join(f"- {line}" for line in lines)
+    return "\n".join(f"- {line}" for line in lines)
 
 
 def research_source_manifest(topic: dict) -> list[dict]:
