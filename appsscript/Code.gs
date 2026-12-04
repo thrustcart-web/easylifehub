@@ -37,7 +37,7 @@ var DEFAULTS = {
   JITTER_MAX:    '240',              // random 0-4 min delay; Utilities.sleep is capped at 5 min
   NOTIFY_EMAIL:  '',                 // blank = your Google account email
   TZ:            'Africa/Cairo',
-  MIN_GAP_HOURS: '2',
+  MIN_GAP_HOURS: '1.9',
   GITHUB_REPO: 'thrustcart-web/easylifehub',
   REFILL_MIN_PENDING: '24',
   REFILL_MIN_MANUAL: '8',
@@ -109,7 +109,7 @@ function apply12PostDailyPlan() {
     POST_HOURS: '0,2,4,6,8,10,12,14,16,18,20,22',
     MAX_PER_DAY: '12',
     MANUAL_PER_DAY: '4',
-    MIN_GAP_HOURS: '2',
+    MIN_GAP_HOURS: '1.9',
     REFILL_MIN_PENDING: '24',
     REFILL_MIN_MANUAL: '8',
     REFILL_MIN_REGULAR: '16',
@@ -723,7 +723,7 @@ function publishNext_(howMany) {
   var alreadyToday = countPublishedToday_();
   if (alreadyToday >= maxPerDay) { Logger.log('Daily cap reached (' + alreadyToday + '/' + maxPerDay + ').'); return 0; }
 
-  var minGap = Number(cfg('MIN_GAP_HOURS') || 2) * 3600 * 1000;
+  var minGap = Number(cfg('MIN_GAP_HOURS') || 1.9) * 3600 * 1000;
   if (lastPublishTime_() && (new Date().getTime() - lastPublishTime_()) < minGap) {
     Logger.log('Too soon after the last post - skipping.');
     return 0;
