@@ -133,8 +133,8 @@ class TestTopicPlanner(unittest.TestCase):
     def test_curated_catalogue_products_are_marked_manual_and_keep_supplied_asins(self):
         products = topic_planner.load_products()
         manual = [p for p in products if p.get("manual_verified")]
-        self.assertEqual(len(manual), 263)
-        self.assertEqual(len({p["asin"] for p in manual}), 263)
+        self.assertEqual(len(manual), 466)
+        self.assertEqual(len({p["asin"] for p in manual}), 466)
         self.assertTrue(all(p.get("strict_asin") for p in manual))
         t3 = next(p for p in manual if p["name"] == "T3 Featherweight 2 Hair Dryer")
         self.assertEqual(t3["asin"], "B00BIGARH6")
