@@ -1,1 +1,3 @@
 One-shot request: generate up to 6 articles exclusively from data/products.csv entries marked manual_verified=true. Do not publish to Blogger.
+
+Priority batch requested 2026-12-04: use the newly added and title-resolved manual ASINs first; preserve every exact ASIN; skip unresolved title placeholders; no Blogger publishing.
