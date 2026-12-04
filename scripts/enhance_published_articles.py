@@ -139,8 +139,11 @@ Return one valid JSON object with exactly these keys:
 
 Editorial rules:
 - Write in clear, natural US English. Be practical, specific to this article, and useful to a buyer.
-- Add two genuinely different sections. Choose angles that the existing article does not already cover, such as fit/compatibility checks, choosing between use cases, setup and care considerations, decision criteria, or common buying mistakes.
-- Each section must contain exactly 2 substantial paragraphs and 3 useful bullets. Avoid filler and generic repetition.
+- Add two genuinely different sections. Choose angles that the existing article does not already cover, such as fit/compatibility checks, choosing between use cases, setup and care considerations, decision criteria, when a different type of solution may fit better, or common buying mistakes.
+- Each section must answer a distinct reader question and contain exactly 2 substantial paragraphs and 3 useful bullets. Avoid filler and generic repetition.
+- Translate only confirmed features into practical benefits: explain what a feature changes for a person doing the task, not just what the feature is called.
+- Make fit and trade-offs explicit. When the source article does not establish a measurement, compatibility point, limitation, or benefit, tell the reader what to verify rather than guessing.
+- Use the FAQs to resolve distinct follow-up decisions left open by the source article; do not rephrase headings or repeat section summaries.
 - FAQs must answer realistic questions raised by this exact article. Do not repeat whole paragraphs.
 - Use only product facts explicitly supported by the supplied article. Never invent specs, dimensions, materials, compatibility, performance, test results, availability, warranties, certifications, prices, discounts, star ratings, review counts, or customer opinions.
 - General buyer advice is allowed, but phrase unknown product details as things the reader should verify rather than as established facts.
