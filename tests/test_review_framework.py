@@ -79,7 +79,7 @@ class ReviewFrameworkTests(unittest.TestCase):
         self.assertIn("Questions Buyers Ask", html)
         self.assertIn("What should be checked before installing it?", html)
         self.assertNotIn("https://example.com", html)
-        self.assertNotRegex(html, r"<a\\b")
+        self.assertNotRegex(html, r"<a\b")
 
     def test_research_source_manifest_is_metadata_not_post_link_markup(self):
         topic = {"tavily_research_notes": [{
