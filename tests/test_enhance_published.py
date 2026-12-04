@@ -11,6 +11,7 @@ from enhance_published_articles import (
     extract_anchor_hrefs,
     strip_non_amazon_links,
     validate_additions,
+    build_prompt,
 )
 
 
@@ -61,6 +62,16 @@ def sample_additions():
 
 
 class PublishedEnhancementTests(unittest.TestCase):
+    def test_prompt_prioritises_feature_benefits_fit_and_nonrepetitive_questions(self):
+        system, user = build_prompt({
+            "title": "A practical desk lamp review",
+            "content": "<p>Existing article text about a desk lamp.</p>",
+        })
+        self.assertIn("Translate only confirmed features into practical benefits", system)
+        self.assertIn("Make fit and trade-offs explicit", system)
+        self.assertIn("distinct follow-up decisions", system)
+        self.assertIn("Existing article text about a desk lamp.", user)
+
     def test_validation_accepts_structured_buyer_value(self):
         result = validate_additions(sample_additions())
         self.assertEqual(len(result["sections"]), 2)
