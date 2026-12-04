@@ -19,9 +19,10 @@ from urllib import error, request
 from urllib.parse import urlparse
 
 from providers import AIError, available_providers, generate_json
+from review_framework import build_editorial_brief
 from util import log
 
-REQUIRED_FIELDS = ("title", "intro", "sections", "audience_fit", "conclusion")
+REQUIRED_FIELDS = ("title", "intro", "sections", "audience_fit", "conclusion", "faq")
 
 
 TAVILY_SEARCH_URL = "https://api.tavily.com/search"
@@ -63,7 +64,7 @@ def attach_tavily_research(topic: dict) -> int:
     if not identities:
         return 0
 
-    query = "manufacturer documentation official specifications setup compatibility manual " + " ; ".join(identities[:4])
+    query = "official manufacturer product page support documentation user manual exact model specifications compatibility setup " + " ; ".join(identities[:4])
     payload = {
         "query": query[:900],
         "search_depth": "basic",
@@ -138,8 +139,18 @@ def attach_tavily_research(topic: dict) -> int:
         safe_excerpt = " ".join(safe_sentences)[:650]
         if not safe_excerpt:
             continue
+        source_title = re.sub(r"\s+", " ", title).strip()[:220]
+        source_type = (
+            "potential-official-or-support-source"
+            if re.search(r"\b(?:official|manufacturer|support|manual|documentation|product page)\b", title + " " + host, re.I)
+            else "independent-reference"
+        )
         notes.append({
             "source_domain": host,
+            "source_title": source_title,
+            "source_url": url,
+            "source_type": source_type,
+            "source_score": float(result.get("score") or 0),
             "matched_product": matched_identity,
             "facts": safe_excerpt,
         })
@@ -147,8 +158,15 @@ def attach_tavily_research(topic: dict) -> int:
             break
 
     if notes:
-        topic["tavily_research_notes"] = notes
-        log.info("  Tavily research attached: %d matching non-marketplace source notes.", len(notes))
+        notes.sort(
+            key=lambda note: (
+                note.get("source_type") == "potential-official-or-support-source",
+                note.get("source_score", 0),
+            ),
+            reverse=True,
+        )
+        topic["tavily_research_notes"] = notes[:4]
+        log.info("  Tavily research attached: %d matching non-marketplace source notes.", len(topic["tavily_research_notes"]))
     return len(notes)
 
 
@@ -205,7 +223,7 @@ def _template_brief(template: str, items: list[dict], topic: dict | None = None)
         return (
             f"ARTICLE TYPE: head-to-head comparison.\n"
             f"Compare exactly these two products: (A) {a.get('display_name')} and (B) {b.get('display_name')}.\n"
-            f"Use 4-6 useful sections comparing verified product features, setup, compatibility, practical use and ownership considerations. Do not add a pros/cons list.\n"
+            f"Use 4-6 useful sections comparing verified product features, setup, compatibility, practical use and ownership considerations.\n"
             f"Put audience suitability in audience_fit and reserve conclusion for Final Thoughts.\n"
             f"Available context: {names}"
         )
@@ -213,14 +231,14 @@ def _template_brief(template: str, items: list[dict], topic: dict | None = None)
         return (
             f"ARTICLE TYPE: curated product roundup.\n"
             f"Cover these options, one focused section each, in this order: {names}.\n"
-            f"Use 4-6 useful sections covering verified features, setup, practical use and ownership considerations. Do not add a pros/cons list.\n"
+            f"Use 4-6 useful sections covering verified features, setup, practical use and ownership considerations.\n"
             f"Put audience suitability in audience_fit and reserve conclusion for Final Thoughts.\n"
             f"Do not invent product weaknesses or unsupported comparisons."
         )
     return (
         f"ARTICLE TYPE: single-product review.\n"
         f"Subject: {items[0].get('display_name') if items else ''}.\n"
-        f"Use 4-6 useful sections covering verified features, design, operation, installation/setup and maintenance. Do not add a pros/cons list.\n"
+        f"Use 4-6 useful sections covering verified features, design, operation, installation/setup and maintenance.\n"
         f"Put audience suitability in audience_fit and reserve conclusion for Final Thoughts.\n"
         f"Available context: {names}"
     )
@@ -271,6 +289,9 @@ HARD RULES - violating any of these makes the article unusable and it will be re
 18. Write a unique meta description of 145-160 characters that accurately summarizes the article and includes the topic naturally.
 19. Use the REQUIRED TITLE exactly as given. Do not rewrite it, do not add a year.
 20. Never include hyperlinks, internal links, external links, bare URLs, Markdown links, HTML anchors, or a Table of Contents. Amazon links are inserted later by the renderer as green buttons; do not write any link yourself.
+21. Follow the editorial brief: identify the reader's decision, explain feature-to-benefit connections, cover practical use and fit, and make limitations or checks explicit without inventing product flaws.
+22. Add 3-5 distinct FAQs based on real buying questions. Answers must be useful, self-contained, and consistent with the evidence in the article.
+23. Populate concise pros and cons fields only where supported. A point to verify is not a confirmed defect; label it as a check rather than a drawback.
 
 JSON SCHEMA (exact keys):
 {{
@@ -283,6 +304,11 @@ JSON SCHEMA (exact keys):
      "bullets": []}}
   ],
   "audience_fit": ["paragraph about who may find this useful", "second practical audience-fit paragraph"],
+  "pros": ["evidence-supported potential benefit"],
+  "cons": ["documented limitation or clearly labelled point to verify"],
+  "faq": [
+    {{"q": "distinct buyer question", "a": "clear, evidence-aware answer"}}
+  ],
   "conclusion": ["Final Thoughts paragraph 1", "Final Thoughts paragraph 2"]
 }}
 
@@ -292,6 +318,7 @@ Notes:
 - Return 4-6 main feature, operation, design, setup or maintenance sections.
 - Do not add an audience section or verdict inside "sections".
 - Return exactly 2 paragraphs in "audience_fit" and 2 in "conclusion".
+- Return 3-5 distinct FAQs and concise pros/cons fields; use "points to verify" where a limitation is not confirmed.
 - Keep claims factual and product-specific. Do not invent specifications, prices,
   ratings, customer-review counts or personal testing experience.
 - No links, URLs, HTML anchors, CSS, scripts, markdown headings, markdown link syntax, or Table of Contents.
@@ -459,7 +486,7 @@ def normalise(raw, topic: dict) -> dict:
         "pros": [_strip_markdown(_clean_text(p))[:160] for p in _as_list(raw.get("pros"))][:8],
         "cons": [_strip_markdown(_clean_text(p))[:160] for p in _as_list(raw.get("cons"))][:8],
         "comparison_rows": comparison_rows[:10],
-        "faq": faq[:8],
+        "faq": faq[:5],
         "conclusion": [_strip_markdown(_clean_text(p)) for p in _as_list(raw.get("conclusion"))],
         "_source": "ai",
     }
@@ -507,6 +534,19 @@ def validate(article: dict, cfg: dict) -> tuple[bool, list[str]]:
         problems.append("audience_fit must contain 2 paragraphs")
     if len(article.get("conclusion", [])) < 2:
         problems.append("Final Thoughts must contain 2 paragraphs")
+    faq = article.get("faq") or []
+    if not 3 <= len(faq) <= 5:
+        problems.append(f"FAQ must contain 3-5 distinct questions (got {len(faq)})")
+    faq_questions = [
+        re.sub(r"[^a-z0-9]+", " ", str(item.get("q") or "").lower()).strip()
+        for item in faq if isinstance(item, dict)
+    ]
+    if len(faq_questions) != len(faq) or any(not q for q in faq_questions):
+        problems.append("FAQ entries must each contain a question and answer")
+    if len(set(faq_questions)) != len(faq_questions):
+        problems.append("FAQ questions must be distinct")
+    if any(len(re.findall(r"[\w'-]+", str(item.get("a") or ""))) < 15 for item in faq if isinstance(item, dict)):
+        problems.append("FAQ answers must provide a useful, self-contained response")
     if not article.get("title") or len(article["title"]) < 15:
         problems.append("title missing or too short")
 
