@@ -70,6 +70,10 @@ class EditorialGeneratorTests(unittest.TestCase):
         self.assertFalse(meta["product_links_verified"])
         self.assertFalse(meta["publishable"])
         self.assertEqual(meta["layout_version"], 0)
+        self.assertEqual(meta["search_intent"], "informational")
+        self.assertEqual(meta["cluster_role"], "informational-supporting-guide")
+        self.assertTrue(meta["cluster_id"])
+        self.assertIn("framework", meta["editorial_framework_version"])
 
     def test_topic_selection_skips_previous_drafts_and_caps_batch(self):
         topics = [dict(self.topic, slug=f"topic-{i}") for i in range(5)]
