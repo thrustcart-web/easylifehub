@@ -1,0 +1,26 @@
+{
+  "slug": "small-home-fitness-space",
+  "title": "How to Plan a Small Home Workout Space With Clear Movement Room",
+  "meta_description": "Plan a small home workout space that ensures clear movement, safe flooring, proper ventilation, storage, and low noise while fitting shared‑room constraints.",
+  "template": "editorial",
+  "niche": "fitness",
+  "keyword": "small home workout space planning",
+  "labels": [
+    "Guides",
+    "Fitness"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 805,
+  "items": [],
+  "html_file": "small-home-fitness-space.html",
+  "layout_version": 0,
+  "content_type": "editorial",
+  "editorial_only": true,
+  "product_links_verified": false,
+  "stock_verification_required": false,
+  "review_required": true,
+  "editorial_review_required": true,
+  "draft": true,
+  "publishable": false
+}
