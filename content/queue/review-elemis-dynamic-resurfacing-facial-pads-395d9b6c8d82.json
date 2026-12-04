@@ -1,0 +1,82 @@
+{
+  "slug": "review-elemis-dynamic-resurfacing-facial-pads-395d9b6c8d82",
+  "title": "Before You Buy ELEMIS Dynamic Resurfacing Facial Pads for Buyers Comparing Facial Exfoliation a",
+  "meta_description": "Discover if ELEMIS Dynamic Resurfacing Facial Pads fit your skincare routine, their tri‑enzyme exfoliation, pH‑friendly formula, and key checks before purchase.",
+  "template": "review",
+  "niche": "beauty & skincare",
+  "keyword": "ELEMIS Dynamic Resurfacing Facial Pads",
+  "labels": [
+    "Reviews",
+    "Beauty & Skincare"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 934,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "beauty-skincare-pads",
+  "cluster_name": "beauty & skincare | pads",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [
+    {
+      "matched_product": "ELEMIS Dynamic Resurfacing Facial Pads",
+      "source_title": "ELEMIS Elemis Dynamic Resurfacing Facial Pads (14 Pads) - 14967178",
+      "source_domain": "www.reversible.com",
+      "source_url": "https://www.reversible.com/shopping/beauty/item/elemis-elemis-dynamic-resurfacing-facial-pads-14-pads-705049478",
+      "source_type": "independent-reference"
+    },
+    {
+      "matched_product": "ELEMIS Dynamic Resurfacing Facial Pads",
+      "source_title": "Elemis Dynamic Resurfacing Facial Pads 60pcs",
+      "source_domain": "www.mybeautyaffairs.com",
+      "source_url": "https://www.mybeautyaffairs.com/products/elemis-dynamic-resurfacing-facial-pads-60pcs",
+      "source_type": "independent-reference"
+    },
+    {
+      "matched_product": "ELEMIS Dynamic Resurfacing Facial Pads",
+      "source_title": "Elemis Dynamic Resurfacing Facial Pads Skin Smoothing Pads",
+      "source_domain": "www.sweetcare.com",
+      "source_url": "https://www.sweetcare.com/us/elemis-dynamic-resurfacing-facial-pads-skin-smoothing-pads-p-015870lm?st=01&country=my&fcurr=MYR&flang=EN",
+      "source_type": "independent-reference"
+    },
+    {
+      "matched_product": "ELEMIS Dynamic Resurfacing Facial Pads",
+      "source_title": "Elemis Dynamic Resurfacing Facial Pads Skin Smoothing Pads",
+      "source_domain": "www.sweetcare.com",
+      "source_url": "https://www.sweetcare.com/us/elemis-dynamic-resurfacing-facial-pads-skin-smoothing-pads-p-015870lm?st=01&country=se&fcurr=SEK&flang=EN",
+      "source_type": "independent-reference"
+    }
+  ],
+  "research_note_count": 4,
+  "faq_count": 5,
+  "selection_priority": 200,
+  "items": [
+    {
+      "name": "ELEMIS Dynamic Resurfacing Facial Pads",
+      "asin": "B07BH28VBB",
+      "asin_verified": true,
+      "verified_product_title": "ELEMIS Dynamic Resurfacing Facial Pads",
+      "parent_asin": "B07BH28VBB",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796402605,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 200,
+      "search_term": "ELEMIS Dynamic Resurfacing Facial Pads",
+      "url": "https://www.amazon.com/dp/B07BH28VBB?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-elemis-dynamic-resurfacing-facial-pads-395d9b6c8d82.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

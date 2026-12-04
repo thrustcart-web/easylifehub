@@ -1,0 +1,82 @@
+{
+  "slug": "review-oneskin-os-01-prep-facial-cleanser-gentl-c1253a1a2136",
+  "title": "OneSkin OS-01 PREP Facial Cleanser, Gentle Exfoliating Gel (6.76 fl oz) for Buyers Comparing Pr",
+  "meta_description": "Evaluate the OneSkin OS-01 PREP Facial Cleanser (6.76 fl oz). Learn about its gentle exfoliating gel formula, daily routine fit, and key buyer checks.",
+  "template": "review",
+  "niche": "beauty & skincare",
+  "keyword": "OneSkin OS-01 PREP Facial Cleanser, Gentle Exfoliating Gel (6.76 fl oz)",
+  "labels": [
+    "Reviews",
+    "Beauty & Skincare"
+  ],
+  "source": "ai:gemini",
+  "provider": "gemini",
+  "words": 863,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "beauty-skincare-fl-oz",
+  "cluster_name": "beauty & skincare | fl oz)",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [
+    {
+      "matched_product": "OneSkin OS-01 PREP Facial Cleanser, Gentle Exfoliating Gel (6.76 fl oz)",
+      "source_title": "OneSkin",
+      "source_domain": "www.oneskin.co",
+      "source_url": "https://www.oneskin.co/blogs/reference-lab/how-to-incorporate-os-01-topical-supplements-in-your-routine",
+      "source_type": "independent-reference"
+    },
+    {
+      "matched_product": "OneSkin OS-01 PREP Facial Cleanser, Gentle Exfoliating Gel (6.76 fl oz)",
+      "source_title": "PREP enhances the effects of OS-01 FACE, and the proof is in the data",
+      "source_domain": "www.oneskin.co",
+      "source_url": "https://www.oneskin.co/blogs/reference-lab/prep-enhances-the-effects-of-os-01-face-and-the-proof-is-in-the-data",
+      "source_type": "independent-reference"
+    },
+    {
+      "matched_product": "OneSkin OS-01 PREP Facial Cleanser, Gentle Exfoliating Gel (6.76 fl oz)",
+      "source_title": "PREP FACIAL CLEANSER – OneSkin",
+      "source_domain": "www.oneskin.co",
+      "source_url": "https://www.oneskin.co/products/prep-facial-cleanser",
+      "source_type": "independent-reference"
+    },
+    {
+      "matched_product": "OneSkin OS-01 PREP Facial Cleanser, Gentle Exfoliating Gel (6.76 fl oz)",
+      "source_title": "Topical Products for Healthy Aging | OneSkin",
+      "source_domain": "www.oneskin.co",
+      "source_url": "https://www.oneskin.co",
+      "source_type": "independent-reference"
+    }
+  ],
+  "research_note_count": 4,
+  "faq_count": 4,
+  "selection_priority": 200,
+  "items": [
+    {
+      "name": "OneSkin OS-01 PREP Facial Cleanser, Gentle Exfoliating Gel (6.76 fl oz)",
+      "asin": "B0BS4HST6J",
+      "asin_verified": true,
+      "verified_product_title": "OneSkin OS-01 PREP Facial Cleanser, Gentle Exfoliating Gel (6.76 fl oz)",
+      "parent_asin": "B0BS4HST6J",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796402615,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 200,
+      "search_term": "OneSkin OS-01 PREP Facial Cleanser, Gentle Exfoliating Gel (6.76 fl oz)",
+      "url": "https://www.amazon.com/dp/B0BS4HST6J?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-oneskin-os-01-prep-facial-cleanser-gentl-c1253a1a2136.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}
