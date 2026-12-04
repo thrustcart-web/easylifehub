@@ -30,3 +30,4 @@ jobs:
           python3 tests/test_tavily_article_research.py
           python3 tests/test_editorial_generator.py
           python3 tests/test_review_framework.py
+          python3 tests/test_enhance_published.py
