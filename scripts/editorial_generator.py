@@ -88,8 +88,10 @@ particular item. Do not use a table of contents. Do not invent safety certificat
 When a reader must verify a detail, explain what to check in the manufacturer's documentation without
 naming a manufacturer or linking to a site.
 
-The article must answer the exact search intent in the required title. Explain practical trade-offs,
-decision criteria, limitations, and cautious checks. Distinguish general guidance from facts that vary
+The article must answer the exact search intent in the required title. Open with a direct answer,
+then organise distinct sections around the reader's next practical questions. Explain practical trade-offs,
+decision criteria, limitations, and cautious checks. Connect each general principle to its consequence for
+the reader rather than repeating definitions. Distinguish general guidance from facts that vary
 by model, room, mounting surface, or user. Never claim that every item in a category has the same design,
 materials, mounting interface, load rating, or stability. Do not state that a household object is always
 unsafe or always unsuitable; say that its suitability cannot be assumed unless its documentation confirms
@@ -257,6 +259,11 @@ def _metadata(article: dict, topic: dict, provider: str, body: str) -> dict:
         "template": "editorial",
         "niche": topic.get("niche", "general"),
         "keyword": topic.get("keyword", ""),
+        "cluster_id": slugify(f"{topic.get('niche') or 'general'}-{topic.get('keyword') or topic.get('slug')}", 56),
+        "cluster_name": f"{topic.get('niche') or 'General'} | {topic.get('keyword') or topic.get('title')}",
+        "cluster_role": "informational-supporting-guide",
+        "search_intent": "informational",
+        "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
         "labels": ["Guides", str(topic.get("niche") or "general").title()],
         "source": f"ai:{provider}",
         "provider": provider,
