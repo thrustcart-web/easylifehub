@@ -48,7 +48,13 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Skip stock audit when paid Apify lookup is disabled
+        if: ${{ inputs.allow_paid_lookup != true || vars.APIFY_SPEND_ENABLED != 'true' }}
+        run: echo "::notice::Stock audit skipped. Enable the explicit paid-lookup input and the APIFY_SPEND_ENABLED repository variable before running an Apify stock check."
+
       - name: Audit stock and uniqueness for all queued Amazon product links
+        id: audit
+        if: ${{ inputs.allow_paid_lookup == true && vars.APIFY_SPEND_ENABLED == 'true' }}
         env:
           TEST_API: ${{ secrets.TEST_API || secrets.APIFY_API_TOKEN }}
           PRODUCT_DISCOVERY_PROVIDER: serpapi
@@ -66,6 +72,7 @@ jobs:
         run: python3 scripts/backfill_product_links.py
 
       - name: Commit updated product URLs
+        if: steps.audit.outcome == 'success'
         run: |
           git config user.name "autoblog-bot"
           git config user.email "autoblog-bot@users.noreply.github.com"
