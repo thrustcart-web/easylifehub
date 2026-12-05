@@ -1142,6 +1142,42 @@
       "ts": "2026-12-04T16:50:42Z",
       "source": "ai:gemini",
       "words": 885
+    },
+    {
+      "slug": "review-lyma-laser-cold-laser-for-face-targeted-7557195cc83d",
+      "title": "LYMA Laser, Cold Laser for Face & Targeted Areas of Concern, FDA-Cleared: Judging Cold-laser De",
+      "template": "review",
+      "keyword": "LYMA Laser, Cold Laser for Face & Targeted Areas of Concern, FDA-Cleared",
+      "ts": "2026-12-05T02:13:38Z",
+      "source": "ai:groq",
+      "words": 975
+    },
+    {
+      "slug": "review-dr-dennis-gross-drx-spectralite-dpl-face-fa9709abc289",
+      "title": "Is Dr. Dennis Gross DRx SpectraLite dpl FaceWare Pro LED Device Worth It for Buyers Comparing P",
+      "template": "review",
+      "keyword": "Dr. Dennis Gross DRx SpectraLite dpl FaceWare Pro LED Device",
+      "ts": "2026-12-05T02:14:33Z",
+      "source": "ai:gemini",
+      "words": 822
+    },
+    {
+      "slug": "review-dermaflash-luxe-device-exfoliating-and-d-5e0c3cb4d05f",
+      "title": "DERMAFLASH LUXE+ Device, Exfoliating and Dermaplaning Tool for Buyers Comparing At-home Dermapl",
+      "template": "review",
+      "keyword": "DERMAFLASH LUXE+ Device, Exfoliating and Dermaplaning Tool",
+      "ts": "2026-12-05T02:14:44Z",
+      "source": "ai:groq",
+      "words": 920
+    },
+    {
+      "slug": "review-murad-retinal-resculpt-neck-decollete-li-16a361fec051",
+      "title": "Murad Retinal Resculpt Neck & Decollete Lifting Serum (1 fl oz) Review: Who It Is For and Who S",
+      "template": "review",
+      "keyword": "Murad Retinal Resculpt Neck & Decollete Lifting Serum (1 fl oz)",
+      "ts": "2026-12-05T02:14:52Z",
+      "source": "ai:groq",
+      "words": 767
     }
   ],
   "published": [],
@@ -1272,7 +1308,11 @@
     "review-elemis-dynamic-resurfacing-facial-pads-395d9b6c8d82",
     "review-oneskin-os-01-prep-facial-cleanser-gentl-c1253a1a2136",
     "review-alastin-skincare-ha-immerse-hyaluronic-a-1e92f4b7c2a3",
-    "review-lyma-laser-pro-cold-laser-for-face-neck-f993b74f0b65"
+    "review-lyma-laser-pro-cold-laser-for-face-neck-f993b74f0b65",
+    "review-lyma-laser-cold-laser-for-face-targeted-7557195cc83d",
+    "review-dr-dennis-gross-drx-spectralite-dpl-face-fa9709abc289",
+    "review-dermaflash-luxe-device-exfoliating-and-d-5e0c3cb4d05f",
+    "review-murad-retinal-resculpt-neck-decollete-li-16a361fec051"
   ],
   "keywords_used": {
     "Electronics": "2026-11-04",
@@ -1723,7 +1763,11 @@
     "ELEMIS Dynamic Resurfacing Facial Pads": "2026-12-04",
     "OneSkin OS-01 PREP Facial Cleanser, Gentle Exfoliating Gel (6.76 fl oz)": "2026-12-04",
     "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz)": "2026-12-04",
-    "LYMA Laser PRO, Cold Laser for Face, Neck & Body (FDA-Cleared)": "2026-12-04"
+    "LYMA Laser PRO, Cold Laser for Face, Neck & Body (FDA-Cleared)": "2026-12-04",
+    "LYMA Laser, Cold Laser for Face & Targeted Areas of Concern, FDA-Cleared": "2026-12-05",
+    "Dr. Dennis Gross DRx SpectraLite dpl FaceWare Pro LED Device": "2026-12-05",
+    "DERMAFLASH LUXE+ Device, Exfoliating and Dermaplaning Tool": "2026-12-05",
+    "Murad Retinal Resculpt Neck & Decollete Lifting Serum (1 fl oz)": "2026-12-05"
   },
   "titles_used": [
     "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
@@ -2050,7 +2094,24 @@
     "{P} for {AUD}: Which Specs Actually Change Anything",
     "{P} for {AUD}: Five Things Listings Skip",
     "Choosing {A} {P} for {AUD}: Trade-Offs Included",
-    "{P} Review: What I Would Check Before Buying"
+    "{P} Review: What I Would Check Before Buying",
+    "{P}: Judging {FEAT} Against Real Use",
+    "Is {A} {P} Worth It for {AUD}? The Honest Answer",
+    "{P} for {AUD}: An Honest Buying Guide",
+    "{P} Review: Who It Is For and Who Should Skip It",
+    "Does {FEAT} Matter in {A} {P}? An Honest Look",
+    "Best {F}{AUD}: {N} Picks Compared by Real Criteria",
+    "{A} or {B}? The Honest Comparison",
+    "Is {A} {P} Worth It? A Buyer's Assessment",
+    "{F} Roundup: {N} Picks With the Trade-Offs Stated",
+    "Best {F}{AUD}: {N} Picks, Ranked by What Matters",
+    "{P} with {FEAT}: Does It Matter or Is It Marketing?",
+    "{P} for {AUD}: Judging {FEAT} Honestly",
+    "Is {A} {P} Worth It for {AUD}? The Honest Answer",
+    "{A} or {B}? The Honest Comparison",
+    "{P} Buying Guide: The Details Listings Leave Out",
+    "{P}: Judging {FEAT} Against Real Use",
+    "{P} for {AUD}: Five Things Listings Skip"
   ],
   "last_publish_ts": null,
   "failures": {
@@ -2059,7 +2120,7 @@
     "last_error": null
   },
   "counters": {
-    "total_generated": 127,
+    "total_generated": 131,
     "total_published": 0
   },
   "blogger_titles": [

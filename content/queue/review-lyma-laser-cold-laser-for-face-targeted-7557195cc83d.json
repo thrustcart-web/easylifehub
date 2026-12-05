@@ -1,0 +1,53 @@
+{
+  "slug": "review-lyma-laser-cold-laser-for-face-targeted-7557195cc83d",
+  "title": "LYMA Laser, Cold Laser for Face & Targeted Areas of Concern, FDA-Cleared: Judging Cold-laser De",
+  "meta_description": "A concise guide to the LYMA Laser cold‑laser device, covering FDA clearance, design, operation, setup, maintenance and key buying checks for at‑home facial use.",
+  "template": "review",
+  "niche": "beauty devices",
+  "keyword": "LYMA Laser, Cold Laser for Face & Targeted Areas of Concern, FDA-Cleared",
+  "labels": [
+    "Reviews",
+    "Beauty Devices"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 975,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "beauty-devices-cleared",
+  "cluster_name": "beauty devices | cleared",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [],
+  "research_note_count": 0,
+  "faq_count": 5,
+  "selection_priority": 200,
+  "items": [
+    {
+      "name": "LYMA Laser, Cold Laser for Face & Targeted Areas of Concern, FDA-Cleared",
+      "asin": "B0DB3WWJD8",
+      "asin_verified": true,
+      "verified_product_title": "LYMA Laser, Cold Laser for Face & Targeted Areas of Concern, FDA-Cleared",
+      "parent_asin": "B0DB3WWJD8",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796436811,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 200,
+      "search_term": "LYMA Laser, Cold Laser for Face & Targeted Areas of Concern, FDA-Cleared",
+      "url": "https://www.amazon.com/dp/B0DB3WWJD8?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-lyma-laser-cold-laser-for-face-targeted-7557195cc83d.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}
