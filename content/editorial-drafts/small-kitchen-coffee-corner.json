@@ -1,0 +1,31 @@
+{
+  "slug": "small-kitchen-coffee-corner",
+  "title": "How to Arrange a Coffee Corner on a Small Kitchen Counter",
+  "meta_description": "Learn how to fit a functional coffee corner on a small kitchen counter, covering layout, workflow, power, heat, water, storage and cleaning considerations.",
+  "template": "editorial",
+  "niche": "kitchen",
+  "keyword": "small kitchen coffee corner layout",
+  "cluster_id": "kitchen-small-kitchen-coffee-corner-layout",
+  "cluster_name": "kitchen | small kitchen coffee corner layout",
+  "cluster_role": "informational-supporting-guide",
+  "search_intent": "informational",
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "labels": [
+    "Guides",
+    "Kitchen"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 859,
+  "items": [],
+  "html_file": "small-kitchen-coffee-corner.html",
+  "layout_version": 0,
+  "content_type": "editorial",
+  "editorial_only": true,
+  "product_links_verified": false,
+  "stock_verification_required": false,
+  "review_required": true,
+  "editorial_review_required": true,
+  "draft": true,
+  "publishable": false
+}

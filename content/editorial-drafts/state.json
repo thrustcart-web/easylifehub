@@ -17,7 +17,9 @@
     "kitchen-counter-prep-zones",
     "small-kitchen-appliance-counter-space",
     "compact-entryway-storage-routine",
-    "small-home-fitness-space"
+    "small-home-fitness-space",
+    "compact-cleaning-storage",
+    "small-kitchen-coffee-corner"
   ],
   "generated": [
     {
@@ -145,6 +147,20 @@
       "provider": "groq",
       "words": 805,
       "created_at": "2026-12-04T06:39:02.156492+00:00"
+    },
+    {
+      "slug": "compact-cleaning-storage",
+      "title": "How to Organize Cleaning Supplies in a Compact Home",
+      "provider": "groq",
+      "words": 1271,
+      "created_at": "2026-12-05T15:04:09.407371+00:00"
+    },
+    {
+      "slug": "small-kitchen-coffee-corner",
+      "title": "How to Arrange a Coffee Corner on a Small Kitchen Counter",
+      "provider": "groq",
+      "words": 859,
+      "created_at": "2026-12-05T15:04:14.064424+00:00"
     }
   ]
 }
