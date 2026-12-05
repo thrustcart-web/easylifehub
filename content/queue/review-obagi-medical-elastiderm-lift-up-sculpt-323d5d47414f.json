@@ -1,0 +1,53 @@
+{
+  "slug": "review-obagi-medical-elastiderm-lift-up-sculpt-323d5d47414f",
+  "title": "Obagi Medical ELASTIderm Lift Up & Sculpt Facial Moisturizer (1.7 oz) Review: Who It Is For and",
+  "meta_description": "Learn who benefits from Obagi Medical ELASTIderm Lift Up & Sculpt Facial Moisturizer (1.7 oz), its key features, size, usage tips, and what to verify before buying.",
+  "template": "review",
+  "niche": "beauty & skincare",
+  "keyword": "Obagi Medical ELASTIderm Lift Up & Sculpt Facial Moisturizer (1.7 oz)",
+  "labels": [
+    "Reviews",
+    "Beauty & Skincare"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 804,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "beauty-skincare-1-7-oz",
+  "cluster_name": "beauty & skincare | (1.7 oz)",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [],
+  "research_note_count": 0,
+  "faq_count": 5,
+  "selection_priority": 200,
+  "items": [
+    {
+      "name": "Obagi Medical ELASTIderm Lift Up & Sculpt Facial Moisturizer (1.7 oz)",
+      "asin": "B0DDMY1T5N",
+      "asin_verified": true,
+      "verified_product_title": "Obagi Medical ELASTIderm Lift Up & Sculpt Facial Moisturizer (1.7 oz)",
+      "parent_asin": "B0DDMY1T5N",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796480077,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 200,
+      "search_term": "Obagi Medical ELASTIderm Lift Up & Sculpt Facial Moisturizer (1.7 oz)",
+      "url": "https://www.amazon.com/dp/B0DDMY1T5N?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-obagi-medical-elastiderm-lift-up-sculpt-323d5d47414f.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

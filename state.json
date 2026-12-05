@@ -1178,6 +1178,42 @@
       "ts": "2026-12-05T02:14:52Z",
       "source": "ai:groq",
       "words": 767
+    },
+    {
+      "slug": "review-obagi-medical-elastiderm-lift-up-sculpt-323d5d47414f",
+      "title": "Obagi Medical ELASTIderm Lift Up & Sculpt Facial Moisturizer (1.7 oz) Review: Who It Is For and",
+      "template": "review",
+      "keyword": "Obagi Medical ELASTIderm Lift Up & Sculpt Facial Moisturizer (1.7 oz)",
+      "ts": "2026-12-05T14:14:44Z",
+      "source": "ai:groq",
+      "words": 804
+    },
+    {
+      "slug": "review-babylisspro-barberology-fx3-professional-053c2cfea756",
+      "title": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB) Review: What I Would Check",
+      "template": "review",
+      "keyword": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+      "ts": "2026-12-05T14:14:50Z",
+      "source": "ai:groq",
+      "words": 975
+    },
+    {
+      "slug": "review-pmd-beauty-personal-microderm-classic-at-86dca1dc8a7e",
+      "title": "Best PMD Beauty Personal Microderm Classic At-Home Microdermabrasion Kit for Buyers Comparing A",
+      "template": "review",
+      "keyword": "PMD Beauty Personal Microderm Classic At-Home Microdermabrasion Kit",
+      "ts": "2026-12-05T14:17:18Z",
+      "source": "ai:gemini",
+      "words": 724
+    },
+    {
+      "slug": "review-pmd-beauty-smas-lifting-massage-band-55bcb0a2b4ad",
+      "title": "PMD Beauty SMAS Lifting Massage Band: The Questions Worth Asking First",
+      "template": "review",
+      "keyword": "PMD Beauty SMAS Lifting Massage Band",
+      "ts": "2026-12-05T14:17:25Z",
+      "source": "ai:groq",
+      "words": 861
     }
   ],
   "published": [],
@@ -1312,7 +1348,11 @@
     "review-lyma-laser-cold-laser-for-face-targeted-7557195cc83d",
     "review-dr-dennis-gross-drx-spectralite-dpl-face-fa9709abc289",
     "review-dermaflash-luxe-device-exfoliating-and-d-5e0c3cb4d05f",
-    "review-murad-retinal-resculpt-neck-decollete-li-16a361fec051"
+    "review-murad-retinal-resculpt-neck-decollete-li-16a361fec051",
+    "review-obagi-medical-elastiderm-lift-up-sculpt-323d5d47414f",
+    "review-babylisspro-barberology-fx3-professional-053c2cfea756",
+    "review-pmd-beauty-personal-microderm-classic-at-86dca1dc8a7e",
+    "review-pmd-beauty-smas-lifting-massage-band-55bcb0a2b4ad"
   ],
   "keywords_used": {
     "Electronics": "2026-11-04",
@@ -1767,7 +1807,11 @@
     "LYMA Laser, Cold Laser for Face & Targeted Areas of Concern, FDA-Cleared": "2026-12-05",
     "Dr. Dennis Gross DRx SpectraLite dpl FaceWare Pro LED Device": "2026-12-05",
     "DERMAFLASH LUXE+ Device, Exfoliating and Dermaplaning Tool": "2026-12-05",
-    "Murad Retinal Resculpt Neck & Decollete Lifting Serum (1 fl oz)": "2026-12-05"
+    "Murad Retinal Resculpt Neck & Decollete Lifting Serum (1 fl oz)": "2026-12-05",
+    "Obagi Medical ELASTIderm Lift Up & Sculpt Facial Moisturizer (1.7 oz)": "2026-12-05",
+    "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)": "2026-12-05",
+    "PMD Beauty Personal Microderm Classic At-Home Microdermabrasion Kit": "2026-12-05",
+    "PMD Beauty SMAS Lifting Massage Band": "2026-12-05"
   },
   "titles_used": [
     "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
@@ -2111,7 +2155,27 @@
     "{A} or {B}? The Honest Comparison",
     "{P} Buying Guide: The Details Listings Leave Out",
     "{P}: Judging {FEAT} Against Real Use",
-    "{P} for {AUD}: Five Things Listings Skip"
+    "{P} for {AUD}: Five Things Listings Skip",
+    "{P} Review: Who It Is For and Who Should Skip It",
+    "{P} Review: What I Would Check Before Buying",
+    "Best {P} for {AUD}: What Actually Matters",
+    "{P}: The Questions Worth Asking First",
+    "Choosing {A} {P} for {AUD}: Trade-Offs Included",
+    "{P} for {AUD}: An Honest Buying Guide",
+    "Best {F}{AUD}: {N} Picks, Ranked by What Matters",
+    "{N} {F} Compared: Where Each One Wins and Loses",
+    "Choosing {A} {P}: Six Things That Actually Matter",
+    "{N} {F} Tested Against the Same Checklist",
+    "{P} for {AUD}: Five Things Listings Skip",
+    "Before You Buy {A} {P}: The Honest Version",
+    "{P} Review: What I Would Check Before Buying",
+    "{F}: {N} Candidates Judged on the Same Criteria",
+    "{A} vs {B}: Deciding Between Two Good Options",
+    "{F} Shortlist: {N} Options, Trade-Offs Included",
+    "{A} vs {B}: Which One Should You Actually Buy?",
+    "Choosing Between {A} and {B}: A Practical Comparison",
+    "{A} or {B}? The Honest Comparison",
+    "Does {FEAT} Matter in {A} {P}? An Honest Look"
   ],
   "last_publish_ts": null,
   "failures": {
@@ -2120,7 +2184,7 @@
     "last_error": null
   },
   "counters": {
-    "total_generated": 131,
+    "total_generated": 135,
     "total_published": 0
   },
   "blogger_titles": [

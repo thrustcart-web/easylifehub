@@ -1,6 +1,6 @@
 {
   "repo_raw_base": "https://raw.githubusercontent.com/thrustcart-web/easylifehub/main",
-  "count": 88,
+  "count": 92,
   "posts": [
     {
       "slug": "bestof-gaming-monitor-0b2f14aa12ad",
@@ -324,6 +324,81 @@
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": true
+    },
+    {
+      "slug": "review-babylisspro-barberology-fx3-professional-053c2cfea756",
+      "title": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB) Review: What I Would Check",
+      "meta_description": "A detailed look at the BaBylissPRO Barberology FX3 Double Foil Shaver, its features, setup, maintenance and who it fits, plus key checks before purchase.",
+      "template": "review",
+      "niche": "personal care",
+      "keyword": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+      "labels": [
+        "Reviews",
+        "Personal Care"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 975,
+      "selection_policy_version": 2,
+      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+      "cluster_id": "personal-care-fxx3sb",
+      "cluster_name": "personal care | (fxx3sb)",
+      "cluster_role": "individual-product-review",
+      "search_intent": "commercial-investigation",
+      "research_sources": [
+        {
+          "matched_product": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+          "source_title": "BaBylissPRO FX3 Cord/Cordless Double Foil Shaver Model FXX3S ...",
+          "source_domain": "babylisspro.com",
+          "source_url": "https://babylisspro.com/on/demandware.static/-/Sites-master-us-babylisspro/default/dw35a89625/manuals/FXX3S%20IB-17245.pdf",
+          "source_type": "independent-reference"
+        },
+        {
+          "matched_product": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+          "source_title": "BaBylissPRO FX3 Professional High Speed Foil Shaver",
+          "source_domain": "www.babylisspro.com",
+          "source_url": "https://www.babylisspro.com/fx3-professional-high-speed-foil-shaver/FXX3SB.html",
+          "source_type": "independent-reference"
+        },
+        {
+          "matched_product": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+          "source_title": "BaBylissPRO FX3 Cord/Cordless Double Foil Shaver - Manuals.plus",
+          "source_domain": "manuals.plus",
+          "source_url": "https://manuals.plus/m/d623c3b45ef8fa09226520b5211394b4448bfff76dc6a629a23098b956abf640",
+          "source_type": "independent-reference"
+        }
+      ],
+      "research_note_count": 3,
+      "faq_count": 5,
+      "selection_priority": 200,
+      "items": [
+        {
+          "name": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+          "asin": "B0BRLFBZCK",
+          "asin_verified": true,
+          "verified_product_title": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+          "parent_asin": "B0BRLFBZCK",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796480084,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 0.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 200,
+          "search_term": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+          "url": "https://www.amazon.com/dp/B0BRLFBZCK?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-babylisspro-barberology-fx3-professional-053c2cfea756.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
     },
     {
       "slug": "review-burn-gel-5c3458c258d6",
@@ -2456,6 +2531,59 @@
       "review_required": false
     },
     {
+      "slug": "review-obagi-medical-elastiderm-lift-up-sculpt-323d5d47414f",
+      "title": "Obagi Medical ELASTIderm Lift Up & Sculpt Facial Moisturizer (1.7 oz) Review: Who It Is For and",
+      "meta_description": "Learn who benefits from Obagi Medical ELASTIderm Lift Up & Sculpt Facial Moisturizer (1.7 oz), its key features, size, usage tips, and what to verify before buying.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "Obagi Medical ELASTIderm Lift Up & Sculpt Facial Moisturizer (1.7 oz)",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 804,
+      "selection_policy_version": 2,
+      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+      "cluster_id": "beauty-skincare-1-7-oz",
+      "cluster_name": "beauty & skincare | (1.7 oz)",
+      "cluster_role": "individual-product-review",
+      "search_intent": "commercial-investigation",
+      "research_sources": [],
+      "research_note_count": 0,
+      "faq_count": 5,
+      "selection_priority": 200,
+      "items": [
+        {
+          "name": "Obagi Medical ELASTIderm Lift Up & Sculpt Facial Moisturizer (1.7 oz)",
+          "asin": "B0DDMY1T5N",
+          "asin_verified": true,
+          "verified_product_title": "Obagi Medical ELASTIderm Lift Up & Sculpt Facial Moisturizer (1.7 oz)",
+          "parent_asin": "B0DDMY1T5N",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796480077,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 0.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 200,
+          "search_term": "Obagi Medical ELASTIderm Lift Up & Sculpt Facial Moisturizer (1.7 oz)",
+          "url": "https://www.amazon.com/dp/B0DDMY1T5N?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-obagi-medical-elastiderm-lift-up-sculpt-323d5d47414f.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
+    },
+    {
       "slug": "review-oneskin-os-01-prep-facial-cleanser-gentl-c1253a1a2136",
       "title": "OneSkin OS-01 PREP Facial Cleanser, Gentle Exfoliating Gel (6.76 fl oz) for Buyers Comparing Pr",
       "meta_description": "Evaluate the OneSkin OS-01 PREP Facial Cleanser (6.76 fl oz). Learn about its gentle exfoliating gel formula, daily routine fit, and key buyer checks.",
@@ -2684,6 +2812,112 @@
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": false
+    },
+    {
+      "slug": "review-pmd-beauty-personal-microderm-classic-at-86dca1dc8a7e",
+      "title": "Best PMD Beauty Personal Microderm Classic At-Home Microdermabrasion Kit for Buyers Comparing A",
+      "meta_description": "Explore the PMD Beauty Personal Microderm Classic At-Home Microdermabrasion Kit. Learn about core features, routine setup, and essential buyer checks.",
+      "template": "review",
+      "niche": "beauty devices",
+      "keyword": "PMD Beauty Personal Microderm Classic At-Home Microdermabrasion Kit",
+      "labels": [
+        "Reviews",
+        "Beauty Devices"
+      ],
+      "source": "ai:gemini",
+      "provider": "gemini",
+      "words": 724,
+      "selection_policy_version": 2,
+      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+      "cluster_id": "beauty-devices-microdermabrasion",
+      "cluster_name": "beauty devices | microdermabrasion",
+      "cluster_role": "individual-product-review",
+      "search_intent": "commercial-investigation",
+      "research_sources": [],
+      "research_note_count": 0,
+      "faq_count": 4,
+      "selection_priority": 200,
+      "items": [
+        {
+          "name": "PMD Beauty Personal Microderm Classic At-Home Microdermabrasion Kit",
+          "asin": "B005NQRPFO",
+          "asin_verified": true,
+          "verified_product_title": "PMD Beauty Personal Microderm Classic At-Home Microdermabrasion Kit",
+          "parent_asin": "B005NQRPFO",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796480090,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 0.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 200,
+          "search_term": "PMD Beauty Personal Microderm Classic At-Home Microdermabrasion Kit",
+          "url": "https://www.amazon.com/dp/B005NQRPFO?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-pmd-beauty-personal-microderm-classic-at-86dca1dc8a7e.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
+    },
+    {
+      "slug": "review-pmd-beauty-smas-lifting-massage-band-55bcb0a2b4ad",
+      "title": "PMD Beauty SMAS Lifting Massage Band: The Questions Worth Asking First",
+      "meta_description": "Learn about the PMD Beauty SMAS Lifting Massage Band—its design, operation, setup, maintenance, and checks to see if it meets your at‑home facial massage needs.",
+      "template": "review",
+      "niche": "beauty devices",
+      "keyword": "PMD Beauty SMAS Lifting Massage Band",
+      "labels": [
+        "Reviews",
+        "Beauty Devices"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 861,
+      "selection_policy_version": 2,
+      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+      "cluster_id": "beauty-devices-band",
+      "cluster_name": "beauty devices | band",
+      "cluster_role": "individual-product-review",
+      "search_intent": "commercial-investigation",
+      "research_sources": [],
+      "research_note_count": 0,
+      "faq_count": 4,
+      "selection_priority": 200,
+      "items": [
+        {
+          "name": "PMD Beauty SMAS Lifting Massage Band",
+          "asin": "B0FPT69WY2",
+          "asin_verified": true,
+          "verified_product_title": "PMD Beauty SMAS Lifting Massage Band",
+          "parent_asin": "B0FPT69WY2",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796480238,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 0.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 200,
+          "search_term": "PMD Beauty SMAS Lifting Massage Band",
+          "url": "https://www.amazon.com/dp/B0FPT69WY2?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-pmd-beauty-smas-lifting-massage-band-55bcb0a2b4ad.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
     },
     {
       "slug": "review-portable-monitor-ec1fcecd2d09",
