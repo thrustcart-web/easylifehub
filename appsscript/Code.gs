@@ -869,11 +869,11 @@ function installTrigger() {
   });
   ScriptApp.newTrigger('publishScheduled').timeBased().everyHours(1).create();
   ScriptApp.newTrigger('refillQueueIfLow').timeBased().everyHours(4).create();
-  ScriptApp.newTrigger('auditAmazonProducts').timeBased().everyHours(12).create();
   ScriptApp.newTrigger('syncPublishedProductLinks').timeBased().everyHours(4).create();
   Logger.log('Hourly publishing trigger installed. Posting hours: ' + cfg('POST_HOURS') + ' (' + cfg('TZ') + ')');
   Logger.log('Automatic queue-refill checker installed. It checks every 4 hours.');
-  Logger.log('Amazon stock/duplicate audit and live/scheduled link sync installed every 12 hours.');
+  Logger.log('Live/scheduled Amazon link sync installed every 4 hours.');
+  Logger.log('Automatic paid stock audit is paused; no Apify workflow will be dispatched.');
 }
 
 /**
@@ -1469,6 +1469,8 @@ function postSlugMaps_(indexPosts) {
  * Blogger slug; unmanaged posts become external ASIN reservations.
  */
 function auditAmazonProducts() {
+  Logger.log('Amazon stock audit is paused: Apify stock verification is unavailable/disabled. No GitHub workflow was dispatched.');
+  return;
   var lock = LockService.getScriptLock();
   if (!lock.tryLock(5000)) {
     Logger.log('Amazon stock audit skipped: another script execution is running.');
