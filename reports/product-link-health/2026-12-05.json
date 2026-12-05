@@ -1,0 +1,1327 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2026-12-05",
+  "created_at": "2026-12-05T12:15:54.869949+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 91,
+  "unique_products_found": 75,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 0,
+  "external_out_of_stock_signals": 0,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B0G4Q5285V",
+      "product_name": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz)",
+      "verified_product_title": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz)",
+      "posts": [
+        {
+          "title": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz) for Buyers Comparing",
+          "url": "https://www.honesttrove.com/2026/12/alastin-skincare-ha-immerse-hyaluronic.html",
+          "published": "2026-12-04T14:25:44.058-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "mydermspot.com",
+          "title": "Alastin Skincare HA IMMERSE Serum (1 oz) | Hyaluronic Acid Serum | Deep Hydration – MyDermSpot",
+          "url": "https://mydermspot.com/products/alastin-skincare-ha-hyaluronic-acid-immerse-serum-1-oz",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "HA IMMERSE Serum™ is a cutting-edge hydrating serum designed to instantly replenish moisture and support long-term skin health. Powered by high-performance Hyaluronic Acid and proprietary TriHex Technology®, this serum delivers immediate hydration while promoting the skin’s natural ability to produce its own hyaluronic acid for sustained plumpness and elasticity. [...] - Medical-grade sunscreens for acne-prone, sensi"
+        },
+        {
+          "domain": "navabeauty.com",
+          "title": "Alastin HA IMMERSE Serum | Hyaluronic Acid | Nava Beauty",
+          "url": "https://navabeauty.com/products/alastin-skincare-ha-hyaluronic-acid-immerse-serum-1-oz",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "| | | ---| | Product type | Hyaluronic acid serum | | Key actives | Octapeptide-45, Hexapeptide-11, silver mushroom extract, sodium hyaluronate crosspolymer | | Targets | Dehydrated skin, dry skin, dull skin, aging skin | | Texture | Lightweight and non-tacky, in Alastin's words | | Formula | Non-comedogenic, hypoallergenic | | Size | 1 Oz (29.6 mL) | | Where it goes | First step after cleansing, morning and evening "
+        },
+        {
+          "domain": "www.navabeauty.com",
+          "title": "Alastin HA IMMERSE Serum | Hyaluronic Acid | Nava Beauty",
+          "url": "https://www.navabeauty.com/products/alastin-skincare-ha-hyaluronic-acid-immerse-serum-1-oz",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "| | | ---| | Product type | Hyaluronic acid serum | | Key actives | Octapeptide-45, Hexapeptide-11, silver mushroom extract, sodium hyaluronate crosspolymer | | Targets | Dehydrated skin, dry skin, dull skin, aging skin | | Texture | Lightweight and non-tacky, in Alastin's words | | Formula | Non-comedogenic, hypoallergenic | | Size | 1 Oz (29.6 mL) | | Where it goes | First step after cleansing, morning and evening "
+        },
+        {
+          "domain": "dermskincare.com",
+          "title": "Alastin HA Immerse Serum | DermSkincare",
+          "url": "https://dermskincare.com/alastin-skincare-ha-hyaluronic-acid-immerse-serum",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Skip to Product Information Alastin Skincare HA (Hyaluronic Acid) Immerse Serum ALASTIN Skincare® HA (Hyaluronic Acid) Immerse Serum is an advanced hydrating treatment designed to deliver immediate moisture while supporting the skin’s natural ability to maintain long-term hydration. This award-winning serum helps visibly smooth fine lines and improve skin texture, revealing a more radiant and youthful-looking complex"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Alastin Skincare, A Galderma Company",
+          "url": "https://tavily.com/knowledge/company/TnmDJWxu9uoZ",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Alastin Skincare, A Galderma Company ID: TnmDJWxu9uoZ Website: www.alastin.com Legal name: Alastin Skincare, Inc. Headquarters: Carlsbad, California, United States LinkedIn: www.linkedin.com/company/alastin-skincare-a-galderma-company · 279 followers Industry codes: SIC 28, 284, NAICS 32, 325 Company type: Private Parent company: Galderma S.A. (www.galderma.com/) Business model: B2C SaaS: no [...] Description: ALAS"
+        }
+      ]
+    },
+    {
+      "asin": "B0GKYHVDNQ",
+      "product_name": "Drip Irrigation Kit",
+      "verified_product_title": "RAINPOINT Easy-Setup Solar Drip Irrigation System Outdoor & Indoor, Automatic Plant Waterer Device Kit Beginner-Friendly Garden Raised Bed Grow Tent Water 10-15 Plants",
+      "posts": [
+        {
+          "title": "Before You Buy Drip Irrigation Kit for Beginners: Read This",
+          "url": "https://www.honesttrove.com/2026/11/before-you-buy-drip-irrigation-kit-for.html",
+          "published": "2026-11-22T01:23:44.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "greenstoreus.com",
+          "title": "RAINPOINT Easy-Setup Solar Drip Irrigation System Outdoor & Indoor, Au – Green Store",
+          "url": "https://greenstoreus.com/products/b0gkyhvdnq",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "RAINPOINT Easy-Setup Solar Drip Irrigation System Outdoor & Indoor, Automatic Plant Waterer Device Kit Beginner-Friendly Garden Raised Bed Grow Tent Water 10-15 Plants RAINPOINT Easy-Setup Solar Drip Irrigation System Outdoor & Indoor, Automatic Plant Waterer Device Kit Beginner-Friendly Garden Raised Bed Grow Tent Water 10-15 Plants RAINPOINT Easy-Setup Solar Drip Irrigation System Outdoor & Indoor, Automatic Plant "
+        },
+        {
+          "domain": "www.ubuy.com.br",
+          "title": "RAINPOINT Easy-Setup Solar Drip Irrigation System Brazil | Ubuy",
+          "url": "https://www.ubuy.com.br/en/product/TYGWKDUVO-rainpoint-easy-setup-solar-drip-irrigation-system-outdoor-indoor-automatic-plant-waterer-device-kit-beginner-friendly-garden-raised-bed-grow",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: RAINPOINT Easy-Setup Solar Drip Irrigation System Brazil | Ubuy - RAINPOINT Easy-Setup Solar Drip Irrigation System Outdoor & Indoor, Automatic Plant Waterer Device Kit Beginner-Friendly Garden Raised Bed Grow. https://www.ubuy.com.br/en/deals/cyber-monday-deal-offers-sale. # RAINPOINT Easy-Setup Solar Drip Irrigation System Outdoor & Indoor, Automatic Plant Waterer Device Kit Beginner-Friendly Garden Raised B"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "RainPoint",
+          "url": "https://tavily.com/knowledge/company/Md1vPRHJXX9D",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# RainPoint ID: Md1vPRHJXX9D Website: www.rainpoint.com Headquarters: Walnut, California, United States LinkedIn: www.linkedin.com/company/rainpoint · 88 followers Industry: Farming Company type: Partnership Business model: B2C SaaS: no [...] Description: RainPoint is an online platform that provides drip irrigation complete kits, water savings, and the best irrigation Timer. [...] ## Products and services Business a"
+        }
+      ]
+    },
+    {
+      "asin": "B0GQLNKVYN",
+      "product_name": "View Dashboard Mat on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Which Car Accessories for Long Drives Is Right for You? 3 Compared",
+          "url": "https://www.honesttrove.com/2026/11/which-car-accessories-for-long-drives.html",
+          "published": "2026-11-17T03:44:59.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "avartexwholesalegroup.com",
+          "title": "Online Authorized Retailer: How to Become an Authorized Online Retailer in 2026",
+          "url": "https://avartexwholesalegroup.com/blog/online-authorized-retailer",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "To Amazon sellers and wholesale buyers, authorization is crucial. Authorized sourcing is vital for long term account health and business growth, especially when many brands require proof of purchase from approved distributors before listing. ## What's an online Authorized Retailer: ### Definition: An online authorized retailer is an ecommerce retailer that has been officially granted permission by the manufacturer, b"
+        },
+        {
+          "domain": "www.gearplant.com",
+          "title": "\"Helium 10 Keyword Research 2026 Heated Apparel Amazon (Wholesale Buyer-Retailer View)\" - heated Clothing Manufacturer",
+          "url": "https://www.gearplant.com/helium-10-keyword-research-2026-heated-apparel-amazon-wholesale-buyer-retailer-view-2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Wholesale buyer-retailer Amazon listing dashboard – Helium 10 keyword research 2026 heated apparel Amazon 8-cluster keyword density architecture The 8-cluster keyword density architecture is the wholesale-buyer-side operational translation of Cerebro + Magnet + Frankenstein output into title, bullets, description, and backend keywords. Each cluster has a specific density target and a specific write strategy: [...] St"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "www.waredock.com",
+          "title": "Retailer vs Wholesaler vs Distributor vs Reseller – What’s the Difference? - Waredock",
+          "url": "https://www.waredock.com/magazine/retailer-vs-wholesaler-vs-distributor-vs-reseller",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Now let’s tackle the other big question. At first glance, a reseller and a distributor might sound similar – both buy products and then resell them. However, the key difference lies in the relationship with the original manufacturer and the target customer. A distributor typically has a direct link to the manufacturer and often an official capacity (sometimes exclusive) to distribute the product, whereas a reseller i"
+        },
+        {
+          "domain": "www.einpresswire.com",
+          "title": "B Futurist appointed as official distributor for Lador Rotterdam, Netherlands",
+          "url": "https://www.einpresswire.com/article-print/891703544/b-futurist-appointed-as-official-distributor-for-lador-rotterdam-netherlands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "La'dor develops and manufactures a range of haircare products focused on scalp maintenance, hair repair, and protein based formulas. The company distributes its assortment through domestic and international channels, including Olive Young Global, YesStyle, Amazon, and various regional e-commerce platforms. [...] ROTTERDAM, SOUTH HOLLAND, NETHERLANDS, February 12, 2026 /EINPresswire.com/ -- B Futurist, a global brand "
+        },
+        {
+          "domain": "natlawreview.com",
+          "title": "B Futurist appointed as official distributor for Lador Rotterdam",
+          "url": "https://natlawreview.com/press-releases/b-futurist-appointed-official-distributor-lador-rotterdam-netherlands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "La'dor develops and manufactures a range of haircare products focused on scalp maintenance, hair repair, and protein based formulas. The company distributes its assortment through domestic and international channels, including Olive Young Global, YesStyle, Amazon, and various regional e-commerce platforms. [...] ROTTERDAM, SOUTH HOLLAND, NETHERLANDS, February 12, 2026 /EINPresswire.com/ -- B Futurist, a global brand "
+        },
+        {
+          "domain": "teslamotorsclub.com",
+          "title": "Vendor - System Motorsports - Authorized Master Distributor + Retailer for Rays Engineering / Volk Racing / Advan / BBS / Work / SSR - Official Product Thread | Tesla Motors Club",
+          "url": "https://teslamotorsclub.com/tmc/threads/system-motorsports-authorized-master-distributor-retailer-for-rays-engineering-volk-racing-advan-bbs-work-ssr-official-product-thread.267888",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "IMG_3250 2.JPG IMG_1921 2.JPG IMG_3890.JPG IMG_1898 2.JPG IMG_4039.JPG [...] Below is a list of all of our in-stock sets catered for the Model 3, Model Y, Model S. For fitment consultation, product inquiries, and general questions regarding order status/availability, please reach out via PM or email/call directly. www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com "
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0GR9NLSQZ",
+      "product_name": "View Tool Set on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Power Tools Roundup: 3 Picks With the Trade-Offs Stated",
+          "url": "https://www.honesttrove.com/2026/11/power-tools-roundup-3-picks-with-trade.html",
+          "published": "2026-11-13T09:44:19.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        },
+        {
+          "domain": "www.pinterest.com",
+          "title": "Dracubecca Closeup Monster High Doll | Monster high creepover draculaura, Monster high rebecca, Draculaura electrified",
+          "url": "https://www.pinterest.com/pin/518547344568849464",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Dracubecca Closeup Monster High Doll | Monster high creepover draculaura, Monster high rebecca, Draculaura electrified Skip to content Explore When autocomplete results are available use up and down arrows to review and enter to select. Touch device users, explore by touch or with swipe gestures. Log in Sign up Visit Download image amazon.com Moonlight Jewel Draculaura In a freaky twist of adventure, some of the favo"
+        }
+      ]
+    },
+    {
+      "asin": "B0GSZLLR39",
+      "product_name": "View USB Charger on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "USB C Hub or USB Charger? The Honest Comparison",
+          "url": "https://www.honesttrove.com/2026/11/usb-c-hub-or-usb-charger-honest.html",
+          "published": "2026-11-24T05:23:10.018-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.exporthub.com",
+          "title": "Hot sale 5V 1A mobile USB charger CKD KITS PCB design and manufacture Buyer from India",
+          "url": "https://www.exporthub.com/rfq_detail.html?id=s%3A5%3A%22hagge%22%3B",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Hot sale 5V 1A mobile USB charger CKD KITS PCB design and manufacture Buyer from India ### Get Quick Quote From Supplier. ### Send Quote To Buyer. # Hot sale 5V 1A mobile USB charger CKD KITS PCB design and manufacture. ## RFQ Description. Place of Origin:CN JILBrand Name:JSFBase Material:FR-4Type:Charger CKDIC:JH1611CA6-SOP7Service:OEM &ODMFree sample:AvailableCertification:ISO9001,ISO14001,OHSAS18001,QC08000"
+        },
+        {
+          "domain": "www.webedia-afilia.com",
+          "title": "Belkin BoostCharge Dual USB-C Wall Charger with PPS 60W, USB Charger for iPhone 16, 15 and iPad, Samsung Galaxy and Google Pixel, Compatible with USB-C to Lightning Cables and USB-C to USB-C Cables : Amazon.es: Electronics",
+          "url": "https://www.webedia-afilia.com/redirect?pivot=1&site=xataka&url=https%3A%2F%2Fwww.amazon.es%2Fdp%2FB0C4FYH4YM%3Ftag%3Dxataka-21%26linkCode%3Dogi%26th%3D1%26psc%3D1&affiliate_id=&ecomPostExpiration=everlasting&postId=334485",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Belkin BoostCharge Dual USB-C Wall Charger with PPS 60W, USB Charger for iPhone 16, 15 and iPad, Samsung Galaxy and Google Pixel, Compatible with USB-C to Lightning Cables and USB-C to USB-C Cables : Amazon.es: Electronics Details In stock Shipper / Seller Amazon Returns The product can be returned within 30 days from the date it was received Gift options Available at checkout Payment Secure transaction Delive"
+        },
+        {
+          "domain": "slickdeals.net",
+          "title": "25000mAh / 100W INIU USB-C Laptop Portable Charger - 2025-12-22",
+          "url": "https://slickdeals.net/f/19004632-ac-27-49-25000mah-100w-iniu-usb-c-laptop-portable-charger-at-amazon",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Title: 25000mAh / 100W INIU USB-C Laptop Portable Charger - 2025-12-22 25000mAh / 100W INIU USB-C Laptop Portable Charger. Help the community know if this is a good deal. SimpleLife LLC via Amazon has **25000mAh / 100W INIU USB-C Laptop Portable Charger** on sale for $49.98 - 49% automatic discount applied at checkout = **$27.49**. * 100W max output charges MacBook Pro to 50% in 30 minutes. * ​The 25,000mAh capacity "
+        },
+        {
+          "domain": "connecteddevices.co.za",
+          "title": "Official Google 18W USB-C Charger with Type-C Cable (White, Special Im — Connected Devices",
+          "url": "https://connecteddevices.co.za/products/official-google-18w-usb-c-charger-with-type-c-cable-white-special-import",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Official Google 18W USB-C Charger with Type-C Cable (White, Special Im — Connected Devices You can also chat live in the corner of your screen. Official Google 18W USB-C Charger with Type-C Cable (White, Special Import). Original price R 1,049.00 - Original price R 1,049.00. R 1,049.00 - R 1,049.00. Current price R 1,049.00. Buy the Official Google 18W USB-C Charger with Type-C Cable in White from Connected De"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0GWCXW55N",
+      "product_name": "View Circular Saw on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Power Tools for Curved Cuts: 3 Picks, Ranked by What Matters",
+          "url": "https://www.honesttrove.com/2026/11/best-power-tools-for-curved-cuts-3.html",
+          "published": "2026-11-23T05:26:04.458-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0GYMS143S",
+      "product_name": "Cutting Board",
+      "verified_product_title": "4 Piece Checkerboard Wood Cutting Boards Set 12.6x9 Inch with Holder Label",
+      "posts": [
+        {
+          "title": "Cutting Board for Families of Four: Judging Dishwasher Safe Parts Honestly",
+          "url": "https://www.honesttrove.com/2026/11/cutting-board-for-families-of-four.html",
+          "published": "2026-11-14T07:45:25.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "slickdeals.net",
+          "title": "Astercook 4-Piece Bamboo Cutting Board Set with Holder, Deep Carbonized Wood Chopping Boards for Kitchen $22.49 - 2026-10-05",
+          "url": "https://slickdeals.net/f/20103669-astercook-4-piece-bamboo-cutting-board-set-with-holder-deep-carbonized-wood-chopping-boards-for-kitchen-22-49",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Title: Astercook 4-Piece Bamboo Cutting Board Set with Holder, Deep Carbonized Wood Chopping Boards for Kitchen $22.49 - 2026-10-05 # Astercook 4-Piece Bamboo Cutting Board Set with Holder, Deep Carbonized Wood Chopping Boards for Kitchen $22.49 - 2026-10-05. Image 1: Slickdeals LogomarkImage 2: Slickdeals Logotype. * Help Me Find A Deal. Image 4Astercook 4-Piece Bamboo Cutting Board Set with Holder, Deep Carbonized "
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Raised Cutting Boards for Home Kitchen Use",
+          "url": "https://www.walmart.com/c/kp/raised-cutting-board",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Title: Raised Cutting Boards for Home Kitchen Use ### TJ POP 4-Piece Checkered Cutting Board Set, Wood Checkerboard Cutting Boards for Kitchen with Stand, Chopping Board Set with Juice Groove & Handle for Meat, Vegetables, Cheese & Serving From $15.99. ### GPED 3-Piece Plastic Cutting Board Set, Durable Cutting Boards for Kitchen with Non Slip Handles and Juice Groove, Ideal Chopping for Meat, Vegetables and Fruits, "
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Circle Wood Cutting Boards for Home Kitchens",
+          "url": "https://www.walmart.com/c/kp/circle-wood-cutting-board",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Title: Circle Wood Cutting Boards for Home Kitchens ## Circle Wood Cutting Board(255). ### Black Friday Deal, NULAS 4-Piece Wood Cutting Board Set, Bamboo Chopping Board for Kitchen with Holder, Juice Grooves & Easy-Grip Handles, Charcuterie Board for Chopping Meat, Vegetables & Fruits $21.37 Was $51.98. NULAS 4-Piece Wood Cutting Board Set, Bamboo Chopping Board for Kitchen with Holder, Juice Grooves & Easy-Grip Han"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Creative Co-Op 3-Piece Round Mango Wood Cutting Boards in Various Sizes with Stand, Natural - Walmart.com",
+          "url": "https://www.walmart.com/ip/Creative-Co-Op-3-Piece-Round-Mango-Wood-Cutting-Boards-in-Various-Sizes-with-Stand-Natural/17213651435?wmlspartner=wlpa&selectedSellerId=101004964&selectedOfferId=845A59F7304832C18F42534645AE73A4&conditionGroupCode=1",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Creative Co-Op 3-Piece Round Mango Wood Cutting Boards in Various Sizes with Stand, Natural - Walmart.com | Material | Mango WoodCreative Co-Op 3-Piece Round Mango Wood Cutting Boards in Various Sizes with Stand, Natural | BambooAstercook 4-Pieces Wood Cutting Board, Bamboo Chopping Board for Kitchen with Holder, Cutting Boards Set with Juice Groove and Handles, Charcuterie Board for Chopping Meat, Vegetables "
+        },
+        {
+          "domain": "xmchichomeware.com",
+          "title": "Wooden Cutting Board — Wholesale Manufacturer | CHIC — Wooden Expert",
+          "url": "https://xmchichomeware.com/products/wooden-cutting-board",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Wooden Cutting Board — Wholesale Manufacturer | CHIC — Wooden Expert # Wooden Cutting Board. Premium Acacia Wood Cutting Board with Deep Juice Groove & Built-in Handles - Heavy Duty Butcher Block for Kitchen. ### Premium Acacia Wood Cutting Board with Deep Juice Groove & Built-in Handles - Heavy Duty Butcher Block for Kitchen3-Piece Acacia Wood Cutting Board Set - Checkerboard Pattern with Juice Grooves (Large"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Elama 3 Piece 8 Inch, 11 Inch, and 13 Inch Bamboo Wood Cutting Board Set - Walmart.com",
+          "url": "https://www.walmart.com/ip/Elama-3-Piece-8-Inch-11-Inch-and-13-Inch-Bamboo-Wood-Cutting-Board-Set/16645224804",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Title: Elama 3 Piece 8 Inch, 11 Inch, and 13 Inch Bamboo Wood Cutting Board Set - Walmart.com Elama 3 Piece 8 Inch, 11 Inch, and 13 Inch Bamboo Wood Cutting Board Set. Hero image 0 of Elama 3 Piece 8 Inch, 11 Inch, and 13 Inch Bamboo Wood Cutting Board Set, 0 of 4. Hero image 0 of Elama 3 Piece 8 Inch, 11 Inch, and 13 Inch Bamboo Wood Cutting Board Set, 0 of 4 ## How do you want your item? Try 30 days for just $1! Ch"
+        },
+        {
+          "domain": "www.excellaimpex.in",
+          "title": "Marble Wood Cutting Board Manufacturers and Suppliers from Moradabad",
+          "url": "https://www.excellaimpex.in/marble-wood-cutting-board.htm",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "We are a leading Manufacturer, Exporter, and Supplier of high-quality Marble Wood Cutting Boards sourced from India. Our cutting boards are crafted from a combination of premium marble and wood, with a polished marble finishing for a sleek look. The rectangular shape is ideal for chopping tasks, making it a versatile kitchen essential. Known for their durability, our cutting boards come in standard sizes or can be cu"
+        },
+        {
+          "domain": "xmchichomeware.com",
+          "title": "3-Piece Acacia Wood Cutting Board Set | Checkerboard | CHIC",
+          "url": "https://xmchichomeware.com/products/3-piece-acacia-wood-cutting-board-set-checkerboard-pattern-with-juice-grooves-large-medium-small",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: 3-Piece Acacia Wood Cutting Board Set | Checkerboard | CHIC 3-Piece Acacia Wood Cutting Board Set - Checkerboard Pattern with Juice Grooves (Large, Medium, Small) — view 1 of 7. # 3-Piece Acacia Wood Cutting Board Set - Checkerboard Pattern with Juice Grooves (Large, Medium, Small). - - **Complete 3-Piece Set:** Includes three versatile sizes (Large: 16.8\", Medium: 14\", Small: 10\") to handle every kitchen task"
+        }
+      ]
+    },
+    {
+      "asin": "B0GYRQ5SG1",
+      "product_name": "Hub Bridge",
+      "verified_product_title": "Smart Bridge Hub compatible with Alexa, Google Home, Tuya App, Home Automation Controller for Motorized Blinds Shades",
+      "posts": [
+        {
+          "title": "A Hub Bridge Review: What I Would Check Before Buying",
+          "url": "https://www.honesttrove.com/2026/11/a-hub-bridge-review-what-i-would-check.html",
+          "published": "2026-11-23T09:24:27.136-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.walmart.com",
+          "title": "Motorized Blinds Smart Bridge Hub, Compatible With Tuya, Alexa ...",
+          "url": "https://www.walmart.com/ip/Motorized-Blinds-Smart-Bridge-HUB/8380566995",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "This smart bridge is compatible with Alexa & Google Assistant to achieve voice control. It can control up to 30 blinds/ shades at a time. It can control up to"
+        },
+        {
+          "domain": "gosmartblinds.com",
+          "title": "Go Smart Bridge Automation Hub For Motorized Blinds | Go Smart Blinds",
+          "url": "https://gosmartblinds.com/products/smart-hub-neo-smart-controller",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Connect your current motorized blinds/shades seamlessly with Alexa, Google Home, Siri Shortcuts, IFTTT, CRESTRON Home and Control4, to set schedules for automated control of your shades. ## Multi Brand Compatibility - Go Smart Bridge is compatible with most motorized systems such as Somfy, Neo, Bofu, Simplicity, Somfy, Yoolax, and more.Check your compatibility here. Go Smart Blinds #### Full List Of Features [...] Th"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Go Smart Bridge Home Automation Hub for Motorized Blinds ... - eBay",
+          "url": "https://www.ebay.com/itm/377459353080",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Compatible with Alexa REMOTE CONTROL - Control your motorized blinds, shades, and curtains in groups or g/n) Radio Frequency (RF): 433.92MHz Security: WPA-PSK"
+        },
+        {
+          "domain": "www.instagram.com",
+          "title": "Did you know you can easily convert your motorized shades to smart ...",
+          "url": "https://www.instagram.com/reel/DRh7i3hkY6o?hl=en",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "All you need is this smart bridge and your motorized shades can be controlled by an app or with voice controls on Google Home or Alexa! You"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "BEST Motorised Smart Blind Engine: Works with Google Home, Amazon Alexa and No Hub Needed",
+          "url": "https://www.youtube.com/watch?v=f13sKogM7NQ",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "HOME AUTOMATION: Works with Tuya or Smart Life App, Alexa, Google Home. Can be operated from anywhere in the world. Group control – You can raise and lower multiple blinds at the same time.Please note only connects to 2.4GHz HOME SECURITY: Enhanced home security. The ability to have your blinds open and close, even when you are not at home. ADDITIONAL BENEFITS: Child Safe, Voice controlled via Alexa, Google Home And "
+        },
+        {
+          "domain": "manuals.plus",
+          "title": "Smart Hub for Automatic Blinds User Manual",
+          "url": "https://manuals.plus/asin/B0C68W1SYN",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The DONGFXK Smart Hub is designed to seamlessly integrate your automatic blinds with popular smart home ecosystems such as Amazon Alexa and Google Home."
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "How To Use A Smart Bridge To Achieve Mobile App Control And ...",
+          "url": "https://www.youtube.com/watch?v=ZghGENeEyJE",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Allesin Smart Shades tutorial: How To Use A Smart Bridge To Achieve Mobile App Control And Smart Speaker Control 00:03 Step 1: Download Tuya"
+        }
+      ]
+    },
+    {
+      "asin": "B0GZNM5WBW",
+      "product_name": "LED Strip Lights",
+      "verified_product_title": "Smart Plug-in Dual Motion Sensor COB LED Strip Light for Under Bed, Under Cabinet, Hallway, Closet, 19.6ft APP Control, 3000K Warm White",
+      "posts": [
+        {
+          "title": "Choosing LED Strip Lights for Dark Hallways: Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/choosing-led-strip-lights-for-dark.html",
+          "published": "2026-11-17T09:43:44.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "ameistor.com",
+          "title": "Ameistor 19.6ft Smart COB LED Strip Light with Dual Motion Sensors, 3000K Warm White",
+          "url": "https://ameistor.com/products/ameistor-smart-plug-in-dual-motion-sensor-cob-led-strip-light-19-6ft-app-controlled-motion-activated-dimmable-night-lighting-for-under-bed-under-cabinet-hallway-closet-3000k-warm-white",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Experience seamless, automatic lighting with the Ameistor Smart COB LED Strip Light. Featuring dual PIR motion sensors, this 19.6ft warm white strip light activates from both directions — perfect for under-bed, hallways, cabinets, and closets. Imagine waking up at midnight and having a gentle, warm glow guide your way without ever touching a switch. [...] SMOOTH WARM LIGHT WITH DUAL SENSORS: Automatically activates f"
+        }
+      ]
+    },
+    {
+      "asin": "B0H3KSXC25",
+      "product_name": "View Storage Bins on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Under Bed Storage or Storage Bins? The Honest Comparison",
+          "url": "https://www.honesttrove.com/2026/11/under-bed-storage-or-storage-bins.html",
+          "published": "2026-11-16T07:46:03.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Storage Bins for 2026: Organize Your Space Efficiently",
+          "url": "https://www.youtube.com/watch?v=l884dF8T2Jw",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "alk Show 1150 subscribers 2 views 14 Aug 2026 Looking for the best Storage Bins in 2026? In this video, we compare top-rated Storage Bins picks available on Amazon so you can quickly check the features, value, customer reviews, and current deals before buying. We selected these options based on practical everyday use, value for money, ease of use, customer feedback, and overall usefulness for buyers who want a reliab"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Outdoor Storage Bins 2026 - Maximize Space and Keep Items Dry",
+          "url": "https://www.youtube.com/watch?v=dGLArZWotRI",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Top 5 Best Outdoor Storage Bins 2026 - Maximize Space and Keep Items Dry # Top 5 Best Outdoor Storage Bins 2026 - Maximize Space and Keep Items Dry. Looking for the best outdoor storage bins in 2026? In this video, we compare top-rated outdoor storage bins picks available on Amazon so you can quickly check the features, value, customer reviews, and current deals before buying. We selected these options based o"
+        },
+        {
+          "domain": "garagespaceguide.com",
+          "title": "Best Stackable Storage Bins for Garage Organization (2026)",
+          "url": "https://garagespaceguide.com/best-stackable-storage-bins-for-garage",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "View on Amazon Short verdict: IRIS USA’s Heavy-Duty Open Front Jumbo bin (30.88×15.88×14.5″) is the strongest interlocking stack in the candidate set. Made in USA, durable rust-resistant plastic, large grip handles, 6-pack delivers a full storage system. Pick this if you’re storing items you reach into more than once a week. [...] View on Amazon Short verdict: The Akro-Mils 30210 is the tenured clear AkroBin (5″×4″×3"
+        },
+        {
+          "domain": "flapen.com",
+          "title": "Is Model Y Trunk Storage Bins Worth Selling on Amazon US?",
+          "url": "https://flapen.com/research/us/automotive/model-y-trunk-storage-bins",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Title: Is Model Y Trunk Storage Bins Worth Selling on Amazon US? # Model Y Trunk Storage Bins. The top 5 brands take only 41% of clicks. But shoppers spend an estimated $89K a year here, so Model Y Trunk Storage Bins is a Maybe. 60 / 100Top 9% of 7,287 Automotive niches · +11 vs the category median of 4960. 33%top-5 click share · 33 brands · 38 sellers. ## Model Y Trunk Storage Bins against its category. Past it, Mod"
+        },
+        {
+          "domain": "www.indianyellowpages.com",
+          "title": "Storage Bins Dealers in Pune | Storage Bins Suppliers & Manufacturer List | IndianYellowPages",
+          "url": "https://www.indianyellowpages.com/pune/storage-bins.htm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Storage Bins Dealers in Pune | Storage Bins Suppliers & Manufacturer List | IndianYellowPages ### PLASTIC BINS AND TRAY. Polymark is an authorized distributors as well as fabricator of M/S Supreme Industries Ltd. More than 300 different storage and material handling, creates and bins are available. We not only supply there trays and bins but, we also fabricate the partitions, pigeon holes in the creates and bi"
+        },
+        {
+          "domain": "www.europages.co.uk",
+          "title": "dustbins, waste bins Distributor | B2B companies and suppliers | europages",
+          "url": "https://www.europages.co.uk/companies/distributor/dustbins-waste-bins.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "NVK NIKOLAI VON KIPARSKI Germany , Stuttgart Distributor Delivery of waste bin cabinets with crane trucks. Available in various shapes, sizes, and finishes. Also includes waste bin cabinet doors, large storage boxes, flower bowls, garden columns, water... Matching products Kiparski Waste Bin Cabinet View portfolio Portfolio (1) Contact supplier PH P. HENKEL GMBH Germany , Kreuztal 1963 Distributor Manufacturer/Produc"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0H3XHRCXT",
+      "product_name": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro",
+      "verified_product_title": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro",
+      "posts": [
+        {
+          "title": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro: Judging LED Skincare Device Use and Feature Cons",
+          "url": "https://www.honesttrove.com/2026/12/dr-dennis-gross-drx-spectralite.html",
+          "published": "2026-12-03T05:23:15.729-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.sephora.com",
+          "title": "DRx SpectraLite&#8482; FaceWare Pro - Dr. Dennis Gross Skincare | Sephora",
+          "url": "https://www.sephora.com/product/spectralite-faceware-pro-P435378",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Dr. Dennis Gross Skincare™ is a dermatologist-founded brand driven by clinical results. With every product we take a research-backed approach and formulate with pharmaceutical-grade active ingredients to ensure superior results, without irritation. Dr. Gross is an unwavering advocate for his patients, consumers, and humanity, bound by the Hippocratic Oath to do no harm. His mission – and ours–is to improve your skin "
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "DRx SpectraLite FaceWare Pro LED Face Mask | Dr. Dennis Gross",
+          "url": "https://www.drdennisgross.com/drx-spectralite-faceware-pro-3-minute-led-device/695866568117.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Unlike many other LED masks on the market, dermatologist-developed & FDA Cleared DRx SpectraLite™ FaceWare Pro is powered optimally to deliver a precise dose of light proven safe and effective in just 3 minutes a day. It features 160 medical-grade LEDs spanning amber, red, deep red, near infrared, and 60 acne lights — working together to build collagen, reduce acne, support plumper skin, smooth wrinkles, and even out"
+        },
+        {
+          "domain": "www.lovelyskin.com",
+          "title": "Dr. Dennis Gross Skincare SpectraLite Faceware Pro | LovelySkin",
+          "url": "https://www.lovelyskin.com/o/dr-dennis-gross-skincare-spectralite-faceware-pro",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Dr. Dennis Gross Skincare DRx SpectraLite™ FaceWare Pro Special Offer: 22% Off Most Brands During Our Singles' Day Sale + Free $18 Dermalogica Neurotouch Symmetry Serum Deluxe Sample! View Details Authorized Retailer of Dr. Dennis Gross Skincare ## Product Overview ## The Dr. Dennis Gross Skincare DRx SpectraLite™ FaceWare Pro smooths wrinkles and clears breakouts with red and blue LED light. [...] This LED mask de"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Limited Edition Gold Sparkle FaceWare Pro | Dr Dennis Gross",
+          "url": "https://www.drdennisgross.com/limited-edition-faceware-pro%3A-glow-in-gold-%24455-value/695866597049.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Powered by clinically proven LED technology, The DRx SpectraLite FaceWare Pro helps boost collagen and fight acne-causing bacteria. In just 3 minutes a day, reveal firmer, clearer, more radiant-looking skin. SKIN TYPE: for normal, dry, combination, oily skin and acne-prone skin. WHAT'S INCLUDED: • 1 DRx SpectraLite™ FaceWare Pro • 1 USB charging cord • 1 Charging block • 1 detachable, adjustable, universal head strap"
+        },
+        {
+          "domain": "www.nbcnews.com",
+          "title": "Dr. Dennis Gross DRx Pro LED Mask, Tested and Reviewed",
+          "url": "https://www.nbcnews.com/select/shopping/dr-dennis-gross-led-mask-review-rcna172027",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The Dr. Dennis Gross DRx Spectralite Faceware Pro is a light therapy device that’s designed to boost collagen production in your skin and target bacteria using red and blue light, leading to improved skin texture, fewer fine lines, and clear, breakout-free skin, according to the brand. The mask, which has FDA clearance and is suitable for all skin types, including sensitive skin, achieves this by using light-emitting"
+        },
+        {
+          "domain": "www.instagram.com",
+          "title": "Dr. Dennis Gross Skincare on Instagram: \"DRx Spectralite FaceWare Pro is the ultimate investment for your skin. Clinically proven to help ach…\"",
+          "url": "https://www.instagram.com/reel/DPgQG1AkVCG?hl=en",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Skincare on Instagram: \"DRx Spectralite FaceWare Pro is the ultimate investment for your skin. Clinically proven to help ach…\" DRx Spectralite FaceWare Pro is the ultimate investment for your skin. Clinically proven to help achieve a visibly healthier, smoother complexion, in just 3 minutes. ​ @ebrudasdemir​ #LEDWeek #DrDennisGross [Image: Video by Dr. Dennis Gross Skincare on October 07, 2025.] [."
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Dr. Dennis Gross Skincare",
+          "url": "https://tavily.com/knowledge/company/lf7sOYLBdV3i",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Skincare ID: lf7sOYLBdV3i Website: www.drdennisgross.com Legal name: Dr. Dennis Gross Skincare™ LLC Headquarters: New York, United States LinkedIn: www.linkedin.com/company/dr--dennis-gross-skincare · 43,039 followers Industry: Personal Care Product Manufacturing Industry codes: SIC 51, 512, NAICS 44, 446 Company type: Privately Held Parent company: Shiseido Co., Ltd (corp.shiseido.com) Business mo"
+        }
+      ]
+    },
+    {
+      "asin": "B0H3XNGXQ4",
+      "product_name": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz)",
+      "verified_product_title": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz)",
+      "posts": [
+        {
+          "title": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz) for Buyers Comparin",
+          "url": "https://www.honesttrove.com/2026/12/dr-dennis-gross-advanced-retinol.html",
+          "published": "2026-12-02T05:26:08.376-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.skinmedix.com",
+          "title": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum",
+          "url": "https://www.skinmedix.com/dr-dennis-gross-advanced-retinol-ferulic-texture-renewal-serum",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "A clinical-strength anti-aging serum that prevents and corrects sun damage for smooth, glowing skin. targets fine lines and wrinkles and uneven skin tone and"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Retinol + Ferulic Texture Renewal Serum | Dr. Dennis Gross",
+          "url": "https://www.drdennisgross.com/advanced-retinol-ferulic-texture-renewal-serum/695866572213.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The Dr Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum is formulated with a gentle Phyto-Retinol Blend combining two forms of retinol with bakuchiol, rambutan, and ferulic acid, designed to smooth texture and diminish fine lines with enhanced tolerability\\, making it a good entry point for those new to retinol. [...] The Dr Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum contains ferulic a"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum",
+          "url": "https://www.youtube.com/watch?v=ZUQqehHMobg",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum Meet the NEW Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum: A daily complexion-renewing serum powered by Retinol, Ferulic Acid, Bakuchiol and Rambutan Leaf Extract to reduce the look of blemishes and visibly smooth fine lines for a clear, even complexion. Your retinol introduction Your aging prevention Texture improvement Clear ac"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Retinol + Ferulic Texture Renewal Serum - Dr. Dennis Gross Skincare",
+          "url": "https://www.drdennisgross.com/advanced-retinol-ferulic-texture-renewal-serum/695866572213.html?cgid=serums",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Ideal for first-time retinol users, this serum features retinol, bakuchiol, rambutan, and ferulic acid that work together to help support natural collagen,"
+        },
+        {
+          "domain": "www.skincarmanyc.com",
+          "title": "DR. DENNIS GROSS ADVANCED RETINOL + FERULIC TEXTURE RENEWAL SERUM - BEST RETINOL SERUM",
+          "url": "https://www.skincarmanyc.com/home/2021/08/23/dr-dennis-gross-advanced-retinol-ferulic-texture-renewal-serum-best-retinol-serum",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Water/Aqua/Eau, Propylene Glycol, Dimethyl Isosorbide, Polyglyceryl-10 Laurate, Glycerin, Ethoxydiglycol, Lactic Acid, Hydroxypropyl Starch Phosphate, Mandelic Acid, Retinol, Bakuchiol, Nephelium Lappaceum Leaf Extract, Ferulic Acid, Squalane, Linoleic Acid, Salicylic Acid, Salix Alba (Willow) Bark Extract, Phospholipids, Soy Isoﬂavones, Sodium Hyaluronate, Saccharide Isomerate, Ubiquinone, Sodium PCA, Hexylresorcino"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Advanced Retinol + Ferulic Anti-Aging Skincare | Dr. Dennis Gross",
+          "url": "https://www.drdennisgross.com/advanced-retinol-ferulic",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "+ Ferulic Texture Renewal Serum $79.00 now $79.00 , Add to cart Add to Cart 30% Off Add to wishlist Advanced Retinol + Ferulic Overnight Wrinkle Serum Treatment Old price $89.00 $62.30 now $62.30 , Add to cart Add to Cart Add to wishlist Advanced Retinol + Ferulic Wrinkle Repair Bundle ($171 value) Old price $171.00 Current price $145.00 4.7 689 Ratings Add to cart SHOP NOW 30% Off Add to wishlist Advanced Retinol + "
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Dr Dennis Gross Advanced Retinol + Ferulic Texture Renewal ...",
+          "url": "https://www.ebay.com/itm/198416688410?itmmeta=01KTSKVNKN1XENWYW3BWJ14RQQ&hash=item2e328e651a%3Ag%3A544AAeSw6ctqKadd&itmprp=enc%3AAQALAAAA4DKQclQvzFwZQpmMrsO4LurW3xhC3JLqBDYwVgA6ETJG5VaG9DvH0XIXi7n5xSyODy0Z4ijwieUDMB7lwb%2FD%2FZkl%2BdOfH76oEZ2WxMFyfk%2Bm04k5wAhcZRpGZPoZMDkLlk%2B7pwDllzkCCyvtuN4PQuH1Hn5itIgqdWoGX%2FA9qmQSXLgTXNddL7JwPcYg7vgHkX9sYTkbyfTP2u963yGTUWNMsbM%2F6NaP2UOcrj%2FoR4ik0ybzulAQfxwndPSFJKy1bPR9ngzILu8YQ4bIqhjOAdGtYpMmU%2FMFrlKCQUD8l4il%7Ctkp%3ABk9SR_bZ7rPWZw",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Dr Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum NIB 1fl oz 30ml ; T · tar2912 (698). 100% positive ; Est. delivery. Fri, Sep 4 - Sat, Sep 12. From"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Dr. Dennis Gross Skincare",
+          "url": "https://tavily.com/knowledge/company/lf7sOYLBdV3i",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Skincare ID: lf7sOYLBdV3i Website: www.drdennisgross.com Legal name: Dr. Dennis Gross Skincare™ LLC Headquarters: New York, United States LinkedIn: www.linkedin.com/company/dr--dennis-gross-skincare · 43,039 followers Industry: Personal Care Product Manufacturing Industry codes: SIC 51, 512, NAICS 44, 446 Company type: Privately Held Parent company: Shiseido Co., Ltd (corp.shiseido.com) Business mo"
+        }
+      ]
+    },
+    {
+      "asin": "B0H425MTND",
+      "product_name": "Dr. Dennis Gross All is Calm Holiday Gift Set",
+      "verified_product_title": "Dr. Dennis Gross All is Calm Holiday Gift Set",
+      "posts": [
+        {
+          "title": "Dr. Dennis Gross All is Calm Holiday Gift Set: The Questions Worth Asking First",
+          "url": "https://www.honesttrove.com/2026/12/dr-dennis-gross-all-is-calm-holiday.html",
+          "published": "2026-12-02T07:22:33.875-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Limited Edition: All is Calm Gift Set ($56 Value) | Dr Dennis Gross",
+          "url": "https://www.drdennisgross.com/all-is-calm-kit-%2456-value/695866597032.html?cgid=sets",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Featuring our Alpha Beta Bestsellers, this set, perfect for day or night, gives you clear, calm and restored skin even during the busy holiday season. First"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Limited Edition: All is Calm Gift Set ($56 Value) | Dr Dennis Gross",
+          "url": "https://www.drdennisgross.com/limited-edition%3A-all-is-calm-gift-set-%2456-value/695866597032.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Featuring our Alpha Beta Bestsellers, this set, perfect for day or night, gives you clear, calm and restored skin even during the busy holiday season. ... Ideal"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Holiday Skincare Gift Guide",
+          "url": "https://www.drdennisgross.com/holiday-gifts",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Shop the best skincare gifts and holiday gift sets from Dr Dennis Gross ... Limited Edition: All is Calm Gift Set ($56 Value). Old price$45.00 $31.50. now"
+        },
+        {
+          "domain": "www.dermstore.com",
+          "title": "Dr. Dennis Gross All is Calm Kit ($56 Value) - Dermstore",
+          "url": "https://www.dermstore.com/p/dr-dennis-gross-skincare-all-is-calm-bundle/17993197",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Featuring our Alpha Beta Bestsellers, this set, perfect for day or night, gives you clear, calm and restored skin even during the busy holiday season. First"
+        },
+        {
+          "domain": "www.nordstrom.com",
+          "title": "All is Calm 3-Piece Skincare Set $56 Value - Nordstrom",
+          "url": "https://www.nordstrom.com/s/dr-dennis-gross-skincare-ddg-2h26-all-is-calm-kit/9213416",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "All is Calm 3-Piece Skincare Set $56 Value. Dr. Dennis Gross Skincare. $45.00Current Price $45.00. Gift with Purchase. Details. One Size. 4 people viewing now."
+        },
+        {
+          "domain": "www.francissweet.com",
+          "title": "Limited Edition: All Is Calm Gift Set ($56 Value) | Dr Dennis Gross ...",
+          "url": "https://www.francissweet.com?f=page-290379958",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Limited Edition: All is Calm Gift Set ($56 Value) | Dr Dennis Gross, Alpha Beta Daily Peel + Replenish Bundle (Universal) | Dr Dennis Gross, Extra Strength"
+        },
+        {
+          "domain": "www.instagram.com",
+          "title": "Your holiday gift guide, Dr. Dennis Gross Skincare edition. This year ...",
+          "url": "https://www.instagram.com/p/DQ4dfcHiYha",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Your holiday gift guide, Dr. Dennis Gross Skincare edition. This year, we're giving the gift of great skin. Shop the holiday sets @sephora."
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Dr. Dennis Gross Skincare",
+          "url": "https://tavily.com/knowledge/company/lf7sOYLBdV3i",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Skincare ID: lf7sOYLBdV3i Website: www.drdennisgross.com Legal name: Dr. Dennis Gross Skincare™ LLC Headquarters: New York, United States LinkedIn: www.linkedin.com/company/dr--dennis-gross-skincare · 43,039 followers Industry: Personal Care Product Manufacturing Industry codes: SIC 51, 512, NAICS 44, 446 Company type: Privately Held Parent company: Shiseido Co., Ltd (corp.shiseido.com) Business mo"
+        }
+      ]
+    },
+    {
+      "asin": "B0H4H9TRD7",
+      "product_name": "View Knee Brace on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Health & Wellness for Gym Goers: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-health-wellness-for-gym-goers-3.html",
+          "published": "2026-11-16T05:44:01.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.alibaba.com",
+          "title": "Knee Support Brace Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/knee-support-brace-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Knee Support Brace Suppliers, Manufacturer, Distributor, Factories, Alibaba # knee support brace suppliers. 1,145 Supplier(s) Health Care Medical Knee Brace Angle Adjustable Knee Support Brace Orthosis knee brace. ### Health Care Medical **Knee** **Brace** Angle Adjustable **Knee** **Support** **Brace** Orthosis **knee** **brace**. Central America 25.0% , Eastern Asia 21.0% , Southern Europe 15.0%. Dropshippin"
+        },
+        {
+          "domain": "aofitmed.com",
+          "title": "Best Knee Brace Manufacturer- AOFIT Orthopedic Brace Manufacturer",
+          "url": "https://aofitmed.com/medical-knee-brace-manufacturer",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Designed for osteoarthritis (OA) pain relief, the brace uses a “dual/single upright” frame and a dynamic hinge that applies a corrective, unloading force to the knee when weight-bearing (in extension) and releases it when sitting. Our custom oa knee brace options include the choice between a custom-fabricated frame or a ready-to-wear model (OTS), the color/finish of the frame, and the specific corrective unloading le"
+        },
+        {
+          "domain": "thecloudix.net",
+          "title": "Cloudix Knee Brace (Updated Version) - Official Retailer",
+          "url": "https://thecloudix.net/product/cloudix-knee-brace",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Cloudix Knee Brace (Updated Version) - Official Retailer Cloudix Knee Brace is a revolutionary knee relief device designed to alleviate chronic knee pain, reduce swelling, and increase mobility. Utilizing advanced technology, Cloudix Knee Brace combines heat therapy, therapeutic massage, and dynamic compression to provide effective and long-lasting relief from knee discomfort. This device is suitable for indiv"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Knee Brace Price Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/knee-brace-price-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Knee Brace Price Suppliers, Manufacturer, Distributor, Factories, Alibaba # knee brace price suppliers. 1,525 Supplier(s) Ks-2002#Cheap Price Knee Wraps Powerlifting Knee Brace Support. ### Ks-2002#Cheap **Price** **Knee** Wraps Powerlifting **Knee** **Brace** Support. KS-HT005#Wholesale bottom price compression knee calf sleeve brace. KS-2034#New design knee support knee brace with factory price. **knee**supp"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Knee Sleeve Brace Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/knee-sleeve-brace-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Knee Sleeve Brace Suppliers, Manufacturer, Distributor, Factories, Alibaba # knee sleeve brace suppliers. 955 Supplier(s) Compression Knee Sleeve Best Knee Brace for Men & Women Knee Support. ### Compression **Knee** **Sleeve** Best **Knee** **Brace** for Men & Women **Knee** Support. Athletics Knee Compression Knee Sleeve Support and Injury Recovery Brace for Joint Pain Relief. **Sleeve**Support and Injury Re"
+        },
+        {
+          "domain": "aofitmed.com",
+          "title": "Top 10 Leading Knee Brace Manufacturers In China - AOFIT Orthopedic Brace Manufacturer",
+          "url": "https://aofitmed.com/top-10-leading-knee-brace-manufacturers-in-china",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "No public pricing exists for knee-specific SKUs. Retail references—Tesco, Boots, Asda, Superdrug—suggest a mid-market OEM supplier built for private-label flexibility, not rock-bottom trading-house pricing. ## Shenzhen Lynhealthtech [...] Knee braces sit inside a broader sports-support line alongside kinesiology tape, cohesive bandage, and self-adhesive wrap. This isn’t a standalone catalog but a diversified OEM port"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0H5V6KWF5",
+      "product_name": "View Jigsaw on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Power Tools Roundup: 3 Picks With the Trade-Offs Stated",
+          "url": "https://www.honesttrove.com/2026/11/power-tools-roundup-3-picks-with-trade.html",
+          "published": "2026-11-13T09:44:19.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "avartexwholesalegroup.com",
+          "title": "Online Authorized Retailer: How to Become an Authorized Online Retailer in 2026",
+          "url": "https://avartexwholesalegroup.com/blog/online-authorized-retailer",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "To Amazon sellers and wholesale buyers, authorization is crucial. Authorized sourcing is vital for long term account health and business growth, especially when many brands require proof of purchase from approved distributors before listing. ## What's an online Authorized Retailer: ### Definition: An online authorized retailer is an ecommerce retailer that has been officially granted permission by the manufacturer, b"
+        },
+        {
+          "domain": "www.gearplant.com",
+          "title": "\"Helium 10 Keyword Research 2026 Heated Apparel Amazon (Wholesale Buyer-Retailer View)\" - heated Clothing Manufacturer",
+          "url": "https://www.gearplant.com/helium-10-keyword-research-2026-heated-apparel-amazon-wholesale-buyer-retailer-view-2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "inventory at the Amazon fulfillment center. [...] modules: module 5 (tech spec infographic) and module 6 (Q4 hero-SKU launch calendar). [...] Cluster 4 (wholesale) is embedded in bullet 2 + backend — the wholesale buyer writes “Wholesale Bulk Pricing for 100+ Unit Orders with Tier Discount” in bullet 2 and adds “wholesale, bulk, tier, distributor” in backend keywords. Clusters 5 and 6 (use-case) are split between bul"
+        },
+        {
+          "domain": "www.waredock.com",
+          "title": "Retailer vs Wholesaler vs Distributor vs Reseller – What’s the Difference? - Waredock",
+          "url": "https://www.waredock.com/magazine/retailer-vs-wholesaler-vs-distributor-vs-reseller",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Now let’s tackle the other big question. At first glance, a reseller and a distributor might sound similar – both buy products and then resell them. However, the key difference lies in the relationship with the original manufacturer and the target customer. A distributor typically has a direct link to the manufacturer and often an official capacity (sometimes exclusive) to distribute the product, whereas a reseller i"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "smartspecscheck.co.uk",
+          "title": "RayNeo iO availability by country",
+          "url": "https://smartspecscheck.co.uk/availability/rayneo-io",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Dated status for every market we track. A status only changes when a manufacturer or retailer page says so; rumours go in the notes, never in the status. Subscribe to the RSS feed to be told when anything here moves. Prescription support and sources for this model · Check my prescription ## Status by country [...] ## Retailers, prices and prescription fitting \"Fits Rx\" means the retailer glazes or supplies prescripti"
+        },
+        {
+          "domain": "www.einpresswire.com",
+          "title": "B Futurist appointed as official distributor for Lador Rotterdam, Netherlands",
+          "url": "https://www.einpresswire.com/article-print/891703544/b-futurist-appointed-as-official-distributor-for-lador-rotterdam-netherlands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "ROTTERDAM, SOUTH HOLLAND, NETHERLANDS, February 12, 2026 /EINPresswire.com/ -- B Futurist, a global brand partner based in Rotterdam, has signed an official distribution agreement with La'dor, a Korean haircare manufacturer established in 2008. The partnership supports B Futurist’s continued expansion into Korean personal care categories1 through structured distribution across European markets. [...] We will integrat"
+        },
+        {
+          "domain": "natlawreview.com",
+          "title": "B Futurist appointed as official distributor for Lador Rotterdam",
+          "url": "https://natlawreview.com/press-releases/b-futurist-appointed-official-distributor-lador-rotterdam-netherlands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "ROTTERDAM, SOUTH HOLLAND, NETHERLANDS, February 12, 2026 /EINPresswire.com/ -- B Futurist, a global brand partner based in Rotterdam, has signed an official distribution agreement with La'dor, a Korean haircare manufacturer established in 2008. The partnership supports B Futurist’s continued expansion into Korean personal care categories through structured distribution across European markets. [...] La'dor develops a"
+        },
+        {
+          "domain": "teslamotorsclub.com",
+          "title": "Vendor - System Motorsports - Authorized Master Distributor + Retailer for Rays Engineering / Volk Racing / Advan / BBS / Work / SSR - Official Product Thread | Tesla Motors Club",
+          "url": "https://teslamotorsclub.com/tmc/threads/system-motorsports-authorized-master-distributor-retailer-for-rays-engineering-volk-racing-advan-bbs-work-ssr-official-product-thread.267888",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "IMG_3250 2.JPG IMG_1921 2.JPG IMG_3890.JPG IMG_1898 2.JPG IMG_4039.JPG [...] To view all Tesla Model 3 + Model Y applications and wheelsets: Click Here To view our #systemspec TE37 Ultra M-Spec 19x9.5 +28 5x114.3 Master Threadlist + wheelsets: [...] Below is a list of all of our in-stock sets catered for the Model 3, Model Y, Model S. For fitment consultation, product inquiries, and general questions regarding order "
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
