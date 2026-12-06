@@ -1,8 +1,8 @@
 {
-  "cursor": 71,
-  "last_run_utc": "2026-12-05T12:15:54.869949+00:00",
-  "last_report": "2026-12-05.json",
-  "total_products_seen": 75,
+  "cursor": 10,
+  "last_run_utc": "2026-12-06T12:13:07.945482+00:00",
+  "last_report": "2026-12-06.json",
+  "total_products_seen": 76,
   "last_successful_queries": 15,
   "quota_exhausted": false
 }
