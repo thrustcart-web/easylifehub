@@ -261,12 +261,16 @@
     "verified_at": "2026-11-24T10:22:47Z"
   },
   "heart rate monitor": {
-    "asin": "B09SKZBZF8",
-    "parent_asin": "B09SKZBZF8",
-    "title": "GEOID HS500 Heart Rate Monitor, Heart Rate Sensor Chest Strap, Protocol ANT+/Bluetooth, 800h Battery, IP67 Waterproof, Compatible with iOS/Android APPs",
+    "asin": "B07PM54P4N",
+    "parent_asin": "B07PM54P4N",
+    "title": "Polar H10 Heart Rate Monitor Chest Strap - ANT + Bluetooth, Waterproof HR Sensor for Men and Women",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1794868635,
-    "verified_at": "2026-11-16T22:37:28Z"
+    "stock_checked_at": 1796581418,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T18:23:38Z"
   },
   "electrostatic duster": {
     "asin": "B01MEDIIBL",
@@ -940,9 +944,12 @@
     "parent_asin": "B0GL9RL3XS",
     "title": "BlueDriver OBD2 Scanner Bluetooth, No Subscription, ABS SRS TPMS",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795385889,
+    "stock_checked_at": 1796581356,
     "stock_source": "apify",
-    "verified_at": "2026-11-22T22:23:48Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T18:22:36Z"
   },
   "screwdriver set": {
     "asin": "B0FNBV7NG7",
@@ -1206,13 +1213,16 @@
     "verified_at": "2026-11-24T10:21:58Z"
   },
   "ab roller": {
-    "asin": "B09W9HV6MN",
-    "parent_asin": "B09W9HV6MN",
-    "title": "Vinsguir Ab Roller Wheel for Home Gym Core Strength Workout",
+    "asin": "B07RKW5H68",
+    "parent_asin": "B07RKW5H68",
+    "title": "Vinsguir Ab Roller Wheel for Home Gym Core Strength with Knee Pad",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795237903,
+    "stock_checked_at": 1796581453,
     "stock_source": "apify",
-    "verified_at": "2026-11-21T05:18:10Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T18:24:13Z"
   },
   "power rack": {
     "asin": "B00HYQP72O",
@@ -1240,9 +1250,12 @@
     "parent_asin": "B0CK2MTXXK",
     "title": "Gymreapers Lifting Wrist Straps for Weightlifting, Bodybuilding, Powerlifting, Strength Training, & Deadlifts - Padded Neoprene with 18\" Cotton",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795256162,
+    "stock_checked_at": 1796581404,
     "stock_source": "apify",
-    "verified_at": "2026-11-21T10:21:37Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T18:23:24Z"
   },
   "weight lifting gloves": {
     "asin": "B07KQP1X5T",
@@ -1986,5 +1999,101 @@
     "price_checked_at": null,
     "price_source": null,
     "verified_at": "2026-12-06T06:22:44Z"
+  },
+  "headlamp": {
+    "asin": "B0B4KJ3MWK",
+    "parent_asin": "B0B4KJ3MWK",
+    "title": "Headlamp Rechargeable, 230° Wide Beam Head Lamp LED with Motion Sensor for Adults - Camping Accessories Gear, Waterproof Head Light Flashlight for Hiking, Running, Repairing, Fishing, Cycling",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796581310,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T18:21:50Z"
+  },
+  "steering wheel cover": {
+    "asin": "B0DHRNXCX4",
+    "parent_asin": "B0DHRNXCX4",
+    "title": "Ouzorp Car Steering Wheel Cover, Microfiber Leather Steering Wheel Covers with Anti-Slip Lining, Universal 14.5-15 inchs Black",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796581343,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T18:22:23Z"
+  },
+  "hammer drill": {
+    "asin": "B01DR90MM6",
+    "parent_asin": "B01DR90MM6",
+    "title": "DEWALT 20V MAX XR Cordless Hammer Drill Driver Brushless, Heavy Duty 1/2\", 3-Speed, Tool Only (DCD996B)",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796581366,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T18:22:46Z"
+  },
+  "cordless drill": {
+    "asin": "B0HJ81SRXQ",
+    "parent_asin": "B0HJ81SRXQ",
+    "title": "21V Cordless Drill, Multifunctional Impact Driver, 60Nm Torque, 2 Batteries",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796581375,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T18:22:55Z"
+  },
+  "massage ball": {
+    "asin": "B0F2J4FT7Z",
+    "parent_asin": "B0F2J4FT7Z",
+    "title": "Deep Tissue Massage Ball for Exercise & Recovery - SGS Certification - Targets Back, Shoulder, Legs&Feet - Relieves Muscle Knots, Joint Pain&Tightness, Pressure Point Therapy- Myofascial Release Ball",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796581428,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T18:23:48Z"
+  },
+  "rain jacket": {
+    "asin": "B006SWECPI",
+    "parent_asin": "B006SWECPI",
+    "title": "Helly Hansen Men's Seven J Rain Jacket",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796581439,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T18:23:59Z"
+  },
+  "foam roller": {
+    "asin": "B0040EGNIU",
+    "parent_asin": "B0040EGNIU",
+    "title": "TriggerPoint Grid 1.0 Foam Roller - 13\" Multi-Density Massage Roller for Deep Tissue & Muscle Recovery - Relieves Tight, Sore Muscles & Kinks, Improves Mobility & Circulation - Targets Key Body Parts",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796581468,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T18:24:28Z"
+  },
+  "camping tent": {
+    "asin": "B07WR1V29Y",
+    "parent_asin": "B07WR1V29Y",
+    "title": "Night Cat Backpacking Tent for One 1 to 2 Persons Lightweight Waterproof Camping Hiking Tent for Adults Kids Scouts Easy Setup Single Layer 2.2x1.2m",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796581484,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T18:24:44Z"
   }
 }

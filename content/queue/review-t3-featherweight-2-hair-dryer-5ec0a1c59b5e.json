@@ -1,0 +1,53 @@
+{
+  "slug": "review-t3-featherweight-2-hair-dryer-5ec0a1c59b5e",
+  "title": "T3 Featherweight 2 Hair Dryer Review: What I Would Check Before Buying",
+  "meta_description": "Find out if the T3 Featherweight 2 Hair Dryer fits your styling needs, what its lightweight design means for daily use, and the key points to verify before purchase.",
+  "template": "review",
+  "niche": "hair styling",
+  "keyword": "T3 Featherweight 2 Hair Dryer",
+  "labels": [
+    "Reviews",
+    "Hair Styling"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 749,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "hair-styling-dryer",
+  "cluster_name": "hair styling | dryer",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [],
+  "research_note_count": 0,
+  "faq_count": 5,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "T3 Featherweight 2 Hair Dryer",
+      "asin": "B00BIGARH6",
+      "asin_verified": true,
+      "verified_product_title": "T3 Featherweight 2 Hair Dryer",
+      "parent_asin": "B00BIGARH6",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796581070,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 10.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "T3 Featherweight 2 Hair Dryer",
+      "url": "https://www.amazon.com/dp/B00BIGARH6?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-t3-featherweight-2-hair-dryer-5ec0a1c59b5e.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

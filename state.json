@@ -1241,6 +1241,24 @@
       "ts": "2026-12-06T06:19:02Z",
       "source": "ai:groq",
       "words": 754
+    },
+    {
+      "slug": "review-t3-featherweight-2-hair-dryer-5ec0a1c59b5e",
+      "title": "T3 Featherweight 2 Hair Dryer Review: What I Would Check Before Buying",
+      "template": "review",
+      "keyword": "T3 Featherweight 2 Hair Dryer",
+      "ts": "2026-12-06T18:17:56Z",
+      "source": "ai:groq",
+      "words": 749
+    },
+    {
+      "slug": "review-t3-aireluxe-digital-ionic-professional-b-0cf607001c72",
+      "title": "Is T3 AireLuxe Digital Ionic Professional Blow Hair Dryer Worth It? A Buyer's Assessment",
+      "template": "review",
+      "keyword": "T3 AireLuxe Digital Ionic Professional Blow Hair Dryer",
+      "ts": "2026-12-06T18:21:41Z",
+      "source": "ai:gemini",
+      "words": 766
     }
   ],
   "published": [],
@@ -1382,7 +1400,9 @@
     "review-pmd-beauty-smas-lifting-massage-band-55bcb0a2b4ad",
     "review-dermaflash-luxe-sonic-dermaplaning-tool-6df2a3450fcd",
     "review-dermaflash-dermapore-ultrasonic-2-in-1-p-fe118a2e2153",
-    "review-oxygen-mist-glide-laser-optimising-skinc-2250ebdb4bd5"
+    "review-oxygen-mist-glide-laser-optimising-skinc-2250ebdb4bd5",
+    "review-t3-featherweight-2-hair-dryer-5ec0a1c59b5e",
+    "review-t3-aireluxe-digital-ionic-professional-b-0cf607001c72"
   ],
   "keywords_used": {
     "Electronics": "2026-11-04",
@@ -1637,14 +1657,14 @@
     "TV": "2026-11-15",
     "tv for small desks": "2026-11-15",
     "fitness:ab roller|power rack|travel yoga mat": "2026-11-15",
-    "Ab Roller": "2026-11-15",
+    "Ab Roller": "2026-12-06",
     "ab roller for travellers": "2026-11-15",
     "Power Rack": "2026-12-06",
     "power rack for home gyms": "2026-11-15",
     "Travel Yoga Mat": "2026-11-15",
     "travel yoga mat for hot yoga": "2026-11-15",
     "lifting straps|weight lifting gloves": "2026-11-15",
-    "Lifting Straps": "2026-11-15",
+    "Lifting Straps": "2026-12-06",
     "Weight Lifting Gloves": "2026-11-15",
     "lens pen": "2026-11-15",
     "Lens Pen": "2026-11-15",
@@ -1849,7 +1869,17 @@
     "Baby Monitor": "2026-12-06",
     "Sleep Sack": "2026-12-06",
     "Throw Blanket": "2026-12-06",
-    "Cup Holder Expander": "2026-12-06"
+    "Cup Holder Expander": "2026-12-06",
+    "T3 Featherweight 2 Hair Dryer": "2026-12-06",
+    "T3 AireLuxe Digital Ionic Professional Blow Hair Dryer": "2026-12-06",
+    "Headlamp": "2026-12-06",
+    "Hammer Drill": "2026-12-06",
+    "Cordless Drill": "2026-12-06",
+    "Heart Rate Monitor": "2026-12-06",
+    "Massage Ball": "2026-12-06",
+    "Rain Jacket": "2026-12-06",
+    "Foam Roller": "2026-12-06",
+    "Camping Tent": "2026-12-06"
   },
   "titles_used": [
     "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
@@ -2233,7 +2263,30 @@
     "Choosing {A} {P} for {AUD}: Trade-Offs Included",
     "{P} for {AUD}: An Honest Buying Guide",
     "{A} or {B}? The Honest Comparison",
-    "{P} with {FEAT}: Does It Matter or Is It Marketing?"
+    "{P} with {FEAT}: Does It Matter or Is It Marketing?",
+    "{P} for {AUD}: Judging {FEAT} Honestly",
+    "{A} {P} Review: What I Would Check Before Buying",
+    "Is {A} {P} Worth It for {AUD}? The Honest Answer",
+    "Is {A} {P} Worth It? A Buyer's Assessment",
+    "{P}: Judging {FEAT} Against Real Use",
+    "{P} Review: Who It Is For and Who Should Skip It",
+    "{P} for {AUD}: Five Things Listings Skip",
+    "The {N} {F} Worth Your Money (and {N2} to Avoid)",
+    "{N} {F} Picks Reviewed Against the Criteria That Matter",
+    "Best {F}{AUD}: {N} Picks Compared by Real Criteria",
+    "Which {F}{AUD} Is Right for You? {N} Compared",
+    "{N} {F} Compared: Where Each One Wins and Loses",
+    "{N} {F} Options Worth Your Money (and the Ones to Skip)",
+    "{A} or {B}? The Honest Comparison",
+    "Does {FEAT} Matter in {A} {P}? An Honest Look",
+    "{N} {F} Tested Against the Same Checklist",
+    "Best {P} for {AUD}: What Actually Matters",
+    "Choosing Between {A} and {B}: A Practical Comparison",
+    "Which {F} Should You Buy? {N} Candidates Compared",
+    "{A} vs {B}: Deciding Between Two Good Options",
+    "{A} or {B}? The Honest Comparison",
+    "{P} with {FEAT}: Does It Matter or Is It Marketing?",
+    "{P} Review: Who It Is For and Who Should Skip It"
   ],
   "last_publish_ts": null,
   "failures": {
@@ -2242,7 +2295,7 @@
     "last_error": null
   },
   "counters": {
-    "total_generated": 138,
+    "total_generated": 140,
     "total_published": 0
   },
   "blogger_titles": [
