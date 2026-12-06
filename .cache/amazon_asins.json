@@ -835,12 +835,16 @@
     "verified_at": "2026-11-15T10:37:28Z"
   },
   "cup holder expander": {
-    "asin": "B0DGSZDNCJ",
-    "parent_asin": "B0HF7345M3",
-    "title": "DYLEN Car Cup Holder Tray, 9.5”Detachable Car Food Tray Table for Eating | Cup Holder Expander Adapter for Car, Road Trip Essentials, Car Accessories Fits Owala, Yeti, Large Bottles 16-46 oz",
+    "asin": "B0C7SVNF9H",
+    "parent_asin": "B0C7SVNF9H",
+    "title": "Car Cup Holder Expander, Extender for Car with Adjustable Base",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1794536103,
-    "verified_at": "2026-11-13T02:15:03Z"
+    "stock_checked_at": 1796538185,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T06:23:05Z"
   },
   "blender": {
     "asin": "B00OW16ZR0",
@@ -915,9 +919,12 @@
     "parent_asin": "B0D3D5LKG9",
     "title": "BEDLORE Queen Mattress Topper, Thick Soft Pillow Top Bed Topper",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795256495,
+    "stock_checked_at": 1796538107,
     "stock_source": "apify",
-    "verified_at": "2026-11-21T10:21:35Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T06:21:47Z"
   },
   "cooling mattress topper": {
     "asin": "B0GCD1F8DZ",
@@ -1042,13 +1049,16 @@
     "verified_at": "2026-11-24T10:21:33Z"
   },
   "storage baskets": {
-    "asin": "B0CF586TH4",
-    "parent_asin": "B0CF586TH4",
-    "title": "OIAHOMY 75L Large Blanket Basket Woven Cotton Rope Storage Basket Brown",
+    "asin": "B0FRM82YBD",
+    "parent_asin": "B0FRM82YBD",
+    "title": "Beautiful Storage Basket Set of 3 - Sturdy Jute Rope Baskets for Shelves",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795342583,
+    "stock_checked_at": 1796537958,
     "stock_source": "apify",
-    "verified_at": "2026-11-22T10:23:15Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T06:19:18Z"
   },
   "entryway organiser": {
     "asin": "B0CRVDFZVK",
@@ -1205,13 +1215,16 @@
     "verified_at": "2026-11-21T05:18:10Z"
   },
   "power rack": {
-    "asin": "B0HN2BBK86",
-    "parent_asin": "B0HN2BBK86",
-    "title": "Power Rack, Multi-Function Power Cage Squat Rack with Dual Pulley System",
+    "asin": "B00HYQP72O",
+    "parent_asin": "B00HYQP72O",
+    "title": "CAP Power Rack Stand with Pull-Up Bar, 500lb Capacity",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795238067,
+    "stock_checked_at": 1796538096,
     "stock_source": "apify",
-    "verified_at": "2026-11-21T05:18:10Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T06:21:36Z"
   },
   "travel yoga mat": {
     "asin": "B0092L64M6",
@@ -1576,13 +1589,16 @@
     "verified_at": "2026-11-22T22:23:48Z"
   },
   "seat cushion": {
-    "asin": "B0GSVGPNH7",
-    "parent_asin": "B0GSVGPNH7",
-    "title": "Cooling Gel Enhanced Memory Foam Seat Cushion, Desk Chair Seat Cushion, Office Chair Cushions, Foldable Portable, Back Sciatica Coccyx Tailbone Pain Relief, Driving Car Airplane Wheelchair Bleachers",
+    "asin": "B0CYSM9RM8",
+    "parent_asin": "B0CYSM9RM8",
+    "title": "kingphenix Car Seat Cushion with Back Support Pillow, Memory Foam, Black",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795385902,
+    "stock_checked_at": 1796538069,
     "stock_source": "apify",
-    "verified_at": "2026-11-22T22:23:48Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T06:21:09Z"
   },
   "vacuum storage bags": {
     "asin": "B0973DGD8P",
@@ -1898,5 +1914,77 @@
     "stock_checked_at": 1795546565,
     "stock_source": "apify",
     "verified_at": "2026-11-24T18:56:05Z"
+  },
+  "baby food maker": {
+    "asin": "B0FVSZTH4H",
+    "parent_asin": "B0FVSZTH4H",
+    "title": "Baby Food Maker, Small Baby Food Processor Set, 10oz Puree Blender",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796537975,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T06:19:35Z"
+  },
+  "baby monitor": {
+    "asin": "B09GM8JZM9",
+    "parent_asin": "B09GM8JZM9",
+    "title": "HelloBaby No WiFi Baby Monitor Camera and Audio HB6550, 5\" Video Screen",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796537988,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T06:19:48Z"
+  },
+  "sleep sack": {
+    "asin": "B0F2F3KP3R",
+    "parent_asin": "B0F2F3KP3R",
+    "title": "Baby Sleep Sack 0-6 Months, 100% Cotton Wearable Blanket, 0.5 Tog, 3 Pack",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796537996,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T06:19:56Z"
+  },
+  "throw blanket": {
+    "asin": "B0FSDR2M7H",
+    "parent_asin": "B0FSDR2M7H",
+    "title": "Bedsure Cloud Bubble Blanket, Soft Cozy Throw, Beige, 50\"×60\"",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796538137,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T06:22:17Z"
+  },
+  "jump starter": {
+    "asin": "B015TKUPIC",
+    "parent_asin": "B015TKUPIC",
+    "title": "NOCO Boost GB40 12V 1000A UltraSafe Portable Lithium Jump Starter",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796538087,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T06:21:27Z"
+  },
+  "ceramic vase": {
+    "asin": "B0DYNNJWG1",
+    "parent_asin": "B0DYNNJWG1",
+    "title": "Ceramic Flower Vase Home Decor - Farmhouse Table Vases Rustic Vintage Living Room Kitchen Bedroom Decorations for House Book Shelf Office Coffee Desk Dining Fireplace (7.4\" Retro)",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796538164,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-06T06:22:44Z"
   }
 }
