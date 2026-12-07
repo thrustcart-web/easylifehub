@@ -1,0 +1,1217 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2026-12-07",
+  "created_at": "2026-12-07T13:50:31.690553+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 93,
+  "unique_products_found": 77,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 0,
+  "external_out_of_stock_signals": 0,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B01N4TZOHE",
+      "product_name": "Smart Fan",
+      "verified_product_title": "Vornado 683DC Energy Smart Medium Pedestal Air Circulator Fan with Variable Speed Control,White",
+      "posts": [
+        {
+          "title": "Before You Buy A Smart Fan for Energy Savers: Read This",
+          "url": "https://www.honesttrove.com/2026/11/before-you-buy-smart-fan-for-energy.html",
+          "published": "2026-11-13T05:44:55.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Vornado 683DC Energy Smart Medium Pedestal Air Circulator Fan ...",
+          "url": "https://camelcamelcamel.com/product/B01N4TZOHE",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Vornado 683DC Energy Smart Medium Pedestal Air Circulator Fan with Variable Speed Control, White ... : Kitchen MANUFACTURER: Vornado MODEL: CR1-0275-73."
+        },
+        {
+          "domain": "vornado.com",
+          "title": "683DC Energy Smart Medium Pedestal Air Circulator – Vornado Air",
+          "url": "https://vornado.com/products/683dc-energy-smart-medium-pedestal-air-circulator",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "## 683DC Energy Smart Medium Pedestal Air Circulator $99.99 ### Key Features - Whole Room Circulation - Moves Air Up To 80 Feet - Up To 80% More Energy-Efficient - More Powerful Airflow - Precise Control – Variable Speed - Adjustable Height 32-38″ - 5-Year Warranty ### Product Specifications ### Owner's Guide and Safety Specifications for product 683DC Energy Smart Medium Pedestal Air Circulator Warranty Length (Year"
+        },
+        {
+          "domain": "vornado.com",
+          "title": "683DC Energy Smart Medium Pedestal Air Circulator - Vornado",
+          "url": "https://vornado.com/products/683dc-energy-smart-medium-pedestal-air-circulator?bvstate=pg%3A3%2Fct%3Ar",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "With the Vornado 683DC Energy Smart™ pedestal circulator you experience powerful airflow (moves air up to 80 feet), and up to 80 percent energy efficiency"
+        },
+        {
+          "domain": "www.brandclub.com",
+          "title": "Vornado 683DC Energy Smart Medium Pedestal Air Circulator Fan ...",
+          "url": "https://www.brandclub.com/Vornado-683DC-Energy-Smart-Medium-Pedest/p/M1NP13JZ/product",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "ADJUSTABLE HEIGHT DESIGN — This tall fan adjusts from 32 in to 38 in tall, providing flexible positioning to direct cooling air exactly where you need it in"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Vornado Energy Smart™ 683DC Pedestal Air Circulator - YouTube",
+          "url": "https://www.youtube.com/watch?v=BgCigk6314w",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Vornado's Energy Smart™ collection of Air Circulators will change the way you look at comfort. Vornado has long been known for powerful and"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Vornado 683DC Fan Unboxing , Set Up And Overview - YouTube",
+          "url": "https://www.youtube.com/watch?v=SdT9jLOFySI",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Comments · I'm A Fan Of This Fan- The Vornado 633DC Air Circulator Energy Smart · Which Vornado Pedestal Fan is the Best? · Lasko WindStorm Large"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Vornado Air, LLC",
+          "url": "https://tavily.com/knowledge/company/g8pvbRYsb9U5",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Vornado Air, LLC ID: g8pvbRYsb9U5 Website: www.vornado.com Legal name: Vornado Air, LLC. Headquarters: Andover, Kansas, United States LinkedIn: www.linkedin.com/company/vornado · 1,519 followers Industry: Computers and Electronics Manufacturing Industry codes: SIC 36, 363, NAICS 33, 335 Company type: Privately Held Parent company: ThreeSixty Group (thethreesixtygroup.com/) Founded: 1945 Business model: B2C SaaS: no"
+        }
+      ]
+    },
+    {
+      "asin": "B071DQSZB8",
+      "product_name": "Hydration Bladder",
+      "verified_product_title": "Hydration Bladder, 1.5-2-3L Water Bladder for Hiking Backpack, BPA-Free Leak Proof Water Reservoir Storage Bag, Water Pouch Hydration Pack for Camping Cycling Running",
+      "posts": [
+        {
+          "title": "Choosing A Hydration Bladder for Backpacking: Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/choosing-hydration-bladder-for.html",
+          "published": "2026-11-24T07:23:53.898-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.ebay.com",
+          "title": "Hydration Bladder, 1.5-2-3L Water Bladder for Hiking Backpack ...",
+          "url": "https://www.ebay.com/itm/406780517951",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The water bladder is BPA free, with no chemical taste or weird flavors, 1.5–2–3L capacity, with black flip cap, white tube, and translucent body showing water"
+        },
+        {
+          "domain": "www.ubuy.sv",
+          "title": "Hydration Bladder, 1.5-2-3L Water Bladder for Hiking El Salvador",
+          "url": "https://www.ubuy.sv/es/product/QQRW9GZ6U-hydration-bladder-1-5-2-3l-water-bladder-for-hiking-backpack-bpa-free-leak-proof-water-reservoir-storage-bag-water-pouch-hydration-pack-for-camping",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Engineered with a secure, leak-proof seal to prevent spills and ensure reliable hydration during strenuous activities like hiking, camping, and cycling."
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Hydration Bladder 1.5L/3L - BPA Free Leakproof Water Reservoir for ...",
+          "url": "https://www.walmart.com/ip/1-5L-3L-Hydration-Bladder-Backpacks-BPA-Free-Leakproof-Water-Reservoir-Drinking-Tube-Ideal-Hiking-Cycling-Running-Fits-Hydration-Packs-Tactical-Backp/16733923487",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Compact 1.5L bladder is perfect for short hikes, spacious 3L bladder is perfect for longer trips. The slim reservoir fits perfectly in standard hiking backpack"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Adventure-Ready Hydration - Leakproof Backpack Water Bladder",
+          "url": "https://www.youtube.com/watch?v=5oPNOF4WF7k",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Adventure-Ready Hydration - Leakproof Backpack Water Bladder Hydration Bladder, 1.5L-2L-3L Water Bladder for Hiking Backpack Leak Proof Water Reservoir Storage Bag, BPA-Free Water Pouch Hydration Pack for Camping Cycling Running, Military Green 1.5 - 2 - 3 Liter Buy: Hydration Pack Hiking Water Backpack - Miracol Insulated Water Bag with 2L Bladder Buy: #founditonamazon #earnscommissions - Author: Tarle Favorites a"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Hydration Bladder Backpack Full Review",
+          "url": "https://www.youtube.com/watch?v=Wu0y1eDfOCs",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "💖【Food-Grade hydration Bladder】Our water backpack for hiking is equipped with a 2-liter odor-free TPU bladder. The large opening with a screw cap allows you to fill it with water or ice in 5 seconds, and it is easy to clean—perfect for replenishing water anytime during hiking or cycling [...] 💖【Suitable for Multiple Scenarios & Crowds】The hiking backpack with bladder is suitable for scenarios like hiking, running, cy"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "RAINSMORE Hydration Backpack Review | 15L Pack + 2L Water Bladder",
+          "url": "https://www.youtube.com/watch?v=hHE1f_fKIHY",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "#RAINSMORE #HydrationBackpack #HikingBackpack #BackpackReview #HikingGear #OutdoorGear #HydrationPack #Hiking #Backpacking #Camping #GearReview #AppalachianAndyOutdoors - Author: Appalachian Andy Outdoors - Channel: - Published: 2026-08-14 - View count: 372 views ## Transcript [...] have the Reignsmore branding and it is a reflective the same as the reflectives here on these buckles where if you're hiking, bike packi"
+        }
+      ]
+    },
+    {
+      "asin": "B073BFF65P",
+      "product_name": "View Acrylic Paint Set on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Crafts & Hobbies: 3 Candidates Judged on the Same Criteria",
+          "url": "https://www.honesttrove.com/2026/11/crafts-hobbies-3-candidates-judged-on.html",
+          "published": "2026-11-24T03:24:13.099-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.bestartmaterials.com",
+          "title": "Acrylic Paint Set manufacturer from China",
+          "url": "https://www.bestartmaterials.com/supplier-4760650-acrylic-paint-set",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Hunan Best Art Materials Co., Ltd. Your message must be between 20-3,000 characters! Hunan Best Art Materials Co., Ltd. Please check your E-mail! SUBMIT Please leave your correct email and detailed requirements (20-3,000 characters). OK lang English lang English lang Français lang Deutsch lang Italiano lang Русский lang Español lang Português lang Nederlandse lang ελληνικά lang 日本語 lang 한국 lang العربية lang हिन्दी la"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Color Paint Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/color-paint-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Color Paint Suppliers, Manufacturer, Distributor, Factories, Alibaba : marie paint Suppliers v **color paint** Suppliers washable paint Suppliers neon **color paint** Suppliers paint stripping Suppliers gates **color paint** Suppliers water**color paint** Suppliers multi **color paint** Suppliers use fabric paint Suppliers More...;). # color paint suppliers. ## Dongguan Power Eagle Lubricant Technology Ltd. Go"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Acrylic Spray Paint Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/acrylic-spray-paint-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "75.0%Response Rate ### cans touch up cheap 400ml color aerosol glitter acrylic set paint reflective alloy wheel manufacturers car spray paint acrylicset paintreflective alloy wheel manufacturers car spray paint ### 450ml Paint primer metallic msds liquid chrome touch up acrylic resin spray cans filling machine aerosol paint Paintprimer metallic msds liquid chrome touch up acrylicresin spraycans filling machine aeroso"
+        },
+        {
+          "domain": "www.nascoeducation.com",
+          "title": "Talens Art Creation Acrylic Paint - Set of 24",
+          "url": "https://www.nascoeducation.com/talens-art-creation-acrylic-paint-set-of-24-9742675.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Talens Art Creation Acrylic Paint - Set of 24 **JavaScript seems to be disabled in your browser.**. For the best experience on our site, be sure to turn on Javascript in your browser. Thanks for shopping with Nasco Education! Your cart has 20+ items — click View Cart to review. This form is protected by reCAPTCHA - the Google Privacy Policy and Terms of Service apply. **Checkout as a new customer**. Creating a"
+        },
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Ohuhu Acrylic Paint Markers 120 Colors Brush & Fine Acrylic Markers - Akaka",
+          "url": "https://camelcamelcamel.com/product/B0H1LG7B2N",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Ohuhu Acrylic Paint Markers 120 Colors Brush & Fine Acrylic Markers - Akaka | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts. ## Ohuhu Acrylic Paint Markers 120 Colors Brush & Fine Acrylic Markers - Akaka. **ID**: 307394454 **PRODUCT GROUP**: Home **MANUFACTURER**: Ohuhu **MODEL**: APM-02. ### Amazon Price History. This is our record of Amazon price chan"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B07CT6C6CR",
+      "product_name": "Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl oz)",
+      "verified_product_title": "Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl oz)",
+      "posts": [
+        {
+          "title": "Choosing Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl oz): Six Things That",
+          "url": "https://www.honesttrove.com/2026/12/choosing-dr-dennis-gross-drx-blemish.html",
+          "published": "2026-12-03T01:25:13.527-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.dermstore.com",
+          "title": "Dr Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl ...",
+          "url": "https://www.dermstore.com/p/dr-dennis-gross-skincare-drx-blemish-solutions-acne-eliminating-gel-1-fl.-oz/12667343",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "A lightweight acne gel treatment that targets blemishes and prevents future breakouts. · 2% Salicylic Acid: dissolves dead skin cells and combats acne · Monk's"
+        },
+        {
+          "domain": "whatsinmyjar.com",
+          "title": "5 Best Dr Dennis Gross Spot Treatments in 2026 | What's in my jar",
+          "url": "https://whatsinmyjar.com/brand/dr-dennis-gross/spot-treatments",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "DRx Blemish Solutions Salicylic Acid Acne Gel | Dr. Dennis Gross has the lowest price among the Dr Dennis Gross spot treatments we list."
+        },
+        {
+          "domain": "www.instacart.com",
+          "title": "Dr Dennis Gross DRx Blemish Solutions Acne Eliminating Gel",
+          "url": "https://www.instacart.com/products/22482285-dr-dennis-gross-drx-blemish-solutions-acne-eliminating-gel-30-ml",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Get Dr Dennis Gross DRx Blemish Solutions Acne Eliminating Gel delivered to you in as fast as 1 hour via Instacart or choose curbside or in-store pickup."
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Dr. Dennis Gross Skincare",
+          "url": "https://tavily.com/knowledge/company/lf7sOYLBdV3i",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Skincare ID: lf7sOYLBdV3i Website: www.drdennisgross.com Legal name: Dr. Dennis Gross Skincare™ LLC Headquarters: New York, United States LinkedIn: www.linkedin.com/company/dr--dennis-gross-skincare · 43,039 followers Industry: Personal Care Product Manufacturing Industry codes: SIC 51, 512, NAICS 44, 446 Company type: Privately Held Parent company: Shiseido Co., Ltd (corp.shiseido.com) Business mo"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Alpha Beta® Acne Spot Treatment | Dr. Dennis Gross",
+          "url": "https://www.drdennisgross.com/alpha-beta-on-the-spot-eliminator-2-salicylic-acid-acne-treatment-gel/695866584711.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- Details Dr Dennis Gross Meet Your Skin Goals. For Life.™ This concentrated spot treatment powered by 2% salicylic acid, glycolic acid, and azelaic amino acid reduces acne, pimples, blackheads, and whiteheads. Never throwing your skin off balance, this ultra-hydrating gel calms inflammation and redness. SKIN TYPE: for oily, normal, combination, dry, or acne-prone skin. BENEFITS: Clear and prevent breakouts [...] Dig"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Alpha Beta On-The-Spot Acne Treatment - Dr. Dennis Gross Skincare",
+          "url": "https://www.drdennisgross.com/introducing-alpha-beta-on-the-spot-acne-treatment.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "The Dr. Dennis Gross Alpha Beta On The Spot Eliminator. Treatment Gel $40.00 now"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Introducing Alpha Beta Breakout Solution | Dr. Dennis Gross",
+          "url": "https://www.drdennisgross.com/introducing-alpha-beta-breakout-solution.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "### Lactic acid While we’re all in on BHA for treating acne, since day one we’ve espoused a combination of both beta hydroxy and alpha hydroxy acids in a skincare product (as opposed to one type or the other) — no matter what your skin goal. Simply put, it’s the most comprehensive, efficacious formulation. Lactic acid is an AHA that will help loosen dead surface cells while also helping skin hold onto moisture — a lo"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Dr Dennis Gross Skincare® - Award Winning Skin Care Products",
+          "url": "https://www.drdennisgross.com",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "BEGIN NOW null ## Take Our Skincare Quiz BEGIN NOW Home Page Section Six Slide Two [...] ## Our Promise Whoever you are, wherever you are on your journey, Dr Dennis Gross has the skincare expertise to deliver proven products and treatment success with the education and support you expect. You can learn more through our story or book a complimentary consultation. LEARN MORE ## NEW: The Future of Facial Rejuvenation Sh"
+        }
+      ]
+    },
+    {
+      "asin": "B07KQP1X5T",
+      "product_name": "View Weight Lifting Gloves on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Lifting Straps vs Weight Lifting Gloves: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/lifting-straps-vs-weight-lifting-gloves.html",
+          "published": "2026-11-15T23:46:17.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B07Q72HJ65",
+      "product_name": "View Car Sun Shade on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Which Car Accessories for Long Drives Is Right for You? 3 Compared",
+          "url": "https://www.honesttrove.com/2026/11/which-car-accessories-for-long-drives.html",
+          "published": "2026-11-17T03:44:59.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.alibaba.com",
+          "title": "Premium Car Sun Shade Foldable UV Protection | Zhejiang Tiantai Ideal",
+          "url": "https://www.alibaba.com/car-sun-shade-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Matches 6 / 7 Top 10% for inquiries in Car Sunshade - United States of America market Competitive supplier in Car Sunshade 4.5/5.0 (88) Rating 39% Reorder 89.2% On-time ≤8h Reply Main categories Car Organizers Car Wash Brushes Car Sunshade Amazon's Best-Selling Car Sunshade Visor by Carclean Luxury Style with Snap-in Installation and Standard Fit Latest Promotion Price PVC Magnetic UV Protection Car Sunshade Summer S"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B07T5SY43L",
+      "product_name": "Dual Monitor Arm Guide: Screen Fit, Weight Capacity, Alignment, and Desk Space",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Dual Monitor Arm Guide: Screen Fit, Weight Capacity, Alignment, and Desk Space",
+          "url": "https://www.honesttrove.com/2026/11/dual-monitor-arm-guide-screen-fit.html",
+          "published": "2026-11-15T05:44:25.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.ebay.com",
+          "title": "HUANUO Dual Monitor Arm Desk Mount – Fully Adjustable - eBay",
+          "url": "https://www.ebay.com/itm/326940644188",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Dual Monitor Arm Stand (ASIN B07T5SY43L). Fits most 13\"–32\" monitors (VESA 75x75 & 100x100) Condition: • Used but fully functional • All parts included. Fit"
+        },
+        {
+          "domain": "manuals.plus",
+          "title": "HUANUO Dual Monitor Mount User Manual",
+          "url": "https://manuals.plus/asin/B0CMT59SX2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- Weight Capacity: Each arm supports up to 22 lbs, crafted with aerospace-grade aluminum alloy and durable gas springs for stability. - Monitor Compatibility: Fits most 17\"-32\" flat or curved monitors with 75x75mm or 100x100mm VESA mounting patterns. - Customizable Viewing Angle: Features +/-90° swivel, +90°/-35° tilt, and 360° rotation for optimal screen positioning. - Flexible Arm Adjustment: Extend screens out 15."
+        },
+        {
+          "domain": "docs.rs-online.com",
+          "title": "Desk-Mount Dual Monitor Arm - Full Motion - Articulating - RS Online",
+          "url": "https://docs.rs-online.com/3879/0900766b816dd2c8.pdf",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "mm (3.54 in.) Pan 180° Swivel / Pivot 135° around the support post 360° at the elbow Tilt +90° / -65° Weight Capacity (Per Display) 17.7 lb [8 kg] Physical Characteristics Color Black Enclosure Type Aluminum Product Weight 13.5 lb [6.1 kg] Packaging Information Shipping (Package) Weight 17 lb [7.7 kg] What's in the Box Included in Package 1 - mounting arm 2 - desk clamps (upper bracket) 2 - desk clamps (lower bracket"
+        },
+        {
+          "domain": "sunlineoffice.com",
+          "title": "LM Dual Monitor Arm - Sunline Office Furniture",
+          "url": "https://sunlineoffice.com/product/lm-dual-monitor-arm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Free up desk space with the LM Dual Monitor Arm. Fits 13″–27″ screens, offers full-motion flexibility, height adjustment, and built-in cable management."
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "HUANUO Dual Monitor Mount - Review 2024",
+          "url": "https://www.youtube.com/watch?v=Iok_QzVt1B0",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# HUANUO Dual Monitor Mount - Review 2024 HUANUO Dual Monitor Mount B07T5SY43L [...] About this item Fit Your Monitors and Desks- Each arm can fit 13 to 30 inches flat/curved monitors with Vesa pattern 75x75 and 100x100; Each arm holds 4.4lbs to 19.8lbs. About the desk, we recommend wooden desktops and the compatible desk thickness is 0.79\"-3.54\". [...] Comfort Is Fundamental - Our dual monitor arm for desk raises mo"
+        },
+        {
+          "domain": "manuals.plus",
+          "title": "HUANUO Dual Monitor Stand - Each Arm Holds 4.4 to 19.8lbs Black",
+          "url": "https://manuals.plus/asin/B07T5SY43L",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The HUANUO Dual Monitor Stand (Model HNDS6) is a fully adjustable monitor desk mount. Each Arm Holds 4.4 to 19.8lbs. Screen Size: 13 to 32 inches. Screen"
+        },
+        {
+          "domain": "www.huanuo.com",
+          "title": "Dual Monitor Mounts | Maximize Desk Space & Comfort – HUANUO",
+          "url": "https://www.huanuo.com/collections/dual-monitor-mounts",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "CYBER MONDAY OFFERS ## Your Cyber Monday Savings ### 1st Item 5% Off Get 5% off when you purchase your first item. ### Buy 2 Items: 2nd at 10% Off Buy 2+ items: get 10% off each additional item. ### Surprise Extra Savings on Top Spend $1,500, save $50; Spend $2,000, save $100"
+        }
+      ]
+    },
+    {
+      "asin": "B07VST9VYH",
+      "product_name": "View Posture Corrector on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Health & Wellness Buying Guide: 3 Picks Ranked by Real Criteria",
+          "url": "https://www.honesttrove.com/2026/11/health-wellness-buying-guide-3-picks.html",
+          "published": "2026-11-15T03:45:17.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 7 Best Posture Correcting Back Brace 2026 | Ergonomic Smart Posture Back Brace",
+          "url": "https://www.youtube.com/watch?v=45w3rFdff5U&vl=ja",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "ks 311 subscribers 7 views 30 Jul 2026 Top 7 Best Posture Correcting Back Brace 2026 | Ergonomic Smart Posture Back Brace ✅ 1. ComfyBrace Posture Corrector: Adjustable Back Brace for Pain Relief 👉 https://www.amazon.com/dp/B07ZQPKTVV?tag=bestoffers99-20 ✅ 2. Upgraded Posture Corrector Back Brace for Pain Relief 👉 https://www.amazon.com/dp/B0C1BVQFT9?tag=bestoffers99-20 ✅ 3. Samsung Galaxy J7 Pro Smartphone – 32GB Unl"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "TOP 5 Best Posture Correctors 2026 | Posture Correctors For Sitting And Standing Straight",
+          "url": "https://www.youtube.com/watch?v=8EQR5MVu2l8",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Check Point 240 subscribers 1 likes 195 views 30 Apr 2026 Disclosure : \"As an Amazon Affiliate Program I earn from qualifying purchases.\" . 🛒 1. Amazon: https://www.amazon.com/dp/B07ZQPKTVV?tag=relativetools-20 🛒 2. Amazon: https://www.amazon.com/dp/B07VST9VYH?tag=relativetools-20 🛒 3. Amazon: https://www.amazon.com/dp/B0C1BVQFT9?tag=relativetools-20 🛒 4. Amazon: https://www.amazon.com/dp/B0CF2QWC1H?tag=relativetools"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Instant Posture Corrector: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/instant-posture-corrector",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Based on monthly sales analytics, our Shoppers' Top Picks highlights that ASIN B07ZQPKTVV currently leads the instant posture corrector market with 10K monthly sales, followed closely by B094MQVXMB with 7K monthly sales and B07VST9VYH with 4K monthly sales. By tracking competitor sales performance and shifts in market demand, sellers can uncover emerging opportunities and make more informed product and marketing deci"
+        },
+        {
+          "domain": "medisolemates.com",
+          "title": "Top 10 Posture Corrector Manufacturers in China 2026",
+          "url": "https://medisolemates.com/top-10-certified-posture-corrector-manufacturers-in-china-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "If you need a posture corrector manufacturer that understands both European retail standards and Amazon-scale velocity, Shenzhen Medisolemates Co., Ltd. should be your first call. With 16 years of supply chain heritage, this Dongguan-based factory has built steady relationships with retailers who value consistency over flashy promises. In 2025, the company hit a record export volume of $28.9 million—not through disco"
+        },
+        {
+          "domain": "www.dinglimed.com",
+          "title": "China Posture Corrector,Posture Support,Posture Corrector Device Manufacturer and Supplier",
+          "url": "https://www.dinglimed.com/posture-corrector",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: China Posture Corrector,Posture Support,Posture Corrector Device Manufacturer and Supplier Privacy statement: Your privacy is very important to Us. Our company promises not to disclose your personal information to any external company with out your explicit permission. Place of Origin:Hebei, China (Mainland). Basic Info Place of Origin:Hebei, China (Mainland) Brand Name:Dingli Model Number:DL-B04 Material:Neop"
+        },
+        {
+          "domain": "corecareposturecorrector.com",
+          "title": "CoreCare Posture Corrector (Official Retailer) 2025",
+          "url": "https://corecareposturecorrector.com/product/corecare-posture-corrector",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# CoreCare Posture Corrector (Official Retailer) 2025. Stand taller and feel more aligned with CoreCare Posture Corrector. This adjustable, low‑profile brace gently draws your shoulders back to encourage a naturally upright posture throughout your day. Use CoreCare consistently for short daily sessions to build better posture habits, support your spine, and boost your overall confidence in how you look and feel. ## *"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B07Z93LQDB",
+      "product_name": "View Acrylic Paint Set on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Crafts & Hobbies for Electronics Hobbies: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-crafts-hobbies-for-electronics.html",
+          "published": "2026-11-23T03:25:52.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Testing A Huge $40 Acrylic Paint Set - Amazon",
+          "url": "https://www.youtube.com/watch?v=-QgfQy9rCFI",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "- Author: Barbatos Rex - Channel: - Published: 2026-03-15 - View count: 24,866 views ## Transcript [...] and uh thinner. Let me show you the set, and let me give you a little bit of an opinion early on here. Let's move our Warhammer guy out of the way. All right, here is the set. Now, it is for airbrushing. It says right on the box. It is airbrush paint. Vivid colors, water-based primers included. All right, we're no"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0868QQ1X6",
+      "product_name": "Paint Brush Set",
+      "verified_product_title": "Professional Artist Paint Brush Set of 12 - Acrylic and Watercolor Brushes",
+      "posts": [
+        {
+          "title": "Paint Brush Set: Judging Surface Priming Against Real Use",
+          "url": "https://www.honesttrove.com/2026/11/paint-brush-set-judging-surface-priming.html",
+          "published": "2026-11-24T09:22:27.537-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.ebay.com",
+          "title": "Professional Artist Paint Brush Set of 12 - Acrylic and Watercolor ...",
+          "url": "https://www.ebay.com/itm/900012573728",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "This 12 piece paint brush set includes essential shapes (flat, round, fan, filbert) for backgrounds, blending, textures, and fine details. A practical acrylic"
+        },
+        {
+          "domain": "www.michaels.com",
+          "title": "Professional Artist Paint Brush Set of 12 - Acrylic and Watercolor ...",
+          "url": "https://www.michaels.com/product/professional-artist-paint-brush-set-of-12---acrylic-and-watercolor-brushes-674067261252993033",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Find the best Brush Sets for your project. We offer the Professional Artist Paint Brush Set of 12 - Acrylic and Watercolor Brushes for $37.08 with free"
+        },
+        {
+          "domain": "www.nicpro.com",
+          "title": "Nicpro 12PCS Acrylic Paint Brushes, Artist Paint Brush Set for Waterco",
+          "url": "https://www.nicpro.com/products/nicpro-12-pcs-acrylic-paint-brushes-adult-art-paint-brush-set-for-watercolor-oil-gouache-face-body-craft-miniatures-painting-paintbrushes",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- High quality brush set. Nylon brushes are secured with high quality aluminum crimped ferrules, genuine birch wood handles. Durable brushes won’t loosen or fall apart - built to last. Keep in good shape - EASY CARE - Simply clean brushes with warm water immediately after use or follow paint manufacturer’s instructions [...] - Various sizes - 12 different sizes provide different functions, cover all your needs, round"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "ArtSkills Premium Artist Paint Brush Set for Crafts, Acrylic ... - Walmart",
+          "url": "https://www.walmart.com/ip/ArtSkills-Premium-Artist-Paint-Brush-Set-for-Crafts-Acrylic-Watercolor-and-Oil-6Pc/549450126",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Key item features · Works With Most Paints. Use them with watercolor, acrylic, oil, gouache, and tempera paints. · Six Different Brush Shapes · Bristles Won't Shed."
+        },
+        {
+          "domain": "www.paulrubensshop.com",
+          "title": "Paul Rubens Artist Brushes for Watercolor, Oil & Acrylic – Paul Rubens Shop",
+          "url": "https://www.paulrubensshop.com/pages/artist-brushes",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Best value ### Watercolor Tube Set $49.99 Metallic watercolour set Gift-ready ### Metallic Watercolor Set $19.99 Watercolour and paper bundle Bundle ### Watercolor + Paper Bundle $39.99 Professional 48 colour pan set Professional ### Professional Pan Set $69.99 Watercolour tubes with brushes Sketching ### Tube Set for Sketching $34.99 No products match these filters — try resetting the filters. [...] Watercolor Water"
+        },
+        {
+          "domain": "art.royalbrush.com",
+          "title": "Art Brushes | Paint Brushes - Royal & Langnickel",
+          "url": "https://art.royalbrush.com/collections/artist-brushes",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Since 1948 Discover our collection of high-quality artist brushes, crafted to bring your creative vision to life. Whether you're a beginner or a professional, our brushes offer precision and durability for every medium and technique. Explore our range to find the perfect tools for your artistic journey."
+        }
+      ]
+    },
+    {
+      "asin": "B086WH19WH",
+      "product_name": "View Heat Gun on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Power Tools for Curved Cuts: 3 Picks, Ranked by What Matters",
+          "url": "https://www.honesttrove.com/2026/11/best-power-tools-for-curved-cuts-3.html",
+          "published": "2026-11-23T05:26:04.458-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.ebay.com",
+          "title": "25+ SEEKONE Heat Guns for sale | Updated Dec 2026 - eBay",
+          "url": "https://www.ebay.com/b/SEEKONE-Heat-Guns/66797/bn_7113998924",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "SEEKONE HEAT GUN Model Heat Gun, Corded Electric Power Source, Orange · US $7.60 ; SEEKONE 1800W Compact Heat Gun 122℉-1202℉ Variable Temp for Crafting · US $29.99."
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B087767KNW",
+      "product_name": "Soldering Iron",
+      "verified_product_title": "Soldering Iron Kit, 60W Soldering Iron with 5pc Interchangeable Tips, 10-in-1 Adjustable Temperature Solder Welding Tools, Fast Heating, Electronic Repair, 110V",
+      "posts": [
+        {
+          "title": "Soldering Iron Review: What I Would Check Before Buying",
+          "url": "https://www.honesttrove.com/2026/11/soldering-iron-review-what-i-would.html",
+          "published": "2026-11-25T01:26:01.186-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.ebay.com",
+          "title": "Soldering Iron Kit, 60W Soldering Iron with 5pc Interchangeable Tips ...",
+          "url": "https://www.ebay.com/itm/287695901775",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "This 60w 110v pencil-type soldering iron features adjustable temperatures(392 ℉-842 ℉/200-450 ℃) and thermostatic setting. In addition, our soldering iron with"
+        },
+        {
+          "domain": "www.newegg.com",
+          "title": "Soldering Iron Kit, 60W Soldering Iron with 5pc Interchangeable Tips ...",
+          "url": "https://www.newegg.com/p/0J6-04NJ-00434",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "60W Soldering Iron with 5pc Interchangeable Tips, 10-in-1 Adjustable Temperature Solder. Includes soldering iron, simple stand, conventional sponge, 5pcs"
+        },
+        {
+          "domain": "www.sunfounder.com",
+          "title": "Soldering Iron Kit Electronics, 60W Adjustable Temperature Welding Tool, 5pcs Soldering Tips, Desoldering Pump, Soldering Iron Stand, Tweezers | SunFounder",
+          "url": "https://www.sunfounder.com/products/soldering-iron-kit-electronics",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "AMERICA: United States, Canada, Mexico, ChileEUROPE: Germany, United Kingdom, Netherlands, Switzerland, France, Austria, Italy, Belgium, Spain, Sweden, Finland, Norway, Portugal, Czech Republic, Poland, Greece, Slovenia, Romania, Denmark, Bulgaria, Luxembourg, Slovakia, Hungary, Ireland, Estonia, LithuaniaASIA: Japan, Singapore, South Korea, United Arab Emirates, Malaysia, Thailand, Philippines, QatarOCEANIA: Austral"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Soldering Iron Kit, Rarlight 60W 110V Adjustable Temperature Welding Tool unboxing and instructions",
+          "url": "https://www.youtube.com/watch?v=0pF9HzuVLm8",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "is the welding iron with on off button a digital multimeter five soldering rind tips a d soldering pump two anti-static tweezers one screwdriver one soldering iron stand made out of steel a wire stripper cutter an eclonic wire and solder wire an insulated tape one scissors and one pu carry bag and this only for this price that's awesome i am really happy to get this soldering iron kit because it is nice because of th"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Soldering Iron Kit Electronics, 60W Adjustable Temperature Welding Tool, 5pcs Soldering Tips",
+          "url": "https://www.youtube.com/watch?v=IGjQ67zAJuI",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Soldering Iron Kit Electronics, 60W Adjustable Temperature Welding Tool, 5pcs Soldering Tips, Desoldering Pump, Soldering Iron Stand, Tweezers #SolderingIron #ElectronicsKit #WeldingTool #AdjustableTemperature #SolderingTips #DesolderingPump #SolderingStand #ElectronicsRepair #DIYElectronics #TechTools #SolderingTools #ElectronicHobby #CircuitRepair #SolderingStation #TechGadgets #MakerTools #ElectronicsWorkshop #Sol"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "SIISLL Soldering Iron Kit, 60W 110V Adjustable Temperature, Ceramic Heat, 5 Tips, Solder Wire - Walmart.com",
+          "url": "https://www.walmart.com/ip/Soldering-Iron-Kit-Electric-60W-110V-Adjustable-Temperature-Soldering-Gun-Welding-Tools-5pcs-Replacement-Tips-and-Solder-Wire-Tube-Basic/5744425180",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Electric Soldering Iron Kit, Jewelry Soldering Kit, Adjustable Temperature Soldering Gun Welding Tools, Solder Tool Electric Soldering Wire Kit,5pcs Replacement Tips and Solder Wire Tube 60W 110V Hero image 0 of Electric Soldering Iron Kit, Jewelry Soldering Kit, Adjustable Temperature Soldering Gun Welding Tools, Solder Tool Electric Soldering Wire Kit,5pcs Replacement Tips and Solder Wire Tube 60W 110V, 0 of 8 [..."
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Soldering Iron Kit Electronics, 60W Adjustable Temperature Welding ...",
+          "url": "https://www.youtube.com/watch?v=KJp9qEL03TM",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Soldering Iron Kit Electronics, 60W Adjustable Temperature Welding Tool, 5pcs Soldering Tips. @AmazoneBayFinds No likes 70 views 5mo ago. more."
+        }
+      ]
+    },
+    {
+      "asin": "B08DG3GT9F",
+      "product_name": "Record Cleaning Kit",
+      "verified_product_title": "EVEO Vinyl Record Cleaning Kit - 4-in-1 Premium Vinyl Record Cleaner & Vinyl Cleaning Kit with Velvet Brush, Vinyl Cleaner Liquid, Duster & Turntable Stylus Gel",
+      "posts": [
+        {
+          "title": "Record Cleaning Kit for Beginners: An Honest Buying Guide",
+          "url": "https://www.honesttrove.com/2026/11/record-cleaning-kit-for-beginners.html",
+          "published": "2026-11-21T07:23:21.972-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "tavily.com",
+          "title": "EVEO S.A.",
+          "url": "https://tavily.com/knowledge/company/V2T1dETnIfmK",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# EVEO S.A. ID: V2T1dETnIfmK Website: www.eveo.com.br Legal name: EVEO Enterprise Cloud Headquarters: São Paulo, SP, Brazil LinkedIn: www.linkedin.com/company/eveo-sa · 68,303 followers Industry: Technology, Information and Internet Industry codes: SIC 27, 271, NAICS 51, 519 Company type: Privately Held Founded: 1998 Business model: B2B SaaS: no [...] ## Web traffic - Monthly visits: 32,073 (10.6% change) - Pages per"
+        }
+      ]
+    },
+    {
+      "asin": "B08GP6B5RL",
+      "product_name": "Seed Starting Tray",
+      "verified_product_title": "Gardzen 30 Pack 6-Cell Seed Starting Tray for Seedlings, Plant Starter Trays with Drainage Holes for Seed Germination, 5.4x3.7 inches, Black",
+      "posts": [
+        {
+          "title": "Before You Buy A Seed Starting Tray for Seed Starting: Read This",
+          "url": "https://www.honesttrove.com/2026/11/before-you-buy-seed-starting-tray-for.html",
+          "published": "2026-11-24T01:24:52.130-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.walmart.com",
+          "title": "Seeding Tray - Walmart",
+          "url": "https://www.walmart.com/c/kp/seeding-tray",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "30 Pack 6-Cell Seed Starting Tray for Seedlings, Plant Starter Trays with Drainage Holes for Seed Germination, 5.4x3.7 inches, Black From $16.19"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Gardzen 30 Pack 6-Cell Seed Starting Tray for Seedlings, Plant ...",
+          "url": "https://www.ebay.com/itm/358443484342",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Black Gardzen 30-pack seed starting tray with 6 cells, 1.57in tall,. Two black bottom trays with square holes, 10.8in wide by 21.2in long,. Three black plastic"
+        },
+        {
+          "domain": "www.scavuzzo.com.ar",
+          "title": "Gardzen 30-Pack 6-Cell Seed Starting Trays With Drainage Holes",
+          "url": "https://www.scavuzzo.com.ar/Pack-6-Cell-Seed-Starting-Trays-With-Drainage-Holes-5-4x3-p-595628",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Gardzen really gets what gardeners need, and these 6-cell seed starting trays are proof. ... You get a 30-pack – so that's a ton of cells for starting flowers,"
+        },
+        {
+          "domain": "gardzenonline.com",
+          "title": "Seed Trays - Gardzen",
+          "url": "https://gardzenonline.com/collections/proagator",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "The tray insert provides 1.5\" square inches of growing room per cell. the plants have deep roots. Regular price $31.99 /"
+        },
+        {
+          "domain": "www.lowes.com",
+          "title": "Seed Starters at Lowes.com",
+          "url": "https://www.lowes.com/pl/plant-care-supplies/seed-starters/2860696578",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "KHKFY. Seed Starter Tray Kit 4 pack with 5 inch Tall Humidity Domes Clear Vented Lids for Microgreens Herbs Indoor Gardening Durable Plastic. Find My Store."
+        }
+      ]
+    },
+    {
+      "asin": "B08R6KMBQT",
+      "product_name": "Instant Pot",
+      "verified_product_title": "Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer, Stainless Steel",
+      "posts": [
+        {
+          "title": "Instant Pot: An Honest Look at the Trade-Offs",
+          "url": "https://www.honesttrove.com/2026/11/instant-pot-honest-look-at-trade-offs.html",
+          "published": "2026-11-17T07:43:31.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "beta.camelcamelcamel.com",
+          "title": "Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer, Stainless Steel",
+          "url": "https://beta.camelcamelcamel.com/product/B08R6KMBQT?active=price_amazon",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Product Details ; Category, Air Fryers ; Manufacturer, Instant Pot ; Model, Vortex Plus 4 ; Locale, US ; List price, $129.99."
+        },
+        {
+          "domain": "instantpot.com",
+          "title": "Air Fryers – Instant Pot",
+          "url": "https://instantpot.com/collections/air-fryers",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Instant Pot® 4QT VORTEX® Mini Air Fryer in Stainless Steel on a kitchen counter, with dimensions labeled: 10.12 inches wide, 10.24 inches tall, and 12.87 inches deep. The appliance displays 400°F and has fries cooking inside, next to a bowl of sweet potato fries and a potted plant, with the headline “Mini and Mighty.” ## Instant Pot® 4QT VORTEX® Mini Air Fryer, Stainless Steel Regular price $0.00 Regular price Sale p"
+        },
+        {
+          "domain": "instantpot.com",
+          "title": "Instant Pot® Vortex® Plus 4QT Air Fryer",
+          "url": "https://instantpot.com/products/instant-pot-vortex-plus-4qt-air-fryer",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Instant Pot® Vortex® Plus 4QT Air Fryer Leftovers don’t stand a chance. This 4-quart air fryer brings the crunch back with EvenCrisp™ and 95% less oil. - 1 Year Limited WarrantyGraphic - 4-Quart CapacityIcon showing a small multicooker in a square. - 6-in-1 Cooking FunctionalityInfographic <!--THE END--> - Infographic Product Manual - Icon ### Product Description ### Features ### Product Specs Volume: 4.0 Quart Col"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Instant Pot Vortex Plus 6-in-1 Air Fryer — Why This One Keeps Winning Tests",
+          "url": "https://www.youtube.com/watch?v=3_yXc_v8ugs",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "is the 6QT basket shape. It's not deep. It's wide. And that actually makes a big difference because you have more cooking surface. The food isn't sitting too close to the heating element, but it's also not so far away that it takes forever to cook. I could fit five chicken breasts easily, my 8x8 square baking dish, and even my 9-in round pan, which I wasn't expecting. The front panels are made up of a light stainless"
+        },
+        {
+          "domain": "instantpot.com",
+          "title": "Air Fryer Product Manuals – Instant Pot",
+          "url": "https://instantpot.com/pages/air-fryer-product-manuals",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "<!--THE END--> - ## 9QT VORTEX® Air Fryer with VersaZone™ Technology - ## VORTEX® Plus 6QT Stainless Steel Air Fryer with ClearCook and OdorErase - ## VORTEX® Plus Dual 8QT Stainless Steel Air Fryer with ClearCook - ## VORTEX® Plus Dual Black 8QT Air Fryer with ClearCook <!--THE END--> - ## VORTEX® Slim 6QT Air Fryer - ## VORTEX® Slim Chef Series 6QT Air Fryer - ## Essentials 4QT Air Fryer - ## VORTEX® 4QT Air Fryer "
+        },
+        {
+          "domain": "versus.com",
+          "title": "Instant Pot Vortex 4QT Mini Air Fryer vs Instant Vortex Plus 6-Quart ...",
+          "url": "https://versus.com/en/instant-pot-vortex-4qt-mini-air-fryer-vs-instant-vortex-plus-6-quart-air-fryer-oven",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Why is Instant Vortex Plus 6-Quart Air Fryer Oven better than Instant Pot Vortex 4QT Mini Air Fryer? ; Biggest differences · Maximum cooking temperature, 232°C"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Instant Pot Brands",
+          "url": "https://tavily.com/knowledge/company/KxJe0NzCBULF",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Instant Pot Brands ID: KxJe0NzCBULF Website: www.instantpot.com Headquarters: Chicago, Illinois, United States LinkedIn: www.linkedin.com/company/instantpotbrands · 10,932 followers Industry: Appliances, Electrical, and Electronics Manufacturing Industry codes: SIC 36, 3639, NAICS 33, 332 Company type: Privately Held Parent company: Corelle Brands LLC (corellebrands.com) Founded: 2009 Business model: B2C SaaS: no ["
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
