@@ -273,13 +273,16 @@
     "verified_at": "2026-12-06T18:23:38Z"
   },
   "electrostatic duster": {
-    "asin": "B01MEDIIBL",
-    "parent_asin": "B01MEDIIBL",
-    "title": "Kitchen + Home Large 27\" Inch Static Duster with Bonus 35\" Inch Extension Pole - Electrostatic Feather Duster attracts dust Like a Magnet! - Assorted Colors Will Ship",
+    "asin": "B0HDSWXTBZ",
+    "parent_asin": "B0HDSWXTBZ",
+    "title": "4 Pack Washable Electrostatic Duster, Extendable Feather Duster",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795342446,
+    "stock_checked_at": 1796638823,
     "stock_source": "apify",
-    "verified_at": "2026-11-22T10:19:48Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-07T10:20:23Z"
   },
   "duster with extension": {
     "asin": "B0F1Y2QZSR",
@@ -304,9 +307,12 @@
     "parent_asin": "B0CJRM936N",
     "title": "Fabric Shaver, Lint Remover Rechargeable, Electric Portable Sweater Defuzzer with 3 Speeds, 6 Leaf Blades, Digital LED Display to Remove Pilling for Clothes, Furniture, Sweater, Couch, Blanket",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795472153,
+    "stock_checked_at": 1796638833,
     "stock_source": "apify",
-    "verified_at": "2026-11-23T22:20:53Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-07T10:20:33Z"
   },
   "drying rack": {
     "asin": "B001AWZM3C",
@@ -1521,13 +1527,16 @@
     "verified_at": "2026-11-21T06:55:51Z"
   },
   "baby bottle": {
-    "asin": "B0036ZLLI6",
-    "parent_asin": "B0036ZLLI6",
-    "title": "Blue Fillable Baby Bottle Favor - 5\" (2 Ct.) - Adorable & Versatile Event Keepsakes - Perfect for Baby Showers, Gender Reveals, and Special Occasions",
+    "asin": "B0961KZ9X2",
+    "parent_asin": "B0961KZ9X2",
+    "title": "Philips Avent Anti-Colic Baby Bottle with AirFree Vent, Medium Flow, 9 oz",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795244153,
-    "stock_source": "serpapi",
-    "verified_at": "2026-11-21T06:55:53Z"
+    "stock_checked_at": 1796638853,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-07T10:20:53Z"
   },
   "drip irrigation kit": {
     "asin": "B0GKYHVDNQ",
@@ -2095,5 +2104,101 @@
     "price_checked_at": null,
     "price_source": null,
     "verified_at": "2026-12-06T18:24:44Z"
+  },
+  "tape measure": {
+    "asin": "B07WF9TKNN",
+    "parent_asin": "B07WF9TKNN",
+    "title": "Klein Tools 9225 Tape Measure, Heavy-Duty Magnetic Double-Hook, 25-Foot",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796638685,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-07T10:18:05Z"
+  },
+  "car seat cover": {
+    "asin": "B0C8D1BGJ4",
+    "parent_asin": "B0C8D1BGJ4",
+    "title": "Orzbow Baby Winter Car Seat Cover, Coral Fleece, Universal Fit, Black",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796638699,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-07T10:18:19Z"
+  },
+  "dog harness": {
+    "asin": "B0GS6R1D1Q",
+    "parent_asin": "B0GS6R1D1Q",
+    "title": "5Pcs Small Dog Mesh Harness and Leash Set, Adjustable Puppy Vest",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796638708,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-07T10:18:28Z"
+  },
+  "kettlebell": {
+    "asin": "B07X64MXBS",
+    "parent_asin": "B07X64MXBS",
+    "title": "Bowflex SelectTech Adjustable Dumbbells & Kettlebell for Home Gym",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796638748,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-07T10:19:08Z"
+  },
+  "stain pen": {
+    "asin": "B0F4HTBBPR",
+    "parent_asin": "B0F4HTBBPR",
+    "title": "Tide Pen Pro Stain Remover - Ultimate Stain Stick & Stain Remover for Clothes",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796638809,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-07T10:20:09Z"
+  },
+  "baby sound machine": {
+    "asin": "B099RSXLGH",
+    "parent_asin": "B099RSXLGH",
+    "title": "Momcozy Smart Baby Sound Machine with Night Light, White Noise Machine",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796638843,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-07T10:20:43Z"
+  },
+  "knife sharpener": {
+    "asin": "B0018RSEMU",
+    "parent_asin": "B0018RSEMU",
+    "title": "Chef’sChoice 15XV EdgeSelect Professional Electric Knife Sharpener with 100-Percent Diamond Abrasives and Precision Angle Guides for Straight Edge and Serrated Knives, 3-Stage, Gray",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796638866,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-07T10:21:06Z"
+  },
+  "chef knife": {
+    "asin": "B09Y91CSXD",
+    "parent_asin": "B09Y91CSXD",
+    "title": "HOSHANHO Kitchen Knife in Japanese High Carbon Steel, Professional High-Class Chef's Knife 8 inch, Non-slip Ultra Sharp Cooking Knives with Ergonomic Handle",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796638879,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-07T10:21:19Z"
   }
 }

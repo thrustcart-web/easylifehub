@@ -1,0 +1,61 @@
+{
+  "slug": "review-t3-singlepass-stylemax-professional-1-in-06141873ab27",
+  "title": "T3 SinglePass StyleMax Professional 1 inch Flat Iron Explained: What You Are Really Paying For",
+  "meta_description": "Discover how the T3 SinglePass StyleMax Professional 1‑inch flat iron works, its ceramic plates, automatic heat customization, and what you should verify before buying.",
+  "template": "review",
+  "niche": "hair styling",
+  "keyword": "T3 SinglePass StyleMax Professional 1 inch Flat Iron",
+  "labels": [
+    "Reviews",
+    "Hair Styling"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 979,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "hair-styling-iron",
+  "cluster_name": "hair styling | iron",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [
+    {
+      "matched_product": "T3 SinglePass StyleMax Professional 1 inch Flat Iron",
+      "source_title": "T3 SinglePass StyleMax Professional 1 Inch Flat Iron - White",
+      "source_domain": "www.dermstore.com",
+      "source_url": "https://www.dermstore.com/p/14269364?pr_rd_page=4&bvstate=pg%3A8%2Fct%3Ar",
+      "source_type": "independent-reference"
+    }
+  ],
+  "research_note_count": 1,
+  "faq_count": 5,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "T3 SinglePass StyleMax Professional 1 inch Flat Iron",
+      "asin": "B08XZ1YLJQ",
+      "asin_verified": true,
+      "verified_product_title": "T3 SinglePass StyleMax Professional 1 inch Flat Iron",
+      "parent_asin": "B08XZ1YLJQ",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796638605,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 10.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "T3 SinglePass StyleMax Professional 1 inch Flat Iron",
+      "url": "https://www.amazon.com/dp/B08XZ1YLJQ?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-t3-singlepass-stylemax-professional-1-in-06141873ab27.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

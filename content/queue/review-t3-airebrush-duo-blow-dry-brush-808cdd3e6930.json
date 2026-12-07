@@ -1,0 +1,61 @@
+{
+  "slug": "review-t3-airebrush-duo-blow-dry-brush-808cdd3e6930",
+  "title": "Before You Buy T3 AireBrush Duo Blow Dry Brush: The Honest Version",
+  "meta_description": "Find out if the T3 AireBrush Duo Blow Dry Brush fits your styling routine, its interchangeable design, setup needs, maintenance tips, and buying checks.",
+  "template": "review",
+  "niche": "hair styling",
+  "keyword": "T3 AireBrush Duo Blow Dry Brush",
+  "labels": [
+    "Reviews",
+    "Hair Styling"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 770,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "hair-styling-brush",
+  "cluster_name": "hair styling | brush",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [
+    {
+      "matched_product": "T3 AireBrush Duo Blow Dry Brush",
+      "source_title": "Multi T3 AireBrush Duo Interchangeable Hot Air Blow Dry Brush | Dorothy Perkins",
+      "source_domain": "www.dorothyperkins.com",
+      "source_url": "https://www.dorothyperkins.com/product/t3-airebrush-duo-interchangeable-hot-air-blow-dry-brush_ydd21714",
+      "source_type": "independent-reference"
+    }
+  ],
+  "research_note_count": 1,
+  "faq_count": 4,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "T3 AireBrush Duo Blow Dry Brush",
+      "asin": "B0GQK4GMJ8",
+      "asin_verified": true,
+      "verified_product_title": "T3 AireBrush Duo Blow Dry Brush",
+      "parent_asin": "B0GQK4GMJ8",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796638596,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 10.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "T3 AireBrush Duo Blow Dry Brush",
+      "url": "https://www.amazon.com/dp/B0GQK4GMJ8?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-t3-airebrush-duo-blow-dry-brush-808cdd3e6930.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "review-t3-aire-360-ceramic-air-styler-blowout-s-8f8080f9a796",
+  "title": "T3 Aire 360 Ceramic Air Styler Blowout System for Buyers Comparing Premium Blowout Systems: An ",
+  "meta_description": "A concise buyer’s guide to the T3 Aire 360 ceramic air‑styling blowout system, covering verified format, design cues, setup checks, and what to verify before purchase.",
+  "template": "review",
+  "niche": "hair styling",
+  "keyword": "T3 Aire 360 Ceramic Air Styler Blowout System",
+  "labels": [
+    "Reviews",
+    "Hair Styling"
+  ],
+  "source": "ai:openrouter",
+  "provider": "openrouter",
+  "words": 749,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "hair-styling-blowout-system",
+  "cluster_name": "hair styling | blowout system",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [],
+  "research_note_count": 0,
+  "faq_count": 4,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "T3 Aire 360 Ceramic Air Styler Blowout System",
+      "asin": "B0DD5V22JV",
+      "asin_verified": true,
+      "verified_product_title": "T3 Aire 360 Ceramic Air Styler Blowout System",
+      "parent_asin": "B0DD5V22JV",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796638611,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 10.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "T3 Aire 360 Ceramic Air Styler Blowout System",
+      "url": "https://www.amazon.com/dp/B0DD5V22JV?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-t3-aire-360-ceramic-air-styler-blowout-s-8f8080f9a796.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

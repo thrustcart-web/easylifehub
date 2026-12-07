@@ -1,6 +1,6 @@
 {
   "repo_raw_base": "https://raw.githubusercontent.com/thrustcart-web/easylifehub/main",
-  "count": 97,
+  "count": 99,
   "posts": [
     {
       "slug": "bestof-gaming-monitor-0b2f14aa12ad",
@@ -52,107 +52,6 @@
         }
       ],
       "html_file": "bestof-gaming-monitor-0b2f14aa12ad.html",
-      "layout_version": 4,
-      "draft": false,
-      "product_links_verified": true,
-      "editorial_review_required": false,
-      "review_required": false
-    },
-    {
-      "slug": "bestof-travel-lock-26e00aa295a2",
-      "title": "The 3 Travel Gear Worth Your Money (and 2 to Avoid)",
-      "meta_description": "Discover essentials—RFID‑blocking wallet, sturdy 20‑inch carry‑on, breathable eye mask—and tips for avoiding less‑useful gear on hostels, flights, road trips.",
-      "template": "bestof",
-      "niche": "travel",
-      "keyword": "Travel",
-      "labels": [
-        "Reviews",
-        "Travel"
-      ],
-      "source": "ai:groq",
-      "provider": "groq",
-      "words": 657,
-      "items": [
-        {
-          "name": "Rfid Blocking Wallet",
-          "asin": "B01D1XRUJG",
-          "asin_verified": true,
-          "verified_product_title": "Travelon Rfid Blocking Undergarment Waist Pouch Travel Wallet",
-          "parent_asin": "B01D1XRUJG",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795546504,
-          "search_term": "rfid blocking wallet for hostel stays",
-          "url": "https://www.amazon.com/dp/B01D1XRUJG?tag=hotr0e-20"
-        },
-        {
-          "name": "Carry on Luggage",
-          "asin": "B0FJKNLNF6",
-          "asin_verified": true,
-          "verified_product_title": "LIGHT FLIGHT 20 Inch Carry On Luggage 22x14x9 Airline Approved, Royal Blue",
-          "parent_asin": "B0FJKNLNF6",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795546518,
-          "search_term": "carry on luggage for long haul flights",
-          "url": "https://www.amazon.com/dp/B0FJKNLNF6?tag=hotr0e-20"
-        },
-        {
-          "name": "Eye Mask",
-          "asin": "B09CZ68WV3",
-          "asin_verified": true,
-          "verified_product_title": "MyHalos Sleep Mask for Men and Women, 3D Blackout Eye Masks for Sleep",
-          "parent_asin": "B09CZ68WV3",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795546529,
-          "search_term": "eye mask for long drives",
-          "url": "https://www.amazon.com/dp/B09CZ68WV3?tag=hotr0e-20"
-        }
-      ],
-      "html_file": "bestof-travel-lock-26e00aa295a2.html",
-      "layout_version": 4,
-      "draft": false,
-      "product_links_verified": true,
-      "editorial_review_required": false,
-      "review_required": false
-    },
-    {
-      "slug": "comparison-red-light-panel-vs-light-therapy-lamp-8788a20ff21d",
-      "title": "Red Light Panel or Light Therapy Lamp? The Honest Comparison",
-      "meta_description": "Compare a red light therapy panel with a white lamp to decide between tissue recovery and mood‑boosting benefits, covering spectrum, intensity, design, and use.",
-      "template": "comparison",
-      "niche": "health & wellness",
-      "keyword": "Red Light Panel vs Light Therapy Lamp",
-      "labels": [
-        "Reviews",
-        "Health & Wellness"
-      ],
-      "source": "ai:groq",
-      "provider": "groq",
-      "words": 635,
-      "items": [
-        {
-          "name": "Red Light Panel",
-          "asin": "B07T81R1DX",
-          "asin_verified": true,
-          "verified_product_title": "Hooga Red Light Therapy Panel for Body & Face, HG300 – 660nm Red & 850nm Near Infrared, 60 LEDs, Adjustable Stand & Timer",
-          "parent_asin": "B07T81R1DX",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795546467,
-          "search_term": "Red Light Panel",
-          "url": "https://www.amazon.com/dp/B07T81R1DX?tag=hotr0e-20"
-        },
-        {
-          "name": "Light Therapy Lamp",
-          "asin": "B08BCLLYN5",
-          "asin_verified": true,
-          "verified_product_title": "Verilux HappyLight Lumi Plus - Light Therapy Lamp with 10,000 Lux, UV-Free, LED Bright White Light with Adjustable Brightness, Countdown Timer, & Detachable Stand - Boost Mood, Sleep, and Focus",
-          "parent_asin": "B08BCLLYN5",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795546486,
-          "search_term": "Light Therapy Lamp",
-          "url": "https://www.amazon.com/dp/B08BCLLYN5?tag=hotr0e-20"
-        }
-      ],
-      "html_file": "comparison-red-light-panel-vs-light-therapy-lamp-8788a20ff21d.html",
       "layout_version": 4,
       "draft": false,
       "product_links_verified": true,
@@ -665,6 +564,74 @@
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": false
+    },
+    {
+      "slug": "review-dermaflash-dermapore-ultrasonic-2-in-1-p-7951b1d40125",
+      "title": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush) Buying Guid",
+      "meta_description": "Discover how the DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser in Blush functions, what to check, and who it suits best.",
+      "template": "review",
+      "niche": "beauty devices",
+      "keyword": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
+      "labels": [
+        "Reviews",
+        "Beauty Devices"
+      ],
+      "source": "ai:gemini",
+      "provider": "gemini",
+      "words": 792,
+      "selection_policy_version": 2,
+      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+      "cluster_id": "beauty-devices-blush",
+      "cluster_name": "beauty devices | (blush)",
+      "cluster_role": "individual-product-review",
+      "search_intent": "commercial-investigation",
+      "research_sources": [
+        {
+          "matched_product": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
+          "source_title": "User Manual – Dermaflash",
+          "source_domain": "dermaflash.com",
+          "source_url": "https://dermaflash.com/pages/user-manuals",
+          "source_type": "potential-official-or-support-source"
+        },
+        {
+          "matched_product": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
+          "source_title": "DERMAFLASH DERMAPORE+ Pore Extractor and Serum Infuser - Blush | Dermstore",
+          "source_domain": "www.dermstore.com",
+          "source_url": "https://www.dermstore.com/p/dermaflash-dermapore-pore-extractor-and-serum-infuser-blush/14864932?rctxt=default",
+          "source_type": "independent-reference"
+        }
+      ],
+      "research_note_count": 2,
+      "faq_count": 3,
+      "selection_priority": 200,
+      "items": [
+        {
+          "name": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
+          "asin": "B0CDF3T3JS",
+          "asin_verified": true,
+          "verified_product_title": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
+          "parent_asin": "B0CDF3T3JS",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796638480,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 0.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 200,
+          "search_term": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
+          "url": "https://www.amazon.com/dp/B0CDF3T3JS?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-dermaflash-dermapore-ultrasonic-2-in-1-p-7951b1d40125.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
     },
     {
       "slug": "review-dermaflash-dermapore-ultrasonic-2-in-1-p-fe118a2e2153",
@@ -3755,6 +3722,120 @@
       "product_review_required": false
     },
     {
+      "slug": "review-t3-aire-360-ceramic-air-styler-blowout-s-8f8080f9a796",
+      "title": "T3 Aire 360 Ceramic Air Styler Blowout System for Buyers Comparing Premium Blowout Systems: An ",
+      "meta_description": "A concise buyer’s guide to the T3 Aire 360 ceramic air‑styling blowout system, covering verified format, design cues, setup checks, and what to verify before purchase.",
+      "template": "review",
+      "niche": "hair styling",
+      "keyword": "T3 Aire 360 Ceramic Air Styler Blowout System",
+      "labels": [
+        "Reviews",
+        "Hair Styling"
+      ],
+      "source": "ai:openrouter",
+      "provider": "openrouter",
+      "words": 749,
+      "selection_policy_version": 2,
+      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+      "cluster_id": "hair-styling-blowout-system",
+      "cluster_name": "hair styling | blowout system",
+      "cluster_role": "individual-product-review",
+      "search_intent": "commercial-investigation",
+      "research_sources": [],
+      "research_note_count": 0,
+      "faq_count": 4,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "T3 Aire 360 Ceramic Air Styler Blowout System",
+          "asin": "B0DD5V22JV",
+          "asin_verified": true,
+          "verified_product_title": "T3 Aire 360 Ceramic Air Styler Blowout System",
+          "parent_asin": "B0DD5V22JV",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796638611,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 10.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "T3 Aire 360 Ceramic Air Styler Blowout System",
+          "url": "https://www.amazon.com/dp/B0DD5V22JV?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-t3-aire-360-ceramic-air-styler-blowout-s-8f8080f9a796.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
+    },
+    {
+      "slug": "review-t3-airebrush-duo-blow-dry-brush-808cdd3e6930",
+      "title": "Before You Buy T3 AireBrush Duo Blow Dry Brush: The Honest Version",
+      "meta_description": "Find out if the T3 AireBrush Duo Blow Dry Brush fits your styling routine, its interchangeable design, setup needs, maintenance tips, and buying checks.",
+      "template": "review",
+      "niche": "hair styling",
+      "keyword": "T3 AireBrush Duo Blow Dry Brush",
+      "labels": [
+        "Reviews",
+        "Hair Styling"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 770,
+      "selection_policy_version": 2,
+      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+      "cluster_id": "hair-styling-brush",
+      "cluster_name": "hair styling | brush",
+      "cluster_role": "individual-product-review",
+      "search_intent": "commercial-investigation",
+      "research_sources": [
+        {
+          "matched_product": "T3 AireBrush Duo Blow Dry Brush",
+          "source_title": "Multi T3 AireBrush Duo Interchangeable Hot Air Blow Dry Brush | Dorothy Perkins",
+          "source_domain": "www.dorothyperkins.com",
+          "source_url": "https://www.dorothyperkins.com/product/t3-airebrush-duo-interchangeable-hot-air-blow-dry-brush_ydd21714",
+          "source_type": "independent-reference"
+        }
+      ],
+      "research_note_count": 1,
+      "faq_count": 4,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "T3 AireBrush Duo Blow Dry Brush",
+          "asin": "B0GQK4GMJ8",
+          "asin_verified": true,
+          "verified_product_title": "T3 AireBrush Duo Blow Dry Brush",
+          "parent_asin": "B0GQK4GMJ8",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796638596,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 10.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "T3 AireBrush Duo Blow Dry Brush",
+          "url": "https://www.amazon.com/dp/B0GQK4GMJ8?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-t3-airebrush-duo-blow-dry-brush-808cdd3e6930.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
+    },
+    {
       "slug": "review-t3-aireluxe-digital-ionic-professional-b-0cf607001c72",
       "title": "Is T3 AireLuxe Digital Ionic Professional Blow Hair Dryer Worth It? A Buyer's Assessment",
       "meta_description": "Evaluate the T3 AireLuxe Digital Ionic Professional Blow Hair Dryer. Learn about its digital controls, ionic tech, and key features to verify before buying.",
@@ -3899,6 +3980,67 @@
         }
       ],
       "html_file": "review-t3-featherweight-2-hair-dryer-5ec0a1c59b5e.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
+    },
+    {
+      "slug": "review-t3-singlepass-stylemax-professional-1-in-06141873ab27",
+      "title": "T3 SinglePass StyleMax Professional 1 inch Flat Iron Explained: What You Are Really Paying For",
+      "meta_description": "Discover how the T3 SinglePass StyleMax Professional 1‑inch flat iron works, its ceramic plates, automatic heat customization, and what you should verify before buying.",
+      "template": "review",
+      "niche": "hair styling",
+      "keyword": "T3 SinglePass StyleMax Professional 1 inch Flat Iron",
+      "labels": [
+        "Reviews",
+        "Hair Styling"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 979,
+      "selection_policy_version": 2,
+      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+      "cluster_id": "hair-styling-iron",
+      "cluster_name": "hair styling | iron",
+      "cluster_role": "individual-product-review",
+      "search_intent": "commercial-investigation",
+      "research_sources": [
+        {
+          "matched_product": "T3 SinglePass StyleMax Professional 1 inch Flat Iron",
+          "source_title": "T3 SinglePass StyleMax Professional 1 Inch Flat Iron - White",
+          "source_domain": "www.dermstore.com",
+          "source_url": "https://www.dermstore.com/p/14269364?pr_rd_page=4&bvstate=pg%3A8%2Fct%3Ar",
+          "source_type": "independent-reference"
+        }
+      ],
+      "research_note_count": 1,
+      "faq_count": 5,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "T3 SinglePass StyleMax Professional 1 inch Flat Iron",
+          "asin": "B08XZ1YLJQ",
+          "asin_verified": true,
+          "verified_product_title": "T3 SinglePass StyleMax Professional 1 inch Flat Iron",
+          "parent_asin": "B08XZ1YLJQ",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796638605,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 10.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "T3 SinglePass StyleMax Professional 1 inch Flat Iron",
+          "url": "https://www.amazon.com/dp/B08XZ1YLJQ?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-t3-singlepass-stylemax-professional-1-in-06141873ab27.html",
       "layout_version": 4,
       "draft": false,
       "product_links_verified": true,

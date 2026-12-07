@@ -1259,6 +1259,42 @@
       "ts": "2026-12-06T18:21:41Z",
       "source": "ai:gemini",
       "words": 766
+    },
+    {
+      "slug": "review-dermaflash-dermapore-ultrasonic-2-in-1-p-7951b1d40125",
+      "title": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush) Buying Guid",
+      "template": "review",
+      "keyword": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
+      "ts": "2026-12-07T10:16:36Z",
+      "source": "ai:gemini",
+      "words": 792
+    },
+    {
+      "slug": "review-t3-airebrush-duo-blow-dry-brush-808cdd3e6930",
+      "title": "Before You Buy T3 AireBrush Duo Blow Dry Brush: The Honest Version",
+      "template": "review",
+      "keyword": "T3 AireBrush Duo Blow Dry Brush",
+      "ts": "2026-12-07T10:16:45Z",
+      "source": "ai:groq",
+      "words": 770
+    },
+    {
+      "slug": "review-t3-singlepass-stylemax-professional-1-in-06141873ab27",
+      "title": "T3 SinglePass StyleMax Professional 1 inch Flat Iron Explained: What You Are Really Paying For",
+      "template": "review",
+      "keyword": "T3 SinglePass StyleMax Professional 1 inch Flat Iron",
+      "ts": "2026-12-07T10:16:51Z",
+      "source": "ai:groq",
+      "words": 979
+    },
+    {
+      "slug": "review-t3-aire-360-ceramic-air-styler-blowout-s-8f8080f9a796",
+      "title": "T3 Aire 360 Ceramic Air Styler Blowout System for Buyers Comparing Premium Blowout Systems: An ",
+      "template": "review",
+      "keyword": "T3 Aire 360 Ceramic Air Styler Blowout System",
+      "ts": "2026-12-07T10:17:54Z",
+      "source": "ai:openrouter",
+      "words": 749
     }
   ],
   "published": [],
@@ -1402,7 +1438,11 @@
     "review-dermaflash-dermapore-ultrasonic-2-in-1-p-fe118a2e2153",
     "review-oxygen-mist-glide-laser-optimising-skinc-2250ebdb4bd5",
     "review-t3-featherweight-2-hair-dryer-5ec0a1c59b5e",
-    "review-t3-aireluxe-digital-ionic-professional-b-0cf607001c72"
+    "review-t3-aireluxe-digital-ionic-professional-b-0cf607001c72",
+    "review-dermaflash-dermapore-ultrasonic-2-in-1-p-7951b1d40125",
+    "review-t3-airebrush-duo-blow-dry-brush-808cdd3e6930",
+    "review-t3-singlepass-stylemax-professional-1-in-06141873ab27",
+    "review-t3-aire-360-ceramic-air-styler-blowout-s-8f8080f9a796"
   ],
   "keywords_used": {
     "Electronics": "2026-11-04",
@@ -1453,7 +1493,7 @@
     "adjustable dumbbells for home gym small space": "2026-11-04",
     "Resistance Bands Set": "2026-11-04",
     "resistance bands set with handles and door anchor": "2026-11-04",
-    "Kettlebell": "2026-11-04",
+    "Kettlebell": "2026-12-07",
     "cast iron kettlebell for swings and carries": "2026-11-04",
     "Yoga Mat": "2026-11-04",
     "non slip yoga mat thick for knees": "2026-11-04",
@@ -1562,7 +1602,7 @@
     "Decorative Bowl": "2026-11-06",
     "decorative bowl for dried flowers": "2026-11-06",
     "electrostatic duster|duster with extension": "2026-11-06",
-    "Electrostatic Duster": "2026-11-06",
+    "Electrostatic Duster": "2026-12-07",
     "Duster with Extension": "2026-11-06",
     "coffee canister": "2026-11-06",
     "Coffee Canister": "2026-11-06",
@@ -1722,7 +1762,7 @@
     "Record Cleaning Kit": "2026-11-21",
     "record cleaning kit for beginners": "2026-11-21",
     "lint remover|pet hair remover": "2026-11-21",
-    "Lint Remover": "2026-11-21",
+    "Lint Remover": "2026-12-07",
     "Pet Hair Remover": "2026-11-21",
     "car seat": "2026-11-21",
     "Car Seat": "2026-11-21",
@@ -1879,7 +1919,17 @@
     "Massage Ball": "2026-12-06",
     "Rain Jacket": "2026-12-06",
     "Foam Roller": "2026-12-06",
-    "Camping Tent": "2026-12-06"
+    "Camping Tent": "2026-12-06",
+    "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)": "2026-12-07",
+    "T3 AireBrush Duo Blow Dry Brush": "2026-12-07",
+    "T3 SinglePass StyleMax Professional 1 inch Flat Iron": "2026-12-07",
+    "T3 Aire 360 Ceramic Air Styler Blowout System": "2026-12-07",
+    "Tape Measure": "2026-12-07",
+    "Stain Pen": "2026-12-07",
+    "Baby Sound Machine": "2026-12-07",
+    "Baby Bottle": "2026-12-07",
+    "Knife Sharpener": "2026-12-07",
+    "Chef Knife": "2026-12-07"
   },
   "titles_used": [
     "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
@@ -2286,7 +2336,23 @@
     "{A} vs {B}: Deciding Between Two Good Options",
     "{A} or {B}? The Honest Comparison",
     "{P} with {FEAT}: Does It Matter or Is It Marketing?",
-    "{P} Review: Who It Is For and Who Should Skip It"
+    "{P} Review: Who It Is For and Who Should Skip It",
+    "{P} Buying Guide: The Details Listings Leave Out",
+    "Before You Buy {A} {P}: The Honest Version",
+    "{P} Explained: What You Are Really Paying For",
+    "{P} for {AUD}: An Honest Buying Guide",
+    "{P} Review: What I Would Check Before Buying",
+    "Which {F} Should You Buy? {N} Candidates Compared",
+    "{F} Roundup: {N} Picks With the Trade-Offs Stated",
+    "Best {F}{AUD}: {N} Picks Compared by Real Criteria",
+    "Before You Buy {A} {P} for {AUD}: Read This",
+    "{N} {F} Options Worth Your Money (and the Ones to Skip)",
+    "{P} for {AUD}: Judging {FEAT} Honestly",
+    "The {N} {F} Worth Your Money (and {N2} to Avoid)",
+    "{P}: The Questions Worth Asking First",
+    "Choosing {A} {P}: Six Things That Actually Matter",
+    "Choosing Between {A} and {B}: A Practical Comparison",
+    "{A} vs {B}: Deciding Between Two Good Options"
   ],
   "last_publish_ts": null,
   "failures": {
@@ -2295,7 +2361,7 @@
     "last_error": null
   },
   "counters": {
-    "total_generated": 140,
+    "total_generated": 144,
     "total_published": 0
   },
   "blogger_titles": [
