@@ -133,11 +133,14 @@ class TestTopicPlanner(unittest.TestCase):
     def test_curated_catalogue_products_are_marked_manual_and_keep_supplied_asins(self):
         products = topic_planner.load_products()
         manual = [p for p in products if p.get("manual_verified")]
-        self.assertEqual(len(manual), 482)
-        self.assertEqual(len({p["asin"] for p in manual}), 482)
+        self.assertEqual(len(manual), 483)
+        self.assertEqual(len({p["asin"] for p in manual}), 483)
         self.assertTrue(all(p.get("strict_asin") for p in manual))
         t3 = next(p for p in manual if p["name"] == "T3 Featherweight 2 Hair Dryer")
         self.assertEqual(t3["asin"], "B00BIGARH6")
+        vevor = next(p for p in manual if p["asin"] == "B0FP4SDG7G")
+        self.assertIn("VEVOR", vevor["name"])
+        self.assertTrue(vevor.get("manual_verified"))
 
     def test_latest_user_asins_are_recorded_once_and_unresolved_titles_are_held(self):
         products = {p["asin"]: p for p in topic_planner.load_products()}
