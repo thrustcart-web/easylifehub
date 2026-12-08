@@ -14,9 +14,16 @@
     "verified_at": "2026-11-06T01:15:55Z"
   },
   "daypack": {
-    "asin": "B0F2T7TFFQ",
-    "title": "Small Hiking Backpack, 20L Lightweight Travel Backpacks For Men Women, Water Resistant Outdoor Day Pack, Ultralight Camping Daypack Backpacks Fit For Camping. (With Rain-cover)",
-    "verified_at": "2026-11-06T01:16:39Z"
+    "asin": "B0CM5LHPL1",
+    "parent_asin": "B0CM5LHPL1",
+    "title": "IX INOXTO Hiking Backpack, 26L/40L Waterproof Hiking Daypack with 3L Water Bladder and Rain Cover, Lightweight Travel Camping Backpack for Men Women (Khaki)",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796754704,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-08T18:31:44Z"
   },
   "sleeping bag": {
     "asin": "B077XQDZW4",
@@ -291,13 +298,16 @@
     "verified_at": "2026-12-07T10:20:23Z"
   },
   "duster with extension": {
-    "asin": "B0F1Y2QZSR",
-    "parent_asin": "B0F1Y2QZSR",
-    "title": "LAANPOLE 26FT High Reach Duster Cleaning Kit with Extension Pole, High Ceiling Fan Cleaner Duster Tool for Fan Blades, Window Washing Kit with Microfiber Feather Duster & Window Squeegee",
+    "asin": "B0B6G147W6",
+    "parent_asin": "B0B6G147W6",
+    "title": "Tiumso Microfiber Feather Duster 5-in-1 Kit, Dusters for Cleaning, Duster with Extension Pole 100 Inches, Cobweb Duster, Microfiber Dusters for High Ceilings and Fans, Blinds, Cars and Furniture",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795342795,
-    "stock_source": "serpapi",
-    "verified_at": "2026-11-22T10:19:55Z"
+    "stock_checked_at": 1796754686,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-08T18:31:26Z"
   },
   "coffee canister": {
     "asin": "B09N96NNVD",
@@ -368,13 +378,16 @@
     "verified_at": "2026-11-16T22:37:25Z"
   },
   "tote bag": {
-    "asin": "B0F2FQM7XP",
-    "parent_asin": "B0F2FQM7XP",
-    "title": "KALIDI PVC Tote Bag Women’s Kraft Paper Work Handbags Purses with Top Handle",
+    "asin": "B0F66FTPVS",
+    "parent_asin": "B0F66FTPVS",
+    "title": "Foldable Shopping Bag, Reusable Grocery Bag Holder, Tote Bags",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515523,
+    "stock_checked_at": 1796754654,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:18:43Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-08T18:30:54Z"
   },
   "crossbody bag": {
     "asin": "B0C3LRC59F",
@@ -935,12 +948,12 @@
     "parent_asin": "B0D3D5LKG9",
     "title": "BEDLORE Queen Mattress Topper, Thick Soft Pillow Top Bed Topper",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796538107,
+    "stock_checked_at": 1796754723,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-06T06:21:47Z"
+    "verified_at": "2026-12-08T18:32:03Z"
   },
   "cooling mattress topper": {
     "asin": "B0GCD1F8DZ",
@@ -2136,16 +2149,16 @@
     "verified_at": "2026-12-07T10:18:19Z"
   },
   "dog harness": {
-    "asin": "B0GS6R1D1Q",
-    "parent_asin": "B0GS6R1D1Q",
-    "title": "5Pcs Small Dog Mesh Harness and Leash Set, Adjustable Puppy Vest",
+    "asin": "B0HK7WMCC2",
+    "parent_asin": "B0HK7WMCC2",
+    "title": "300G Air Layer Dog Harness (Grey, Large)",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796638708,
+    "stock_checked_at": 1796754579,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-07T10:18:28Z"
+    "verified_at": "2026-12-08T18:29:39Z"
   },
   "kettlebell": {
     "asin": "B07X64MXBS",
@@ -2314,5 +2327,65 @@
     "price_checked_at": null,
     "price_source": null,
     "verified_at": "2026-12-08T02:18:57Z"
+  },
+  "insulated vest": {
+    "asin": "B01C5O9T50",
+    "parent_asin": "B01C5O9T50",
+    "title": "KUYOU Running Hydration Vest - Lightweight Insulated Hydration Backpack with 2L Water Bladder, Adjustable Chest Straps and Reflective Water Backpack for Running Marathon Race Hiking Cycling",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796754588,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-08T18:29:48Z"
+  },
+  "dry bag": {
+    "asin": "B07BSWDTBK",
+    "parent_asin": "B07BSWDTBK",
+    "title": "HEETA Dry Bag Waterproof Backpack with Phone Case 5L/10L/20L/30L/40L",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796754599,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-08T18:29:59Z"
+  },
+  "kids utensil set": {
+    "asin": "B0GX7BNQ6H",
+    "parent_asin": "B0GX7BNQ6H",
+    "title": "Bentgo Kids Stainless Steel Utensil Set - Reusable Fork, Spoon & Storage Case, PFAS- & BPA-Free, Easy-Grip Handles, Lightweight, Dishwasher Safe, School Lunch, Travel & Outdoors (NEW Ballet and Bows)",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796754624,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-08T18:30:24Z"
+  },
+  "kids water bottle": {
+    "asin": "B0GMYB3XPG",
+    "parent_asin": "B0GMYB3XPG",
+    "title": "Simple Modern Kids Water Bottle & Toddler Cup | 14oz | Dinosaur",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796754641,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-08T18:30:41Z"
+  },
+  "stick vacuum": {
+    "asin": "B0HGXLZ3L6",
+    "parent_asin": "B0HGXLZ3L6",
+    "title": "Ljuren Pink‑Black 2‑in‑1 Stick Vacuum Cleaner",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796754676,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-08T18:31:16Z"
   }
 }

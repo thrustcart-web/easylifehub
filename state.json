@@ -1331,6 +1331,33 @@
       "ts": "2026-12-08T02:16:43Z",
       "source": "ai:groq",
       "words": 885
+    },
+    {
+      "slug": "review-drybar-the-double-shot-blow-dryer-brush-97dac496b53c",
+      "title": "Drybar The Double Shot Blow-Dryer Brush with Oval Blow-dryer Brush Format and Styling Workflow ",
+      "template": "review",
+      "keyword": "Drybar The Double Shot Blow-Dryer Brush",
+      "ts": "2026-12-08T18:23:51Z",
+      "source": "ai:groq",
+      "words": 805
+    },
+    {
+      "slug": "review-drybar-the-single-shot-round-blow-dryer-6c474dc2fa76",
+      "title": "Before You Buy Drybar The Single Shot Round Blow-Dryer Brush for Buyers Comparing Round Blow-dr",
+      "template": "review",
+      "keyword": "Drybar The Single Shot Round Blow-Dryer Brush",
+      "ts": "2026-12-08T18:25:36Z",
+      "source": "ai:groq",
+      "words": 1126
+    },
+    {
+      "slug": "review-roche-posay-toleriane-double-repair-mois-ca5d1773b1fd",
+      "title": "Roche Posay Toleriane Double Repair Moisturizer: An Honest Look at the Trade-Offs",
+      "template": "review",
+      "keyword": "Roche Posay Toleriane Double Repair Moisturizer",
+      "ts": "2026-12-08T18:29:30Z",
+      "source": "ai:gemini",
+      "words": 571
     }
   ],
   "published": [],
@@ -1482,7 +1509,10 @@
     "review-ghd-platinum-styler-1-inch-flat-iron-969e9a0243bf",
     "review-ghd-chronos-professional-hd-motion-respo-fa8706bbc24b",
     "review-ghd-helios-professional-hair-dryer-1aacbba6e814",
-    "review-ghd-gold-styler-1-inch-flat-iron-36b05b2009e7"
+    "review-ghd-gold-styler-1-inch-flat-iron-36b05b2009e7",
+    "review-drybar-the-double-shot-blow-dryer-brush-97dac496b53c",
+    "review-drybar-the-single-shot-round-blow-dryer-6c474dc2fa76",
+    "review-roche-posay-toleriane-double-repair-mois-ca5d1773b1fd"
   ],
   "keywords_used": {
     "Electronics": "2026-11-04",
@@ -1648,7 +1678,7 @@
     "Coffee Canister": "2026-11-06",
     "coffee canister for humid climates": "2026-11-06",
     "tote bag|crossbody bag": "2026-11-06",
-    "Tote Bag": "2026-11-06",
+    "Tote Bag": "2026-12-08",
     "Crossbody Bag": "2026-11-06",
     "budget tech:portable projector|ring light|usb desk fan": "2026-11-13",
     "USB Desk Fan": "2026-11-13",
@@ -1981,7 +2011,14 @@
     "Mason Jars": "2026-12-08",
     "Blue Light Glasses": "2026-12-08",
     "Reading Glasses": "2026-12-08",
-    "Sleeping Bag": "2026-12-08"
+    "Sleeping Bag": "2026-12-08",
+    "Drybar The Double Shot Blow-Dryer Brush": "2026-12-08",
+    "Drybar The Single Shot Round Blow-Dryer Brush": "2026-12-08",
+    "Roche Posay Toleriane Double Repair Moisturizer": "2026-12-08",
+    "Dog Harness": "2026-12-08",
+    "Kids Utensil Set": "2026-12-08",
+    "Kids Water Bottle": "2026-12-08",
+    "Daypack": "2026-12-08"
   },
   "titles_used": [
     "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
@@ -2433,7 +2470,24 @@
     "Is {A} {P} Worth It for {AUD}? The Honest Answer",
     "{P} Buying Guide: The Details Listings Leave Out",
     "{P}: Judging {FEAT} Against Real Use",
-    "Is {A} {P} Worth It? A Buyer's Assessment"
+    "Is {A} {P} Worth It? A Buyer's Assessment",
+    "{P} with {FEAT}: Does It Matter or Is It Marketing?",
+    "Best {P} for {AUD}: What Actually Matters",
+    "Before You Buy {A} {P} for {AUD}: Read This",
+    "{P}: An Honest Look at the Trade-Offs",
+    "{P} for {AUD}: Five Things Listings Skip",
+    "{F} Shortlist: {N} Options, Trade-Offs Included",
+    "{A} vs {B}: Which One Should You Actually Buy?",
+    "Before You Buy {A} {P}: The Honest Version",
+    "The {N} {F} Worth Your Money (and {N2} to Avoid)",
+    "Best {F}{AUD}: {N} Picks Compared by Real Criteria",
+    "Best {F}{AUD}: {N} Picks, Ranked by What Matters",
+    "{N} {F}{AUD}: Honest Comparisons, No Sponsored Picks",
+    "{F} Roundup: {N} Picks With the Trade-Offs Stated",
+    "{N} {F} Tested Against the Same Checklist",
+    "{P} Review: Who It Is For and Who Should Skip It",
+    "{A} vs {B}: Deciding Between Two Good Options",
+    "{A} {P} Review: What I Would Check Before Buying"
   ],
   "last_publish_ts": null,
   "failures": {
@@ -2442,7 +2496,7 @@
     "last_error": null
   },
   "counters": {
-    "total_generated": 148,
+    "total_generated": 151,
     "total_published": 0
   },
   "blogger_titles": [

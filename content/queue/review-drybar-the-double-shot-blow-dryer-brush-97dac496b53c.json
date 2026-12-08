@@ -1,0 +1,61 @@
+{
+  "slug": "review-drybar-the-double-shot-blow-dryer-brush-97dac496b53c",
+  "title": "Drybar The Double Shot Blow-Dryer Brush with Oval Blow-dryer Brush Format and Styling Workflow ",
+  "meta_description": "Discover how Drybar The Double Shot Blow‑Dryer Brush’s oval shape and ionic tech add volume, shine, and reduce frizz for all hair types and checks before buying.",
+  "template": "review",
+  "niche": "hair styling",
+  "keyword": "Drybar The Double Shot Blow-Dryer Brush",
+  "labels": [
+    "Reviews",
+    "Hair Styling"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 805,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "hair-styling-brush",
+  "cluster_name": "hair styling | brush",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [
+    {
+      "matched_product": "Drybar The Double Shot Blow-Dryer Brush",
+      "source_title": "The Double Shot Blow-Dryer Brush - Drybar | Sephora",
+      "source_domain": "www.sephora.com",
+      "source_url": "https://www.sephora.com/product/drybar-the-double-shot-blow-dryer-brush-P453282",
+      "source_type": "independent-reference"
+    }
+  ],
+  "research_note_count": 1,
+  "faq_count": 4,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "Drybar The Double Shot Blow-Dryer Brush",
+      "asin": "B08XV5MF92",
+      "asin_verified": true,
+      "verified_product_title": "Drybar The Double Shot Blow-Dryer Brush",
+      "parent_asin": "B08XV5MF92",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796754214,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 10.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "Drybar The Double Shot Blow-Dryer Brush",
+      "url": "https://www.amazon.com/dp/B08XV5MF92?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-drybar-the-double-shot-blow-dryer-brush-97dac496b53c.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "review-drybar-the-single-shot-round-blow-dryer-6c474dc2fa76",
+  "title": "Before You Buy Drybar The Single Shot Round Blow-Dryer Brush for Buyers Comparing Round Blow-dr",
+  "meta_description": "Review the Drybar The Single Shot Round Blow-Dryer Brush. Learn about its 2.25-inch size, temperature settings, and ideal hair length for styling waves.",
+  "template": "review",
+  "niche": "hair styling",
+  "keyword": "Drybar The Single Shot Round Blow-Dryer Brush",
+  "labels": [
+    "Reviews",
+    "Hair Styling"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 1126,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "hair-styling-brush",
+  "cluster_name": "hair styling | brush",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [
+    {
+      "matched_product": "Drybar The Single Shot Round Blow-Dryer Brush",
+      "source_title": "Drybar The Single Shot Round Blow-Dryer Brush - One-Color",
+      "source_domain": "editorialist.com",
+      "source_url": "https://editorialist.com/p/the-single-shot-round-blow-dryer-brush-drybar-19775852",
+      "source_type": "independent-reference"
+    }
+  ],
+  "research_note_count": 1,
+  "faq_count": 4,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "Drybar The Single Shot Round Blow-Dryer Brush",
+      "asin": "B0BG3GJBMR",
+      "asin_verified": true,
+      "verified_product_title": "Drybar The Single Shot Round Blow-Dryer Brush",
+      "parent_asin": "B0BG3GJBMR",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796754329,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 10.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "Drybar The Single Shot Round Blow-Dryer Brush",
+      "url": "https://www.amazon.com/dp/B0BG3GJBMR?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-drybar-the-single-shot-round-blow-dryer-6c474dc2fa76.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}
