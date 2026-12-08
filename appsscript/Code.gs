@@ -850,13 +850,24 @@ function notifyOnSuccess_(meta, post) {
 // ---------------------------------------------------------------- utilities --
 /** Installs the publishing trigger and the automatic queue-refill checker. */
 function installTrigger() {
-  var existing = ScriptApp.getProjectTriggers();
+  var requiredHandlers = {
+    publishScheduled: function () {
+      ScriptApp.newTrigger('publishScheduled').timeBased().everyHours(1).create();
+    },
+    refillQueueIfLow: function () {
+      ScriptApp.newTrigger('refillQueueIfLow').timeBased().everyHours(4).create();
+    },
+    syncPublishedProductLinks: function () {
+      ScriptApp.newTrigger('syncPublishedProductLinks').timeBased().everyHours(4).create();
+    }
+  };
   var managedHandlers = {
     publishScheduled: true,
     refillQueueIfLow: true,
     auditAmazonProducts: true,
     syncPublishedProductLinks: true
   };
+  var existing = ScriptApp.getProjectTriggers();
   if (String(cfg('AUTOMATION_ENABLED', 'false')).toLowerCase() !== 'true') {
     existing.forEach(function (trigger) {
       if (managedHandlers[trigger.getHandlerFunction()]) ScriptApp.deleteTrigger(trigger);
@@ -864,15 +875,43 @@ function installTrigger() {
     Logger.log('Automation remains DISABLED. Set Script Property AUTOMATION_ENABLED=true only after the Blogger draft is approved.');
     return;
   }
-  existing.forEach(function (t) {
-    if (managedHandlers[t.getHandlerFunction()]) ScriptApp.deleteTrigger(t);
+
+  // Remove only the obsolete paid audit trigger. Preserve valid publisher,
+  // refill and sync triggers so repeated runs cannot create duplicates.
+  existing.forEach(function (trigger) {
+    if (trigger.getHandlerFunction() === 'auditAmazonProducts') {
+      ScriptApp.deleteTrigger(trigger);
+    }
   });
-  ScriptApp.newTrigger('publishScheduled').timeBased().everyHours(1).create();
-  ScriptApp.newTrigger('refillQueueIfLow').timeBased().everyHours(4).create();
-  ScriptApp.newTrigger('syncPublishedProductLinks').timeBased().everyHours(4).create();
-  Logger.log('Hourly publishing trigger installed. Posting hours: ' + cfg('POST_HOURS') + ' (' + cfg('TZ') + ')');
-  Logger.log('Automatic queue-refill checker installed. It checks every 4 hours.');
-  Logger.log('Live/scheduled Amazon link sync installed every 4 hours.');
+
+  var present = {};
+  ScriptApp.getProjectTriggers().forEach(function (trigger) {
+    present[trigger.getHandlerFunction()] = true;
+  });
+  Object.keys(requiredHandlers).forEach(function (handler) {
+    if (!present[handler]) {
+      requiredHandlers[handler]();
+      Logger.log('Created missing trigger: ' + handler);
+    } else {
+      Logger.log('Existing trigger preserved: ' + handler);
+    }
+  });
+
+  var verified = {};
+  ScriptApp.getProjectTriggers().forEach(function (trigger) {
+    var handler = trigger.getHandlerFunction();
+    verified[handler] = (verified[handler] || 0) + 1;
+  });
+  ['publishScheduled', 'refillQueueIfLow', 'syncPublishedProductLinks'].forEach(function (handler) {
+    Logger.log('Verified trigger ' + handler + ': ' + (verified[handler] || 0));
+  });
+  var missing = ['publishScheduled', 'refillQueueIfLow', 'syncPublishedProductLinks']
+    .filter(function (handler) { return !verified[handler]; });
+  if (missing.length) {
+    throw new Error('Required triggers were not registered: ' + missing.join(', ') +
+      '. Check the executing Google account and Apps Script trigger quota.');
+  }
+  Logger.log('Posting hours: ' + cfg('POST_HOURS') + ' (' + cfg('TZ') + ')');
   Logger.log('Automatic paid stock audit is paused; no Apify workflow will be dispatched.');
 }
 
