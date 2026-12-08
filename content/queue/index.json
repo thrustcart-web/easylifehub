@@ -4533,7 +4533,7 @@
       ],
       "research_note_count": 8,
       "faq_count": 6,
-      "selection_priority": 100,
+      "selection_priority": 10000,
       "items": [
         {
           "name": "VEVOR Modern Detachable Shoe Dryer — Amazon 4 Tubes Plus selection",
@@ -4563,7 +4563,8 @@
       "review_required": false,
       "product_review_required": false,
       "products_audited_at": 1796748474,
-      "stock_check_max_age_seconds": 86400
+      "stock_check_max_age_seconds": 86400,
+      "publish_next": true
     }
   ]
 }
