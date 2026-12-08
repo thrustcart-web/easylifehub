@@ -775,6 +775,10 @@ function publishNext_(howMany) {
   // Keep selection priority within each type, but never consume a regular slot
   // when the next scheduled slot is due for a manual article (or vice versa).
   posts.sort(function (a, b) {
+    // A specifically pinned article is published before the normal daily mix.
+    var aPinned = a && a.publish_next === true ? 1 : 0;
+    var bPinned = b && b.publish_next === true ? 1 : 0;
+    if (aPinned !== bPinned) return bPinned - aPinned;
     var aPreferred = isManualArticle_(a) === preferManual ? 0 : 1;
     var bPreferred = isManualArticle_(b) === preferManual ? 0 : 1;
     if (aPreferred !== bPreferred) return aPreferred - bPreferred;
@@ -804,9 +808,12 @@ function publishNext_(howMany) {
       Logger.log('Skipping article pending editorial review: ' + meta.slug);
       continue;
     }
-    if (isManualArticle_(meta) !== preferManual) {
+    if (isManualArticle_(meta) !== preferManual && meta.publish_next !== true) {
       Logger.log('Skipping article to preserve the daily manual/regular mix: ' + meta.slug);
       continue;
+    }
+    if (meta.publish_next === true) {
+      Logger.log('PINNED NEXT ARTICLE: publishing ahead of the normal manual/regular mix: ' + meta.slug);
     }
     if (!productLinksReady_(meta)) {
       Logger.log('Skipping article: fresh Amazon in-stock verification is missing or expired: ' + meta.slug);
