@@ -19,13 +19,16 @@
     "verified_at": "2026-11-06T01:16:39Z"
   },
   "sleeping bag": {
-    "asin": "B0DK6VHTL4",
-    "parent_asin": "B0DK6VHTL4",
-    "title": "Warm Weather Sleeping Bag - Portable, Waterproof, Compact Lightweight, Comfort with Compression Sack - Great for Outdoor Camping, Backpacking & Hiking-83 L x 30\" W Fits Adults",
+    "asin": "B077XQDZW4",
+    "parent_asin": "B077XQDZW4",
+    "title": "MalloMe Sleeping Bags for Adults Cold Weather & Warm - Backpacking Camping Sleeping Bag for Kids 10-12, Girls, Boys - Lightweight Compact Camping Essentials Gear Accessories Hiking Sleep Must Haves",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515447,
+    "stock_checked_at": 1796696347,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:22:47Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-08T02:19:07Z"
   },
   "compass": {
     "asin": "B07FXH2CPT",
@@ -252,13 +255,16 @@
     "verified_at": "2026-11-16T22:37:28Z"
   },
   "gym bag": {
-    "asin": "B09QKXMNRR",
-    "parent_asin": "B09QKXMNRR",
-    "title": "HOLYLUCK Drawstring Backpack Sports Gym Bag Water Resistant String Bag Cinch Sackpack with Side Zipper Pocket for Shopping Sport Yoga -black",
+    "asin": "B07RQHPBHC",
+    "parent_asin": "B07RQHPBHC",
+    "title": "Fitgriff® Gym Bag for Men & Women with Shoe & Wet Compartment - Duffle Bag for Travel, Sports, Fitness & Workout",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515372,
+    "stock_checked_at": 1796696222,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:22:47Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-08T02:17:02Z"
   },
   "heart rate monitor": {
     "asin": "B07PM54P4N",
@@ -2200,5 +2206,113 @@
     "price_checked_at": null,
     "price_source": null,
     "verified_at": "2026-12-07T10:21:19Z"
+  },
+  "camping pillow": {
+    "asin": "B0CRDQRGJ5",
+    "parent_asin": "B0CRDQRGJ5",
+    "title": "Camping Pillow Travel Pillow Small Shredded Memory Foam Pillow - Compressible Medium Firm, Breathable Cover, Ideal Backpacking Hiking, Airplane and Car",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796696213,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-08T02:16:53Z"
+  },
+  "under desk walking pad": {
+    "asin": "B0H2PZSM3D",
+    "parent_asin": "B0H2PZSM3D",
+    "title": "Walking Pad Treadmill for Home - Under Desk Treadmills Portable Mini Compact Walk Pads for Small Spaces Office Indoor Apartment Floor Flat Running Machine with Remote Quiet Lightweight",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796696244,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-08T02:17:24Z"
+  },
+  "milk frother": {
+    "asin": "B0HP9LHBVD",
+    "parent_asin": "B0HP9LHBVD",
+    "title": "8-in-1 Milk Frother, 28OZ Electric Automatic Milk Steamer",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796696258,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-08T02:17:38Z"
+  },
+  "milk pitcher": {
+    "asin": "B0BBP9YRYP",
+    "parent_asin": "B0BBP9YRYP",
+    "title": "Normcore Handleless Milk Pitcher - Espresso Steaming Pitcher with Round Spout - 18/8 Stainless Steel Milk Frothing Jug, Black Non-Stick - Premium Barista Tools - Black - 15.2 oz (450 ml)",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796696266,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-08T02:17:46Z"
+  },
+  "slow cooker": {
+    "asin": "162315720X",
+    "parent_asin": "162315720X",
+    "title": "Healthy Slow Cooker Cookbook for Two: 100 \"Fix-and-Forget\" Recipes for Ready-to-Eat Meals",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796696286,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-08T02:18:06Z"
+  },
+  "pour over kit": {
+    "asin": "B0CQ7BJ1MG",
+    "parent_asin": "B0CQ7BJ1MG",
+    "title": "Coffee Pour Over Set, Dripper Pour Over Coffee Maker Kit with Kettle",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796696296,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-08T02:18:16Z"
+  },
+  "mason jars": {
+    "asin": "B0GQD6DFQN",
+    "parent_asin": "B0GQD6DFQN",
+    "title": "Ball Mason Jars, Wide Mouth, SureTight Lids, 32 oz, 4-Count",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796696305,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-08T02:18:25Z"
+  },
+  "blue light glasses": {
+    "asin": "B085XGKBDT",
+    "parent_asin": "B085XGKBDT",
+    "title": "Gaoye Blue Light Glasses for Women - 3 Pack",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796696324,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-08T02:18:44Z"
+  },
+  "reading glasses": {
+    "asin": "B085G5BKSK",
+    "parent_asin": "B085G5BKSK",
+    "title": "Gaoye Professional Reading Glasses for All Day - Computer Readers with Blue Light Protection - Value Pack",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796696337,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-08T02:18:57Z"
   }
 }

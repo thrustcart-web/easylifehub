@@ -1,0 +1,53 @@
+{
+  "slug": "review-ghd-gold-styler-1-inch-flat-iron-36b05b2009e7",
+  "title": "Before You Buy A ghd Gold Styler 1 inch Flat Iron: The Honest Version",
+  "meta_description": "Explore the ghd Gold Styler 1 inch Flat Iron’s features, design, operation, and maintenance to decide if it fits your styling needs. Includes checks and FAQs.",
+  "template": "review",
+  "niche": "hair styling",
+  "keyword": "ghd Gold Styler 1 inch Flat Iron",
+  "labels": [
+    "Reviews",
+    "Hair Styling"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 885,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "hair-styling-iron",
+  "cluster_name": "hair styling | iron",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [],
+  "research_note_count": 0,
+  "faq_count": 4,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "ghd Gold Styler 1 inch Flat Iron",
+      "asin": "B018NBXEK0",
+      "asin_verified": true,
+      "verified_product_title": "ghd Gold Styler 1 inch Flat Iron",
+      "parent_asin": "B018NBXEK0",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796696190,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 10.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "ghd Gold Styler 1 inch Flat Iron",
+      "url": "https://www.amazon.com/dp/B018NBXEK0?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-ghd-gold-styler-1-inch-flat-iron-36b05b2009e7.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

@@ -1295,6 +1295,42 @@
       "ts": "2026-12-07T10:17:54Z",
       "source": "ai:openrouter",
       "words": 749
+    },
+    {
+      "slug": "review-ghd-platinum-styler-1-inch-flat-iron-969e9a0243bf",
+      "title": "Choosing A ghd Platinum+ Styler 1 inch Flat Iron for Buyers Comparing Premium Hair Straightener",
+      "template": "review",
+      "keyword": "ghd Platinum+ Styler 1 inch Flat Iron",
+      "ts": "2026-12-08T02:14:54Z",
+      "source": "ai:groq",
+      "words": 875
+    },
+    {
+      "slug": "review-ghd-chronos-professional-hd-motion-respo-fa8706bbc24b",
+      "title": "ghd Chronos Professional HD Motion-Responsive Styler Explained: What You Are Really Paying For",
+      "template": "review",
+      "keyword": "ghd Chronos Professional HD Motion-Responsive Styler",
+      "ts": "2026-12-08T02:16:21Z",
+      "source": "ai:gemini",
+      "words": 838
+    },
+    {
+      "slug": "review-ghd-helios-professional-hair-dryer-1aacbba6e814",
+      "title": "A ghd Helios Professional Hair Dryer Review: What I Would Check Before Buying",
+      "template": "review",
+      "keyword": "ghd Helios Professional Hair Dryer",
+      "ts": "2026-12-08T02:16:30Z",
+      "source": "ai:groq",
+      "words": 764
+    },
+    {
+      "slug": "review-ghd-gold-styler-1-inch-flat-iron-36b05b2009e7",
+      "title": "Before You Buy A ghd Gold Styler 1 inch Flat Iron: The Honest Version",
+      "template": "review",
+      "keyword": "ghd Gold Styler 1 inch Flat Iron",
+      "ts": "2026-12-08T02:16:43Z",
+      "source": "ai:groq",
+      "words": 885
     }
   ],
   "published": [],
@@ -1442,7 +1478,11 @@
     "review-dermaflash-dermapore-ultrasonic-2-in-1-p-7951b1d40125",
     "review-t3-airebrush-duo-blow-dry-brush-808cdd3e6930",
     "review-t3-singlepass-stylemax-professional-1-in-06141873ab27",
-    "review-t3-aire-360-ceramic-air-styler-blowout-s-8f8080f9a796"
+    "review-t3-aire-360-ceramic-air-styler-blowout-s-8f8080f9a796",
+    "review-ghd-platinum-styler-1-inch-flat-iron-969e9a0243bf",
+    "review-ghd-chronos-professional-hd-motion-respo-fa8706bbc24b",
+    "review-ghd-helios-professional-hair-dryer-1aacbba6e814",
+    "review-ghd-gold-styler-1-inch-flat-iron-36b05b2009e7"
   ],
   "keywords_used": {
     "Electronics": "2026-11-04",
@@ -1503,7 +1543,7 @@
     "coffee & espresso": "2026-11-04",
     "Espresso Machine": "2026-11-14",
     "home espresso machine with milk frother for beginners": "2026-11-04",
-    "Pour Over Kit": "2026-11-04",
+    "Pour Over Kit": "2026-12-08",
     "pour over coffee kit with gooseneck kettle and scale": "2026-11-04",
     "Robot Vacuum vs Stick Vacuum": "2026-11-04",
     "home cleaning": "2026-11-04",
@@ -1929,7 +1969,19 @@
     "Baby Sound Machine": "2026-12-07",
     "Baby Bottle": "2026-12-07",
     "Knife Sharpener": "2026-12-07",
-    "Chef Knife": "2026-12-07"
+    "Chef Knife": "2026-12-07",
+    "ghd Platinum+ Styler 1 inch Flat Iron": "2026-12-08",
+    "ghd Chronos Professional HD Motion-Responsive Styler": "2026-12-08",
+    "ghd Helios Professional Hair Dryer": "2026-12-08",
+    "ghd Gold Styler 1 inch Flat Iron": "2026-12-08",
+    "Camping Pillow": "2026-12-08",
+    "Milk Frother": "2026-12-08",
+    "Milk Pitcher": "2026-12-08",
+    "Slow Cooker": "2026-12-08",
+    "Mason Jars": "2026-12-08",
+    "Blue Light Glasses": "2026-12-08",
+    "Reading Glasses": "2026-12-08",
+    "Sleeping Bag": "2026-12-08"
   },
   "titles_used": [
     "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
@@ -2352,7 +2404,36 @@
     "{P}: The Questions Worth Asking First",
     "Choosing {A} {P}: Six Things That Actually Matter",
     "Choosing Between {A} and {B}: A Practical Comparison",
-    "{A} vs {B}: Deciding Between Two Good Options"
+    "{A} vs {B}: Deciding Between Two Good Options",
+    "Choosing {A} {P} for {AUD}: Trade-Offs Included",
+    "{P} Explained: What You Are Really Paying For",
+    "{A} {P} Review: What I Would Check Before Buying",
+    "Before You Buy {A} {P}: The Honest Version",
+    "{P} for {AUD}: Which Specs Actually Change Anything",
+    "Does {FEAT} Matter in {A} {P}? An Honest Look",
+    "{N} {F} Options Worth Your Money (and the Ones to Skip)",
+    "{A} or {B}? The Honest Comparison",
+    "{P}: Judging {FEAT} Against Real Use",
+    "The {N} {F} Worth Your Money (and {N2} to Avoid)",
+    "{F} Buying Guide: {N} Picks Ranked by Real Criteria",
+    "Which {F} Should You Buy? {N} Candidates Compared",
+    "{F} Roundup: {N} Picks With the Trade-Offs Stated",
+    "{N} {F} Tested Against the Same Checklist",
+    "Best {F}{AUD}: {N} Picks, Ranked by What Matters",
+    "Best {F}{AUD}: {N} Options We Would Actually Buy",
+    "Best {F}: {N} Picks Compared Honestly",
+    "{P} Review: What I Would Check Before Buying",
+    "{P}: The Questions Worth Asking First",
+    "{P} for {AUD}: An Honest Buying Guide",
+    "Choosing {A} {P}: Six Things That Actually Matter",
+    "Choosing Between {A} and {B}: A Practical Comparison",
+    "{A} {P} Review: What I Would Check Before Buying",
+    "Choosing {A} {P} for {AUD}: Trade-Offs Included",
+    "Does {FEAT} Matter in {A} {P}? An Honest Look",
+    "Is {A} {P} Worth It for {AUD}? The Honest Answer",
+    "{P} Buying Guide: The Details Listings Leave Out",
+    "{P}: Judging {FEAT} Against Real Use",
+    "Is {A} {P} Worth It? A Buyer's Assessment"
   ],
   "last_publish_ts": null,
   "failures": {
@@ -2361,7 +2442,7 @@
     "last_error": null
   },
   "counters": {
-    "total_generated": 144,
+    "total_generated": 148,
     "total_published": 0
   },
   "blogger_titles": [

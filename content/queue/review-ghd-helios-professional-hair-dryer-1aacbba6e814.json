@@ -1,0 +1,53 @@
+{
+  "slug": "review-ghd-helios-professional-hair-dryer-1aacbba6e814",
+  "title": "A ghd Helios Professional Hair Dryer Review: What I Would Check Before Buying",
+  "meta_description": "Review of the ghd Helios Professional Hair Dryer with checks on design, settings, accessories and maintenance to help you decide if it fits your styling needs.",
+  "template": "review",
+  "niche": "hair styling",
+  "keyword": "ghd Helios Professional Hair Dryer",
+  "labels": [
+    "Reviews",
+    "Hair Styling"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 764,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "hair-styling-dryer",
+  "cluster_name": "hair styling | dryer",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [],
+  "research_note_count": 0,
+  "faq_count": 4,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "ghd Helios Professional Hair Dryer",
+      "asin": "B07Z8JZ6JY",
+      "asin_verified": true,
+      "verified_product_title": "ghd Helios Professional Hair Dryer",
+      "parent_asin": "B07Z8JZ6JY",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796696181,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 10.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "ghd Helios Professional Hair Dryer",
+      "url": "https://www.amazon.com/dp/B07Z8JZ6JY?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-ghd-helios-professional-hair-dryer-1aacbba6e814.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "review-ghd-chronos-professional-hd-motion-respo-fa8706bbc24b",
+  "title": "ghd Chronos Professional HD Motion-Responsive Styler Explained: What You Are Really Paying For",
+  "meta_description": "Learn what the ghd Chronos Professional HD Motion-Responsive Styler offers, including key controls, heat management checks, and styling workflow considerations.",
+  "template": "review",
+  "niche": "hair styling",
+  "keyword": "ghd Chronos Professional HD Motion-Responsive Styler",
+  "labels": [
+    "Reviews",
+    "Hair Styling"
+  ],
+  "source": "ai:gemini",
+  "provider": "gemini",
+  "words": 838,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "hair-styling-styler",
+  "cluster_name": "hair styling | styler",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [],
+  "research_note_count": 0,
+  "faq_count": 4,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "ghd Chronos Professional HD Motion-Responsive Styler",
+      "asin": "B0DYWQ7ZG8",
+      "asin_verified": true,
+      "verified_product_title": "ghd Chronos Professional HD Motion-Responsive Styler",
+      "parent_asin": "B0DYWQ7ZG8",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796696094,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 10.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "ghd Chronos Professional HD Motion-Responsive Styler",
+      "url": "https://www.amazon.com/dp/B0DYWQ7ZG8?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-ghd-chronos-professional-hd-motion-respo-fa8706bbc24b.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}
