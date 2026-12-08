@@ -36,6 +36,7 @@ var DEFAULTS = {
   MANUAL_PER_DAY: '4',
   JITTER_MAX:    '240',              // random 0-4 min delay; Utilities.sleep is capped at 5 min
   NOTIFY_EMAIL:  '',                 // blank = your Google account email
+  NOTIFY_ON_SUCCESS: 'true',      // Email the live Blogger permalink after successful publication
   TZ:            'Africa/Cairo',
   MIN_GAP_HOURS: '1.9',
   GITHUB_REPO: 'thrustcart-web/easylifehub',
@@ -330,7 +331,7 @@ function sanitizePostHtml_(html) {
 
     var hostMatch = href.match(/^https?:\/\/([^\/?#:]+)(?::\d+)?/i);
     var host = hostMatch ? hostMatch[1].toLowerCase() : '';
-    if (host === 'amazon.com' || /\.amazon\.com$/.test(host) || host === 'amzn.to' || host === 'amzn.com') return full;
+    if (host === 'amazon.com' || /\.amazon\.com$/.test(host) || host === 'amzn.to' || host === 'amzn.com' || host === 'link.amazon') return full;
     return inner || '';
   });
 
@@ -504,6 +505,14 @@ function amazonButtonLayoutReady_(html, meta) {
   if (/table\s+of\s+contents|class=["'][^"']*\btoc\b|aria-label=["']table of contents/i.test(value)) return false;
 
   var withoutAnchors = value.replace(/<a\b[^>]*>[\s\S]*?<\/a\s*>/gi, '');
+  // Allow only the exact Pexels stock image licensed for this article.
+  // Other naked external URLs remain blocked.
+  withoutAnchors = withoutAnchors.replace(/<img\b[^>]*>/gi, function (tag) {
+    var srcMatch = tag.match(/\bsrc\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i);
+    var src = String(srcMatch && (srcMatch[1] || srcMatch[2] || srcMatch[3]) || '')
+      .replace(/&amp;/gi, '&').trim();
+    return src === "https://images.pexels.com/photos/17867600/pexels-photo-17867600/free-photo-of-shoes-on-windowsill.jpeg?auto=compress&dpr=1&h=750&w=1260" ? '' : tag;
+  });
   if (/(?:https?:\/\/|www\.)\S+/i.test(withoutAnchors)) return false;
 
   var expected = {};
@@ -673,11 +682,19 @@ function resetBreaker() {
 function notify_(subject, body) {
   var to = String(cfg('NOTIFY_EMAIL') || '').trim();
   if (!to) {
-    Logger.log('Notification skipped: set NOTIFY_EMAIL in Script Properties to enable email alerts.');
+    try {
+      to = String(Session.getEffectiveUser().getEmail() || Session.getActiveUser().getEmail() || '').trim();
+    } catch (identityError) {
+      Logger.log('Could not resolve the executing Google account for email notification: ' + identityError);
+    }
+  }
+  if (!to) {
+    Logger.log('Notification skipped: set NOTIFY_EMAIL in Script Properties; executing account email was unavailable.');
     return;
   }
   try {
-    MailApp.sendEmail(to, '[AutoBlog] ' + subject, body);
+    MailApp.sendEmail(to, '[Honest Trove] ' + subject, body);
+    Logger.log('Email notification sent to the configured/executing account: ' + to);
   } catch (e) {
     Logger.log('notify failed: ' + e);
   }
@@ -854,8 +871,19 @@ function publishNext_(howMany) {
   return done;
 }
 function notifyOnSuccess_(meta, post) {
-  if (String(cfg('NOTIFY_ON_SUCCESS') || 'false') !== 'true') return;
-  notify_('published: ' + meta.title, post.url);
+  if (String(cfg('NOTIFY_ON_SUCCESS', 'true')).toLowerCase() === 'false') return;
+  var url = String(post && post.url || '').trim();
+  if (!url) {
+    Logger.log('Publication notification skipped: Blogger did not return a permalink.');
+    return;
+  }
+  var publishedAt = Utilities.formatDate(new Date(), cfg('TZ'), 'yyyy-MM-dd HH:mm:ss');
+  var body = 'Your Honest Trove article has been published successfully.\n\n' +
+    'Title: ' + String(meta && meta.title || '') + '\n' +
+    'Published: ' + publishedAt + ' (' + cfg('TZ') + ')\n' +
+    'Blogger URL: ' + url + '\n\n' +
+    'ASIN: ' + String(meta && meta.items && meta.items[0] && meta.items[0].asin || '');
+  notify_('article published: ' + String(meta && meta.title || ''), body);
 }
 
 // ---------------------------------------------------------------- utilities --
