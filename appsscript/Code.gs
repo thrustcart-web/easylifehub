@@ -457,6 +457,17 @@ function productSelectionReady_(meta) {
   });
 }
 
+function amazonAffiliateUrlReady_(url, item) {
+  var value = String(url || '').trim();
+  var asin = String(item && item.asin || '').trim();
+  var canonical = 'https://www.amazon.com/dp/' + asin + '?tag=';
+  if (value.indexOf(canonical) === 0) return true;
+  // Amazon-owned link.amazon short links are accepted only for manually
+  // verified catalogue items; the ASIN remains separately checked above.
+  return !!(item && item.manual_verified === true &&
+    /^https:\/\/link\.amazon\/[A-Za-z0-9]{6,16}$/i.test(value));
+}
+
 /** A product link is eligible only with fresh stock and selection-policy evidence. */
 function productLinksReady_(meta) {
   if (!meta || meta.product_links_verified !== true) return false;
@@ -469,7 +480,7 @@ function productLinksReady_(meta) {
         item.asin_verified !== true ||
         !/^[A-Z0-9]{10}$/.test(String(item.asin || '')) ||
         !productItemStockReady_(item) ||
-        String(item.url || '').indexOf('https://www.amazon.com/dp/' + item.asin + '?tag=') !== 0) {
+        !amazonAffiliateUrlReady_(item.url, item)) {
       return false;
     }
     var asin = String(item.asin).toUpperCase();
@@ -498,7 +509,7 @@ function amazonButtonLayoutReady_(html, meta) {
   var expected = {};
   items.forEach(function (item) {
     var url = String(item && item.url || '').replace(/&amp;/gi, '&').trim();
-    if (!url || !/^https:\/\/www\.amazon\.com\/dp\/[A-Z0-9]{10}\?tag=[^&\s]+$/i.test(url)) return;
+    if (!url || !amazonAffiliateUrlReady_(url, item)) return;
     expected[url] = 0;
   });
   if (Object.keys(expected).length !== items.length) return false;
