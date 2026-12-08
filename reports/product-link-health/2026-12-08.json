@@ -1,0 +1,1230 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2026-12-08",
+  "created_at": "2026-12-08T14:40:56.103653+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 94,
+  "unique_products_found": 78,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 1,
+  "external_out_of_stock_signals": 0,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B09BG54WLW",
+      "product_name": "Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel (7.5 fl oz)",
+      "verified_product_title": "Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel (7.5 fl oz)",
+      "posts": [
+        {
+          "title": "Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel (7.5 fl oz) Review: What I Would Chec",
+          "url": "https://www.honesttrove.com/2026/12/dr-dennis-gross-alpha-beta-pore.html",
+          "published": "2026-12-03T14:25:18.029-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.ebay.com",
+          "title": "Dr Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel 7.5oz",
+          "url": "https://www.ebay.com/itm/388526512919?itmmeta=01KZ2QBWXZNWZTK9ZWP8S0D3CM&hash=item5a75fc1b17%3Ag%3AVJcAAOSwNZNlrXc7&itmprp=enc%3AAQALAAAAwDKQclQvzFwZQpmMrsO4LurIGRKgTJosxANVS9ea6FMo4nL%2Fc0A%2FQTzbDT3iemBiNhpY8XZRmjbJc51gML4Eysl9s4Sx7tIGRWqK4RNLmOG7IylYUytOm%2B3YKhTozu5Ec9fKjDSf7pREHiouug4U3UmY4rgBuKAvNfhxY3YchDli7cqQNItG%2FvPn%2FLV1zNvueXekJNthAMNdDrp8Afgcyw%2FVfARPrpSmBV%2BPBfWsAx1cMaQ8JgGqghnOpobmwQ1ykQ%3D%3D%7Ctkp%3ABk9SR5rPr9f4Zw",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Dr Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel 7.5oz. Condition is \"New\". Shipped with USPS First Class. All returns accepted."
+        },
+        {
+          "domain": "www.lovelyskin.com",
+          "title": "Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel | LovelySkin",
+          "url": "https://www.lovelyskin.com/o/dr-dennis-gross-alpha-beta-pore-perfecting-cleansing-gel",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Today's Special Offer: 30% Off Cyber Week Sale + FREE $198 SkinMedica Gift Set Shop Now A balanced, deeply cleansed, unclogged complexion. This non-stripping Alpha Beta® powered cleanser removes all traces of dirt, oil, and makeup, and is safe for use around the eyes. Its deep cleansing action creates a rich, cushiony lather, ensuring skin feels soft and balanced. Alpha Beta® acids lift away dead skin cells and debri"
+        },
+        {
+          "domain": "lovi.care",
+          "title": "Dr. Dennis Gross Alpha Beta® Pore Perfecting Cleansing Gel - Lovi",
+          "url": "https://lovi.care/skincare/in/p/dr-dennis-gross/alpha-beta-pore-perfecting-cleansing-gel",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Mandelic acid, glycolic acid, and willow bark extract gently exfoliate and clear pores, so it suits most skin types."
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Alpha Beta® AHA/BHA Daily Cleansing Gel | Dr Dennis Gross",
+          "url": "https://www.drdennisgross.com/alpha-beta-aha-bha-daily-cleansing-gel/999DDG0000006.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Promotions Dr Dennis Gross Meet Your Skin Goals. For Life.™ Formulated for all skin types, this pH-balanced, luxurious foaming gel deeply cleanses to unclog pores and wash away bacteria—leaving skin soft and supple, never stripped. It treats enlarged pores at the source for both instant and long-term preventive results to help flush away impurities within pores and prevent future pore blockages. SKIN TYPE: for oily"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Dr. Dennis Gross Skincare",
+          "url": "https://tavily.com/knowledge/company/lf7sOYLBdV3i",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Skincare ID: lf7sOYLBdV3i Website: www.drdennisgross.com Legal name: Dr. Dennis Gross Skincare™ LLC Headquarters: New York, United States LinkedIn: www.linkedin.com/company/dr--dennis-gross-skincare · 43,039 followers Industry: Personal Care Product Manufacturing Industry codes: SIC 51, 512, NAICS 44, 446 Company type: Privately Held Parent company: Shiseido Co., Ltd (corp.shiseido.com) Business mo"
+        },
+        {
+          "domain": "www.reddit.com",
+          "title": "Dr Dennis Gross Alpha Beta AHA/BHA Daily Cleansing Gel - Reddit",
+          "url": "https://www.reddit.com/r/AusSkincare/comments/1acypvj/dr_dennis_gross_alpha_beta_ahabha_daily_cleansing",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "It's a cleanser. You will literally wash it off after about 30 seconds, making any exfoliant attempts null and void. I get you, but as someone"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Dr Dennis Gross Skincare® - Award Winning Skin Care Products",
+          "url": "https://www.drdennisgross.com",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Our Promise Whoever you are, wherever you are on your journey, Dr Dennis Gross has the skincare expertise to deliver proven products and treatment success with the education and support you expect. You can learn more through our story or book a complimentary consultation. LEARN MORE ## NEW: The Future of Facial Rejuvenation Shop DRx BioRejuvenation Serum Let’s do it together. We’ll help you build the regimen that’s"
+        }
+      ]
+    },
+    {
+      "asin": "B09DY7CCW5",
+      "product_name": "View Soldering Iron on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Crafts & Hobbies for Electronics Hobbies: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-crafts-hobbies-for-electronics.html",
+          "published": "2026-11-23T03:25:52.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "yihua-gz.com",
+          "title": "Best Electric Soldering Iron kit manufacturer",
+          "url": "https://yihua-gz.com/collections/soldering-iron",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Station Soldering Station Multi-Station Tweezer Soldering Station Hot Air Gun Rework Station Soldering Iron Desoldering Station BGA Rework Station Auto Solder Feeding station Preheating Station Wood Burning Tools Fume Extractor Plastic Repair Tools Dc Power Supply Spare Part About Us News Distributor Recruitment AUTHORIZED DISTRIBUTOR Contact Us Wholesale Home &gt; All Collections &gt; Soldering Iron Categories Preci"
+        },
+        {
+          "domain": "www.iwecomponents.com",
+          "title": "Soldering Tools Selangor, Malaysia, Kuala Lumpur (KL) Supplier, Supply, Manufacturer, Distributor, Retailer | IWE Components Sdn Bhd",
+          "url": "https://www.iwecomponents.com/index.php?ws=ourproducts&cid=84452&cat=Tools&subcat=Soldering&PC=1",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Soldering Tools Selangor, Malaysia, Kuala Lumpur (KL) Supplier, Supply, Manufacturer, Distributor, Retailer | IWE Components Sdn Bhd + AC/DC Digital Multi Meters. Batu 5, Jalan Kelang Lama,. ## Soldering. | Hakko 936 Soldering Station | iroda SolderPro50 | iroda SolderPro70 | goot General Electronics Soldering Irons KS-100R |. | Add Quotation | Add Quotation | Add Quotation | Add Quotation |. | goot QUICK-HEAT"
+        },
+        {
+          "domain": "www.iwecomponents.com",
+          "title": "Soldering Tools Selangor, Malaysia, Kuala Lumpur (KL) Supplier, Supply, Manufacturer, Distributor, Retailer | IWE Components Sdn Bhd",
+          "url": "https://www.iwecomponents.com/index.php?ws=ourproducts&cid=84452&cat=Tools&subcat=Soldering&lang=en&PC=1",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "IWE Components Sdn Bhd A5-01, Tingkat 5, KL Industrial Park, Batu 5, Jalan Kelang Lama, 58200 Kuala Lumpur, Malaysia. +603-7773 1950 [...] # Soldering AllToolsSoldering | | | | | | --- | --- | --- | --- | | Hakko 936 Soldering Station | iroda SolderPro50 | iroda SolderPro70 | goot General Electronics Soldering Irons KS-100R | | Add Quotation | Add Quotation | Add Quotation | Add Quotation | | goot QUICK-HEAT SOLDERIN"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Soldering Iron Hakko Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/soldering-iron-hakko-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Soldering Iron Hakko Suppliers, Manufacturer, Distributor, Factories, Alibaba Get Quotation Now | Buying Request Hub |. # soldering iron hakko suppliers. ## Shenzhen Solnde Communication Electronics Co., Ltd. BEST-802 ceramic heater element soldering iron. ### BEST-802 ceramic heater element **soldering** **iron**. Easy to operate manual- feed iron Hakko soldering at reasonable prices. High quality N2 iron Hak"
+        },
+        {
+          "domain": "www.babatools.in",
+          "title": "Soldering Iron And Station - BABA T210 ESD Safe Soldering Iron Station with C210 Tip for Electronics Repair 2025 Latest Model Trader - Wholesaler / Distributor from New Delhi",
+          "url": "https://www.babatools.in/soldering-iron-and-station.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Soldering Iron And Station - BABA T210 ESD Safe Soldering Iron Station with C210 Tip for Electronics Repair 2025 Latest Model Trader - Wholesaler / Distributor from New Delhi"
+        },
+        {
+          "domain": "m.iwecomponents.com",
+          "title": "Soldering Tools Selangor, Malaysia, Kuala Lumpur (KL) Supplier, Supply, Manufacturer, Distributor, Retailer | IWE Components Sdn Bhd",
+          "url": "https://m.iwecomponents.com/index.php?ws=ourproducts&cid=84452&cat=Tools&subcat=Soldering&lang=en",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Soldering Tools Selangor, Malaysia, Kuala Lumpur (KL) Supplier, Supply, Manufacturer, Distributor, Retailer | IWE Components Sdn Bhd IWE Components Sdn Bhd Request for Quotation items Home Products Tools Soldering Search Hakko 936 Soldering Station Add Quotation iroda SolderPro50 Add Quotation iroda SolderPro70 Add Quotation goot General Electronics Soldering Irons KS-100R Add Quotation goot QUICK-HEAT SOLDERI"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Products and services Business areas: Warehouse A"
+        }
+      ]
+    },
+    {
+      "asin": "B09GTRVJQM",
+      "product_name": "Air Purifier",
+      "verified_product_title": "Levoit Air Purifiers for Bedroom Home Pets Dorm Room, Small Air Purifiers",
+      "posts": [
+        {
+          "title": "Is An Air Purifier Worth It? A Buyer's Assessment",
+          "url": "https://www.honesttrove.com/2026/11/is-air-purifier-worth-it-buyers.html",
+          "published": "2026-11-23T07:24:10.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.iship.me",
+          "title": "Levoit Air Purifiers for Bedroom Home Pets Dorm Room, Small Air Purifi — iShip",
+          "url": "https://www.iship.me/shop/p/43ca94ef-64bf-45d3-85bb-322c8394edfb",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Levoit Air Purifiers for Bedroom Home Pets Dorm Room, Small Air Purifiers ## About this item It's AHAM VERIFIDE certified, meaning its air-cleaning performance has been independently tested, and its Pre-Filter plus Main Filter combo captures dust, pet dander, hair, and fine particles while helping tone down smoke and odors. It runs quietly (27-45dB), includes a sleep mode and auto-off display, and has a small tray "
+        },
+        {
+          "domain": "expertbeacon.com",
+          "title": "Best Air Purifiers for Dorm Room (2026) | Expertbeacon Essen | Expertbeacon Essentials",
+          "url": "https://expertbeacon.com/essentials/top/air-purifiers/best-air-purifiers-for-dorm-room",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Air Purifiers for Dorm Room (2026) | Expertbeacon Essen | Expertbeacon Essentials Top 4 recommended products for \"Best Air Purifiers for Dorm Room\". LEVOIT Air Purifiers for Bedroom Home Dorm, AHAM Verified, 3-in-1 Filter Cleaner With Aroma Pad, Filters Smoke, Allergens, Pet Dander, Odor, Dust, Office, Desktop, Core Mini-P, White. Afloia Air Purifiers for Home Bedroom Large Room Up to 1076 Ft², 3-Stage Fi"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Levoit Indonesia",
+          "url": "https://tavily.com/knowledge/company/l8H5I1iKRYDI",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Levoit Indonesia ID: l8H5I1iKRYDI Website: www.levoit.id Headquarters: Jakarta Utara, DKI Jakarta, Indonesia LinkedIn: www.linkedin.com/company/levoitindonesia · 513 followers Industry: Retail Appliances, Electrical, and Electronic Equipment Company type: Privately Held Business model: B2C SaaS: no Social profiles: www.facebook.com/levoit.indonesia, www.instagram.com/levoit_indonesia Description: Levoit is a compan"
+        }
+      ]
+    },
+    {
+      "asin": "B09W9HV6MN",
+      "product_name": "View Ab Roller on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Home Fitness Gear: 3 Picks Compared Honestly",
+          "url": "https://www.honesttrove.com/2026/11/best-home-fitness-gear-3-picks-compared.html",
+          "published": "2026-11-15T07:45:57.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "gofitstrength.com",
+          "title": "AB Roller Manufacturer & Factory - Gofitstrength",
+          "url": "https://gofitstrength.com/product-category/ab-roller-manufacturer",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: AB Roller Manufacturer & Factory - Gofitstrength AB Elbow Support Roller Core Trainer. AB Roller with Elbow Support. Abdominal Exercise AB Roller For Men and Women Abdominal Exercise Roller AB Wheel. Abdominal Roller And Pad Knee Mat. Detachable AB Roller with Foam Padding. Elbow Support Automatic Rebound AB Roller Fitness Abdominal AB Roller Women. Foldable ABS Plastic Exercise Abdominal 4 Wheel AB Roller Mus"
+        },
+        {
+          "domain": "gofitstrength.com",
+          "title": "AB Roller Manufacturer & Factory - Gofitstrength",
+          "url": "https://gofitstrength.com/de/produktkategorie/ab-roller-manufacturer",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: AB Roller Manufacturer & Factory - Gofitstrength Abdominal Exercise AB Roller For Men and Women Bauchmuskeltraining Roller AB Wheel. Abdominal Roller And Pad Knee Mat. Detachable AB Roller with Foam Padding Elbow Support Automatic Rebound AB Roller Fitness Abdominal AB Roller Frauen. Foldable ABS Plastic Exercise Abdominal 4 Wheel AB Roller Muscle Kneeling Pad Custom Abdominal Wheel AB Rollers Pedal Puller AB "
+        },
+        {
+          "domain": "www.einpresswire.com",
+          "title": "B Futurist appointed as official distributor for Lador Rotterdam, Netherlands",
+          "url": "https://www.einpresswire.com/article/891703544/b-futurist-appointed-as-official-distributor-for-lador-rotterdam-netherlands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# B Futurist appointed as official distributor for Lador Rotterdam, Netherlands We will integrate La'dor into our logistics and sales systems to facilitate market entry and regional availability.” [...] ROTTERDAM, SOUTH HOLLAND, NETHERLANDS, February 12, 2026 /EINPresswire.com/ -- B Futurist, a global brand partner based in Rotterdam, has signed an official distribution agreement with La'dor, a Korean haircare manufa"
+        },
+        {
+          "domain": "www.einpresswire.com",
+          "title": "B Futurist appointed as official distributor for Lador Rotterdam, Netherlands",
+          "url": "https://www.einpresswire.com/article-print/891703544/b-futurist-appointed-as-official-distributor-for-lador-rotterdam-netherlands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# B Futurist appointed as official distributor for Lador Rotterdam, Netherlands We will integrate La'dor into our logistics and sales systems to facilitate market entry and regional availability.” [...] ROTTERDAM, SOUTH HOLLAND, NETHERLANDS, February 12, 2026 /EINPresswire.com/ -- B Futurist, a global brand partner based in Rotterdam, has signed an official distribution agreement with La'dor, a Korean haircare manufa"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "natlawreview.com",
+          "title": "B Futurist appointed as official distributor for Lador Rotterdam",
+          "url": "https://natlawreview.com/press-releases/b-futurist-appointed-official-distributor-lador-rotterdam-netherlands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# B Futurist appointed as official distributor for Lador Rotterdam, Netherlands Press Release Date 02-12-2026 A Display of the Top Stock-Keeping Unit of the brand La'dor: Damage Protector Acid Shampoo, Wonder Hair Oil, Wonder Tear Treatment, and Perfumed Hair Oil. Featured top SKUs from La’dor B Futurist signs official distribution deal with La'dor, expanding Korean haircare across Europe through structured B2B rollo"
+        },
+        {
+          "domain": "teslamotorsclub.com",
+          "title": "Vendor - System Motorsports - Authorized Master Distributor + Retailer for Rays Engineering / Volk Racing / Advan / BBS / Work / SSR - Official Product Thread | Tesla Motors Club",
+          "url": "https://teslamotorsclub.com/tmc/threads/system-motorsports-authorized-master-distributor-retailer-for-rays-engineering-volk-racing-advan-bbs-work-ssr-official-product-thread.267888",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "IMG_3250 2.JPG IMG_1921 2.JPG IMG_3890.JPG IMG_1898 2.JPG IMG_4039.JPG [...] We are authorized in-house stockists of the very products we work with, and work directly with the manufacturer and US distributor to provide availability and stellar service to both our retailer and wholesale clients. We offer fulfillment and will-call services and are headquarted in the San Francisco Bay Area, and serve all 50 states + int"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Products and services Business areas: Warehouse A"
+        }
+      ]
+    },
+    {
+      "asin": "B09WZ748K1",
+      "product_name": "View Tweezers on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Personal Care Shortlist: 3 Options, Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/personal-care-shortlist-3-options-trade.html",
+          "published": "2026-11-21T23:23:33.855-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "tweezerman.com",
+          "title": "Tweezerman | Award-Winning Tweezers & Expert Beauty Tools",
+          "url": "https://tweezerman.com",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Solutions for you ## For shaping & styling brows › For shaping & styling brows ### For lifting & defining lashes › For lifting & defining lashes ### For healthy & strong nails › For healthy & strong nails ### For clear & more radiant skin › For clear & more radiant skin ## THE GLOW OF THE HOLIDAY SEASON… Discover our limited-edition Holiday Collection in rich, evening-inspired hues, perfect for gifting or adding to"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] Social profiles: www.facebook.com/amazon, www.twitte"
+        }
+      ]
+    },
+    {
+      "asin": "B09ZRQKGQ3",
+      "product_name": "Key Holder",
+      "verified_product_title": "Lwenki Key Holder for Wall, Decorative Key and Mail Holder with Shelf Has Large Key Hooks for Bags, Coats – Paulownia Wood Key Hanger with Mounting Hardware (9.8”W x 6.7”H x 4.2”D) (Brown)",
+      "posts": [
+        {
+          "title": "Is A Key Holder Worth It for Small Entryways? The Honest Answer",
+          "url": "https://www.honesttrove.com/2026/11/is-key-holder-worth-it-for-small.html",
+          "published": "2026-11-17T01:46:03.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": []
+    },
+    {
+      "asin": "B0BQCWH5KF",
+      "product_name": "View Impact Driver on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Power Tools for Curved Cuts: 3 Picks, Ranked by What Matters",
+          "url": "https://www.honesttrove.com/2026/11/best-power-tools-for-curved-cuts-3.html",
+          "published": "2026-11-23T05:26:04.458-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.homedepot.com",
+          "title": "DEWALT 20V MAX XR Cordless Brushless 1/4 in. 3-Speed Impact ...",
+          "url": "https://www.homedepot.com/p/DEWALT-20V-MAX-XR-Cordless-Brushless-1-4-in-3-Speed-Impact-Driver-Tool-Only-DCF845B/325543967",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "This 20V MAX XR 1/4 in. Impact Driver is lightweight yet powerful with a brushless motor that delivers 1,825 in./lbs. of maximum torque to drive large diameter"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "The New DEWALT DCF845 Impact Driver Is Pretty Sweet!",
+          "url": "https://www.youtube.com/watch?v=-X_GNvfea9I",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The New DEWALT DCF845 Impact Driver Is Pretty Sweet! BEST DEAL - DEWALT 20V MAX XR 1/4\" Impact Driver Kit DCF845D1E1 - [...] ## Transcript I want something a little bit more of a nose out front I don't really like that all the time my finger is right there and not that it's a big deal it works great if you're in tight places but if you're slamming and jamming things around I don't really need my finger that close t"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Products and services Business areas: Warehouse A"
+        }
+      ]
+    },
+    {
+      "asin": "B0BQLLB61B",
+      "product_name": "View USB C Hub on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "USB C Hub or USB Charger? The Honest Comparison",
+          "url": "https://www.honesttrove.com/2026/11/usb-c-hub-or-usb-charger-honest.html",
+          "published": "2026-11-24T05:23:10.018-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "bigbangprice.com",
+          "title": "Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display, 1 x Powered USB-C 5Gbps & 2×Powered USB-A 3.0 5Gbps Data Ports for MacBook Pro, MacBook Air, Dell and More (B0BQLLB61B | BigBangPrice | Amazon Price Tracker & History Charts - B",
+          "url": "https://bigbangprice.com/product/B0BQLLB61B",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display, 1 x Powered USB-C 5Gbps & 2×Powered USB-A 3.0 5Gbps Data Ports for MacBook Pro, MacBook Air, Dell and More (B0BQLLB61B | BigBangPrice | Amazon Price Tracker & History Charts - BigBangPrice"
+        },
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Anker 332 USB-C Hub (5-in-1)",
+          "url": "https://camelcamelcamel.com/product/B0CMT18QZX",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Anker 332 USB-C Hub (5-in-1)"
+        },
+        {
+          "domain": "worldpass.m.manufacturer.globalsources.com",
+          "title": "China Usb C Hub Offered by China Manufacturer - Dongguan World Pass Industrial Co.,ltd",
+          "url": "https://worldpass.m.manufacturer.globalsources.com/showroom_6008853278003/usb-c-hub_15645-1.htm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: China Usb C Hub Offered by China Manufacturer - Dongguan World Pass Industrial Co.,ltd Dongguan World Pass Industrial Co.,LTD. Retailer, Agent, Distributor, Exporter, Importer, Manufacturer, Online Seller, Other. Asia, Australasia, Central/South America, Eastern Europe, North America, Western Europe. Main Products: Universal laptop docking stations, HDMI cable assemblies, USB C hubs, USB adapters, USB C to HDM"
+        },
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts | camelcamelcamel.com",
+          "url": "https://camelcamelcamel.com/product/B0BQLLB61B",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display ## Amazon Price History This is our record of Amazon price changes for Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display (B0BQLLB61B) since we began monitoring it on on Mar 12, 2023. [...] | Price Type | Lowest Ever | Highest Ever | Current + | Average | |---|---|---|---|---| | Amazon | $17.99 (Dec 01, 2026) | $34.99 (Jan 27, 2024) | $19.99 ("
+        },
+        {
+          "domain": "www.basenor.com",
+          "title": "Tesla Releases Official USB Hub for Model 3 & Y: What to Know",
+          "url": "https://www.basenor.com/blogs/news/tesla-releases-official-usb-hub-for-model-3-y-what-to-know",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 📊 What Changed | Category | Before | After | |---|---|---| | Official USB hub availability | Third-party only | Official Tesla shop listing | | Compatibility assurance | Varies by manufacturer | Tesla-verified for Model 3 & Y | | Interior fit | Approximate, varies | Designed to OEM spec | | Purchase channel | Amazon, eBay, specialty retailers | Tesla shop (direct) | [...] # Why This Actually Matters The Model 3 Hig"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Products and services Business areas: Warehouse A"
+        }
+      ]
+    },
+    {
+      "asin": "B0BRLFBZCK",
+      "product_name": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+      "verified_product_title": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+      "posts": [
+        {
+          "title": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB) Review: What I Would Check",
+          "url": "https://www.honesttrove.com/2026/12/babylisspro-barberology-fx3.html",
+          "published": "2026-12-05T14:03:43.413-08:00"
+        }
+      ],
+      "external_summary": "MULTIPLE_EXTERNAL_IN_STOCK_SIGNALS",
+      "positive_external_domains": [
+        "joesbeauty.com",
+        "www.babylisspro.com"
+      ],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "manuals.plus",
+          "title": "BaBylissPRO Barberology FX3 Double Foil Shaver FXX3SB ...",
+          "url": "https://manuals.plus/asin/B0BRLFBZCK",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The BaBylissPRO Barberology FX3 Double Foil Shaver FXX3SB is a professional-grade electric shaver designed for precise and close shaving. It features an"
+        },
+        {
+          "domain": "www.babylisspro.com",
+          "title": "BaBylissPRO FX3 Professional High Speed Foil Shaver",
+          "url": "https://www.babylisspro.com/fx3-professional-high-speed-foil-shaver/FXX3SB.html",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "BARBER TOOLS # BaBylissPRO® FX3 Professional High Speed Foil Shaver FXX3SB $124.99 The FX3 Collection is the 3rd generation of European design, High Torque Brushless motor products from BaBylissPRO. Every item features advanced high-torque brushless engines, ultra-sleek ergonomic European housings, and a unique embedded carbon texture grip surface. Buy now, pay later. No fees. Learn more Pay in 3 installments of $41."
+        },
+        {
+          "domain": "joesbeauty.com",
+          "title": "FX3 Professional High Speed Foil Shaver by BabylissPRO FXX3SB | Joes Beauty",
+          "url": "https://joesbeauty.com/fx3-professional-high-speed-foil-shaver-by-babylisspro-fxx3sb-134845.html",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# BabylissPro Barberology FX3 High Speed Foil Shaver FXX3SB Special Price $83.99 Regular Price $119.99 In stock SKU 134845 The FX3 Collection is the 3rd Generation of European Design, High Torque Brushless Motor Products from BaBylissPRO.. Every Item Features Advanced High-Torque Brushless Engines, Ultra-Sleek Ergonomic European Housings, and a Unique Embedded Carbon Texture Grip Surface, Universal USB-C Charging (Co"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "BaByliss",
+          "url": "https://tavily.com/knowledge/company/FyuDdo5tEoaT",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# BaByliss ID: FyuDdo5tEoaT Website: www.babyliss.com Headquarters: Boulogne-Billancourt, Île-de-France LinkedIn: www.linkedin.com/company/babyliss · 22,198 followers Industry: Appliances, Electrical, and Electronics Manufacturing Industry codes: SIC 51, 512, NAICS 42, 424 Company type: Privately Held Founded: 1960 Business model: B2C SaaS: no [...] Description: BaByliss is a leading manufacturer of hair dryers, styl"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Which shaver is the best? 👀 Comparing Babyliss Pro FXONE FX02 FX3 Shavers",
+          "url": "https://www.youtube.com/watch?v=t7Zp8qIjrFM",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Which shaver is the best? 👀 Comparing Babyliss Pro FXONE FX02 FX3 Shavers ## Transcript and then the double foil up top it does have the same double foil pretty much from here up it is exactly the same as the rest of these it is a part of the FX1 system so we have the removable battery and it works with all of our FX1 tools it does have a lock and an unlock here on the back that allows you to Pivot the head so that"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Shaibaan's Hot lather Barber Services@ Barberology",
+          "url": "https://tavily.com/knowledge/company/hUWYJPleHEEl",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Shaibaan's Hot lather Barber Services@ Barberology ID: hUWYJPleHEEl Website: www.my-site-108277.square.site Headquarters: San Francisco, California, United States LinkedIn: www.linkedin.com/company/shaibaan%27s-hot-lather-barber-services-barberology · 1 followers Business model: B2B SaaS: no ## Products and services Business areas: Software Development, Web Development Products: Custom Software Development, Web App"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Dynasty College of Cosmetology and Barberology",
+          "url": "https://tavily.com/knowledge/company/d6tmjNz5V9fZ",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dynasty College of Cosmetology and Barberology ID: d6tmjNz5V9fZ Website: www.dynastycollege.net Headquarters: Tupelo, Mississippi, United States LinkedIn: www.linkedin.com/company/dynasty-college-of-cosmetology-and-barberology · 4 followers Business model: B2C SaaS: no Social profiles: www.facebook.com/dynastycollege/?hc_ref=arq_wcf0fcz4zwxe4sxugj1omzydd9rqkdvgzuzgw4mtuynu9jth0m0qypqdquayzzg&fref=nf&__tn__=kch-r, w"
+        }
+      ]
+    },
+    {
+      "asin": "B0BVV8MTX9",
+      "product_name": "View Yarn on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Crafts & Hobbies: 3 Candidates Judged on the Same Criteria",
+          "url": "https://www.honesttrove.com/2026/11/crafts-hobbies-3-candidates-judged-on.html",
+          "published": "2026-11-24T03:24:13.099-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.sullivansintl.com",
+          "title": "Top 10 Best-Selling Yarn on Amazon (September 2026) | Wholesale & Factory Alternatives | Sullivans International",
+          "url": "https://www.sullivansintl.com/blog/amazon-best-sellers/yarn-amazon-best-sellers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "| Rank | Product | Material | Weight | Amazon Alt | |---|---|---|---|---| | #6 | SXH1616 | 100 | 100 gram = 170 meters | Factory Alt → | | #7 | Bulky Chenille Yarn M2512 | 100 | 100 gram = 100 meters | Factory Alt → | | #8 | Chunky Chenille Yarn M2515 | 100 | 250 gram = 25 meters | Factory Alt → | | #9 | Premium Baby Cake Yarn-1 | 100 | 300 gram = 540 meters | Factory Alt → | | #10 | Soft Baby Yarn M2501 | 100 | 50 g"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Products and services Business areas: Warehouse A"
+        }
+      ]
+    },
+    {
+      "asin": "B0BWPJDQB1",
+      "product_name": "Dr. Dennis Gross DRx SpectraLite EyeCare Max Pro LED Device",
+      "verified_product_title": "Dr. Dennis Gross DRx SpectraLite EyeCare Max Pro LED Device",
+      "posts": [
+        {
+          "title": "Dr. Dennis Gross DRx SpectraLite EyeCare Max Pro LED Device for Buyers Comparing Targeted At-ho",
+          "url": "https://www.honesttrove.com/2026/12/dr-dennis-gross-drx-spectralite-eyecare.html",
+          "published": "2026-12-03T03:24:54.390-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "cultbeauty.com",
+          "title": "Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device | Cult Beauty",
+          "url": "https://cultbeauty.com/p/dr-dennis-gross-skincare-drx-spectralite-eyecare-max-pro-device/14895531?rctxt=default",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device | Cult Beauty Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device Image 1. Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device Image 1. # Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device. eyecare max pro targets key concerns around the expressive eye area. image 5, clinical proof, 97% showed visible improveme"
+        },
+        {
+          "domain": "www.lookfantastic.com",
+          "title": "Dr Dennis Gross Skincare DRx SpectraLite LED EyeCare Max Pro Device | LOOKFANTASTIC",
+          "url": "https://www.lookfantastic.com/p/dr-dennis-gross-skincare-drx-spectralite-eyecare-max-pro-device/14895531",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Dr Dennis Gross Skincare DRx SpectraLite LED EyeCare Max Pro Device | LOOKFANTASTIC Order by 1AM tonight for Next Day Delivery Download our App 12-months Premier Delivery - Only £5.95! Dr Dennis Gross Skincare DRx SpectraLite LED EyeCare Max Pro Device Image 1. # Dr Dennis Gross Skincare DRx SpectraLite LED EyeCare Max Pro Device. ## An LED eye mask designed to reduce the appearance of fine lines around the en"
+        },
+        {
+          "domain": "www.lookfantastic.ae",
+          "title": "Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device | LOOKFANTASTIC",
+          "url": "https://www.lookfantastic.ae/p/dr-dennis-gross-skincare-drx-spectralite-eyecare-max-pro-device/14895531",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device | LOOKFANTASTIC Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device Image 1. # Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device. Image 1, how to choose your LEF DRX spectralite. face ware pro best for acne and all over lines and wrinkles. eyecare max pro targets key concerns around the expressive eye area. image 2, what "
+        },
+        {
+          "domain": "cultbeauty.co.uk",
+          "title": "Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device | Cult Beauty",
+          "url": "https://cultbeauty.co.uk/p/dr-dennis-gross-skincare-drx-spectralite-eyecare-max-pro-device/14895531?rctxt=default",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device | Cult Beauty Order by 1am and receive tomorrow 15% off your app order Sign up for email exclusives Earn Cult Status Points. Get up to 15% OFF your first haul with code FIRST15. Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device Image 1. # Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device. Image 1, how to choose your LEF"
+        },
+        {
+          "domain": "www.cultbeauty.co.uk",
+          "title": "Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device | Cult Beauty",
+          "url": "https://www.cultbeauty.co.uk/p/dr-dennis-gross-skincare-drx-spectralite-eyecare-max-pro-device/14895531",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device | Cult Beauty Order by 1am and receive tomorrow 15% off your app order Sign up for email exclusives Earn Cult Status Points. Get up to 15% OFF your first haul with code FIRST15. Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device Image 1. # Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device. Image 1, how to choose your LEF"
+        },
+        {
+          "domain": "www.cultbeauty.co.uk",
+          "title": "Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device | Cult Beauty",
+          "url": "https://www.cultbeauty.co.uk/p/dr-dennis-gross-skincare-drx-spectralite-eyecare-max-pro-device/14895531?rctxt=default",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device | Cult Beauty Order by 1am and receive tomorrow 15% off your app order Sign up for email exclusives Earn Cult Status Points. Get up to 15% OFF your first haul with code FIRST15. Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device Image 1. # Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device. Image 1, how to choose your LEF"
+        },
+        {
+          "domain": "cultbeauty.co.uk",
+          "title": "Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device | Cult Beauty",
+          "url": "https://cultbeauty.co.uk/p/dr-dennis-gross-skincare-drx-spectralite-eyecare-max-pro-device/14895531",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device | Cult Beauty Order by 1am and receive tomorrow 15% off your app order Sign up for email exclusives Earn Cult Status Points. Get up to 15% OFF your first haul with code FIRST15. Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device Image 1. # Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device. Image 1, how to choose your LEF"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Dr. Dennis Gross Skincare",
+          "url": "https://tavily.com/knowledge/company/lf7sOYLBdV3i",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Skincare ID: lf7sOYLBdV3i Website: www.drdennisgross.com Legal name: Dr. Dennis Gross Skincare™ LLC Headquarters: New York, United States LinkedIn: www.linkedin.com/company/dr--dennis-gross-skincare · 43,039 followers Industry: Personal Care Product Manufacturing Industry codes: SIC 51, 512, NAICS 44, 446 Company type: Privately Held Parent company: Shiseido Co., Ltd (corp.shiseido.com) Business mo"
+        }
+      ]
+    },
+    {
+      "asin": "B0C4HKXGQJ",
+      "product_name": "Jump Rope",
+      "verified_product_title": "Jump Rope, Tangle-Free Rapid Speed Jumping Rope Cable with Ball Bearings for Women, Men, and Kids, Adjustable Steel Jump Rope with Foam Handles for Home Gym Exercise Fitness Workout Equipment & Slim Body",
+      "posts": [
+        {
+          "title": "Jump Rope Review: Who It Is For and Who Should Skip It",
+          "url": "https://www.honesttrove.com/2026/11/jump-rope-review-who-it-is-for-and-who.html",
+          "published": "2026-11-16T23:44:18.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Why I Love This Jump Rope - Loocio Adjustable & Tangle-Free",
+          "url": "https://www.youtube.com/watch?v=PqrfEaMGUQs",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Why I Love This Jump Rope - Loocio Adjustable & Tangle-Free Jump Rope, Tangle-Free Rapid Speed Jumping Rope Cable with Ball Bearings for Women, Men, and Kids, Adjustable Steel Jump Rope Workout with Foam Handles for Fitness, Home Exercise & Slim Body - #Ad Sponsored Link - Amazon Affiliate Link - I make a small commission when this product or a similar item is purchased using this link) Check out my store on Amazon"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Jump Rope, Tangle-Free Rapid Speed Jumping Rope Cable ... - eBay",
+          "url": "https://www.ebay.com/itm/146563875019",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "It supports fast jumps while protecting you from any potential tangles, satisfying your needs for safety and convenience at the same time. Ergonomic Foam"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Tangle-Free Speed Jump Rope with Ball Bearings - YouTube",
+          "url": "https://www.youtube.com/watch?v=XSrdl4hmOrk",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Buy Here: https://link.amazon/B08FlyiTS Looking for a reliable Jump Rope for Home Workout and Fitness? Check out this adjustable speed jump"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Jump Rope, Tangle-Free Rapid Speed Jumping Rope Cable with ...",
+          "url": "https://www.walmart.com/ip/Jump-Rope-Tangle-Free-Rapid-Speed-Jumping-Rope-Cable-Ball-Bearings-Women-Men-Kids-Adjustable-Steel-Jump-Rope-Foam-Handles-Home-Gym-Exercise-Fitness-W/21225853001?classType=REGULAR",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "2-in-1 Counting Jump Rope with Dual Modes – Comes with regular steel wire rope and 60mm gravity rubber balls. Switch between corded and cordless skipping freely"
+        },
+        {
+          "domain": "www.gosupps.com",
+          "title": "Loocio Tangle-Free Speed Jump Rope Black - GoSupps.com",
+          "url": "https://www.gosupps.com/jump-rope-tangle-free-rapid-speed-jumping-rope-cable-with-ball-bearings-for-women-men-and-kids-adjustable-steel-jump-rope-workout-with-foam-handles-for-fitness-home-exercise-slim-body-black.html",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Lightweight, portable jump rope with ergonomic foam handles and high-quality ball bearings for smooth, tangle-free fitness workouts and weight loss."
+        },
+        {
+          "domain": "www.aliexpress.com",
+          "title": "The New Jump Rope Steel Wire Skipping Exercise Adjustable ...",
+          "url": "https://www.aliexpress.com/item/1005007010551154.html",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "This jump rope is made of steel wire and coated with strong PVC material, which is durable even after long workouts. The adjustable length design. Suitable for"
+        }
+      ]
+    },
+    {
+      "asin": "B0CDF3MQKG",
+      "product_name": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Stone)",
+      "verified_product_title": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Stone)",
+      "posts": [
+        {
+          "title": "Best DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Stone) for Bu",
+          "url": "https://www.honesttrove.com/2026/12/best-dermaflash-dermapore-ultrasonic-2.html",
+          "published": "2026-12-06T14:04:14.937-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "lovelyskin.com",
+          "title": "DERMAFLASH DERMAPORE+ Ultrasonic Pore Extractor + Skincare Infuser | LovelySkin",
+          "url": "https://lovelyskin.com/o/dermaflash-dermapore-ultrasonic-pore-extractor-skincare-infuser",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Today's Special Offer: 20% off Bright New Year Sale + Free $10 SkinMedica Gift Shop Now. ## Your cart is empty. Log in to see your cart items. Free U.S. Shipping, No Minimums. # DERMAFLASH DERMAPORE+ Ultrasonic Pore Extractor & Skincare Infuser. Special Offer: 20% Off Most Brands During Our Bright New Year Sale + Free $10 SkinMedica Neck Correct Cream Gift! * Great for all skin types. Free U.S. Shipping + 2% Back in "
+        },
+        {
+          "domain": "lovelyskin.com",
+          "title": "DERMAFLASH DERMAPORE+ Ultrasonic Pore Extractor + Skincare Infuser | LovelySkin",
+          "url": "https://lovelyskin.com/o/dermaflash-dermapore-ultrasonic-pore-extractor-skincare-infuser?select=41431",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Today's Special Offer: 20% off Bright New Year Sale + Free $10 SkinMedica Gift Shop Now. ## Your cart is empty. Log in to see your cart items. Free U.S. Shipping, No Minimums. # DERMAFLASH DERMAPORE+ Ultrasonic Pore Extractor & Skincare Infuser. Special Offer: 20% Off Most Brands During Our Bright New Year Sale + Free $10 SkinMedica Neck Correct Cream Gift! * Great for all skin types. Free U.S. Shipping + 2% Back in "
+        },
+        {
+          "domain": "lovelyskin.com",
+          "title": "DERMAFLASH DERMAPORE+ Ultrasonic Pore Extractor + Skincare Infuser | LovelySkin",
+          "url": "https://lovelyskin.com/o/dermaflash-dermapore-ultrasonic-pore-extractor-skincare-infuser?select=43670",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Today's Special Offer: 20% off Bright New Year Sale + Free $10 SkinMedica Gift Shop Now. ## Your cart is empty. Log in to see your cart items. Free U.S. Shipping, No Minimums. # DERMAFLASH DERMAPORE+ Ultrasonic Pore Extractor & Skincare Infuser. Special Offer: 20% Off Most Brands During Our Bright New Year Sale + Free $10 SkinMedica Neck Correct Cream Gift! * Great for all skin types. Free U.S. Shipping + 2% Back in "
+        },
+        {
+          "domain": "www.lovelyskin.com",
+          "title": "DERMAFLASH DERMAPORE+ Ultrasonic Pore Extractor + Skincare Infuser | LovelySkin",
+          "url": "https://www.lovelyskin.com/o/dermaflash-dermapore-ultrasonic-pore-extractor-skincare-infuser?select=41432",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Today's Special Offer: 20% off Bright New Year Sale + Free $10 SkinMedica Gift Shop Now. ## Your cart is empty. Log in to see your cart items. Free U.S. Shipping, No Minimums. # DERMAFLASH DERMAPORE+ Ultrasonic Pore Extractor & Skincare Infuser. Special Offer: 20% Off Most Brands During Our Bright New Year Sale + Free $10 SkinMedica Neck Correct Cream Gift! * Great for all skin types. Free U.S. Shipping + 2% Back in "
+        },
+        {
+          "domain": "lovelyskin.com",
+          "title": "DERMAFLASH DERMAPORE+ Ultrasonic Pore Extractor & Skincare Infuser",
+          "url": "https://lovelyskin.com/layout/quickshoppartial/dermaflash-dermapore-ultrasonic-pore-extractor-skincare-infuser?RefreshOnAddToCart=False&selectedItemId=41431",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "DERMAFLASH DERMAPORE+ Ultrasonic Pore Extractor + Skincare Infuser. 3.6 of 5 stars. Disabled Option - Blush-new Value Photo Disabled Option - Peach Fuzz Value Photo Disabled Option - Pop Value Photo Disabled Option - Blue Value Photo Disabled Option - Stone Value Photo. Free U.S. Shipping + 2% Back in Rewards."
+        },
+        {
+          "domain": "tavily.com",
+          "title": "DERMAFLASH",
+          "url": "https://tavily.com/knowledge/company/HipSCppzI6Z1",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# DERMAFLASH ID: HipSCppzI6Z1 Website: www.dermaflash.com Legal name: DDKarma, LLC Headquarters: Chicago, Illinois, United States LinkedIn: www.linkedin.com/company/dermaflash · 2,325 followers Industry: Personal Care Product Manufacturing Industry codes: SIC 51, 512, NAICS 42, 424 Company type: Privately Held Founded: 2016 Business model: B2C, B2B SaaS: no [...] Description: DERMAFLASH is a company that creates a fl"
+        },
+        {
+          "domain": "www.sephora.com",
+          "title": "DERMAPORE+™ Ultrasonic Pore Extractor + Skincare Infuser - DERMAFLASH | Sephora",
+          "url": "https://www.sephora.com/product/dermaflash-dermapore-tm-ultrasonic-pore-extractor-skincare-infuser-P513245?icid2=seop_1_title&skuId=2788701",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: DERMAPORE+™ Ultrasonic Pore Extractor + Skincare Infuser - DERMAFLASH | Sephora"
+        },
+        {
+          "domain": "lovelyskin.com",
+          "title": "LovelySkin™: Top Rated Skin Care, Hair Care & Beauty Products",
+          "url": "https://lovelyskin.com/o/dermaflash-dermapore-ultrasonic-pore-extractor-skincare-infuser?select=41433",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Top-rated products ## 30% off most brands Cyber week Sale The savings continue! Enjoy 30% off and receive a free $198 SkinMedica The Growth Factor Authority Set with $200 purchase. Shop Now ## Shop by category ## Top picks ## Reviews from our community 232,000+ Product Reviews from Verified Customers 557,400+ Bizrate Reviews 29,000+ Google Customer Reviews Customer Care Representative [...] # Questions? We'll help yo"
+        }
+      ]
+    },
+    {
+      "asin": "B0CDF3T3JS",
+      "product_name": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
+      "verified_product_title": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
+      "posts": [
+        {
+          "title": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush) Buying Guid",
+          "url": "https://www.honesttrove.com/2026/12/dermaflash-dermapore-ultrasonic-2-in-1.html",
+          "published": "2026-12-07T14:03:46.451-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Dermaflash DERMAPORE+",
+          "url": "https://www.youtube.com/watch?v=mlKe0Bnaeyg",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dermaflash DERMAPORE+ Dermaflash DERMAPORE+ Ultrasonic Pore Extractor + Skincare Infuser Set ________________________ ➫ Instagram: / beautystylelist ➫ TikTok / beautystylelist ➫ Enter my Giveaway: _________________________ Shop here: New + improved! Deep clean, unclog pores and infuse your favorite skincare. Boosted Ultrasonic speed + next-gen Ionic technology easily and painlessly extract dirt, oil and blackheads."
+        },
+        {
+          "domain": "dermaflash.com",
+          "title": "DERMAPORE+ – Dermaflash",
+          "url": "https://dermaflash.com/pages/dermaporeplus",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# WHAT IS ULTRASONIC PORE EXTRACTION? ## UNCLOG PORES INSTANTLY ## UNCLOG PORES INSTANTLY This safe + gentle treatment uses Ultrasonic Vibrations to loosen and extract pore-clogging dirt, oil + debris. # DERMAPORE+ ## Instant, Clinically Proven Results - Deep cleans + unclogs pores - Removes dirt, oil + blackheads - Visibly reduces pore size - Extracts without irritation - Infuses skincare actives [...] # Pore Myths:"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "DERMAFLASH",
+          "url": "https://tavily.com/knowledge/company/HipSCppzI6Z1",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# DERMAFLASH ID: HipSCppzI6Z1 Website: www.dermaflash.com Legal name: DDKarma, LLC Headquarters: Chicago, Illinois, United States LinkedIn: www.linkedin.com/company/dermaflash · 2,325 followers Industry: Personal Care Product Manufacturing Industry codes: SIC 51, 512, NAICS 42, 424 Company type: Privately Held Founded: 2016 Business model: B2C, B2B SaaS: no [...] Description: DERMAFLASH is a company that creates a fl"
+        },
+        {
+          "domain": "dermaflash.com",
+          "title": "DERMAPORE+ And Serum Set - Dermaflash",
+          "url": "https://dermaflash.com/products/dermapore-and-serum-set",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "This 2-piece set includes our DERMAPORE+ Ultrasonic Pore Extractor and HYDRAFLASH Active Cocooning Serum to boost and extend your clear, glowing results. It's"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Dermapore How To Video | DERMAFLASH",
+          "url": "https://www.youtube.com/watch?v=LHxlL5Uf6SA",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dermapore How To Video / DERMAFLASH Get your questions answered in this Dermapore how to video. DERMAPORE is a unique 2-in-1 ultrasonic device that helps unclog pores and infuse your favorite skincare. In Extract Mode, DERMAPORE deep cleans your pores by removing dirt, oil, and blackheads. Also, in Infuse Mode, DERMAPORE enhances the absorption of active ingredients in your favorite serums and moisturizers to insta"
+        },
+        {
+          "domain": "dermaflash.com",
+          "title": "DERMAPORE+ Deep Cleaning Device – Dermaflash",
+          "url": "https://dermaflash.com/products/dermaporeplus",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "DERMAPORE+ - LIMITED EDITION! Starlight | DERMAPORE+ device in StarlightDERMAPORE+ - LIMITED EDITION! Starlight | DERMAPORE+ device in StarlightDERMAPORE+ - LIMITED EDITION! Starlight | DERMAPORE+ device in StarlightDERMAPORE+ - LIMITED EDITION! Starlight | DERMAPORE+ device in StarlightDERMAPORE+ - LIMITED EDITION! Starlight | DERMAPORE+ device in StarlightDERMAPORE+ - LIMITED EDITION! Starlight | DERMAPORE+ device "
+        }
+      ]
+    },
+    {
+      "asin": "B0CDW6J1W8",
+      "product_name": "View Personal Blender on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Blender vs Personal Blender: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/blender-vs-personal-blender-deciding.html",
+          "published": "2026-11-13T03:42:40.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Best Personal Blenders 2026: Stop Wasting Money on the Wrong One",
+          "url": "https://www.youtube.com/watch?v=r0Y4_BY936Y",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Best Personal Blenders 2026: Stop Wasting Money on the Wrong One Looking for the best personal blender in 2026? We tested nearly 20 personal blenders — from $30 budget picks to $100+ premium models — to find the ones that are actually worth your money. Every personal blender went through 4 real kitchen tests: protein shakes, frozen fruit smoothies, green smoothies, and ice crushing. No brand deals. No free samples."
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] Social profiles: www.facebook.com/amazon, www.twitte"
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
