@@ -164,9 +164,16 @@
     "verified_at": "2026-11-06T02:08:06Z"
   },
   "food storage containers": {
-    "asin": "B08ZK5WDWN",
-    "title": "Vtopmart Airtight Food Storage Containers with Lids, 24 pcs, Black",
-    "verified_at": "2026-11-06T02:08:11Z"
+    "asin": "B08NDJNDNY",
+    "parent_asin": "B08NDJNDNY",
+    "title": "Airtight Food Storage Containers Set, 14 PCS Kitchen Storage Containers with Lids for Flour, Sugar and Cereal, Plastic Dry Food Canisters for Pantry Organization and Storage",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796812090,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-09T10:28:10Z"
   },
   "tea infuser": {
     "asin": "B0B5ZTZL6G",
@@ -977,13 +984,16 @@
     "verified_at": "2026-12-06T18:22:36Z"
   },
   "screwdriver set": {
-    "asin": "B0FNBV7NG7",
-    "parent_asin": "B0FNBV7NG7",
-    "title": "Magnetic Screwdriver Set with Case, All-in-One Repair Tool Kit for Everyday Home Fixes, Furniture Assembly & Electronics Repair, Precision Screwdrivers, Bits & Flexible Shaft",
+    "asin": "B0C38R84Q8",
+    "parent_asin": "B0C38R84Q8",
+    "title": "RC Car Repair Work Stand Repair Tool Set 360 Degree Rotation and 523PCS RC Screws Kit & RC Screwdrivers and Screws Pallet for 1/8 1/10 1/12 1/16 1/18 RC Crawler Truck Buggy Vehicle Scale Accessories",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795385881,
+    "stock_checked_at": 1796811999,
     "stock_source": "apify",
-    "verified_at": "2026-11-22T22:20:14Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-09T10:26:39Z"
   },
   "tool set": {
     "asin": "B0GR9NLSQZ",
@@ -1558,13 +1568,16 @@
     "verified_at": "2026-12-07T10:20:53Z"
   },
   "drip irrigation kit": {
-    "asin": "B0GKYHVDNQ",
-    "parent_asin": "B0GKYHVDNQ",
-    "title": "RAINPOINT Easy-Setup Solar Drip Irrigation System Outdoor & Indoor, Automatic Plant Waterer Device Kit Beginner-Friendly Garden Raised Bed Grow Tent Water 10-15 Plants",
+    "asin": "B0HG8KSKHJ",
+    "parent_asin": "B0HG8KSKHJ",
+    "title": "Automatic Plant Waterer for Indoor Plants, Drip Irrigation Kit for 15 Plant",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515472,
+    "stock_checked_at": 1796811959,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:21:58Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-09T10:25:59Z"
   },
   "derma roller": {
     "asin": "B00JDI2ER2",
@@ -1705,13 +1718,16 @@
     "verified_at": "2026-11-23T22:21:54Z"
   },
   "heat gun": {
-    "asin": "B086WH19WH",
-    "parent_asin": "B086WH19WH",
-    "title": "SEEKONE Heat Gun 1800W with 1112℉&752℉ 2 Temperature Settings for Crafting",
+    "asin": "B078S5QMFG",
+    "parent_asin": "B078S5QMFG",
+    "title": "SEEKONE 1800W Heat Gun Variable Temp 122℉-1202℉ for Crafts, Shrink Wrap",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795472069,
+    "stock_checked_at": 1796812101,
     "stock_source": "apify",
-    "verified_at": "2026-11-23T22:21:54Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-09T10:28:21Z"
   },
   "impact driver": {
     "asin": "B0BQCWH5KF",
@@ -2065,16 +2081,16 @@
     "verified_at": "2026-12-06T18:22:46Z"
   },
   "cordless drill": {
-    "asin": "B0HJ81SRXQ",
-    "parent_asin": "B0HJ81SRXQ",
-    "title": "21V Cordless Drill, Multifunctional Impact Driver, 60Nm Torque, 2 Batteries",
+    "asin": "B0CC1RHJY1",
+    "parent_asin": "B0CC1RHJY1",
+    "title": "Power Drill Cordless: DEKOPRO Cordless Drill 20V Electric Power Drills Set Tool Drills Cord-less Set with Battery and Charger",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796581375,
+    "stock_checked_at": 1796811990,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-06T18:22:55Z"
+    "verified_at": "2026-12-09T10:26:30Z"
   },
   "massage ball": {
     "asin": "B0F2J4FT7Z",
@@ -2365,16 +2381,16 @@
     "verified_at": "2026-12-08T18:30:24Z"
   },
   "kids water bottle": {
-    "asin": "B0GMYB3XPG",
-    "parent_asin": "B0GMYB3XPG",
-    "title": "Simple Modern Kids Water Bottle & Toddler Cup | 14oz | Dinosaur",
+    "asin": "B0BQVDXN4S",
+    "parent_asin": "B0BQVDXN4S",
+    "title": "Ello Emma 14oz Insulated Stainless Kids Water Bottle with Straw, Lilac/Cashmere",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796754641,
+    "stock_checked_at": 1796812129,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-08T18:30:41Z"
+    "verified_at": "2026-12-09T10:28:49Z"
   },
   "stick vacuum": {
     "asin": "B0HGXLZ3L6",
@@ -2387,5 +2403,113 @@
     "price_checked_at": null,
     "price_source": null,
     "verified_at": "2026-12-08T18:31:16Z"
+  },
+  "socket set": {
+    "asin": "B0FCSKZJ2J",
+    "parent_asin": "B0FCSKZJ2J",
+    "title": "46PCS Socket Ratchet Wrench Set, 1/4 Inch Drive, Red",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796812008,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-09T10:26:48Z"
+  },
+  "work light": {
+    "asin": "B0DNQDQ5RK",
+    "parent_asin": "B0DNQDQ5RK",
+    "title": "21000 Lumens LED Work Light with Stand for Job Sites and Garages",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796812020,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-09T10:27:00Z"
+  },
+  "garden trowel": {
+    "asin": "B01MUXL5V8",
+    "parent_asin": "B01MUXL5V8",
+    "title": "Fiskars 3-Piece Garden Hand Tools Set w/Trowel, Transplanter & Cultivator",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796812044,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-09T10:27:24Z"
+  },
+  "raised garden bed": {
+    "asin": "B0GQRTC4RL",
+    "parent_asin": "B0GQRTC4RL",
+    "title": "Land Guard 2 Pack 4×2×1ft Galvanized Raised Garden Bed Outdoor, Heavy Duty Bottomless Metal Raised Planter Box for Vegetables, Flowers, Herbs, Backyard Patio Gardening, Silver",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796812055,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-09T10:27:35Z"
+  },
+  "coffee grinder": {
+    "asin": "B00018RRRK",
+    "parent_asin": "B00018RRRK",
+    "title": "Cuisinart Supreme Grind Electric Burr Coffee Grinder, 18 Settings, DBM-8P1",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796812072,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-09T10:27:52Z"
+  },
+  "electric kettle": {
+    "asin": "B0C5Z8VCHX",
+    "parent_asin": "B0C5Z8VCHX",
+    "title": "Chefman Electric Kettle, 1.8L 1500W, Hot Water Boiler, Removable Lid for Easy Cleaning, Auto Shut Off, Boil-Dry Protection, Stainless Steel Filter, BPA Free, Borosilicate Glass Electric Tea Kettle",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796812081,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-09T10:28:01Z"
+  },
+  "building blocks": {
+    "asin": "B0GLNF9Q2J",
+    "parent_asin": "B0GLNF9Q2J",
+    "title": "National Geographic Kids Jumbo Foam Building Blocks 30-Piece Set",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796812118,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-09T10:28:38Z"
+  },
+  "toddler learning tower": {
+    "asin": "B0FMRDDRZK",
+    "parent_asin": "B0FMRDDRZK",
+    "title": "labebe Toddler Standing Tower for 12M+, Montessori Foldable Learning Standing Tower with Blackboard, Anti-tip Structure Design,Wooden Kitchen Step Helper Stool for 1-3 Year Old Boy Girl Gift",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796812141,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-09T10:29:01Z"
+  },
+  "box grater": {
+    "asin": "B0CLB61K3H",
+    "parent_asin": "B0CLB61K3H",
+    "title": "Cheese Grater With Container Box Grater Stainless Steel Kitchen Black",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796812149,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-09T10:29:09Z"
   }
 }

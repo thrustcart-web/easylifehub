@@ -3,97 +3,38 @@
   "count": 100,
   "posts": [
     {
-      "slug": "review-anker-737-power-bank-24k-b79629541495",
-      "title": "Before You Buy Anker 737 Power Bank 24K: The Honest Version",
-      "meta_description": "Evaluating the Anker 737 Power Bank 24K requires checking confirmed output limits, physical dimensions, and device compatibility for your specific gear.",
+      "slug": "review-alastin-skincare-ha-immerse-hyaluronic-a-c355d2fc9f8d",
+      "title": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz) Explained: What You ",
+      "meta_description": "Discover what the ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz) offers, its benefits, usage tips, and key checks before you buy.",
       "template": "review",
-      "niche": "portable power",
-      "keyword": "Anker 737 Power Bank 24K",
+      "niche": "beauty & skincare",
+      "keyword": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz)",
       "labels": [
         "Reviews",
-        "Portable Power"
-      ],
-      "source": "ai:gemini",
-      "provider": "gemini",
-      "words": 706,
-      "items": [
-        {
-          "name": "Anker 737 Power Bank 24K",
-          "asin": "B09VPHVT2Z",
-          "asin_verified": false,
-          "verified_product_title": "Anker 737 Power Bank (PowerCore 24K), 24,000mAh 3-Port Portable Charger with 140W Output, Smart Digital Display",
-          "search_term": "Anker 737 Power Bank 24K PowerCore 24K",
-          "url": "",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515372,
-          "parent_asin": "B09VPHVT2Z"
-        }
-      ],
-      "html_file": "review-anker-737-power-bank-24k-b79629541495.html",
-      "layout_version": 4,
-      "draft": false,
-      "product_links_verified": false,
-      "review_required": true,
-      "products_audited_at": 1795515513,
-      "stock_check_max_age_seconds": 86400,
-      "editorial_review_required": false,
-      "product_review_required": true
-    },
-    {
-      "slug": "review-babylisspro-barberology-fx3-professional-053c2cfea756",
-      "title": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB) Review: What I Would Check",
-      "meta_description": "A detailed look at the BaBylissPRO Barberology FX3 Double Foil Shaver, its features, setup, maintenance and who it fits, plus key checks before purchase.",
-      "template": "review",
-      "niche": "personal care",
-      "keyword": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
-      "labels": [
-        "Reviews",
-        "Personal Care"
+        "Beauty & Skincare"
       ],
       "source": "ai:groq",
       "provider": "groq",
-      "words": 975,
+      "words": 733,
       "selection_policy_version": 2,
       "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
-      "cluster_id": "personal-care-fxx3sb",
-      "cluster_name": "personal care | (fxx3sb)",
+      "cluster_id": "beauty-skincare-1-oz",
+      "cluster_name": "beauty & skincare | (1 oz)",
       "cluster_role": "individual-product-review",
       "search_intent": "commercial-investigation",
-      "research_sources": [
-        {
-          "matched_product": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
-          "source_title": "BaBylissPRO FX3 Cord/Cordless Double Foil Shaver Model FXX3S ...",
-          "source_domain": "babylisspro.com",
-          "source_url": "https://babylisspro.com/on/demandware.static/-/Sites-master-us-babylisspro/default/dw35a89625/manuals/FXX3S%20IB-17245.pdf",
-          "source_type": "independent-reference"
-        },
-        {
-          "matched_product": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
-          "source_title": "BaBylissPRO FX3 Professional High Speed Foil Shaver",
-          "source_domain": "www.babylisspro.com",
-          "source_url": "https://www.babylisspro.com/fx3-professional-high-speed-foil-shaver/FXX3SB.html",
-          "source_type": "independent-reference"
-        },
-        {
-          "matched_product": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
-          "source_title": "BaBylissPRO FX3 Cord/Cordless Double Foil Shaver - Manuals.plus",
-          "source_domain": "manuals.plus",
-          "source_url": "https://manuals.plus/m/d623c3b45ef8fa09226520b5211394b4448bfff76dc6a629a23098b956abf640",
-          "source_type": "independent-reference"
-        }
-      ],
-      "research_note_count": 3,
-      "faq_count": 5,
+      "research_sources": [],
+      "research_note_count": 0,
+      "faq_count": 4,
       "selection_priority": 200,
       "items": [
         {
-          "name": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
-          "asin": "B0BRLFBZCK",
+          "name": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz)",
+          "asin": "B0G4Q5285V",
           "asin_verified": true,
-          "verified_product_title": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
-          "parent_asin": "B0BRLFBZCK",
+          "verified_product_title": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz)",
+          "parent_asin": "B0G4Q5285V",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796480084,
+          "stock_checked_at": 1796811811,
           "stock_source": "manual",
           "price_usd": null,
           "price_checked_at": 0,
@@ -103,54 +44,16 @@
           "strict_asin": true,
           "manual_verified": true,
           "selection_priority": 200,
-          "search_term": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
-          "url": "https://www.amazon.com/dp/B0BRLFBZCK?tag=hotr0e-20"
+          "search_term": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz)",
+          "url": "https://www.amazon.com/dp/B0G4Q5285V?tag=hotr0e-20"
         }
       ],
-      "html_file": "review-babylisspro-barberology-fx3-professional-053c2cfea756.html",
+      "html_file": "review-alastin-skincare-ha-immerse-hyaluronic-a-c355d2fc9f8d.html",
       "layout_version": 4,
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
       "review_required": false
-    },
-    {
-      "slug": "review-car-seat-647b74f77791",
-      "title": "Car Seat for Apartment Living: Which Specs Actually Change Anything",
-      "meta_description": "Choosing a car seat for apartment living requires checking swivel dimensions, harness fit, and portability. Here is what to evaluate before buying.",
-      "template": "review",
-      "niche": "baby & kids",
-      "keyword": "car seat for apartment living",
-      "labels": [
-        "Reviews",
-        "Baby & Kids"
-      ],
-      "source": "ai:gemini",
-      "provider": "gemini",
-      "words": 665,
-      "items": [
-        {
-          "name": "Car Seat",
-          "asin": "B0FZ8R67R2",
-          "asin_verified": false,
-          "verified_product_title": "OBS Style Car Racing Seats Reclinable Low Back Bucket Seats w Sliders 1Pair",
-          "parent_asin": "B0FZ8R67R2",
-          "availability_type": "UNKNOWN",
-          "stock_checked_at": 1795515513,
-          "search_term": "car seat for apartment living",
-          "url": "",
-          "stock_source": "apify"
-        }
-      ],
-      "html_file": "review-car-seat-647b74f77791.html",
-      "layout_version": 4,
-      "draft": false,
-      "product_links_verified": false,
-      "editorial_review_required": false,
-      "review_required": true,
-      "product_review_required": true,
-      "products_audited_at": 1795515513,
-      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-coffee-canister-1a804dc1169a",
@@ -1071,6 +974,67 @@
       "product_review_required": false,
       "products_audited_at": 1795515513,
       "stock_check_max_age_seconds": 86400
+    },
+    {
+      "slug": "review-drybar-buttercup-blow-dryer-8b9b1bf92611",
+      "title": "Before You Buy Drybar Buttercup Blow Dryer: The Honest Version",
+      "meta_description": "Find out if the Drybar Buttercup Blow Dryer fits your styling needs, its key claims, what to verify, and who should consider it before you purchase.",
+      "template": "review",
+      "niche": "hair styling",
+      "keyword": "Drybar Buttercup Blow Dryer",
+      "labels": [
+        "Reviews",
+        "Hair Styling"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 794,
+      "selection_policy_version": 2,
+      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+      "cluster_id": "hair-styling-dryer",
+      "cluster_name": "hair styling | dryer",
+      "cluster_role": "individual-product-review",
+      "search_intent": "commercial-investigation",
+      "research_sources": [
+        {
+          "matched_product": "Drybar Buttercup Blow Dryer",
+          "source_title": "Drybar Buttercup Blow Dryer | bluemercury",
+          "source_domain": "www.youtube.com",
+          "source_url": "https://www.youtube.com/watch?v=MJjgiHohKMo",
+          "source_type": "independent-reference"
+        }
+      ],
+      "research_note_count": 1,
+      "faq_count": 4,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Drybar Buttercup Blow Dryer",
+          "asin": "B00N94TC44",
+          "asin_verified": true,
+          "verified_product_title": "Drybar Buttercup Blow Dryer",
+          "parent_asin": "B00N94TC44",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796811819,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 10.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Drybar Buttercup Blow Dryer",
+          "url": "https://www.amazon.com/dp/B00N94TC44?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-drybar-buttercup-blow-dryer-8b9b1bf92611.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
     },
     {
       "slug": "review-drybar-the-double-shot-blow-dryer-brush-97dac496b53c",
@@ -3846,6 +3810,59 @@
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": false
+    },
+    {
+      "slug": "review-sunday-riley-genes-lactic-treatment-cf0723d233f6",
+      "title": "Sunday Riley Genes Lactic Treatment Review: What I Would Check Before Buying",
+      "meta_description": "Review of Sunday Riley Genes Lactic Treatment serum, covering its purpose, routine integration, packaging, and checks before buying to see if it fits your skin.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "Sunday Riley Genes Lactic Treatment",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 726,
+      "selection_policy_version": 2,
+      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+      "cluster_id": "beauty-skincare-treatment",
+      "cluster_name": "beauty & skincare | treatment",
+      "cluster_role": "individual-product-review",
+      "search_intent": "commercial-investigation",
+      "research_sources": [],
+      "research_note_count": 0,
+      "faq_count": 3,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Sunday Riley Genes Lactic Treatment",
+          "asin": "B0037LRZHA",
+          "asin_verified": true,
+          "verified_product_title": "Sunday Riley Genes Lactic Treatment",
+          "parent_asin": "B0037LRZHA",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796811942,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 0.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Sunday Riley Genes Lactic Treatment",
+          "url": "https://www.amazon.com/dp/B0037LRZHA?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-sunday-riley-genes-lactic-treatment-cf0723d233f6.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
     },
     {
       "slug": "review-t3-aire-360-ceramic-air-styler-blowout-s-8f8080f9a796",

@@ -1,0 +1,61 @@
+{
+  "slug": "review-drybar-buttercup-blow-dryer-8b9b1bf92611",
+  "title": "Before You Buy Drybar Buttercup Blow Dryer: The Honest Version",
+  "meta_description": "Find out if the Drybar Buttercup Blow Dryer fits your styling needs, its key claims, what to verify, and who should consider it before you purchase.",
+  "template": "review",
+  "niche": "hair styling",
+  "keyword": "Drybar Buttercup Blow Dryer",
+  "labels": [
+    "Reviews",
+    "Hair Styling"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 794,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "hair-styling-dryer",
+  "cluster_name": "hair styling | dryer",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [
+    {
+      "matched_product": "Drybar Buttercup Blow Dryer",
+      "source_title": "Drybar Buttercup Blow Dryer | bluemercury",
+      "source_domain": "www.youtube.com",
+      "source_url": "https://www.youtube.com/watch?v=MJjgiHohKMo",
+      "source_type": "independent-reference"
+    }
+  ],
+  "research_note_count": 1,
+  "faq_count": 4,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "Drybar Buttercup Blow Dryer",
+      "asin": "B00N94TC44",
+      "asin_verified": true,
+      "verified_product_title": "Drybar Buttercup Blow Dryer",
+      "parent_asin": "B00N94TC44",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796811819,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 10.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "Drybar Buttercup Blow Dryer",
+      "url": "https://www.amazon.com/dp/B00N94TC44?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-drybar-buttercup-blow-dryer-8b9b1bf92611.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}
