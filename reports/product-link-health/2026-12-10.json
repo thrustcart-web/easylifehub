@@ -1,0 +1,1191 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2026-12-10",
+  "created_at": "2026-12-10T18:34:44.634203+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 97,
+  "unique_products_found": 79,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 0,
+  "external_out_of_stock_signals": 1,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B0F9Z3H6YG",
+      "product_name": "TV",
+      "verified_product_title": "INSIGNIA 24” Class F20 Series LED HD Smart Fire TV, Voice Remote with Alexa, Free & Live TV",
+      "posts": [
+        {
+          "title": "Does Input Lag Matter in A TV? An Honest Look",
+          "url": "https://www.honesttrove.com/2026/11/does-input-lag-matter-in-tv-honest-look.html",
+          "published": "2026-11-21T09:22:47.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "slickdeals.net",
+          "title": "INSIGNIA 32\" Class 720p F20 Series LED HD Smart Fire TV, Voice Remote with Alexa, Free & Live TV $69.99 shipped AMAZON - 2026-01-21",
+          "url": "https://slickdeals.net/f/19126048-insignia-32-class-720p-f20-series-led-hd-smart-fire-tv-voice-remote-with-alexa-free-live-tv-69-99-shipped-amazon",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "INSIGNIA 32\" Class 720p F20 Series LED HD Smart Fire TV, Voice Remote with Alexa, Free & Live TV $69.99 shipped AMAZON. # INSIGNIA 32\" Class 720p F20 Series LED HD Smart Fire TV, Voice Remote with Alexa, Free & Live TV $69.99 shipped AMAZON. 12,696 Deal Posts 24,270 Comments Posts76,810 Reputation Points1,951 Votes Submitted. Model: INSIGNIA 32\" Class F20 Series LED HD Smart Fire TV with Alexa Voice Remote (NS-32F201"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "INSIGNIA Shoes | Apparel",
+          "url": "https://tavily.com/knowledge/company/kk3BcP5AcmRw",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# INSIGNIA Shoes / Apparel ID: kk3BcP5AcmRw Website: www.insignia.com.pk Legal name: Blue Insignia Ltd Headquarters: Lahore, Punjab, Pakistan LinkedIn: www.linkedin.com/company/insignia-shoes-apparel · 27,159 followers Industry: Retail Industry codes: SIC 51, 513, NAICS 44, 448 Company type: Self-Owned Founded: 2011 Business model: B2C SaaS: no [...] ## Products and services Business areas: Luxury Fashion Retail, Foo"
+        }
+      ]
+    },
+    {
+      "asin": "B0FNBV7NG7",
+      "product_name": "View Screwdriver Set on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Power Tools Roundup: 3 Picks With the Trade-Offs Stated",
+          "url": "https://www.honesttrove.com/2026/11/power-tools-roundup-3-picks-with-trade.html",
+          "published": "2026-11-13T09:44:19.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.alibaba.com",
+          "title": "Screwdriver Set Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/screwdriver-set-suppliers_4.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Screwdriver Set Suppliers, Manufacturer, Distributor, Factories, Alibaba : key screwdriver Suppliers torx **screwdriver set** Suppliers new screwdriver Suppliers folding **screwdriver set** Suppliers set screwdriver Suppliers magnetic **screwdriver set** Suppliers cnc screwdriver Suppliers precision **screwdriver set** Suppliers bit screwdriver Suppliers More...;). Suppliers › Tools › Hand Tools › Screwdriver "
+        },
+        {
+          "domain": "www.szbesttool.com",
+          "title": "Electric Screwdriver Set China Factory, Electric Screwdriver Set Manufacturer, Electric Screwdriver Set Distributor, Electric Screwdriver Set Wholesalers",
+          "url": "https://www.szbesttool.com/products/Electric-Screwdriver-Set-BST-9955B.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Adjustable Torque Screwdriver Set Mobile Phone Repair Tools Screwdrivers BST-9908 manufacturer China Tools Factory Repair Tools Manufacturer Adjustable Torque Screwdriver Set Mobile Phone Repair Tools Screwdrivers BST-9908 China China Pricision Repair Tools Manufacturer Mobile Repair Muli Funtional and Combinable Manual Pen Carving Kinfe Set BST-85 manufacturer China Pricision Repair Tools Manufacturer Mobile Repair "
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "12 Screwdriver Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/12-screwdriver-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: 12 Screwdriver Suppliers, Manufacturer, Distributor, Factories, Alibaba"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Cordless Electric Screwdriver Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/cordless-electric-screwdriver-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Cordless Electric Screwdriver Suppliers, Manufacturer, Distributor, Factories, Alibaba"
+        },
+        {
+          "domain": "www.gearplant.com",
+          "title": "\"Helium 10 Keyword Research 2026 Heated Apparel Amazon (Wholesale Buyer-Retailer View)\" - heated Clothing Manufacturer",
+          "url": "https://www.gearplant.com/helium-10-keyword-research-2026-heated-apparel-amazon-wholesale-buyer-retailer-view-2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Helium 10 Keyword Research 2026 for Heated Apparel Amazon: Wholesale Buyer-Retailer Playbook ## The 8-Cluster Keyword Density Architecture for the Wholesale Buyer Cluster 2 (manufacturer) is embedded in title + bullet 1 — the wholesale buyer writes “Manufactured by Vietnam OEM Factory with NNN Agreement” in bullet 1 to signal wholesale-buyer sourcing intent. Cluster 3 (OEM) is embedded in title + bullet 5 — the who"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Products and services Business areas: Warehouse A"
+        }
+      ]
+    },
+    {
+      "asin": "B0FQM6QB48",
+      "product_name": "How to Set Up a Monitor Arm: Screen Height, Viewing Distance, and Desk Position",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "How to Set Up a Monitor Arm: Screen Height, Viewing Distance, and Desk Position",
+          "url": "https://www.honesttrove.com/2026/11/how-to-set-up-monitor-arm-screen-height.html",
+          "published": "2026-11-16T01:45:11.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "ergozenithguide.com",
+          "title": "Monitor Height and Distance: 8 Proven Rules for Best Vision",
+          "url": "https://ergozenithguide.com/monitor-height-and-distance",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Monitor Height and Distance: 8 Proven Rules for Best Screen Position & Lighting ## Monitor Arms Versus Monitor Stands for Monitor Height and Distance Manufacturer example · monitor arm ### Ergotron LX Desk Monitor Arm (45-241-224) Ergotron’s product documentation lists the 45-241-224 configuration with a 3.2–11.3 kg (7–25 lbs) monitor load range, 75 × 75 mm and 100 × 100 mm VESA patterns, 33 cm vertical lift, and a"
+        },
+        {
+          "domain": "onkron.us",
+          "title": "Monitor Height in the Office: How to Set Up an Ergonomic Workspace – Onkron US",
+          "url": "https://onkron.us/blogs/onkron-articles/monitor-height-in-the-office-how-to-set-up-an-ergonomic-workspace",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Monitor Height in the Office: How to Set Up an Ergonomic Workspace ## How to Adjust Your Monitor: Step-by-Step Guide It is best to begin with your chair and sitting position rather than adjusting the monitor first. 6. Position the monitor approximately an arm’s length away, then fine-tune the distance based on the screen size and text readability. 7. Tilt the monitor slightly to reduce reflections and glare. 8. Mak"
+        },
+        {
+          "domain": "www.humanex.uk",
+          "title": "How to set the ideal viewing distance and height for your monitor",
+          "url": "https://www.humanex.uk/blogs/news/how-to-set-the-ideal-viewing-distance-and-height-for-your-monitor",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Introduction - Core Value Proposition: This article provides a set of precise formulas rooted in ergonomics and visual health to guide you in setting the ideal viewing distance, height, and tilt angle customized for your body and screen size. - Tool Emphasis: We will stress that achieving these precise, repeatable adjustments is impossible with bulky, fixed-height factory stands, making a high-quality, fully articu"
+        },
+        {
+          "domain": "eurekaergonomic.com",
+          "title": "How Desk Depth Affects Monitor Viewing Distance & Ergonomics",
+          "url": "https://eurekaergonomic.com/blogs/eureka-ergonomic-blog/desk-depth-monitor-viewing-distance-ergonomics",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Advanced Setups and Solutions ## The Power of Monitor Arms An adjustable monitor arm is one of the single most impactful ergonomic investments you can make. By decoupling the display from its stock factory stand, a monitor arm gives you independent control over height, depth, and tilt. On a 36-inch deep desk, a monitor arm allows you to effortlessly pull the screen forward to an exact 28-inch viewing distance for t"
+        },
+        {
+          "domain": "eezee.sg",
+          "title": "Startech ARMPIVOTHDB Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size - Eezee",
+          "url": "https://eezee.sg/product/startech-armpivothdb-desk-mounting-monitor-arm-for-1-x-screen-34in-screen-size-c4eb94184c",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Startech ARMPIVOTHDB Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size - Eezee Search Keyword, Item or Model. Startech ARMPIVOTHDB Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size. Startech ARMPIVOTHDB Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size. ### **Startech ARMPIVOTHDB Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size**. This desk-mount monitor arm makes it easy t"
+        },
+        {
+          "domain": "eezee.sg",
+          "title": "Startech ARMTRIO Desk Mounting Monitor Arm for 3 X Screen, 27in Screen Size - Eezee",
+          "url": "https://eezee.sg/product/startech-armtrio-desk-mounting-monitor-arm-for-3-x-screen-27in-screen-size-fe2d2c4495",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Startech ARMTRIO Desk Mounting Monitor Arm for 3 X Screen, 27in Screen Size - Eezee Search Keyword, Item or Model. Startech ARMTRIO Desk Mounting Monitor Arm for 3 X Screen, 27in Screen Size. Startech ARMTRIO Desk Mounting Monitor Arm for 3 X Screen, 27in Screen Size. ### **Startech ARMTRIO Desk Mounting Monitor Arm for 3 X Screen, 27in Screen Size**. Create the ultimate ergonomic workstation and free up desk "
+        },
+        {
+          "domain": "eezee.sg",
+          "title": "Startech ARMPIVSTND Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size - Eezee",
+          "url": "https://eezee.sg/product/startech-armpivstnd-desk-mounting-monitor-arm-for-1-x-screen-34in-screen-size-5c65050ee2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Startech ARMPIVSTND Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size - Eezee Search Keyword, Item or Model. Startech ARMPIVSTND Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size. Startech ARMPIVSTND Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size. ### **Startech ARMPIVSTND Desk Mounting Monitor Arm for 1 X Screen, 34in Screen Size**. The adjustable monitor stand lets you mount a d"
+        },
+        {
+          "domain": "screenresolutionchecker.com",
+          "title": "Monitor Desk Depth Calculator vs Desk Height Calculator",
+          "url": "https://screenresolutionchecker.com/monitor-desk-depth-fit-calculator",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Monitor Desk Depth Calculator vs Desk Height Calculator ## Interactive Tool Stand depth varies a lot by monitor model and is easy to get wrong — check your monitor's spec sheet for an exact figure if you have it. Leaving the field blank uses a rough estimate based on screen diagonal instead. Screen setback is the distance from the desk's back edge to the screen face with your stand or arm in place (a monitor arm ca"
+        }
+      ]
+    },
+    {
+      "asin": "B0FS1JXJZJ",
+      "product_name": "View Table Lamp on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "3 Home Decor Picks Reviewed Against the Criteria That Matter",
+          "url": "https://www.honesttrove.com/2026/11/3-home-decor-picks-reviewed-against.html",
+          "published": "2026-11-17T05:42:37.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] Social profiles: www.facebook.com/amazon, www.twitte"
+        }
+      ]
+    },
+    {
+      "asin": "B0FW493N2S",
+      "product_name": "Paper Shredder",
+      "verified_product_title": "Bonsaii 240-Sheet Auto Feed Micro Cut Heavy Duty Paper Shredder for Office",
+      "posts": [
+        {
+          "title": "Paper Shredder Explained: What You Are Really Paying For",
+          "url": "https://www.honesttrove.com/2026/11/paper-shredder-explained-what-you-are.html",
+          "published": "2026-11-22T03:22:45.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.ebay.com",
+          "title": "Bonsaii 240-Sheet Auto Feed Micro Cut Heavy Duty Paper Shredder ...",
+          "url": "https://www.ebay.com/itm/800917057451",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Manufacturer bonsaii. Auto Feed Mode & Manual Feed Mode. Other Special Features of the Product Caster, Energy Saving Mode, Jam Proof, Quiet Operation."
+        },
+        {
+          "domain": "pricehistory.app",
+          "title": "Bonsaii 240-Sheet Auto Feed Micro Cut Heavy Duty Paper Shredder ...",
+          "url": "https://pricehistory.app/p/bonsaii-200-sheet-auto-feed-micro-cut-5XYdpHIm",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Bonsaii 240-Sheet Auto Feed Micro Cut Heavy Duty Paper Shredder for Office ; MRP, $349.99 ; Savings, $75.45 ; Discount, 21.55% ; Product Name"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Bonsaii",
+          "url": "https://tavily.com/knowledge/company/UN9Rz64DYHdx",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Bonsaii ID: UN9Rz64DYHdx Website: www.bonsaii.com Legal name: Bonsaii, Inc. Headquarters: Norcross, Georgia, United States LinkedIn: www.linkedin.com/company/bosen-electronics-inc · 23 followers Industry: Computers and Electronics Manufacturing Industry codes: SIC 59, 594, NAICS 45, 453 Company type: Privately Held Business model: B2B SaaS: no Social profiles: www.facebook.com/bonsaiiusa#, www.twitter.com/bonsaiiof"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Bonsaii Micro-Cut 200-Sheet Auto Feed Shredder, 60 Min/8 Gals Bin",
+          "url": "https://www.walmart.com/ip/Bonsaii-Commercial-Grade-200-Sheet-Auto-Feed-Micro-Cut-Paper-Shredder-60-Minute-8-Gals-Bin/19096105311",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Bonsaii 200-sheet micro-cut shredder with 60-minute continuous run, auto/manual modes, whisper-quiet operation, and a 8-gal bin for high-volume office"
+        },
+        {
+          "domain": "bonsaiishop.com",
+          "title": "Bonsaii Commercial Grade 200-Sheet AutoFeed Shredder 12-Sheet ...",
+          "url": "https://bonsaiishop.com/products/bonsaii-commercial-grade-200-sheet-autofeed-shredder-12-sheet-manual-micro-cut-shredder-black",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "✓ High Security P-4 Level: This heavy duty shredder shreds paper into 5/32\" x 15/32\" (4 x 12 mm) unreadable micro cut particles, ideal for destroying"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Review Bonsaii 200-Sheet Auto Feed Micro Cut Heavy Duty Paper ...",
+          "url": "https://www.youtube.com/watch?v=G4HPLUUIyYA",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Review Bonsaii 200-Sheet Auto Feed Micro Cut Heavy Duty Paper Shredder: - The Bonsaii C283-A has simplified shredding in my workspace."
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Bonsaii 110-Sheet Autofeed Heavy Duty Shredder | Demo And Review",
+          "url": "https://www.youtube.com/watch?v=VGxinTNP3Ok",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Bonsaii 110-Sheet Autofeed Heavy Duty Shredder / Demo And Review Buy on Amazon: The Bonsaii Paper Shredder offers both auto (110 sheets) and manual (12 sheets) shredding modes, capable of handling paper, mail, cards, and staples. It delivers P-4 level micro-cut security, shredding documents into tiny 5/32\" x 15/32\" pieces to protect your privacy. Designed for continuous use, it operates for 30 minutes (auto) or 10 "
+        }
+      ]
+    },
+    {
+      "asin": "B0G4Q5285V",
+      "product_name": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz) Explained: What You",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz) Explained: What You ",
+          "url": "https://www.honesttrove.com/2026/12/alastin-skincare-ha-immerse-hyaluronic_0867081910.html",
+          "published": "2026-12-09T14:22:34.688-08:00"
+        },
+        {
+          "title": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz) for Buyers Comparing",
+          "url": "https://www.honesttrove.com/2026/12/alastin-skincare-ha-immerse-hyaluronic.html",
+          "published": "2026-12-04T14:25:44.058-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "elementderm.com",
+          "title": "ALASTIN Skincare HA (Hyaluronic Acid) IMMERSE Serum",
+          "url": "https://elementderm.com/products/alastin-skincare-ha-hyaluronic-acid-immerse-serum",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Provides both instant & long lasting hydration. Helps to plump skin with higher HA. Prevents breakdown of HA to help the body preserve its natural HA."
+        },
+        {
+          "domain": "alastin.com",
+          "title": "HA IMMERSE Serum™ | Hyaluronic Acid Serum | ALASTIN Skincare®",
+          "url": "https://alastin.com/products/ha-immerse-serum",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# HA (Hyaluronic Acid) IMMERSE Serum™ ## KEY INGREDIENTS Octapeptide-45 icon Octapeptide-45 Helps the skin’s ability to naturally increase its own high-molecular hyaluronic acid production for long-term skin plumping, anti-aging, and hydration benefits. Silver Mushroom icon Silver Mushroom Extract Provides and encourages skin hydration. Hexapeptide-11 icon Hexapeptide-11 Helps prevent the production of enzymes that b"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Alastin Skincare HA Immerse Serum ( 1.0 fl.oz / 29.6 ml ... - eBay",
+          "url": "https://www.ebay.com/itm/336138320379",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Alastin HA Immerse Serum, a cutting-edge hyaluronic acid formula designed to instantly boost moisture levels while helping to support long-term skin hydration."
+        },
+        {
+          "domain": "artofskincare.com",
+          "title": "ALASTIN HA IMMERSE Serum | Hyaluronic Acid Peptide Serum",
+          "url": "https://artofskincare.com/products/alastin-ha-immerse-serum",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "A peptide-powered hyaluronic acid serum that hydrates instantly and helps skin rebuild its own HA for lasting plumpness."
+        },
+        {
+          "domain": "lovi.care",
+          "title": "Alastin Skincare HA Immerse Serum: Fit by Skin Type | Lovi",
+          "url": "https://lovi.care/skincare/p/alastin-skincare/ha-immerse-serum",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Offers moderate hydration for your oily skin, as glycerin and sodium hyaluronate provide moisturizing effects without adding excess oil."
+        },
+        {
+          "domain": "alastin.com",
+          "title": "Hyaluronic Acid & How It Benefits The Skin | ALASTIN Skincare | Alastin USA",
+          "url": "https://alastin.com/pages/hyaluronic-acid",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "You have no items in your bag When we think of “hyaluronic acid,” we typically think of a topical serum. But hyaluronic acid actually occurs naturally in your body. Classified as a humectant (a substance with the ability to retain moisture), hyaluronic acid plays a critical role in your health. The majority of hyaluronic acid, also known as “HA,” can be found in your skin where it helps maintain moisture and improve "
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Alastin Skincare, A Galderma Company",
+          "url": "https://tavily.com/knowledge/company/TnmDJWxu9uoZ",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Alastin Skincare, A Galderma Company ID: TnmDJWxu9uoZ Website: www.alastin.com Legal name: Alastin Skincare, Inc. Headquarters: Carlsbad, California, United States LinkedIn: www.linkedin.com/company/alastin-skincare-a-galderma-company · 279 followers Industry codes: SIC 28, 284, NAICS 32, 325 Company type: Private Parent company: Galderma S.A. (www.galderma.com/) Business model: B2C SaaS: no [...] Description: ALAS"
+        }
+      ]
+    },
+    {
+      "asin": "B0GKYHVDNQ",
+      "product_name": "Drip Irrigation Kit",
+      "verified_product_title": "RAINPOINT Easy-Setup Solar Drip Irrigation System Outdoor & Indoor, Automatic Plant Waterer Device Kit Beginner-Friendly Garden Raised Bed Grow Tent Water 10-15 Plants",
+      "posts": [
+        {
+          "title": "Before You Buy Drip Irrigation Kit for Beginners: Read This",
+          "url": "https://www.honesttrove.com/2026/11/before-you-buy-drip-irrigation-kit-for.html",
+          "published": "2026-11-22T01:23:44.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "greenstoreus.com",
+          "title": "RAINPOINT Easy-Setup Solar Drip Irrigation System Outdoor & Indoor, Au – Green Store",
+          "url": "https://greenstoreus.com/products/b0gkyhvdnq",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Skip to product information 1 / of 9 RainPoint # RAINPOINT Easy-Setup Solar Drip Irrigation System Outdoor & Indoor, Automatic Plant Waterer Device Kit Beginner-Friendly Garden Raised Bed Grow Tent Water 10-15 Plants ## RAINPOINT Easy-Setup Solar Drip Irrigation System Outdoor & Indoor, Automatic Plant Waterer Device Kit Beginner-Friendly Garden Raised Bed Grow Tent Water 10-15 Plants Regular price $65.69 USD Regular"
+        },
+        {
+          "domain": "www.ubuy.com.br",
+          "title": "RAINPOINT Easy-Setup Solar Drip Irrigation System Brazil | Ubuy",
+          "url": "https://www.ubuy.com.br/en/product/TYGWKDUVO-rainpoint-easy-setup-solar-drip-irrigation-system-outdoor-indoor-automatic-plant-waterer-device-kit-beginner-friendly-garden-raised-bed-grow",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: RAINPOINT Easy-Setup Solar Drip Irrigation System Brazil | Ubuy - RAINPOINT Easy-Setup Solar Drip Irrigation System Outdoor & Indoor, Automatic Plant Waterer Device Kit Beginner-Friendly Garden Raised Bed Grow. https://www.ubuy.com.br/en/deals/cyber-monday-deal-offers-sale. # RAINPOINT Easy-Setup Solar Drip Irrigation System Outdoor & Indoor, Automatic Plant Waterer Device Kit Beginner-Friendly Garden Raised B"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "RainPoint",
+          "url": "https://tavily.com/knowledge/company/Md1vPRHJXX9D",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# RainPoint ID: Md1vPRHJXX9D Website: www.rainpoint.com Headquarters: Walnut, California, United States LinkedIn: www.linkedin.com/company/rainpoint · 88 followers Industry: Farming Company type: Partnership Business model: B2C SaaS: no [...] Description: RainPoint is an online platform that provides drip irrigation complete kits, water savings, and the best irrigation Timer. [...] ## Products and services Business a"
+        }
+      ]
+    },
+    {
+      "asin": "B0GQLNKVYN",
+      "product_name": "View Dashboard Mat on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Which Car Accessories for Long Drives Is Right for You? 3 Compared",
+          "url": "https://www.honesttrove.com/2026/11/which-car-accessories-for-long-drives.html",
+          "published": "2026-11-17T03:44:59.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.gearplant.com",
+          "title": "\"Helium 10 Keyword Research 2026 Heated Apparel Amazon (Wholesale Buyer-Retailer View)\" - heated Clothing Manufacturer",
+          "url": "https://www.gearplant.com/helium-10-keyword-research-2026-heated-apparel-amazon-wholesale-buyer-retailer-view-2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Helium 10 Keyword Research 2026 for Heated Apparel Amazon: Wholesale Buyer-Retailer Playbook ## The 7-Step Wholesale Buyer-Retailer Pipeline for Helium 10 Keyword Research 2026 Heated Apparel Amazon Step 7 is Keyword Tracker daily monitoring. Once the Q4 hero-SKU listing goes live (week 0), the wholesale buyer monitors the 32-keyword 8-cluster rank movement daily. A 30-position drop in 7 days triggers a Scribbles r"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "www.waredock.com",
+          "title": "Retailer vs Wholesaler vs Distributor vs Reseller – What’s the Difference? - Waredock",
+          "url": "https://www.waredock.com/magazine/retailer-vs-wholesaler-vs-distributor-vs-reseller",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Retailer vs Wholesaler vs Distributor vs Reseller – What’s the Difference? For example, imagine a smartphone case: a factory manufactures it, a distributor buys a bulk lot directly from the factory, a wholesaler purchases smaller batches from that distributor, and finally a retailer (say, an Amazon seller or a Shopify store owner) buys from the wholesaler to sell individual cases to you, the customer. [...] ## What"
+        },
+        {
+          "domain": "www.einpresswire.com",
+          "title": "B Futurist appointed as official distributor for Lador Rotterdam, Netherlands",
+          "url": "https://www.einpresswire.com/article/891703544/b-futurist-appointed-as-official-distributor-for-lador-rotterdam-netherlands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# B Futurist appointed as official distributor for Lador Rotterdam, Netherlands We will integrate La'dor into our logistics and sales systems to facilitate market entry and regional availability.” [...] ROTTERDAM, SOUTH HOLLAND, NETHERLANDS, February 12, 2026 /EINPresswire.com/ -- B Futurist, a global brand partner based in Rotterdam, has signed an official distribution agreement with La'dor, a Korean haircare manufa"
+        },
+        {
+          "domain": "www.einpresswire.com",
+          "title": "B Futurist appointed as official distributor for Lador Rotterdam, Netherlands",
+          "url": "https://www.einpresswire.com/article-print/891703544/b-futurist-appointed-as-official-distributor-for-lador-rotterdam-netherlands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# B Futurist appointed as official distributor for Lador Rotterdam, Netherlands We will integrate La'dor into our logistics and sales systems to facilitate market entry and regional availability.” [...] ROTTERDAM, SOUTH HOLLAND, NETHERLANDS, February 12, 2026 /EINPresswire.com/ -- B Futurist, a global brand partner based in Rotterdam, has signed an official distribution agreement with La'dor, a Korean haircare manufa"
+        },
+        {
+          "domain": "natlawreview.com",
+          "title": "B Futurist appointed as official distributor for Lador Rotterdam",
+          "url": "https://natlawreview.com/press-releases/b-futurist-appointed-official-distributor-lador-rotterdam-netherlands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# B Futurist appointed as official distributor for Lador Rotterdam, Netherlands Press Release Date 02-12-2026 A Display of the Top Stock-Keeping Unit of the brand La'dor: Damage Protector Acid Shampoo, Wonder Hair Oil, Wonder Tear Treatment, and Perfumed Hair Oil. Featured top SKUs from La’dor B Futurist signs official distribution deal with La'dor, expanding Korean haircare across Europe through structured B2B rollo"
+        },
+        {
+          "domain": "teslamotorsclub.com",
+          "title": "Vendor - System Motorsports - Authorized Master Distributor + Retailer for Rays Engineering / Volk Racing / Advan / BBS / Work / SSR - Official Product Thread | Tesla Motors Club",
+          "url": "https://teslamotorsclub.com/tmc/threads/system-motorsports-authorized-master-distributor-retailer-for-rays-engineering-volk-racing-advan-bbs-work-ssr-official-product-thread.267888",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Below is a list of all of our in-stock sets catered for the Model 3, Model Y, Model S. For fitment consultation, product inquiries, and general questions regarding order status/availability, please reach out via PM or email/call directly. www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com Contact us for the full l"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Products and services Business areas: Warehouse A"
+        }
+      ]
+    },
+    {
+      "asin": "B0GR9NLSQZ",
+      "product_name": "View Tool Set on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Power Tools Roundup: 3 Picks With the Trade-Offs Stated",
+          "url": "https://www.honesttrove.com/2026/11/power-tools-roundup-3-picks-with-trade.html",
+          "published": "2026-11-13T09:44:19.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Products and services Business areas: Warehouse A"
+        },
+        {
+          "domain": "www.pinterest.com",
+          "title": "Dracubecca Closeup Monster High Doll | Monster high creepover draculaura, Monster high rebecca, Draculaura electrified",
+          "url": "https://www.pinterest.com/pin/518547344568849464",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Dracubecca Closeup Monster High Doll | Monster high creepover draculaura, Monster high rebecca, Draculaura electrified Skip to content Explore When autocomplete results are available use up and down arrows to review and enter to select. Touch device users, explore by touch or with swipe gestures. [...] Log in Sign up Visit Download image amazon.com Moonlight Jewel Draculaura In a freaky twist of adventure, some of th"
+        }
+      ]
+    },
+    {
+      "asin": "B0GSZLLR39",
+      "product_name": "View USB Charger on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "USB C Hub or USB Charger? The Honest Comparison",
+          "url": "https://www.honesttrove.com/2026/11/usb-c-hub-or-usb-charger-honest.html",
+          "published": "2026-11-24T05:23:10.018-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Products and services Business areas: Warehouse A"
+        }
+      ]
+    },
+    {
+      "asin": "B0GWCXW55N",
+      "product_name": "View Circular Saw on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Power Tools for Curved Cuts: 3 Picks, Ranked by What Matters",
+          "url": "https://www.honesttrove.com/2026/11/best-power-tools-for-curved-cuts-3.html",
+          "published": "2026-11-23T05:26:04.458-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.facebook.com",
+          "title": "Pro Tool Reviews on Facebook: \"We tested 12 flagship cordless circular saws to find the best of 2026. Hundreds of cuts, one winner.…\"",
+          "url": "https://www.facebook.com/protoolreviews/videos/we-tested-12-flagship-cordless-circular-saws-to-find-the-best-of-2026-hundreds-o/1011770624966663",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Pro Tool Reviews on Facebook: \"We tested 12 flagship cordless circular saws to find the best of 2026. Hundreds of cuts, one winner.…\" We tested 12 flagship cordless circular saws to find the best of 2026. Hundreds of cuts, one winner. Which brand are you betting on before the tests even start? #CircularSaw #PowerTools #Woodworking #Tooltesting #CordlessTools [...] - Author: Pro Tool Reviews - Posted: 2026-07-27T12:"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Best Circular Saw (Cordless)? Milwaukee, FLEX, DeWalt, Ryobi, Makita, Kobalt, WORX, Craftsman, Bosch",
+          "url": "https://www.youtube.com/watch?v=7U0bG1exavw",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Circular Saw (Cordless)? Milwaukee, FLEX, DeWalt, Ryobi, Makita, Kobalt, WORX, Craftsman, Bosch [...] ➡ Thank you for supporting the channel through memberships: / @projectfarm ➡ Thank you very much for supporting the channel through Patreon: / projectfarm ➡ An easy way to find past videos along with products tested: A big thanks to Jim for putting this together. ➡ Merch: ➡ Click here if you'd like to subscrib"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0GYMS143S",
+      "product_name": "Cutting Board",
+      "verified_product_title": "4 Piece Checkerboard Wood Cutting Boards Set 12.6x9 Inch with Holder Label",
+      "posts": [
+        {
+          "title": "Cutting Board for Families of Four: Judging Dishwasher Safe Parts Honestly",
+          "url": "https://www.honesttrove.com/2026/11/cutting-board-for-families-of-four.html",
+          "published": "2026-11-14T07:45:25.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "slickdeals.net",
+          "title": "Astercook 4-Piece Bamboo Cutting Board Set with Holder, Deep Carbonized Wood Chopping Boards for Kitchen $22.49 - 2026-10-05",
+          "url": "https://slickdeals.net/f/20103669-astercook-4-piece-bamboo-cutting-board-set-with-holder-deep-carbonized-wood-chopping-boards-for-kitchen-22-49",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Title: Astercook 4-Piece Bamboo Cutting Board Set with Holder, Deep Carbonized Wood Chopping Boards for Kitchen $22.49 - 2026-10-05"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Wood Cutting Boards in Cutting Boards - Walmart.com",
+          "url": "https://www.walmart.com/browse/home/wood-cutting-boards/4044_623679_3923430_8397420",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "### NULAS 4-Piece Wood Cutting Board Set, Bamboo Chopping Board for Kitchen with Holder, Juice Grooves & Easy-Grip Handles, Charcuterie Board for Chopping Meat, Vegetables & Fruits $18.99 Was $51.98 NULAS 4-Piece Wood Cutting Board Set, Bamboo Chopping Board for Kitchen with Holder, Juice Grooves & Easy-Grip Handles, Charcuterie Board for Chopping Meat, Vegetables & Fruits current price Now $18.99, Was $51.98 [...] #"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Raised Cutting Boards for Home Kitchen Use",
+          "url": "https://www.walmart.com/c/kp/raised-cutting-board",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Raised Cutting Boards for Home Kitchen Use"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Circle Wood Cutting Boards for Home Kitchens",
+          "url": "https://www.walmart.com/c/kp/circle-wood-cutting-board",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Circle Wood Cutting Boards for Home Kitchens"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Creative Co-Op 3-Piece Round Mango Wood Cutting Boards in Various Sizes with Stand, Natural - Walmart.com",
+          "url": "https://www.walmart.com/ip/Creative-Co-Op-3-Piece-Round-Mango-Wood-Cutting-Boards-in-Various-Sizes-with-Stand-Natural/17213651435?wmlspartner=wlpa&selectedSellerId=101004964&selectedOfferId=845A59F7304832C18F42534645AE73A4&conditionGroupCode=1",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Creative Co-Op 3-Piece Round Mango Wood Cutting Boards in Various Sizes with Stand, Natural - Walmart.com | Material | Mango WoodCreative Co-Op 3-Piece Round Mango Wood Cutting Boards in Various Sizes with Stand, Natural | BambooAstercook 4-Pieces Wood Cutting Board, Bamboo Chopping Board for Kitchen with Holder, Cutting Boards Set with Juice Groove and Handles, Charcuterie Board for Chopping Meat, Vegetables "
+        },
+        {
+          "domain": "xmchichomeware.com",
+          "title": "Wooden Cutting Board — Wholesale Manufacturer | CHIC — Wooden Expert",
+          "url": "https://xmchichomeware.com/products/wooden-cutting-board",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Wooden Cutting Board — Wholesale Manufacturer | CHIC — Wooden Expert"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Elama 3 Piece 8 Inch, 11 Inch, and 13 Inch Bamboo Wood Cutting Board Set - Walmart.com",
+          "url": "https://www.walmart.com/ip/Elama-3-Piece-8-Inch-11-Inch-and-13-Inch-Bamboo-Wood-Cutting-Board-Set/16645224804",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Title: Elama 3 Piece 8 Inch, 11 Inch, and 13 Inch Bamboo Wood Cutting Board Set - Walmart.com Elama 3 Piece 8 Inch, 11 Inch, and 13 Inch Bamboo Wood Cutting Board Set. Hero image 0 of Elama 3 Piece 8 Inch, 11 Inch, and 13 Inch Bamboo Wood Cutting Board Set, 0 of 4. Hero image 0 of Elama 3 Piece 8 Inch, 11 Inch, and 13 Inch Bamboo Wood Cutting Board Set, 0 of 4 ## How do you want your item? Try 30 days for just $1! Ch"
+        },
+        {
+          "domain": "xmchichomeware.com",
+          "title": "3-Piece Acacia Wood Cutting Board Set | Checkerboard | CHIC",
+          "url": "https://xmchichomeware.com/products/3-piece-acacia-wood-cutting-board-set-checkerboard-pattern-with-juice-grooves-large-medium-small",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: 3-Piece Acacia Wood Cutting Board Set | Checkerboard | CHIC 3-Piece Acacia Wood Cutting Board Set - Checkerboard Pattern with Juice Grooves (Large, Medium, Small) — view 1 of 7. # 3-Piece Acacia Wood Cutting Board Set - Checkerboard Pattern with Juice Grooves (Large, Medium, Small). - - **Complete 3-Piece Set:** Includes three versatile sizes (Large: 16.8\", Medium: 14\", Small: 10\") to handle every kitchen task"
+        }
+      ]
+    },
+    {
+      "asin": "B0GYRQ5SG1",
+      "product_name": "Hub Bridge",
+      "verified_product_title": "Smart Bridge Hub compatible with Alexa, Google Home, Tuya App, Home Automation Controller for Motorized Blinds Shades",
+      "posts": [
+        {
+          "title": "A Hub Bridge Review: What I Would Check Before Buying",
+          "url": "https://www.honesttrove.com/2026/11/a-hub-bridge-review-what-i-would-check.html",
+          "published": "2026-11-23T09:24:27.136-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.bringnox.com",
+          "title": "Alexa & Google Home Smart Blinds: Need a Hub? | Bringnox",
+          "url": "https://www.bringnox.com/blogs/smart-home/alexa-and-google-home-smart-blinds-hub-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Amazon Alexa✓ Updated · Dec 07, 2026 # Alexa & Google Home Smart Blinds: Do You Need a Hub? Do Alexa and Google Home smart blinds need a bridge? Compare Matter over Thread, Echo Zigbee, and Bringnox's $40 Smart Hub across Echo/Nest models and 1- vs. 6-window cost math. Dining room with three gray-and-white striped motorized zebra shades and an inset graphic showing a Matter QR code label on a white motor head being s"
+        },
+        {
+          "domain": "nerdtechy.com",
+          "title": "15 Best Smart Hubs for Motorized Blinds That Actually Work – Nerd Techy",
+          "url": "https://nerdtechy.com/best-smart-hub-for-motorized-blinds",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "| Our Top Smart Hubs for Motorized Blinds | | | | | | | | |---|---|---|---|---|---|---|---| | Smart Bridge Hub for Motorized Blinds and Shades | Hapadif Smart Bridge Hub compatible with Alexa, Google Home, Tuya | Best Overall | Voice Assistant Compatibility: Alexa, Google Home | Mobile App Control: Tuya App | Maximum Device Capacity: Not specified | VIEW LATEST PRICE | Read Our Analysis | [...] # Our Top Smart Hubs f"
+        },
+        {
+          "domain": "gosmartblinds.com",
+          "title": "Go Smart Bridge Automation Hub For Motorized Blinds | Go Smart Blinds",
+          "url": "https://gosmartblinds.com/products/smart-hub-neo-smart-controller",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The Go Smart smart bridge was specially engineered for automatic blind and curtain control. Using our designed mobile app, you can open and close the blinds, set schedules or control the blind position as you see fit, whether with a simple touch on your mobile phone or a voice command.The smart hub is compatible with Alexa and Google Assistant but also with other smart home automation systems that ensure complete con"
+        },
+        {
+          "domain": "www.instagram.com",
+          "title": "Did you know you can easily convert your motorized shades to smart ...",
+          "url": "https://www.instagram.com/reel/DRh7i3hkY6o?hl=en",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "All you need is this smart bridge and your motorized shades can be controlled by an app or with voice controls on Google Home or Alexa! You can"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Go Smart Bridge Home Automation Hub for Motorized Blinds ... - eBay",
+          "url": "https://www.ebay.com/itm/377459353080",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Control your motorized blinds, shades, and curtains in groups or g/n) Radio Frequency (RF): 433.92MHz Security: WPA-PSK and WPA2"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "BEST Motorised Smart Blind Engine: Works with Google Home, Amazon Alexa and No Hub Needed",
+          "url": "https://www.youtube.com/watch?v=f13sKogM7NQ",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# BEST Motorised Smart Blind Engine: Works with Google Home, Amazon Alexa and No Hub Needed Ajax Online Blind Engine Motor– Smart WIFI Blinds Motor for Roller, Horizontal blinds, and curtains with pull cords & side mechanism. Compatible with Alexa,Google Home and Apple Siri Using Shortcuts. [...] HOME AUTOMATION: Works with Tuya or Smart Life App, Alexa, Google Home. Can be operated from anywhere in the world. Group "
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "How To Use A Smart Bridge To Achieve Mobile App Control And Smart Speaker Control",
+          "url": "https://www.youtube.com/watch?v=ZghGENeEyJE",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How To Use A Smart Bridge To Achieve Mobile App Control And Smart Speaker Control Allesin Smart Shades tutorial: How To Use A Smart Bridge To Achieve Mobile App Control And Smart Speaker Control 00:03 Step 1: Download Tuya or Smartlife APP. Prepare to add the smart bridge to the APP 00:11 Step 2: Choose “other devices” 00:14 Step 3: Connect to your 2.4g WiFi [...] 00:15 Step 4: Set the smart bridge to paring mode. "
+        }
+      ]
+    },
+    {
+      "asin": "B0GZNM5WBW",
+      "product_name": "LED Strip Lights",
+      "verified_product_title": "Smart Plug-in Dual Motion Sensor COB LED Strip Light for Under Bed, Under Cabinet, Hallway, Closet, 19.6ft APP Control, 3000K Warm White",
+      "posts": [
+        {
+          "title": "Choosing LED Strip Lights for Dark Hallways: Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/choosing-led-strip-lights-for-dark.html",
+          "published": "2026-11-17T09:43:44.000-08:00"
+        }
+      ],
+      "external_summary": "SINGLE_EXTERNAL_OUT_OF_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [
+        "ameistor.com"
+      ],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "ameistor.com",
+          "title": "Ameistor 19.6ft Smart COB LED Strip Light with Dual Motion Sensors, 3000K Warm White",
+          "url": "https://ameistor.com/products/ameistor-smart-plug-in-dual-motion-sensor-cob-led-strip-light-19-6ft-app-controlled-motion-activated-dimmable-night-lighting-for-under-bed-under-cabinet-hallway-closet-3000k-warm-white",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "EXTERNAL_OUT_OF_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Ameistor Smart Plug-in Dual Motion Sensor COB LED Strip Light Sale Sold out ## Ameistor Smart Dual-Sensor COB LED Strip Light Experience seamless, automatic lighting with the Ameistor Smart COB LED Strip Light. Featuring dual PIR motion sensors, this 19.6ft warm white strip light activates from both directions — perfect for under-bed, hallways, cabinets, and closets. Imagine waking up at midnight and having a gentl"
+        }
+      ]
+    },
+    {
+      "asin": "B0H3KSXC25",
+      "product_name": "View Storage Bins on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Under Bed Storage or Storage Bins? The Honest Comparison",
+          "url": "https://www.honesttrove.com/2026/11/under-bed-storage-or-storage-bins.html",
+          "published": "2026-11-16T07:46:03.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Storage Bins for 2026: Organize Your Space Efficiently",
+          "url": "https://www.youtube.com/watch?v=l884dF8T2Jw",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "alk Show 1150 subscribers 2 views 14 Aug 2026 Looking for the best Storage Bins in 2026? In this video, we compare top-rated Storage Bins picks available on Amazon so you can quickly check the features, value, customer reviews, and current deals before buying. We selected these options based on practical everyday use, value for money, ease of use, customer feedback, and overall usefulness for buyers who want a reliab"
+        },
+        {
+          "domain": "garagespaceguide.com",
+          "title": "Best Stackable Storage Bins for Garage Organization (2026)",
+          "url": "https://garagespaceguide.com/best-stackable-storage-bins-for-garage",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Stackable Storage Bins for Garage Organization (2026) ## Best Heavy-Duty Stackable: IRIS USA Jumbo Open-Front Storage Bins IRIS USA 6 Pack Open Front Storage Bins, Jumbo Heavy Duty Stackable Garage Storage Bins with Handles, Interlocking Design, Dark Gray Jumbo - 6 Pack View on Amazon Short verdict: IRIS USA’s Heavy-Duty Open Front Jumbo bin (30.88×15.88×14.5″) is the strongest interlocking stack in the candid"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Outdoor Storage Bins 2026 - Maximize Space and Keep Items Dry",
+          "url": "https://www.youtube.com/watch?v=dGLArZWotRI",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Outdoor Storage Bins 2026 - Maximize Space and Keep Items Dry #outdoorstoragebins #bestoutdoorstoragebins2026 #amazonfinds Looking for the best outdoor storage bins in 2026? In this video, we compare top-rated outdoor storage bins picks available on Amazon so you can quickly check the features, value, customer reviews, and current deals before buying. [...] Protect outdoor furniture Increase usable outdo"
+        },
+        {
+          "domain": "flapen.com",
+          "title": "Is Model Y Trunk Storage Bins Worth Selling on Amazon US?",
+          "url": "https://flapen.com/research/us/automotive/model-y-trunk-storage-bins",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Is Model Y Trunk Storage Bins Worth Selling on Amazon US?"
+        },
+        {
+          "domain": "www.indianyellowpages.com",
+          "title": "Storage Bins Dealers in Pune | Storage Bins Suppliers & Manufacturer List | IndianYellowPages",
+          "url": "https://www.indianyellowpages.com/pune/storage-bins.htm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Storage Bins Dealers in Pune | Storage Bins Suppliers & Manufacturer List | IndianYellowPages"
+        },
+        {
+          "domain": "www.europages.co.uk",
+          "title": "dustbins, waste bins Distributor | B2B companies and suppliers | europages",
+          "url": "https://www.europages.co.uk/companies/distributor/dustbins-waste-bins.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: dustbins, waste bins Distributor | B2B companies and suppliers | europages Recently searched Edit Clear all Done Get quotes Request Hub Become a supplier Sign in Companies - Suppliers - Services dustbins, waste bins Filters Supplier country Germany (14) Switzerland (5) Italy (4) Turkey (4) Belgium (2) Near me Reset Enter your location Use my location Radius(km): 10 25 50 75 100 125 250 Map filter Reset Open ma"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Products and services Business areas: Warehouse A"
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
