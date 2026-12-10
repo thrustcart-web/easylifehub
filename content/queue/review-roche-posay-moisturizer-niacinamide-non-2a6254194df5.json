@@ -1,0 +1,53 @@
+{
+  "slug": "review-roche-posay-moisturizer-niacinamide-non-2a6254194df5",
+  "title": "Roche Posay Moisturizer Niacinamide Non Comedogenic Moisturizing for Buyers Comparing Facial Mo",
+  "meta_description": "Learn if Roche Posay’s Niacinamide Moisturizer fits your skin, its key benefits, and checks on texture, acne‑prone suitability, and storage before buying.",
+  "template": "review",
+  "niche": "beauty & skincare",
+  "keyword": "Roche Posay Moisturizer Niacinamide Non Comedogenic Moisturizing",
+  "labels": [
+    "Reviews",
+    "Beauty & Skincare"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 902,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "beauty-skincare-moisturizing",
+  "cluster_name": "beauty & skincare | moisturizing",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [],
+  "research_note_count": 0,
+  "faq_count": 5,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "Roche Posay Moisturizer Niacinamide Non Comedogenic Moisturizing",
+      "asin": "B09N13T8TL",
+      "asin_verified": true,
+      "verified_product_title": "Roche Posay Moisturizer Niacinamide Non Comedogenic Moisturizing",
+      "parent_asin": "B09N13T8TL",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796869600,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "Roche Posay Moisturizer Niacinamide Non Comedogenic Moisturizing",
+      "url": "https://www.amazon.com/dp/B09N13T8TL?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-roche-posay-moisturizer-niacinamide-non-2a6254194df5.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

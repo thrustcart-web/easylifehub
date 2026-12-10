@@ -1,0 +1,53 @@
+{
+  "slug": "review-sunday-riley-genes-lactic-treatment-f89c95f3b9a1",
+  "title": "Sunday Riley Genes Lactic Treatment Review: Who It Is For and Who Should Skip It",
+  "meta_description": "Discover if Sunday Riley Genes Lactic Treatment serum suits your skin, how to use it, checks to make, and who should consider or avoid this exfoliant.",
+  "template": "review",
+  "niche": "beauty & skincare",
+  "keyword": "Sunday Riley Genes Lactic Treatment",
+  "labels": [
+    "Reviews",
+    "Beauty & Skincare"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 697,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "beauty-skincare-treatment",
+  "cluster_name": "beauty & skincare | treatment",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [],
+  "research_note_count": 0,
+  "faq_count": 4,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "Sunday Riley Genes Lactic Treatment",
+      "asin": "B078MPKN8B",
+      "asin_verified": true,
+      "verified_product_title": "Sunday Riley Genes Lactic Treatment",
+      "parent_asin": "B078MPKN8B",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796869515,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "Sunday Riley Genes Lactic Treatment",
+      "url": "https://www.amazon.com/dp/B078MPKN8B?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-sunday-riley-genes-lactic-treatment-f89c95f3b9a1.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

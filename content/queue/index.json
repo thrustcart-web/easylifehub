@@ -3,38 +3,67 @@
   "count": 100,
   "posts": [
     {
-      "slug": "review-alastin-skincare-ha-immerse-hyaluronic-a-c355d2fc9f8d",
-      "title": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz) Explained: What You ",
-      "meta_description": "Discover what the ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz) offers, its benefits, usage tips, and key checks before you buy.",
+      "slug": "review-babylisspro-barberology-fx3-professional-246ef8b35a20",
+      "title": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB) Explained: What You Are Re",
+      "meta_description": "Discover what the BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB) offers, including its motor speed, battery life, and key features.",
       "template": "review",
-      "niche": "beauty & skincare",
-      "keyword": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz)",
+      "niche": "personal care",
+      "keyword": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
       "labels": [
         "Reviews",
-        "Beauty & Skincare"
+        "Personal Care"
       ],
-      "source": "ai:groq",
-      "provider": "groq",
-      "words": 733,
+      "source": "ai:gemini",
+      "provider": "gemini",
+      "words": 837,
       "selection_policy_version": 2,
       "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
-      "cluster_id": "beauty-skincare-1-oz",
-      "cluster_name": "beauty & skincare | (1 oz)",
+      "cluster_id": "personal-care-fxx3sb",
+      "cluster_name": "personal care | (fxx3sb)",
       "cluster_role": "individual-product-review",
       "search_intent": "commercial-investigation",
-      "research_sources": [],
-      "research_note_count": 0,
+      "research_sources": [
+        {
+          "matched_product": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+          "source_title": "BaBylissPRO Barberology FX3 Double Foil Shaver FXX3SB Instruction Manual",
+          "source_domain": "manuals.plus",
+          "source_url": "https://manuals.plus/asin/B0BRLFBZCK",
+          "source_type": "potential-official-or-support-source"
+        },
+        {
+          "matched_product": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+          "source_title": "FX3 Professional High Speed Foil Shaver by BabylissPRO FXX3SB | Joes Beauty",
+          "source_domain": "joesbeauty.com",
+          "source_url": "https://joesbeauty.com/fx3-professional-high-speed-foil-shaver-by-babylisspro-fxx3sb-134845.html",
+          "source_type": "independent-reference"
+        },
+        {
+          "matched_product": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+          "source_title": "BaBylissPRO FX3 Cord/Cordless Double Foil Shaver Model FXX3S ...",
+          "source_domain": "babylisspro.com",
+          "source_url": "https://babylisspro.com/on/demandware.static/-/Sites-master-us-babylisspro/default/dw35a89625/manuals/FXX3S%20IB-17245.pdf",
+          "source_type": "independent-reference"
+        },
+        {
+          "matched_product": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+          "source_title": "BaBylissPRO FX3 Professional High Speed Foil Shaver",
+          "source_domain": "www.babylisspro.com",
+          "source_url": "https://www.babylisspro.com/fx3-professional-high-speed-foil-shaver/FXX3SB.html",
+          "source_type": "independent-reference"
+        }
+      ],
+      "research_note_count": 4,
       "faq_count": 4,
       "selection_priority": 200,
       "items": [
         {
-          "name": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz)",
-          "asin": "B0G4Q5285V",
+          "name": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+          "asin": "B0BRLFBZCK",
           "asin_verified": true,
-          "verified_product_title": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz)",
-          "parent_asin": "B0G4Q5285V",
+          "verified_product_title": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+          "parent_asin": "B0BRLFBZCK",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796811811,
+          "stock_checked_at": 1796869410,
           "stock_source": "manual",
           "price_usd": null,
           "price_checked_at": 0,
@@ -44,11 +73,11 @@
           "strict_asin": true,
           "manual_verified": true,
           "selection_priority": 200,
-          "search_term": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz)",
-          "url": "https://www.amazon.com/dp/B0G4Q5285V?tag=hotr0e-20"
+          "search_term": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+          "url": "https://www.amazon.com/dp/B0BRLFBZCK?tag=hotr0e-20"
         }
       ],
-      "html_file": "review-alastin-skincare-ha-immerse-hyaluronic-a-c355d2fc9f8d.html",
+      "html_file": "review-babylisspro-barberology-fx3-professional-246ef8b35a20.html",
       "layout_version": 4,
       "draft": false,
       "product_links_verified": true,
@@ -130,150 +159,6 @@
       "product_review_required": false,
       "products_audited_at": 1795515513,
       "stock_check_max_age_seconds": 86400
-    },
-    {
-      "slug": "review-deadbolt-cf3066990956",
-      "title": "Before You Buy A Deadbolt for Key Losing Households: Read This",
-      "meta_description": "Learn how a metal lockout shield for deadbolts works, its installation, code capacity, maintenance, and who benefits—key for households that often lose keys.",
-      "template": "review",
-      "niche": "security & safety",
-      "keyword": "deadbolt for key losing households",
-      "labels": [
-        "Reviews",
-        "Security & Safety"
-      ],
-      "source": "ai:groq",
-      "provider": "groq",
-      "words": 563,
-      "items": [
-        {
-          "name": "Deadbolt",
-          "asin": "B004L1W56G",
-          "asin_verified": true,
-          "verified_product_title": "Schlage B81 622 Deadbolt with Standard Trim, Non-Keyed One Sided Deadbolt, Highest Residential Security, Matte Black",
-          "parent_asin": "B004L1W56G",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515215,
-          "search_term": "deadbolt for key losing households",
-          "url": "https://www.amazon.com/dp/B004L1W56G?tag=hotr0e-20",
-          "stock_source": "apify"
-        }
-      ],
-      "html_file": "review-deadbolt-cf3066990956.html",
-      "layout_version": 4,
-      "draft": false,
-      "product_links_verified": true,
-      "editorial_review_required": false,
-      "review_required": false,
-      "product_review_required": false,
-      "products_audited_at": 1795515513,
-      "stock_check_max_age_seconds": 86400
-    },
-    {
-      "slug": "review-decorative-bowl-1370bfcfc215",
-      "title": "Decorative Bowl for Dried Flowers: Five Things Listings Skip",
-      "meta_description": "Learn what verified listings omit about the Decorative Bowl for Dried Flowers. Compare specs, materials, and placement needs for your home interior setup.",
-      "template": "review",
-      "niche": "home decor",
-      "keyword": "decorative bowl for dried flowers",
-      "labels": [
-        "Reviews",
-        "Home Decor"
-      ],
-      "source": "ai:gemini",
-      "provider": "gemini",
-      "words": 652,
-      "items": [
-        {
-          "name": "Decorative Bowl",
-          "asin": "B0DVC6M36R",
-          "asin_verified": true,
-          "verified_product_title": "Decorative Bowl MANGO WOOD Decorative Bowls for Home Decor - Organic Modern Home Decor Bowl Key Bowl, Candy Bowl, Smudge Bowl (10\" X 10\" X 2.5'')",
-          "search_term": "decorative bowl for dried flowers",
-          "url": "https://www.amazon.com/dp/B0DVC6M36R?tag=hotr0e-20",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515447,
-          "parent_asin": "B0DVC6M36R",
-          "stock_source": "apify"
-        }
-      ],
-      "html_file": "review-decorative-bowl-1370bfcfc215.html",
-      "layout_version": 4,
-      "draft": false,
-      "product_links_verified": true,
-      "review_required": false,
-      "products_audited_at": 1795515513,
-      "stock_check_max_age_seconds": 86400,
-      "editorial_review_required": false,
-      "product_review_required": false
-    },
-    {
-      "slug": "review-dermaflash-dermapore-ultrasonic-2-in-1-p-7951b1d40125",
-      "title": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush) Buying Guid",
-      "meta_description": "Discover how the DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser in Blush functions, what to check, and who it suits best.",
-      "template": "review",
-      "niche": "beauty devices",
-      "keyword": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
-      "labels": [
-        "Reviews",
-        "Beauty Devices"
-      ],
-      "source": "ai:gemini",
-      "provider": "gemini",
-      "words": 792,
-      "selection_policy_version": 2,
-      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
-      "cluster_id": "beauty-devices-blush",
-      "cluster_name": "beauty devices | (blush)",
-      "cluster_role": "individual-product-review",
-      "search_intent": "commercial-investigation",
-      "research_sources": [
-        {
-          "matched_product": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
-          "source_title": "User Manual – Dermaflash",
-          "source_domain": "dermaflash.com",
-          "source_url": "https://dermaflash.com/pages/user-manuals",
-          "source_type": "potential-official-or-support-source"
-        },
-        {
-          "matched_product": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
-          "source_title": "DERMAFLASH DERMAPORE+ Pore Extractor and Serum Infuser - Blush | Dermstore",
-          "source_domain": "www.dermstore.com",
-          "source_url": "https://www.dermstore.com/p/dermaflash-dermapore-pore-extractor-and-serum-infuser-blush/14864932?rctxt=default",
-          "source_type": "independent-reference"
-        }
-      ],
-      "research_note_count": 2,
-      "faq_count": 3,
-      "selection_priority": 200,
-      "items": [
-        {
-          "name": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
-          "asin": "B0CDF3T3JS",
-          "asin_verified": true,
-          "verified_product_title": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
-          "parent_asin": "B0CDF3T3JS",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796638480,
-          "stock_source": "manual",
-          "price_usd": null,
-          "price_checked_at": 0,
-          "price_source": "",
-          "commission_rate_percent": 0.0,
-          "selection_override": true,
-          "strict_asin": true,
-          "manual_verified": true,
-          "selection_priority": 200,
-          "search_term": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
-          "url": "https://www.amazon.com/dp/B0CDF3T3JS?tag=hotr0e-20"
-        }
-      ],
-      "html_file": "review-dermaflash-dermapore-ultrasonic-2-in-1-p-7951b1d40125.html",
-      "layout_version": 4,
-      "draft": false,
-      "product_links_verified": true,
-      "editorial_review_required": false,
-      "review_required": false
     },
     {
       "slug": "review-dermaflash-dermapore-ultrasonic-2-in-1-p-fe118a2e2153",
@@ -3273,6 +3158,59 @@
       "product_review_required": false
     },
     {
+      "slug": "review-roche-posay-moisturizer-niacinamide-non-2a6254194df5",
+      "title": "Roche Posay Moisturizer Niacinamide Non Comedogenic Moisturizing for Buyers Comparing Facial Mo",
+      "meta_description": "Learn if Roche Posay’s Niacinamide Moisturizer fits your skin, its key benefits, and checks on texture, acne‑prone suitability, and storage before buying.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "Roche Posay Moisturizer Niacinamide Non Comedogenic Moisturizing",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 902,
+      "selection_policy_version": 2,
+      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+      "cluster_id": "beauty-skincare-moisturizing",
+      "cluster_name": "beauty & skincare | moisturizing",
+      "cluster_role": "individual-product-review",
+      "search_intent": "commercial-investigation",
+      "research_sources": [],
+      "research_note_count": 0,
+      "faq_count": 5,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Roche Posay Moisturizer Niacinamide Non Comedogenic Moisturizing",
+          "asin": "B09N13T8TL",
+          "asin_verified": true,
+          "verified_product_title": "Roche Posay Moisturizer Niacinamide Non Comedogenic Moisturizing",
+          "parent_asin": "B09N13T8TL",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796869600,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 0.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Roche Posay Moisturizer Niacinamide Non Comedogenic Moisturizing",
+          "url": "https://www.amazon.com/dp/B09N13T8TL?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-roche-posay-moisturizer-niacinamide-non-2a6254194df5.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
+    },
+    {
       "slug": "review-roche-posay-toleriane-double-repair-mois-ca5d1773b1fd",
       "title": "Roche Posay Toleriane Double Repair Moisturizer: An Honest Look at the Trade-Offs",
       "meta_description": "Explore Roche Posay Toleriane Double Repair Moisturizer features, skincare routine integration, and key factors to check before purchasing a facial cream.",
@@ -3812,6 +3750,59 @@
       "product_review_required": false
     },
     {
+      "slug": "review-sunday-riley-genes-lactic-treatment-67b9d435a2de",
+      "title": "Sunday Riley Genes Lactic Treatment for Buyers Comparing Facial Serums: Which Specs Actually Ch",
+      "meta_description": "Evaluating Sunday Riley Genes Lactic Treatment? Learn how its serum format fits into your skincare routine and what specs to verify before buying.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "Sunday Riley Genes Lactic Treatment",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare"
+      ],
+      "source": "ai:gemini",
+      "provider": "gemini",
+      "words": 774,
+      "selection_policy_version": 2,
+      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+      "cluster_id": "beauty-skincare-treatment",
+      "cluster_name": "beauty & skincare | treatment",
+      "cluster_role": "individual-product-review",
+      "search_intent": "commercial-investigation",
+      "research_sources": [],
+      "research_note_count": 0,
+      "faq_count": 4,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Sunday Riley Genes Lactic Treatment",
+          "asin": "B0B7KFT89F",
+          "asin_verified": true,
+          "verified_product_title": "Sunday Riley Genes Lactic Treatment",
+          "parent_asin": "B0B7KFT89F",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796869527,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 0.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Sunday Riley Genes Lactic Treatment",
+          "url": "https://www.amazon.com/dp/B0B7KFT89F?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-sunday-riley-genes-lactic-treatment-67b9d435a2de.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
+    },
+    {
       "slug": "review-sunday-riley-genes-lactic-treatment-cf0723d233f6",
       "title": "Sunday Riley Genes Lactic Treatment Review: What I Would Check Before Buying",
       "meta_description": "Review of Sunday Riley Genes Lactic Treatment serum, covering its purpose, routine integration, packaging, and checks before buying to see if it fits your skin.",
@@ -3858,6 +3849,59 @@
         }
       ],
       "html_file": "review-sunday-riley-genes-lactic-treatment-cf0723d233f6.html",
+      "layout_version": 4,
+      "draft": false,
+      "product_links_verified": true,
+      "editorial_review_required": false,
+      "review_required": false
+    },
+    {
+      "slug": "review-sunday-riley-genes-lactic-treatment-f89c95f3b9a1",
+      "title": "Sunday Riley Genes Lactic Treatment Review: Who It Is For and Who Should Skip It",
+      "meta_description": "Discover if Sunday Riley Genes Lactic Treatment serum suits your skin, how to use it, checks to make, and who should consider or avoid this exfoliant.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "Sunday Riley Genes Lactic Treatment",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 697,
+      "selection_policy_version": 2,
+      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+      "cluster_id": "beauty-skincare-treatment",
+      "cluster_name": "beauty & skincare | treatment",
+      "cluster_role": "individual-product-review",
+      "search_intent": "commercial-investigation",
+      "research_sources": [],
+      "research_note_count": 0,
+      "faq_count": 4,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Sunday Riley Genes Lactic Treatment",
+          "asin": "B078MPKN8B",
+          "asin_verified": true,
+          "verified_product_title": "Sunday Riley Genes Lactic Treatment",
+          "parent_asin": "B078MPKN8B",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1796869515,
+          "stock_source": "manual",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 0.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Sunday Riley Genes Lactic Treatment",
+          "url": "https://www.amazon.com/dp/B078MPKN8B?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-sunday-riley-genes-lactic-treatment-f89c95f3b9a1.html",
       "layout_version": 4,
       "draft": false,
       "product_links_verified": true,

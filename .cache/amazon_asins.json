@@ -9,9 +9,16 @@
     "verified_at": "2026-11-24T10:19:49Z"
   },
   "hammock": {
-    "asin": "B08936QVJD",
-    "title": "OneTigris Hideout Hammock Underquilt, Lightweight 4 Season Hammock Gear for Camping, Hiking, Backpacking, Travel, Beach, Backyard, Patio, Portable",
-    "verified_at": "2026-11-06T01:15:55Z"
+    "asin": "B01E3EHRFY",
+    "parent_asin": "B01E3EHRFY",
+    "title": "Wise Owl Outfitters Camping Hammock, Single Hammock for Outside, 400 lb",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796869617,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-10T02:26:57Z"
   },
   "daypack": {
     "asin": "B0CM5LHPL1",
@@ -235,13 +242,16 @@
     "verified_at": "2026-11-22T22:19:25Z"
   },
   "duvet": {
-    "asin": "B0HFN3GNBJ",
-    "parent_asin": "B0HFN3GNBJ",
-    "title": "Cooling Comforter Duvet Insert Queen Size, Hypoallergenic 100% Viscose Derived from Bamboo Shell & Fill - All Season Quilted Down Alternative - Breathable Comforter for Hot Sleepers - White 88\"x88\"",
+    "asin": "B07PCQKTCN",
+    "parent_asin": "B07PCQKTCN",
+    "title": "Bedsure Prewashed Duvet Cover Queen, Bedding Set with Zipper Closure, White",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795385967,
-    "stock_source": "serpapi",
-    "verified_at": "2026-11-22T22:19:27Z"
+    "stock_checked_at": 1796869703,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-10T02:28:23Z"
   },
   "desk planner": {
     "asin": "B0CZNZHTYZ",
@@ -1363,13 +1373,16 @@
     "verified_at": "2026-11-22T22:20:28Z"
   },
   "storage bins": {
-    "asin": "B0H3KSXC25",
-    "parent_asin": "B0H3KSXC25",
-    "title": "6 Pack 27 Gallon Heavy Duty Storage Bins with Snap Lids, Durable Plastic Storage Totes with Stackable Black Containers & Yellow Latching Covers for Home Garage Moving Organization",
+    "asin": "B0F1J1LHD6",
+    "parent_asin": "B0F1J1LHD6",
+    "title": "IRIS USA 6-Pack 72 Quart Storage Bins with Lids, Clear",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795386031,
-    "stock_source": "serpapi",
-    "verified_at": "2026-11-22T22:20:31Z"
+    "stock_checked_at": 1796869688,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-10T02:28:08Z"
   },
   "protein shaker": {
     "asin": "B0CXPWMSX6",
@@ -1655,13 +1668,16 @@
     "verified_at": "2026-12-06T06:21:09Z"
   },
   "vacuum storage bags": {
-    "asin": "B0973DGD8P",
-    "parent_asin": "B0973DGD8P",
-    "title": "Vacuum Storage Bags with Hand Pump, Vacuum Seal Space Saver Bags,20 Combo",
+    "asin": "B0GTK7H6J8",
+    "parent_asin": "B0GTK7H6J8",
+    "title": "12 Jumbo Vacuum Storage Bags for Blankets & Bedding, Space Saver Bags",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795344741,
+    "stock_checked_at": 1796869678,
     "stock_source": "apify",
-    "verified_at": "2026-11-22T10:52:21Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-10T02:27:58Z"
   },
   "nose hair trimmer": {
     "asin": "B0BFQG8MSR",
@@ -2093,16 +2109,16 @@
     "verified_at": "2026-12-09T10:26:30Z"
   },
   "massage ball": {
-    "asin": "B0F2J4FT7Z",
-    "parent_asin": "B0F2J4FT7Z",
-    "title": "Deep Tissue Massage Ball for Exercise & Recovery - SGS Certification - Targets Back, Shoulder, Legs&Feet - Relieves Muscle Knots, Joint Pain&Tightness, Pressure Point Therapy- Myofascial Release Ball",
+    "asin": "B017V7UKW2",
+    "parent_asin": "B017V7UKW2",
+    "title": "Massage Lacrosse Balls for Myofascial Release, Trigger Point Therapy, Muscle Knots, and Yoga Therapy. Set of 2 Firm Balls (Blue and Red)",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796581428,
+    "stock_checked_at": 1796869811,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-06T18:23:48Z"
+    "verified_at": "2026-12-10T02:30:11Z"
   },
   "rain jacket": {
     "asin": "B006SWECPI",
@@ -2177,16 +2193,16 @@
     "verified_at": "2026-12-08T18:29:39Z"
   },
   "kettlebell": {
-    "asin": "B07X64MXBS",
-    "parent_asin": "B07X64MXBS",
-    "title": "Bowflex SelectTech Adjustable Dumbbells & Kettlebell for Home Gym",
+    "asin": "B0FK5VWQ9G",
+    "parent_asin": "B0FK5VWQ9G",
+    "title": "Lifepro Powerstone Adjustable Kettlebell 7 in 1 up to 44 lbs",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796638748,
+    "stock_checked_at": 1796869741,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-07T10:19:08Z"
+    "verified_at": "2026-12-10T02:29:01Z"
   },
   "stain pen": {
     "asin": "B0F4HTBBPR",
@@ -2469,12 +2485,12 @@
     "parent_asin": "B0C5Z8VCHX",
     "title": "Chefman Electric Kettle, 1.8L 1500W, Hot Water Boiler, Removable Lid for Easy Cleaning, Auto Shut Off, Boil-Dry Protection, Stainless Steel Filter, BPA Free, Borosilicate Glass Electric Tea Kettle",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796812081,
+    "stock_checked_at": 1796869647,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-09T10:28:01Z"
+    "verified_at": "2026-12-10T02:27:27Z"
   },
   "building blocks": {
     "asin": "B0GLNF9Q2J",
@@ -2511,5 +2527,89 @@
     "price_checked_at": null,
     "price_source": null,
     "verified_at": "2026-12-09T10:29:09Z"
+  },
+  "vegetable chopper": {
+    "asin": "B0764HS4SL",
+    "parent_asin": "B0764HS4SL",
+    "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796869634,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-10T02:27:14Z"
+  },
+  "kitchen scale": {
+    "asin": "B0113UZJE2",
+    "parent_asin": "B0113UZJE2",
+    "title": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796869658,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-10T02:27:38Z"
+  },
+  "bird netting": {
+    "asin": "B0B6ZHFFCD",
+    "parent_asin": "B0B6ZHFFCD",
+    "title": "Bird Netting for Garden Protection, 13 x 40FT Anti Bird Mesh Garden Netting",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796869669,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-10T02:27:49Z"
+  },
+  "memory foam pillow": {
+    "asin": "B07T7W7VR3",
+    "parent_asin": "B07T7W7VR3",
+    "title": "QUTOOL Cooling Pillow for Sleeping, CertiPUR-US Shredded Memory Foam Queen Pillows Set of 2, Cool Pillow for Hot Sleepers Adjustable Firm Pillow for Side, Back, Stomach Sleepers Soft Yet Support,White",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796869712,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-10T02:28:32Z"
+  },
+  "rowing machine": {
+    "asin": "B0B2P23DBS",
+    "parent_asin": "B0B2P23DBS",
+    "title": "Merach Q1S Magnetic Rowing Machine Indoor, Dual Slide Rail, Quiet & Smooth",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796869760,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-10T02:29:20Z"
+  },
+  "resistance bands set": {
+    "asin": "B08DLXZKF7",
+    "parent_asin": "B08DLXZKF7",
+    "title": "Resistance Bands Exercise Bands Set, 5-Levels for Home Gym, Yoga & Pilates",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796869775,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-10T02:29:35Z"
+  },
+  "massage gun": {
+    "asin": "B0BWYVNYW1",
+    "parent_asin": "B0BWYVNYW1",
+    "title": "TOLOCO Massage Gun Deep Tissue, Percussion Massage Gun with 10 Replacement Heads, Super Quiet Portable Electric Massager for Athletes, Relax, Fathers Day Dad Gifts, Black",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796869786,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-10T02:29:46Z"
   }
 }

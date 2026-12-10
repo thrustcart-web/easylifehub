@@ -1,0 +1,82 @@
+{
+  "slug": "review-babylisspro-barberology-fx3-professional-246ef8b35a20",
+  "title": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB) Explained: What You Are Re",
+  "meta_description": "Discover what the BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB) offers, including its motor speed, battery life, and key features.",
+  "template": "review",
+  "niche": "personal care",
+  "keyword": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+  "labels": [
+    "Reviews",
+    "Personal Care"
+  ],
+  "source": "ai:gemini",
+  "provider": "gemini",
+  "words": 837,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "personal-care-fxx3sb",
+  "cluster_name": "personal care | (fxx3sb)",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [
+    {
+      "matched_product": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+      "source_title": "BaBylissPRO Barberology FX3 Double Foil Shaver FXX3SB Instruction Manual",
+      "source_domain": "manuals.plus",
+      "source_url": "https://manuals.plus/asin/B0BRLFBZCK",
+      "source_type": "potential-official-or-support-source"
+    },
+    {
+      "matched_product": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+      "source_title": "FX3 Professional High Speed Foil Shaver by BabylissPRO FXX3SB | Joes Beauty",
+      "source_domain": "joesbeauty.com",
+      "source_url": "https://joesbeauty.com/fx3-professional-high-speed-foil-shaver-by-babylisspro-fxx3sb-134845.html",
+      "source_type": "independent-reference"
+    },
+    {
+      "matched_product": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+      "source_title": "BaBylissPRO FX3 Cord/Cordless Double Foil Shaver Model FXX3S ...",
+      "source_domain": "babylisspro.com",
+      "source_url": "https://babylisspro.com/on/demandware.static/-/Sites-master-us-babylisspro/default/dw35a89625/manuals/FXX3S%20IB-17245.pdf",
+      "source_type": "independent-reference"
+    },
+    {
+      "matched_product": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+      "source_title": "BaBylissPRO FX3 Professional High Speed Foil Shaver",
+      "source_domain": "www.babylisspro.com",
+      "source_url": "https://www.babylisspro.com/fx3-professional-high-speed-foil-shaver/FXX3SB.html",
+      "source_type": "independent-reference"
+    }
+  ],
+  "research_note_count": 4,
+  "faq_count": 4,
+  "selection_priority": 200,
+  "items": [
+    {
+      "name": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+      "asin": "B0BRLFBZCK",
+      "asin_verified": true,
+      "verified_product_title": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+      "parent_asin": "B0BRLFBZCK",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796869410,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 200,
+      "search_term": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+      "url": "https://www.amazon.com/dp/B0BRLFBZCK?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-babylisspro-barberology-fx3-professional-246ef8b35a20.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}
