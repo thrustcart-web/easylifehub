@@ -2397,16 +2397,16 @@
     "verified_at": "2026-12-08T18:30:24Z"
   },
   "kids water bottle": {
-    "asin": "B0BQVDXN4S",
-    "parent_asin": "B0BQVDXN4S",
-    "title": "Ello Emma 14oz Insulated Stainless Kids Water Bottle with Straw, Lilac/Cashmere",
+    "asin": "B0H694DN2K",
+    "parent_asin": "B0H694DN2K",
+    "title": "Owala FreeSip Kids Stainless Steel Water Bottle 16 oz Trail On",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796812129,
+    "stock_checked_at": 1796927566,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-09T10:28:49Z"
+    "verified_at": "2026-12-10T18:32:46Z"
   },
   "stick vacuum": {
     "asin": "B0HGXLZ3L6",
@@ -2449,12 +2449,12 @@
     "parent_asin": "B01MUXL5V8",
     "title": "Fiskars 3-Piece Garden Hand Tools Set w/Trowel, Transplanter & Cultivator",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796812044,
+    "stock_checked_at": 1796927410,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-09T10:27:24Z"
+    "verified_at": "2026-12-10T18:30:10Z"
   },
   "raised garden bed": {
     "asin": "B0GQRTC4RL",
@@ -2565,16 +2565,16 @@
     "verified_at": "2026-12-10T02:27:49Z"
   },
   "memory foam pillow": {
-    "asin": "B07T7W7VR3",
-    "parent_asin": "B07T7W7VR3",
-    "title": "QUTOOL Cooling Pillow for Sleeping, CertiPUR-US Shredded Memory Foam Queen Pillows Set of 2, Cool Pillow for Hot Sleepers Adjustable Firm Pillow for Side, Back, Stomach Sleepers Soft Yet Support,White",
+    "asin": "B06XPMNP76",
+    "parent_asin": "B06XPMNP76",
+    "title": "Bluewave Bedding Ultra Slim Gel Memory Foam Pillow for Stomach and Back Sleepers - Thin, Flat Design for Cervical Neck Alignment and Deeper Sleep (2.75-Inches Height, Standard Size)",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796869712,
+    "stock_checked_at": 1796927520,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-10T02:28:32Z"
+    "verified_at": "2026-12-10T18:32:00Z"
   },
   "rowing machine": {
     "asin": "B0B2P23DBS",
@@ -2611,5 +2611,101 @@
     "price_checked_at": null,
     "price_source": null,
     "verified_at": "2026-12-10T02:29:46Z"
+  },
+  "card holder": {
+    "asin": "B07W68P5CS",
+    "parent_asin": "B07W68P5CS",
+    "title": "Sooez Leather Professional Business Card Book Holder Organizer for 240 Card",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796927384,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-10T18:29:44Z"
+  },
+  "string trimmer": {
+    "asin": "B077Z78YQX",
+    "parent_asin": "B077Z78YQX",
+    "title": "BLACK+DECKER Weed Wacker with Auto Feed, 14-Inch 2 in 1 String Trimmer Lawn Edger, Powerful 6.5-Amp Lightweight Electric Weed Eater (BESTA510)",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796927393,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-10T18:29:53Z"
+  },
+  "garden hose": {
+    "asin": "B0GWFN7Y8T",
+    "parent_asin": "B0GWFN7Y8T",
+    "title": "Pocket Hose Ballistic 50 FT Expandable Garden Hose, No-Kink, As Seen on TV",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796927401,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-10T18:30:01Z"
+  },
+  "coffee scale": {
+    "asin": "B0HLD7VD1Z",
+    "parent_asin": "B0HLD7VD1Z",
+    "title": "100ml Coffee Dosing Cup Scale, 0.1g Readability, Mini Digital Coffee Scale",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796927419,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-10T18:30:19Z"
+  },
+  "travel coffee grinder": {
+    "asin": "B0HCMPNWQH",
+    "parent_asin": "B0HCMPNWQH",
+    "title": "HAUSHOF Camping Coffee Maker, Coffee Grinder for Travel",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796927430,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-10T18:30:30Z"
+  },
+  "window film": {
+    "asin": "B0CRF6K82X",
+    "parent_asin": "B0CRF6K82X",
+    "title": "Frosted Glass Window Privacy Film Decorative, 17.5\" x 78.74\"",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796927536,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-10T18:32:16Z"
+  },
+  "pet shampoo": {
+    "asin": "B005CUTWDE",
+    "parent_asin": "B005CUTWDE",
+    "title": "Wahl Dry Skin Itch Relief Pet Shampoo for Dogs, Coconut Lime Verbena, 24 oz",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796927550,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-10T18:32:30Z"
+  },
+  "baby bottle sterilizer": {
+    "asin": "B09HH7HSGV",
+    "parent_asin": "B09HH7HSGV",
+    "title": "Grownsy Compact Baby Bottle Sterilizer and Dryer with Fast Sanitization",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796927558,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-10T18:32:38Z"
   }
 }

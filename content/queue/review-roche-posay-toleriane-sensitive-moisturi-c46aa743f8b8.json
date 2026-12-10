@@ -1,0 +1,53 @@
+{
+  "slug": "review-roche-posay-toleriane-sensitive-moisturi-c46aa743f8b8",
+  "title": "Roche Posay Toleriane Sensitive Moisturizer Soothing for Buyers Comparing Facial Moisturizers: ",
+  "meta_description": "Compare Roche Posay Toleriane Sensitive Moisturizer Soothing with core facial care factors. Explore routine compatibility and critical details to check before buying.",
+  "template": "review",
+  "niche": "beauty & skincare",
+  "keyword": "Roche Posay Toleriane Sensitive Moisturizer Soothing",
+  "labels": [
+    "Reviews",
+    "Beauty & Skincare"
+  ],
+  "source": "ai:gemini",
+  "provider": "gemini",
+  "words": 729,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "beauty-skincare-soothing",
+  "cluster_name": "beauty & skincare | soothing",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [],
+  "research_note_count": 0,
+  "faq_count": 3,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "Roche Posay Toleriane Sensitive Moisturizer Soothing",
+      "asin": "B004JKNYL4",
+      "asin_verified": true,
+      "verified_product_title": "Roche Posay Toleriane Sensitive Moisturizer Soothing",
+      "parent_asin": "B004JKNYL4",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796927210,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "Roche Posay Toleriane Sensitive Moisturizer Soothing",
+      "url": "https://www.amazon.com/dp/B004JKNYL4?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-roche-posay-toleriane-sensitive-moisturi-c46aa743f8b8.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}
