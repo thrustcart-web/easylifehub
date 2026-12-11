@@ -29,8 +29,8 @@ PALETTES = [
     ("#134e5e", "#71b280"),
 ]
 ACCEPTED_LICENSE_RE = re.compile(
-    r"^(?:CC0(?:\s|$)|Public\s+domain(?:\s|$)|PDM(?:\s|$)|PD-[A-Z0-9-]+$|"
-    r"CC\s+BY(?:-SA)?\s+[1-4](?:\.\d+)?$)",
+    r"^(?:CC0(?:\s+.*)?|Public\s+domain(?:\s+.*)?|PDM(?:\s+.*)?|"
+    r"PD-[A-Z0-9-]+(?:\s+.*)?|CC\s+BY(?:-SA)?\s+[1-4](?:\.\d+)?)$",
     re.IGNORECASE,
 )
 
