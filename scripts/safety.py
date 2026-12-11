@@ -92,7 +92,23 @@ def quality_gate(html: str, article: dict, cfg: dict, expected_product_count: in
     # Every hyperlink in a post must point to Amazon and carry the configured
     # Associates tracking tag. Images and plain text are not treated as links.
     expected_tag = str(cfg.get("affiliate", {}).get("tag") or "").strip()
-    anchors = re.findall(r"<a\b([^>]*)>", html, re.I | re.S)
+    all_anchors = re.findall(r"<a\b([^>]*)>", html, re.I | re.S)
+    anchors = []
+    for attrs in all_anchors:
+        if not re.search(r"""\bdata-image-attribution\s*=\s*["']1["']""", attrs, re.I):
+            anchors.append(attrs)
+            continue
+        image_href = re.search(
+            r"""\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""",
+            attrs, re.I | re.S,
+        )
+        href_value = unescape(next((part for part in image_href.groups() if part is not None), "")).strip() if image_href else ""
+        try:
+            image_host = (urlsplit(href_value).hostname or "").lower()
+        except ValueError:
+            image_host = ""
+        if image_host not in {"commons.wikimedia.org", "creativecommons.org"}:
+            reasons.append("image attribution link must point to Wikimedia Commons or Creative Commons")
     link_count = 0
     linked_asins: set[str] = set()
     linked_asin_counts: dict[str, int] = {}
