@@ -68,7 +68,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -82,7 +82,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:18Z"
+      }
     },
     {
       "slug": "review-dermaflash-luxe-device-exfoliating-and-d-4b798f64e276",
@@ -121,7 +126,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -135,7 +140,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:19Z"
+      }
     },
     {
       "slug": "review-dr-dennis-gross-advanced-retinol-ferulic-2aeabda56fbf",
@@ -166,7 +176,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -211,7 +221,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -256,7 +266,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -301,7 +311,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -346,7 +356,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -391,7 +401,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -444,7 +454,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -458,7 +468,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:23Z"
+      }
     },
     {
       "slug": "review-dr-dennis-gross-drx-spectralite-eyecare-e8704e8419ed",
@@ -489,7 +504,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -534,7 +549,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -579,7 +594,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -624,7 +639,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -676,7 +691,12 @@
       "review_required": false,
       "product_review_required": false,
       "products_audited_at": 1795515513,
-      "stock_check_max_age_seconds": 86400
+      "stock_check_max_age_seconds": 86400,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:26Z"
+      }
     },
     {
       "slug": "review-drybar-buttercup-blow-dryer-8b9b1bf92611",
@@ -723,7 +743,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -737,7 +757,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:31Z"
+      }
     },
     {
       "slug": "review-drybar-the-double-shot-blow-dryer-brush-97dac496b53c",
@@ -784,7 +809,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -798,7 +823,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:32Z"
+      }
     },
     {
       "slug": "review-drybar-the-single-shot-round-blow-dryer-6c474dc2fa76",
@@ -845,7 +875,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -859,7 +889,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:32Z"
+      }
     },
     {
       "slug": "review-dyson-airwrap-multi-styler-459810b1bff2",
@@ -890,7 +925,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -904,7 +939,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:33Z"
+      }
     },
     {
       "slug": "review-dyson-co-anda2x-multi-styler-3eaef5aa34b5",
@@ -935,7 +975,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -949,7 +989,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:34Z"
+      }
     },
     {
       "slug": "review-elemis-dynamic-resurfacing-facial-pads-395d9b6c8d82",
@@ -1017,7 +1062,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -1070,7 +1115,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -1115,7 +1160,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -1244,7 +1289,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -1258,7 +1303,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:37Z"
+      }
     },
     {
       "slug": "review-ghd-gold-styler-1-inch-flat-iron-36b05b2009e7",
@@ -1297,7 +1347,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -1311,7 +1361,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:38Z"
+      }
     },
     {
       "slug": "review-ghd-helios-professional-hair-dryer-1aacbba6e814",
@@ -1350,7 +1405,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -1364,7 +1419,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:39Z"
+      }
     },
     {
       "slug": "review-ghd-platinum-styler-1-inch-flat-iron-969e9a0243bf",
@@ -1403,7 +1463,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -1417,7 +1477,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:39Z"
+      }
     },
     {
       "slug": "review-hub-bridge-7e88aa8f9f4b",
@@ -1493,7 +1558,12 @@
       "review_required": false,
       "product_review_required": false,
       "products_audited_at": 1795515513,
-      "stock_check_max_age_seconds": 86400
+      "stock_check_max_age_seconds": 86400,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:42Z"
+      }
     },
     {
       "slug": "review-instant-pot-f01d4702e01a",
@@ -1607,7 +1677,12 @@
       "review_required": false,
       "product_review_required": false,
       "products_audited_at": 1795515513,
-      "stock_check_max_age_seconds": 86400
+      "stock_check_max_age_seconds": 86400,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:47Z"
+      }
     },
     {
       "slug": "review-led-strip-lights-fc0eb6a6b8e8",
@@ -1645,7 +1720,12 @@
       "review_required": false,
       "product_review_required": false,
       "products_audited_at": 1795515513,
-      "stock_check_max_age_seconds": 86400
+      "stock_check_max_age_seconds": 86400,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:48Z"
+      }
     },
     {
       "slug": "review-legal-pad-5d14e73c2bc2",
@@ -1721,7 +1801,12 @@
       "review_required": false,
       "product_review_required": false,
       "products_audited_at": 1795515513,
-      "stock_check_max_age_seconds": 86400
+      "stock_check_max_age_seconds": 86400,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:51Z"
+      }
     },
     {
       "slug": "review-levoit-air-purifier-core-300-853749094376",
@@ -1836,7 +1921,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -1850,7 +1935,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:53Z"
+      }
     },
     {
       "slug": "review-lyma-laser-pro-cold-laser-for-face-neck-f993b74f0b65",
@@ -1889,7 +1979,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -1903,7 +1993,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:54Z"
+      }
     },
     {
       "slug": "review-mattress-protector-7baedfdfd6e4",
@@ -1941,7 +2036,12 @@
       "products_audited_at": 1795515513,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
-      "product_review_required": false
+      "product_review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:55Z"
+      }
     },
     {
       "slug": "review-moka-pot-2973dd7ad9a9",
@@ -2124,7 +2224,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -2176,7 +2276,12 @@
       "review_required": false,
       "product_review_required": false,
       "products_audited_at": 1795515513,
-      "stock_check_max_age_seconds": 86400
+      "stock_check_max_age_seconds": 86400,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:52:59Z"
+      }
     },
     {
       "slug": "review-ninja-creami-nc301-afd5d45b40e8",
@@ -2245,7 +2350,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -2259,7 +2364,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:00Z"
+      }
     },
     {
       "slug": "review-nuface-hydrating-aqua-gel-activator-10-f-88ee0b5ffa55",
@@ -2290,7 +2400,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -2335,7 +2445,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -2380,7 +2490,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -2394,7 +2504,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:02Z"
+      }
     },
     {
       "slug": "review-obagi-medical-elastiderm-lift-up-sculpt-323d5d47414f",
@@ -2433,7 +2548,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -2515,7 +2630,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -2568,7 +2683,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -2692,7 +2807,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:07Z"
+      }
     },
     {
       "slug": "review-plant-pots-ecc22dbb4c63",
@@ -2730,7 +2850,12 @@
       "products_audited_at": 1795515513,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
-      "product_review_required": false
+      "product_review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:08Z"
+      }
     },
     {
       "slug": "review-pmd-beauty-personal-microderm-classic-at-86dca1dc8a7e",
@@ -2769,7 +2894,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -2783,7 +2908,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:08Z"
+      }
     },
     {
       "slug": "review-pmd-beauty-smas-lifting-massage-band-55bcb0a2b4ad",
@@ -2822,7 +2952,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -2836,7 +2966,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:09Z"
+      }
     },
     {
       "slug": "review-portable-monitor-ec1fcecd2d09",
@@ -2912,7 +3047,12 @@
       "products_audited_at": 1795515513,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
-      "product_review_required": false
+      "product_review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:11Z"
+      }
     },
     {
       "slug": "review-record-cleaning-kit-e5552477cc41",
@@ -2950,7 +3090,12 @@
       "review_required": false,
       "product_review_required": false,
       "products_audited_at": 1795515513,
-      "stock_check_max_age_seconds": 86400
+      "stock_check_max_age_seconds": 86400,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:13Z"
+      }
     },
     {
       "slug": "review-resistance-bands-820d61a673d2",
@@ -2988,7 +3133,12 @@
       "products_audited_at": 1795515513,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
-      "product_review_required": false
+      "product_review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:15Z"
+      }
     },
     {
       "slug": "review-resistance-bands-9d916e3d97f8",
@@ -3026,7 +3176,12 @@
       "products_audited_at": 1795515513,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
-      "product_review_required": false
+      "product_review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:15Z"
+      }
     },
     {
       "slug": "review-roche-posay-moisturizer-niacinamide-non-2a6254194df5",
@@ -3065,7 +3220,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -3118,7 +3273,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -3171,7 +3326,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -3223,7 +3378,12 @@
       "review_required": false,
       "product_review_required": false,
       "products_audited_at": 1795515513,
-      "stock_check_max_age_seconds": 86400
+      "stock_check_max_age_seconds": 86400,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:18Z"
+      }
     },
     {
       "slug": "review-skincare-add-on-asin-b00yp3x5uu-96ed3a0fe996",
@@ -3710,7 +3870,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -3763,7 +3923,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -3816,7 +3976,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -3869,7 +4029,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -3922,7 +4082,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 0,
+          "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -3975,7 +4135,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -3989,7 +4149,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:26Z"
+      }
     },
     {
       "slug": "review-t3-airebrush-duo-blow-dry-brush-808cdd3e6930",
@@ -4036,7 +4201,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -4050,7 +4215,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:27Z"
+      }
     },
     {
       "slug": "review-t3-aireluxe-digital-ionic-professional-b-0cf607001c72",
@@ -4089,7 +4259,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -4103,7 +4273,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:27Z"
+      }
     },
     {
       "slug": "review-t3-cura-luxe-digital-ionic-professional-020d823ad9e6",
@@ -4134,7 +4309,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -4148,7 +4323,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:28Z"
+      }
     },
     {
       "slug": "review-t3-featherweight-2-hair-dryer-5ec0a1c59b5e",
@@ -4187,7 +4367,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -4201,7 +4381,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:29Z"
+      }
     },
     {
       "slug": "review-t3-singlepass-stylemax-professional-1-in-06141873ab27",
@@ -4248,7 +4433,7 @@
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
-          "commission_rate_percent": 10,
+          "commission_rate_percent": 10.0,
           "selection_override": true,
           "strict_asin": true,
           "manual_verified": true,
@@ -4262,7 +4447,12 @@
       "draft": false,
       "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": false
+      "review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:29Z"
+      }
     },
     {
       "slug": "review-tv-be4c016034ee",
@@ -4413,7 +4603,12 @@
       "products_audited_at": 1795515513,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
-      "product_review_required": true
+      "product_review_required": true,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:32Z"
+      }
     },
     {
       "slug": "seed-best-home-fitness-gear",
@@ -4499,7 +4694,12 @@
       "products_audited_at": 1795515513,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
-      "product_review_required": false
+      "product_review_required": false,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:33Z"
+      }
     },
     {
       "slug": "seed-espresso-vs-pourover",
@@ -4598,7 +4798,12 @@
       "products_audited_at": 1795515513,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
-      "product_review_required": true
+      "product_review_required": true,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-11T17:53:35Z"
+      }
     },
     {
       "slug": "seed-standing-desk-guide",
