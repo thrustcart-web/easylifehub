@@ -450,6 +450,12 @@ def render_html(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: str
     for paragraph in intro:
         parts.append(f"<p>{paragraph}</p>")
 
+    # Always render the rights-labelled hero image created by images.hero_html().
+    # Commons attribution/license details or the original-SVG rights notice are
+    # part of the figure itself and remain visible in the published post.
+    if str(hero or "").strip():
+        parts.append(str(hero).strip())
+
     amazon_disclosure = "As an Amazon Associate I earn from qualifying purchases."
     parts.append(f"<p><em>{html_escape(amazon_disclosure)}</em></p>")
 
