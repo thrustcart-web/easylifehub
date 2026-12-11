@@ -122,7 +122,9 @@ def run() -> dict:
             hero = hero_html(keyword, title, cfg.get("images", {}), niche)
             updated = _insert_after_intro(original, hero)
 
-            if _anchor_records(original) != _anchor_records(updated, exclude_image_credits=True):
+            original_links = _anchor_records(original, exclude_image_credits=True)
+            updated_links = _anchor_records(updated, exclude_image_credits=True)
+            if original_links != updated_links:
                 raise ValueError("existing article anchors changed during image insertion")
             if updated == original:
                 already_has_image += 1
