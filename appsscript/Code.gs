@@ -2594,3 +2594,347 @@ function verifyAndSaveGitHubPAT(input) {
   };
 }
 
+
+
+/* -------------------------------------------------------------------------
+ * Licensed article images — Wikimedia Commons open-license audit.
+ *
+ * New posts receive a rights-labelled hero from scripts/images.py.
+ * This one-time LIVE-post updater adds a verified Commons hero (or an
+ * original SVG fallback) to older published posts in small resumable batches.
+ * ------------------------------------------------------------------------- */
+
+function imageHtmlEscape_(value) {
+  return String(value == null ? '' : value)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function imageMetaText_(value) {
+  var text = String(value || '');
+  text = text.replace(/<[^>]*>/g, ' ');
+  text = text.replace(/&amp;/gi, '&').replace(/&quot;/gi, '"')
+    .replace(/&#39;|&apos;/gi, "'").replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>').replace(/&#(d+);/g, function (full, n) {
+      return String.fromCharCode(Number(n));
+    });
+  return text.replace(/\s+/g, ' ').trim();
+}
+
+function imageLicenseAllowed_(licenseName) {
+  var value = String(licenseName || '').replace(/\s+/g, ' ').trim();
+  if (!value || /\b(?:NC|NON.?COMMERCIAL|ND|NO.?DERIVATIVES)\b/i.test(value)) return false;
+  return /^(?:CC0(?:\s|$)|Public\s+domain(?:\s|$)|PDM(?:\s|$)|PD-[A-Z0-9-]+$|CC\s+BY(?:-SA)?\s+[1-4](?:\.\d+)?$)/i.test(value);
+}
+
+function imageQueryFromTitle_(title) {
+  var value = String(title || '')
+    .replace(/\bB0[A-Z0-9]{8}\b/gi, ' ')
+    .replace(/\b(?:review|reviews|guide|buying|buyer|best|vs|comparison|worth|202[0-9])\b/gi, ' ')
+    .replace(/[^A-Za-z0-9\s-]/g, ' ')
+    .replace(/\s+/g, ' ').trim();
+  var stop = {
+    the: true, for: true, with: true, and: true, from: true, this: true,
+    that: true, what: true, which: true, your: true, its: true, how: true,
+    explained: true, honest: true, trove: true, product: true
+  };
+  var words = value.split(' ').filter(function (word) {
+    return word && !stop[word.toLowerCase()] && word.length > 2;
+  });
+  return words.slice(0, 6).join(' ') || 'home lifestyle product';
+}
+
+function findLicensedCommonsImage_(title) {
+  var query = imageQueryFromTitle_(title);
+  var params = {
+    action: 'query',
+    generator: 'search',
+    gsrsearch: query,
+    gsrnamespace: '6',
+    gsrlimit: '12',
+    prop: 'imageinfo',
+    iiprop: 'url|size|mime|extmetadata',
+    iiurlwidth: '1200',
+    format: 'json'
+  };
+  var queryParts = [];
+  Object.keys(params).forEach(function (key) {
+    queryParts.push(encodeURIComponent(key) + '=' + encodeURIComponent(params[key]));
+  });
+  var url = 'https://commons.wikimedia.org/w/api.php?' + queryParts.join('&');
+  var response = UrlFetchApp.fetch(url, {
+    method: 'get',
+    headers: { 'User-Agent': 'HonestTrove/1.0 (https://www.honesttrove.com; licensed article imagery)' },
+    muteHttpExceptions: true
+  });
+  if (response.getResponseCode() !== 200) {
+    Logger.log('WIKIMEDIA IMAGE SEARCH FAILED: HTTP ' + response.getResponseCode() + ' | ' + query);
+    return null;
+  }
+
+  var data = JSON.parse(response.getContentText() || '{}');
+  var pages = data.query && data.query.pages ? data.query.pages : {};
+  var pageList = Array.isArray(pages) ? pages : Object.keys(pages).map(function (key) { return pages[key]; });
+  for (var i = 0; i < pageList.length; i++) {
+    var page = pageList[i] || {};
+    var info = (page.imageinfo || [])[0] || {};
+    var mime = String(info.mime || '').toLowerCase();
+    if (['image/jpeg', 'image/png', 'image/webp'].indexOf(mime) === -1) continue;
+    if (Math.min(Number(info.width || 0), Number(info.height || 0)) < 400) continue;
+
+    var meta = info.extmetadata || {};
+    var license = imageMetaText_((meta.LicenseShortName || {}).value || '');
+    var licenseUrl = imageMetaText_((meta.LicenseUrl || {}).value || '');
+    if (!imageLicenseAllowed_(license)) continue;
+
+    var imageUrl = String(info.thumburl || info.url || '');
+    var pageUrl = String(info.descriptionurl || '');
+    if (imageUrl.indexOf('https://upload.wikimedia.org/') !== 0 ||
+        pageUrl.indexOf('https://commons.wikimedia.org/wiki/') !== 0) continue;
+
+    return {
+      image_url: imageUrl,
+      page_url: pageUrl,
+      license: license,
+      license_url: licenseUrl,
+      artist: imageMetaText_((meta.Artist || {}).value || (meta.Credit || {}).value || 'Unknown author'),
+      description: imageMetaText_((meta.ImageDescription || {}).value || page.title || query),
+      width: Number(info.width || 1200),
+      height: Number(info.height || 800)
+    };
+  }
+  return null;
+}
+
+function originalSvgHeroForTitle_(title) {
+  var safeTitle = imageHtmlEscape_(title || 'Honest Trove Buying Guide');
+  var plain = String(title || 'Honest Trove Buying Guide').replace(/[^A-Za-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+  var display = imageHtmlEscape_(plain.length > 54 ? plain.slice(0, 51) + '...' : plain);
+  return '<figure class="hero hero-svg" data-image-rights="Original Honest Trove artwork" data-image-license="Original artwork">' +
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="' + safeTitle + '">' +
+    '<defs><linearGradient id="ht-image-gradient" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#123b34"/><stop offset="100%" stop-color="#5b8d63"/></linearGradient></defs>' +
+    '<rect width="1200" height="630" fill="url(#ht-image-gradient)"/>' +
+    '<circle cx="1040" cy="110" r="180" fill="#ffffff" opacity=".07"/><circle cx="170" cy="510" r="220" fill="#ffffff" opacity=".06"/>' +
+    '<text x="600" y="300" text-anchor="middle" font-family="Georgia,serif" font-size="48" font-weight="700" fill="#ffffff">' + display + '</text>' +
+    '<text x="600" y="390" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" letter-spacing="5" fill="#e8f2e8">HONEST TROVE BUYING GUIDE</text></svg>' +
+    '<figcaption class="img-credit">Original artwork created for Honest Trove.</figcaption></figure>';
+}
+
+function licensedCommonsHeroForTitle_(title) {
+  var image = null;
+  try {
+    image = findLicensedCommonsImage_(title);
+  } catch (err) {
+    Logger.log('WIKIMEDIA IMAGE LOOKUP ERROR: ' + String(err).slice(0, 220));
+  }
+  if (!image) {
+    Logger.log('No Commons file with an accepted commercial license; using original SVG | ' + title);
+    return originalSvgHeroForTitle_(title);
+  }
+
+  var alt = imageHtmlEscape_(String(image.description || title).slice(0, 220));
+  var artist = imageHtmlEscape_(image.artist || 'Unknown author');
+  var pageUrl = imageHtmlEscape_(image.page_url);
+  var license = imageHtmlEscape_(image.license);
+  var licenseUrl = String(image.license_url || image.page_url);
+  if (licenseUrl.indexOf('https://') !== 0) licenseUrl = image.page_url;
+  var licenseLink = '<a data-image-attribution="1" href="' + imageHtmlEscape_(licenseUrl) +
+    '" rel="noopener" target="_blank">' + license + '</a>';
+  var caption = 'Image by ' + artist +
+    ' · <a data-image-attribution="1" href="' + pageUrl +
+    '" rel="noopener" target="_blank">Wikimedia Commons</a> · ' + licenseLink;
+  return '<figure class="hero hero-licensed" data-image-rights="Wikimedia Commons" data-image-license="' +
+    license + '"><img src="' + imageHtmlEscape_(image.image_url) + '" alt="' + alt +
+    '" loading="lazy" width="' + Number(image.width || 1200) + '" height="' + Number(image.height || 800) +
+    '" style="max-width:100%;height:auto;border-radius:14px;"/><figcaption class="img-credit">' +
+    caption + '</figcaption></figure>';
+}
+
+function hasLicensedHeroImage_(content) {
+  var html = String(content || '');
+  if (/data-image-rights\s*=\s*["'](?:Wikimedia Commons|Original Honest Trove artwork)["']/i.test(html)) return true;
+  if (/<figure\b[^>]*class\s*=\s*["'][^"']*\bhero-svg\b/i.test(html)) return true;
+  // Older pipeline images used Unsplash and included photographer + Unsplash credit.
+  return /<figure\b[^>]*class\s*=\s*["'][^"']*\bhero\b/i.test(html) &&
+    /images\.unsplash\.com\//i.test(html) &&
+    /Photo by[\s\S]{0,500}Unsplash/i.test(html);
+}
+
+function insertLicensedHeroAfterIntro_(content, hero) {
+  var html = String(content || '');
+  var paragraphEnds = [];
+  var re = /<\/p\s*>/ig;
+  var match;
+  while ((match = re.exec(html)) !== null) paragraphEnds.push(match.index + match[0].length);
+  var insertAt = 0;
+  if (paragraphEnds.length >= 3) {
+    insertAt = paragraphEnds[2];
+  } else if (paragraphEnds.length) {
+    insertAt = paragraphEnds[paragraphEnds.length - 1];
+  } else {
+    var heading = /<h[1-6]\b/i.exec(html);
+    insertAt = heading ? heading.index : html.length;
+  }
+  return html.slice(0, insertAt) + '\n' + hero + '\n' + html.slice(insertAt);
+}
+
+function imageUpdateOriginalLinks_(html) {
+  var links = [];
+  String(html || '').replace(/<a\b([^>]*)>/ig, function (full, attrs) {
+    if (/\bdata-image-attribution\s*=\s*["']1["']/i.test(attrs)) return full;
+    var match = /\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(attrs || '');
+    if (match) links.push(match[1] || match[2] || match[3] || '');
+    return full;
+  });
+  return links;
+}
+
+function imageUpdatePreservesOriginalLinks_(before, after) {
+  var first = imageUpdateOriginalLinks_(before);
+  var second = imageUpdateOriginalLinks_(after);
+  if (first.length !== second.length) return false;
+  for (var i = 0; i < first.length; i++) if (first[i] !== second[i]) return false;
+  return true;
+}
+
+/**
+ * START: export all LIVE posts and begin the rights-checked image pass.
+ * Copy this updated Code.gs into Apps Script, then run this function once.
+ */
+function startPublishedArticleImageUpdate() {
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(5000)) throw new Error('Image update start skipped: another execution is running.');
+  try {
+    if (P.getProperty('PUBLISHED_IMAGE_UPDATE_IDS')) {
+      throw new Error('A published-image update is already active. Run publishedArticleImageUpdateStatus() first.');
+    }
+    var posts = listBlogPostsByStatus_('LIVE');
+    var ids = posts.filter(function (post) {
+      return post && post.id && post.content;
+    }).map(function (post) { return String(post.id); });
+    if (!ids.length) {
+      Logger.log('No LIVE Blogger posts found for the image update.');
+      return { total: 0, applied: 0, skipped: 0, errors: 0 };
+    }
+    P.setProperty('PUBLISHED_IMAGE_UPDATE_IDS', JSON.stringify(ids));
+    P.setProperty('PUBLISHED_IMAGE_UPDATE_INDEX', '0');
+    P.setProperty('PUBLISHED_IMAGE_UPDATE_APPLIED', '0');
+    P.setProperty('PUBLISHED_IMAGE_UPDATE_SKIPPED', '0');
+    P.setProperty('PUBLISHED_IMAGE_UPDATE_ERRORS', '0');
+    P.setProperty('PUBLISHED_IMAGE_UPDATE_STARTED', new Date().toISOString());
+    Logger.log('PUBLISHED IMAGE UPDATE STARTED: LIVE posts=' + ids.length);
+  } finally {
+    lock.releaseLock();
+  }
+  return applyPublishedArticleImageUpdate();
+}
+
+/**
+ * APPLY: add a licensed Commons image (or original SVG) to up to four LIVE
+ * posts per execution. Continuation triggers finish the full published archive.
+ */
+function applyPublishedArticleImageUpdate() {
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(5000)) {
+    Logger.log('Image update batch skipped: another execution holds the script lock.');
+    return;
+  }
+  try {
+    var rawIds = String(P.getProperty('PUBLISHED_IMAGE_UPDATE_IDS') || '');
+    if (!rawIds) {
+      Logger.log('No active published-image update batch.');
+      return;
+    }
+    var ids = JSON.parse(rawIds);
+    var posts = listBlogPostsByStatus_('LIVE');
+    var byId = {};
+    posts.forEach(function (post) { byId[String(post.id)] = post; });
+
+    var start = Math.max(0, Number(P.getProperty('PUBLISHED_IMAGE_UPDATE_INDEX') || 0));
+    var end = Math.min(ids.length, start + 4);
+    var applied = Number(P.getProperty('PUBLISHED_IMAGE_UPDATE_APPLIED') || 0);
+    var skipped = Number(P.getProperty('PUBLISHED_IMAGE_UPDATE_SKIPPED') || 0);
+    var errors = Number(P.getProperty('PUBLISHED_IMAGE_UPDATE_ERRORS') || 0);
+
+    for (var i = start; i < end; i++) {
+      var post = byId[String(ids[i])];
+      if (!post) {
+        skipped++;
+        Logger.log('IMAGE UPDATE SKIPPED: post is no longer LIVE | postId=' + ids[i]);
+        continue;
+      }
+      var original = String(post.content || '');
+      if (hasLicensedHeroImage_(original)) {
+        skipped++;
+        Logger.log('LICENSED HERO ALREADY PRESENT: ' + post.title);
+        continue;
+      }
+      try {
+        var hero = licensedCommonsHeroForTitle_(post.title);
+        var revised = insertLicensedHeroAfterIntro_(original, hero);
+        if (revised === original || !imageUpdatePreservesOriginalLinks_(original, revised)) {
+          throw new Error('Image insertion changed existing links or produced no content change.');
+        }
+        bloggerCall_('PATCH', '/blogs/' + cfg('BLOG_ID') + '/posts/' + post.id, {
+          content: revised
+        });
+        applied++;
+        Logger.log('LICENSED HERO ADDED: ' + post.title +
+          ' | source=' + (hero.indexOf('data-image-rights="Wikimedia Commons"') >= 0 ? 'Wikimedia Commons' : 'Original SVG'));
+        Utilities.sleep(350);
+      } catch (err) {
+        errors++;
+        Logger.log('LICENSED IMAGE UPDATE FAILED: ' + post.title + ' | ' + String(err).slice(0, 280));
+      }
+    }
+
+    P.setProperty('PUBLISHED_IMAGE_UPDATE_INDEX', String(end));
+    P.setProperty('PUBLISHED_IMAGE_UPDATE_APPLIED', String(applied));
+    P.setProperty('PUBLISHED_IMAGE_UPDATE_SKIPPED', String(skipped));
+    P.setProperty('PUBLISHED_IMAGE_UPDATE_ERRORS', String(errors));
+
+    if (end < ids.length) {
+      ScriptApp.getProjectTriggers().forEach(function (trigger) {
+        if (trigger.getHandlerFunction() === 'applyPublishedArticleImageUpdate') ScriptApp.deleteTrigger(trigger);
+      });
+      ScriptApp.newTrigger('applyPublishedArticleImageUpdate').timeBased().after(60 * 1000).create();
+      Logger.log('IMAGE UPDATE PROGRESS: ' + end + '/' + ids.length + '; next batch is scheduled automatically.');
+    } else {
+      Logger.log('PUBLISHED IMAGE UPDATE FINISHED: total=' + ids.length +
+        ', added=' + applied + ', already licensed/skipped=' + skipped + ', errors=' + errors);
+      P.setProperty('PUBLISHED_IMAGE_UPDATE_LAST_DONE', new Date().toISOString());
+      P.deleteProperty('PUBLISHED_IMAGE_UPDATE_IDS');
+      P.deleteProperty('PUBLISHED_IMAGE_UPDATE_INDEX');
+      P.deleteProperty('PUBLISHED_IMAGE_UPDATE_APPLIED');
+      P.deleteProperty('PUBLISHED_IMAGE_UPDATE_SKIPPED');
+      P.deleteProperty('PUBLISHED_IMAGE_UPDATE_ERRORS');
+      P.deleteProperty('PUBLISHED_IMAGE_UPDATE_STARTED');
+      ScriptApp.getProjectTriggers().forEach(function (trigger) {
+        if (trigger.getHandlerFunction() === 'applyPublishedArticleImageUpdate') ScriptApp.deleteTrigger(trigger);
+      });
+    }
+    return { checked: end, total: ids.length, applied: applied, skipped: skipped, errors: errors };
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function publishedArticleImageUpdateStatus() {
+  var result = {
+    active: !!P.getProperty('PUBLISHED_IMAGE_UPDATE_IDS'),
+    total: 0,
+    checked: Number(P.getProperty('PUBLISHED_IMAGE_UPDATE_INDEX') || 0),
+    applied: Number(P.getProperty('PUBLISHED_IMAGE_UPDATE_APPLIED') || 0),
+    skipped: Number(P.getProperty('PUBLISHED_IMAGE_UPDATE_SKIPPED') || 0),
+    errors: Number(P.getProperty('PUBLISHED_IMAGE_UPDATE_ERRORS') || 0),
+    started: String(P.getProperty('PUBLISHED_IMAGE_UPDATE_STARTED') || ''),
+    lastDone: String(P.getProperty('PUBLISHED_IMAGE_UPDATE_LAST_DONE') || '')
+  };
+  try {
+    var ids = JSON.parse(String(P.getProperty('PUBLISHED_IMAGE_UPDATE_IDS') || '[]'));
+    result.total = ids.length;
+  } catch (err) {}
+  Logger.log('Published image update: ' + JSON.stringify(result));
+  return result;
+}
