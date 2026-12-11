@@ -200,12 +200,12 @@ def _hero_from_commons(record: dict, title: str, attribution: bool = True) -> st
         license_name = _esc(record.get("license") or "Open license")
         license_url = _esc(record.get("license_url") or record.get("source_url") or "")
         license_link = (
-            f'<a href="{license_url}" rel="noopener" target="_blank">{license_name}</a>'
+            f'<a data-image-attribution="1" href="{license_url}" rel="noopener" target="_blank">{license_name}</a>'
             if license_url else license_name
         )
         credit = (
             '<figcaption class="img-credit">'
-            f'Image by {artist} · <a href="{source_url}" rel="noopener" target="_blank">Wikimedia Commons</a>'
+            f'Image by {artist} · <a data-image-attribution="1" href="{source_url}" rel="noopener" target="_blank">Wikimedia Commons</a>'
             f' · {license_link}</figcaption>'
         )
     return (
