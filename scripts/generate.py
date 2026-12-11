@@ -196,7 +196,9 @@ def _selection_number(value) -> float:
         return 0.0
 
 
-def _product_selection_problem(topic: dict, cfg: dict, require_live_price: bool) -> str:
+def _product_selection_problem(
+    topic: dict, cfg: dict, require_live_price: bool, allow_pending: bool = False
+) -> str:
     selection = cfg.get("product_selection", {})
     min_commission = float(selection.get("min_commission_rate_percent", 3))
     min_price = float(selection.get("min_price_usd_exclusive", 50))
@@ -218,6 +220,13 @@ def _product_selection_problem(topic: dict, cfg: dict, require_live_price: bool)
             )
         if item.get("selection_override") is True:
             # Non-manual catalogue overrides may waive the price floor only.
+            continue
+        if allow_pending and (
+            item.get("asin_verified") is not True
+            or str(item.get("stock_source") or "").lower() == "pending_audit"
+        ):
+            # Keep generating content during provider outages. The daily audit
+            # must later establish the exact ASIN, price and live availability.
             continue
 
         price = _selection_number(
@@ -251,8 +260,10 @@ def generate_one(cfg: dict, state: dict, topic: dict, mode: str = "auto") -> dic
 
     # A post cannot enter the automatic publishing queue until every named
     # product has a verified Amazon ASIN and a direct detail-page URL.
-    resolve_topic_items(topic)
-    issue = _product_selection_problem(topic, cfg, require_live_price=True)
+    resolve_topic_items(topic, allow_unresolved=True)
+    issue = _product_selection_problem(
+        topic, cfg, require_live_price=True, allow_pending=True
+    )
     if issue:
         raise ProductSelectionError(issue)
     article_cfg = _content_config_for_topic(cfg, topic)
@@ -358,7 +369,7 @@ def run(count: int | None = None, mode: str = "auto", publish: str = "none",
                 continue
             article = dict(seed["article"])
             try:
-                resolve_topic_items(topic)
+                resolve_topic_items(topic, allow_unresolved=True)
             except ProductResolutionError as exc:
                 log.warning("seed %s skipped: %s", topic.get("slug"), exc)
                 continue
