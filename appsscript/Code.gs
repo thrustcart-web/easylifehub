@@ -2826,7 +2826,7 @@ function startPublishedArticleImageUpdate() {
     if (P.getProperty('PUBLISHED_IMAGE_UPDATE_IDS')) {
       throw new Error('A published-image update is already active. Run publishedArticleImageUpdateStatus() first.');
     }
-    var posts = listBlogPostsByStatus_('LIVE');
+    var posts = listBlogPostsByStatus_('LIVE').concat(listBlogPostsByStatus_('SCHEDULED'));
     var ids = posts.filter(function (post) {
       return post && post.id && post.content;
     }).map(function (post) { return String(post.id); });
@@ -2840,7 +2840,7 @@ function startPublishedArticleImageUpdate() {
     P.setProperty('PUBLISHED_IMAGE_UPDATE_SKIPPED', '0');
     P.setProperty('PUBLISHED_IMAGE_UPDATE_ERRORS', '0');
     P.setProperty('PUBLISHED_IMAGE_UPDATE_STARTED', new Date().toISOString());
-    Logger.log('PUBLISHED IMAGE UPDATE STARTED: LIVE posts=' + ids.length);
+    Logger.log('PUBLISHED IMAGE UPDATE STARTED: LIVE + SCHEDULED posts=' + ids.length);
   } finally {
     lock.releaseLock();
   }
@@ -2864,7 +2864,7 @@ function applyPublishedArticleImageUpdate() {
       return;
     }
     var ids = JSON.parse(rawIds);
-    var posts = listBlogPostsByStatus_('LIVE');
+    var posts = listBlogPostsByStatus_('LIVE').concat(listBlogPostsByStatus_('SCHEDULED'));
     var byId = {};
     posts.forEach(function (post) { byId[String(post.id)] = post; });
 
