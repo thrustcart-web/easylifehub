@@ -1,19 +1,14 @@
-"""Hero images - free, legal, and never broken.
+"""Rights-checked article hero images.
 
-Amazon forbids hotlinking their CDN images, and AI image generation is not free.
-So the pipeline uses, in order:
-
-  1. Unsplash API  (free, 50 requests/hour on the demo tier, requires a free key)
-     -> results are cached in .cache/images.json and committed to the repo,
-        so the same keyword never burns quota twice.
-  2. A locally generated SVG card (no network, no key, always works).
-
-The SVG fallback is what makes the "set up and forget" promise hold: even with
-zero API keys the post still goes out looking intentional, not broken.
+Primary source: Wikimedia Commons files with an explicit commercial-use license
+(Public Domain, CC0, CC BY, or CC BY-SA). The original file page and exact
+license are credited in the article. If no suitable, machine-verifiable file is
+found, use an original locally generated SVG card rather than an unlicensed image.
 """
 from __future__ import annotations
 
 import hashlib
+import html
 import json
 import re
 from urllib import error as urlerror
@@ -22,7 +17,7 @@ from urllib import request as urlrequest
 
 from util import ROOT, log
 
-UNSPLASH_API = "https://api.unsplash.com/search/photos"
+COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 PALETTES = [
     ("#0f2027", "#2c5364"),
     ("#232526", "#414345"),
@@ -33,9 +28,14 @@ PALETTES = [
     ("#2b5876", "#4e4376"),
     ("#134e5e", "#71b280"),
 ]
+ACCEPTED_LICENSE_RE = re.compile(
+    r"^(?:CC0(?:\s|$)|Public\s+domain(?:\s|$)|PDM(?:\s|$)|PD-[A-Z0-9-]+$|"
+    r"CC\s+BY(?:-SA)?\s+[1-4](?:\.\d+)?$)",
+    re.IGNORECASE,
+)
 
 
-def _cache_path(cfg: dict) -> "ROOT":
+def _cache_path(cfg: dict):
     rel = cfg.get("cache_file", ".cache/images.json")
     return ROOT / rel
 
@@ -44,8 +44,9 @@ def _load_cache(cfg: dict) -> dict:
     path = _cache_path(cfg)
     if path.exists():
         try:
-            return json.loads(path.read_text(encoding="utf-8"))
-        except json.JSONDecodeError:
+            data = json.loads(path.read_text(encoding="utf-8"))
+            return data if isinstance(data, dict) else {}
+        except (OSError, json.JSONDecodeError):
             return {}
     return {}
 
@@ -53,12 +54,104 @@ def _load_cache(cfg: dict) -> dict:
 def _save_cache(cfg: dict, cache: dict) -> None:
     path = _cache_path(cfg)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(cache, indent=2, ensure_ascii=False), encoding="utf-8")
+    path.write_text(json.dumps(cache, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def _meta_value(metadata: dict, key: str) -> str:
+    value = (metadata.get(key) or {}).get("value", "")
+    value = re.sub(r"<[^>]+>", " ", str(value))
+    value = html.unescape(value)
+    return re.sub(r"\s+", " ", value).strip()
+
+
+def is_commercial_license_allowed(license_name: str) -> bool:
+    """Allow only explicit public-domain/CC0 or commercial CC BY/CC BY-SA files."""
+    value = re.sub(r"\s+", " ", html.unescape(str(license_name or ""))).strip()
+    if not value or re.search(r"\b(?:NC|NON.?COMMERCIAL|ND|NO.?DERIVATIVES)\b", value, re.I):
+        return False
+    return bool(ACCEPTED_LICENSE_RE.fullmatch(value))
+
+
+def _search_commons(keyword: str) -> dict | None:
+    query = re.sub(r"\s+", " ", str(keyword or "")).strip()
+    if not query:
+        return None
+    params = {
+        "action": "query",
+        "generator": "search",
+        "gsrsearch": query,
+        "gsrnamespace": "6",
+        "gsrlimit": "12",
+        "prop": "imageinfo",
+        "iiprop": "url|size|mime|extmetadata",
+        "iiurlwidth": "1200",
+        "format": "json",
+    }
+    req = urlrequest.Request(
+        f"{COMMONS_API}?{urlparse.urlencode(params)}",
+        headers={
+            "Accept": "application/json",
+            "User-Agent": "HonestTrove/1.0 (https://www.honesttrove.com; editorial images)",
+        },
+    )
+    try:
+        with urlrequest.urlopen(req, timeout=30) as response:
+            data = json.loads(response.read().decode("utf-8"))
+    except (urlerror.HTTPError, urlerror.URLError, TimeoutError, json.JSONDecodeError) as exc:
+        log.warning("Wikimedia Commons lookup failed for '%s': %s", query, str(exc)[:160])
+        return None
+
+    pages = (data.get("query") or {}).get("pages") or {}
+    if isinstance(pages, list):
+        candidates = pages
+    elif isinstance(pages, dict):
+        candidates = list(pages.values())
+    else:
+        candidates = []
+
+    for page in candidates:
+        infos = page.get("imageinfo") or []
+        if not infos:
+            continue
+        info = infos[0]
+        mime = str(info.get("mime") or "").lower()
+        width = int(info.get("width") or 0)
+        height = int(info.get("height") or 0)
+        if mime not in {"image/jpeg", "image/png", "image/webp"} or min(width, height) < 400:
+            continue
+        metadata = info.get("extmetadata") or {}
+        license_name = _meta_value(metadata, "LicenseShortName")
+        license_url = _meta_value(metadata, "LicenseUrl")
+        if not is_commercial_license_allowed(license_name):
+            continue
+        image_url = str(info.get("thumburl") or info.get("url") or "").strip()
+        page_url = str(info.get("descriptionurl") or "").strip()
+        if not image_url.startswith("https://upload.wikimedia.org/") or not page_url.startswith(
+            "https://commons.wikimedia.org/wiki/"
+        ):
+            continue
+        artist = _meta_value(metadata, "Artist") or _meta_value(metadata, "Credit") or "Unknown author"
+        description = _meta_value(metadata, "ImageDescription") or str(page.get("title") or query)
+        description = re.sub(r"\s+", " ", description).strip()[:220]
+        return {
+            "provider": "wikimedia_commons",
+            "url": image_url,
+            "alt": description or query,
+            "artist": artist[:180],
+            "license": license_name,
+            "license_url": license_url,
+            "source_url": page_url,
+            "file_title": str(page.get("title") or ""),
+            "mime": mime,
+            "width": width,
+            "height": height,
+        }
+    return None
 
 
 # ------------------------------------------------------------------- svg ----
-def svg_card(title: str, subtitle: str = "Hands-on buyer's guide") -> str:
-    """Self-contained SVG (data-uri friendly, renders inside Blogger posts)."""
+def svg_card(title: str, subtitle: str = "Honest Trove Buying Guide") -> str:
+    """Original SVG artwork: created locally and not copied from a third party."""
     seed = int(hashlib.md5(title.encode()).hexdigest()[:8], 16)
     c1, c2 = PALETTES[seed % len(PALETTES)]
     words = re.findall(r"[A-Za-z0-9']+", title)[:7]
@@ -95,81 +188,64 @@ def svg_card(title: str, subtitle: str = "Hands-on buyer's guide") -> str:
 </svg>'''
 
 
-def _esc(text: str) -> str:
-    return (text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;"))
+def _esc(value: str) -> str:
+    return html.escape(str(value or ""), quote=True)
 
 
-# --------------------------------------------------------------- unsplash ---
-def _unsplash_fetch(keyword: str, key: str) -> dict | None:
-    params = urlparse.urlencode(
-        {"query": keyword, "per_page": 1, "orientation": "landscape", "content_filter": "high"}
+def _hero_from_commons(record: dict, title: str, attribution: bool = True) -> str:
+    credit = ""
+    if attribution:
+        artist = _esc(record.get("artist") or "Unknown author")
+        source_url = _esc(record.get("source_url") or "https://commons.wikimedia.org/")
+        license_name = _esc(record.get("license") or "Open license")
+        license_url = _esc(record.get("license_url") or record.get("source_url") or "")
+        license_link = (
+            f'<a href="{license_url}" rel="noopener" target="_blank">{license_name}</a>'
+            if license_url else license_name
+        )
+        credit = (
+            '<figcaption class="img-credit">'
+            f'Image by {artist} · <a href="{source_url}" rel="noopener" target="_blank">Wikimedia Commons</a>'
+            f' · {license_link}</figcaption>'
+        )
+    return (
+        '<figure class="hero hero-licensed" data-image-rights="Wikimedia Commons" '
+        f'data-image-license="{_esc(record.get("license") or "")}">'
+        f'<img src="{_esc(record["url"])}" alt="{_esc(record.get("alt") or title)}" '
+        'loading="lazy" width="1200" height="800" style="max-width:100%;height:auto;border-radius:14px;"/>'
+        f'{credit}</figure>'
     )
-    req = urlrequest.Request(
-        f"{UNSPLASH_API}?{params}",
-        headers={"Authorization": f"Client-ID {key}", "Accept-Version": "v1"},
-    )
-    try:
-        with urlrequest.urlopen(req, timeout=25) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-    except (urlerror.HTTPError, urlerror.URLError, TimeoutError, json.JSONDecodeError) as exc:
-        log.warning("Unsplash lookup failed for '%s': %s", keyword, str(exc)[:120])
-        return None
-    results = data.get("results") or []
-    if not results:
-        return None
-    photo = results[0]
-    user = photo.get("user") or {}
-    return {
-        "url": (photo.get("urls") or {}).get("regular"),
-        "alt": photo.get("alt_description") or keyword,
-        "photographer": user.get("name", "Unsplash"),
-        "photographer_url": user.get("links", {}).get("html", "https://unsplash.com"),
-        "photo_url": photo.get("links", {}).get("html", "https://unsplash.com"),
-        "provider": "unsplash",
-    }
 
 
 # ---------------------------------------------------------------- public ----
 def hero_html(keyword: str, title: str, cfg: dict, niche: str = "") -> str:
-    """Return a ready-to-paste hero block (cached, with attribution)."""
+    """Return a visible, license-labelled hero; never fall back to unknown stock."""
     cache = _load_cache(cfg)
-    key = keyword.lower().strip()
+    key = re.sub(r"\s+", " ", str(keyword or "").lower()).strip()
+    record = cache.get(key) or {}
 
-    if key not in cache:
-        api_key = cfg.get("access_key", "")
-        record = None
-        if api_key and not api_key.startswith("PUT_YOUR"):
-            record = _unsplash_fetch(keyword, api_key) or (
-                _unsplash_fetch(niche, api_key) if niche else None
-            )
-        if not record:
-            record = {"provider": "svg"}
+    # Revalidate old Unsplash/unknown cache entries instead of trusting their origin.
+    if record.get("provider") != "wikimedia_commons" or not record.get("license") or not is_commercial_license_allowed(record.get("license", "")):
+        record = _search_commons(keyword) or (_search_commons(niche) if niche else None) or {}
+
+    if record.get("provider") == "wikimedia_commons" and record.get("url"):
         cache[key] = record
         _save_cache(cfg, cache)
+        return _hero_from_commons(record, title, bool(cfg.get("attribution", True)))
 
-    record = cache[key]
-    if record.get("provider") == "unsplash" and record.get("url"):
-        credit = ""
-        if cfg.get("attribution", True):
-            credit = (
-                f'<div class="img-credit">Photo by '
-                f'<a href="{record["photographer_url"]}?utm_source=autoblog&utm_medium=referral" '
-                f'rel="noopener" target="_blank">{_esc(record["photographer"])}</a> on '
-                f'<a href="https://unsplash.com/?utm_source=autoblog&utm_medium=referral" rel="noopener" '
-                f'target="_blank">Unsplash</a></div>'
-            )
-        return (
-            f'<figure class="hero"><img src="{record["url"]}" alt="{_esc(record.get("alt") or title)}" '
-            f'loading="lazy" width="1080" height="720" style="max-width:100%;height:auto;border-radius:14px;"/>'
-            f"{credit}</figure>"
-        )
-
+    # Original artwork is a rights-safe fallback if Commons has no verifiable match.
     svg = svg_card(title)
-    return f'<figure class="hero hero-svg">{svg}<figcaption class="img-credit">{_esc(title)}</figcaption></figure>'
+    return (
+        '<figure class="hero hero-svg" data-image-rights="Original Honest Trove artwork" '
+        'data-image-license="Original artwork">'
+        f'{svg}<figcaption class="img-credit">{_esc(title)} · Original artwork created for Honest Trove.</figcaption>'
+        '</figure>'
+    )
 
 
 def social_preview_url(keyword: str, title: str, cfg: dict) -> str:
-    """Best-effort Open Graph image URL (unsplash if cached, else empty)."""
+    """Best-effort Open Graph image URL (Commons if cached, else empty)."""
     cache = _load_cache(cfg)
-    rec = cache.get(keyword.lower().strip(), {})
-    return rec.get("url", "")
+    key = re.sub(r"\s+", " ", str(keyword or "").lower()).strip()
+    rec = cache.get(key, {})
+    return rec.get("url", "") if rec.get("provider") == "wikimedia_commons" else ""
