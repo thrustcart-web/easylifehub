@@ -1822,6 +1822,29 @@ def teardown() -> None:
     shutil.rmtree(_TMP, ignore_errors=True)
 
 
+
+class TestPinnedQueueRetention(unittest.TestCase):
+    def test_prune_queue_preserves_pinned_next_article(self):
+        with tempfile.TemporaryDirectory(prefix="pinned-queue-test-") as tmp:
+            queue_dir = Path(tmp) / "queue"
+            queue_dir.mkdir(parents=True)
+            pinned = queue_dir / "vevor-next.json"
+            regular = queue_dir / "older-regular.json"
+            pinned.write_text(json.dumps({"slug": "vevor-next", "publish_next": True}), encoding="utf-8")
+            regular.write_text(json.dumps({"slug": "older-regular"}), encoding="utf-8")
+            (queue_dir / "vevor-next.html").write_text("<p>pinned</p>", encoding="utf-8")
+            (queue_dir / "older-regular.html").write_text("<p>regular</p>", encoding="utf-8")
+            os.utime(pinned, (100, 100))
+            os.utime(regular, (200, 200))
+
+            with patch.object(render_mod, "QUEUE_DIR", queue_dir):
+                render_mod.prune_queue(1)
+
+            self.assertTrue(pinned.exists())
+            self.assertTrue((queue_dir / "vevor-next.html").exists())
+            self.assertFalse(regular.exists())
+            self.assertFalse((queue_dir / "older-regular.html").exists())
+
 if __name__ == "__main__":
     successful = False
     try:
