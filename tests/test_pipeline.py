@@ -1327,7 +1327,17 @@ class TestAIPath(unittest.TestCase):
             }],
         }
         aff = affiliate_mod.Affiliate(cfg)
-        html = render_mod.render_html(article, topic, cfg, aff, hero="")
+        licensed_hero = images_mod._hero_from_commons({
+            "url": "https://upload.wikimedia.org/wikipedia/commons/example.jpg",
+            "alt": "A home air purifier",
+            "artist": "Test Photographer",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Example.jpg",
+        }, article["title"])
+        html = render_mod.render_html(article, topic, cfg, aff, hero=licensed_hero)
+        self.assertIn('data-image-license="CC BY 4.0"', html)
+        self.assertIn("Test Photographer", html)
         quality_ok, quality_problems = safety.quality_gate(
             html, article, cfg, expected_product_count=1
         )
@@ -1343,7 +1353,7 @@ class TestAIPath(unittest.TestCase):
         self.assertIn("affiliate-link-disclosure", html[max(0, first_cta - 700):first_cta])
         self.assertIn("affiliate-link-disclosure", html[max(first_cta, second_cta - 700):second_cta])
         self.assertIn("As an Amazon Associate I earn from qualifying purchases.", html)
-        render_mod.save_article(article, topic, cfg, aff, hero="")
+        render_mod.save_article(article, topic, cfg, aff, hero=licensed_hero)
         saved = json.loads(
             (util.QUEUE_DIR / "review-levoit-air-purifier-core-300-853749094376.json").read_text()
         )
