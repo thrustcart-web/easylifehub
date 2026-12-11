@@ -598,14 +598,24 @@ def rebuild_index(cfg: dict) -> None:
 
 
 def prune_queue(max_size: int) -> int:
-    """Keep the queue bounded so the repo does not grow forever."""
+    """Keep the queue bounded, but never prune an explicitly pinned next article."""
     if max_size <= 0:
         return 0
     files = sorted(QUEUE_DIR.glob("*.json"), key=lambda p: p.stat().st_mtime)
     files = [f for f in files if f.name != "index.json"]
+    pinned = set()
+    for path in files:
+        try:
+            meta = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            meta = {}
+        if meta.get("publish_next") is True:
+            pinned.add(path)
+    candidates = [path for path in files if path not in pinned]
     removed = 0
-    while len(files) > max_size:
-        victim = files.pop(0)
+    while len(files) > max_size and candidates:
+        victim = candidates.pop(0)
+        files.remove(victim)
         stem = victim.stem
         for ext in (".json", ".html", ".md"):
             p = QUEUE_DIR / f"{stem}{ext}"
