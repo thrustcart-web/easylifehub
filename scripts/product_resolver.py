@@ -904,20 +904,11 @@ def _stock_check_fresh(item: dict) -> bool:
 
 
 def _trusted_item(item: dict) -> bool:
+    """True only when the exact ASIN/title has a fresh automated in-stock check."""
     asin = str(item.get("asin") or "").strip().upper()
     verified_title = str(item.get("verified_product_title") or "")
     name = str(item.get("display_name") or item.get("name") or "").strip()
     availability = str(item.get("availability_type") or "").strip().upper()
-    if item.get("manual_verified") is True:
-        # The user has explicitly confirmed this listing and its availability.
-        # Keep structural ASIN/link checks, but do not re-query Amazon or expire
-        # the user's manual confirmation on the automated 24-hour stock timer.
-        return (
-            item.get("asin_verified") is True
-            and bool(ASIN_RE.fullmatch(asin))
-            and availability in STOCK_ALLOWED
-            and str(item.get("stock_source") or "").lower() == "manual"
-        )
     return (
         item.get("asin_verified") is True
         and bool(ASIN_RE.fullmatch(asin))
@@ -926,6 +917,12 @@ def _trusted_item(item: dict) -> bool:
         and str(item.get("stock_source") or "").lower() in {"serpapi", "apify"}
         and _stock_check_fresh(item)
     )
+
+
+def _linkable_asin_item(item: dict) -> bool:
+    """A known ASIN can be linked in a queued draft before its daily stock audit."""
+    asin = str(item.get("asin") or "").strip().upper()
+    return item.get("asin_verified") is True and bool(ASIN_RE.fullmatch(asin))
 
 
 def _editorial_review_required(meta: dict) -> bool:
@@ -1115,31 +1112,34 @@ def resolve_items(
         parent = str(item.get("parent_asin") or asin).strip().upper()
         duplicate = bool(asin and (asin in used_asins or parent in used_parents))
 
+        if _trusted_item(item) and not duplicate:
+            used_asins.add(asin)
+            used_parents.add(parent)
+            continue
+
         if item.get("manual_verified") is True:
             if not ASIN_RE.fullmatch(asin):
-                errors.append(f"{name}: manually verified item has an invalid ASIN")
+                errors.append(f"{name}: curated catalogue item has an invalid ASIN")
                 continue
             if duplicate:
-                errors.append(f"{name}: manually verified ASIN {asin} is already reserved by another article")
+                errors.append(f"{name}: curated ASIN {asin} is already reserved by another article")
                 continue
+            # Manual means the ASIN identity came from the user's catalogue;
+            # it no longer means stock is trusted forever. The daily Amazon
+            # audit must confirm availability before Blogger can publish it.
             item.update({
                 "asin": asin,
                 "parent_asin": parent if ASIN_RE.fullmatch(parent) else asin,
                 "asin_verified": True,
                 "verified_product_title": str(item.get("verified_product_title") or name),
-                "availability_type": "IN_STOCK",
-                "stock_checked_at": int(time.time()),
-                "stock_source": "manual",
+                "availability_type": "UNKNOWN",
+                "stock_checked_at": 0,
+                "stock_source": "pending_audit",
                 "manual_verified": True,
             })
             used_asins.add(asin)
             used_parents.add(item["parent_asin"])
-            log.info("  MANUALLY VERIFIED PRODUCT: %s | ASIN=%s | automated Amazon lookup skipped", name, asin)
-            continue
-
-        if _trusted_item(item) and not duplicate:
-            used_asins.add(asin)
-            used_parents.add(parent)
+            log.info("  CATALOG ASIN QUEUED FOR DAILY STOCK AUDIT: %s | ASIN=%s", name, asin)
             continue
 
         cache_key = _normal_name(name)
@@ -1190,7 +1190,7 @@ def resolve_items(
     ]
 
     primary_enabled = bool(api_token) and _provider_spending_enabled(provider)
-    if pending and not primary_enabled and not fallback_providers:
+    if pending and not primary_enabled and not fallback_providers and not allow_unresolved:
         if not api_token:
             reason = f"{_provider_secret_name(provider)} is missing"
         else:
@@ -1243,7 +1243,7 @@ def resolve_items(
                 f"{provider} is not enabled for this run; trying only an explicitly enabled fallback"
             )
 
-        if unresolved and primary_error and _is_global_provider_error(primary_error) and not fallback_providers:
+        if unresolved and primary_error and _is_global_provider_error(primary_error) and not fallback_providers and not allow_unresolved:
             raise primary_error
 
         fallback_errors = []
@@ -1263,6 +1263,8 @@ def resolve_items(
                         # the remaining products in this run after a global error.
                         fallback_providers = [name for name in fallback_providers if name != "serper"]
                         continue
+                    if allow_unresolved:
+                        break
                     raise
                 continue
             unresolved = apply_rows(fallback_rows, fallback_provider, unresolved)
@@ -1279,15 +1281,20 @@ def resolve_items(
                     message = f"no unique verified in-stock Amazon match for: {name}"
                 errors.append(message)
                 log.warning("product resolution failed | %s", message)
-                # Never leave an old/unverified link in a result that the caller
-                # explicitly requested with allow_unresolved=True.
-                item["asin_verified"] = False
-                item["url"] = ""
-                item.pop("asin", None)
-                item.pop("parent_asin", None)
-                item.pop("verified_product_title", None)
-                item.pop("availability_type", None)
-                item.pop("stock_checked_at", None)
+                # Preserve a previously known ASIN as a pending audit candidate.
+                # A quota/auth outage is not evidence that the product is unavailable.
+                existing_asin = str(item.get("asin") or "").strip().upper()
+                if allow_unresolved and item.get("asin_verified") is True and ASIN_RE.fullmatch(existing_asin):
+                    item["availability_type"] = "UNKNOWN"
+                    item["stock_checked_at"] = 0
+                    item["stock_source"] = "pending_audit"
+                    item["parent_asin"] = str(item.get("parent_asin") or existing_asin)
+                else:
+                    item["asin_verified"] = False
+                    item["url"] = ""
+                    item.pop("availability_type", None)
+                    item.pop("stock_checked_at", None)
+                    item.pop("stock_source", None)
         _save_cache(cache)
 
     if errors and not allow_unresolved:
@@ -1299,12 +1306,16 @@ def resolve_item(item: dict, api_token: str | None = None, cache: dict | None = 
     return resolve_items([item], api_token=api_token, cache=cache)[0]
 
 
-def resolve_topic_items(topic: dict) -> dict:
-    """Resolve every product in a topic or reject the entire article."""
+def resolve_topic_items(topic: dict, allow_unresolved: bool = False) -> dict:
+    """Resolve products; unresolved items may stay queued for the daily ASIN audit."""
     items = topic.get("items") or []
     if not items:
         raise ProductResolutionError(f"{topic.get('slug', 'topic')}: no products to resolve")
-    topic["items"] = resolve_items(items, exclude_slug=str(topic.get("slug") or ""))
+    topic["items"] = resolve_items(
+        items,
+        exclude_slug=str(topic.get("slug") or ""),
+        allow_unresolved=allow_unresolved,
+    )
     return topic
 
 
