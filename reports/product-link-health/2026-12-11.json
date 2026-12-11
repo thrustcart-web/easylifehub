@@ -1,0 +1,1205 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2026-12-11",
+  "created_at": "2026-12-11T19:51:28.491426+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 98,
+  "unique_products_found": 79,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 0,
+  "external_out_of_stock_signals": 0,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B0H3XHRCXT",
+      "product_name": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro",
+      "verified_product_title": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro",
+      "posts": [
+        {
+          "title": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro: Judging LED Skincare Device Use and Feature Cons",
+          "url": "https://www.honesttrove.com/2026/12/dr-dennis-gross-drx-spectralite.html",
+          "published": "2026-12-03T05:23:15.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "DRx SpectraLite FaceWare Pro LED Face Mask | Dr. Dennis Gross",
+          "url": "https://www.drdennisgross.com/drx-spectralite-faceware-pro-3-minute-led-device/695866568117.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Promotions - Details Dr Dennis Gross Meet Your Skin Goals. For Life.™ It’s not the # of LEDs, it’s about the dose of light that reaches your skin​ Unlike many other LED masks on the market, dermatologist-developed & FDA Cleared DRx SpectraLite™ FaceWare Pro is powered optimally to deliver a precise dose of light proven safe and effective in just 3 minutes a day. [...] It features 160 medical-grade LEDs spanning amb"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Limited Edition Gold Sparkle FaceWare Pro | Dr Dennis Gross",
+          "url": "https://www.drdennisgross.com/limited-edition-faceware-pro%3A-glow-in-gold-%24455-value/695866597049.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Promotions Powered by clinically proven LED technology, The DRx SpectraLite FaceWare Pro helps boost collagen and fight acne-causing bacteria. In just 3 minutes a day, reveal firmer, clearer, more radiant-looking skin. SKIN TYPE: for normal, dry, combination, oily skin and acne-prone skin. WHAT'S INCLUDED: • 1 DRx SpectraLite™ FaceWare Pro • 1 USB charging cord • 1 Charging block • 1 detachable, adjustable, univers"
+        },
+        {
+          "domain": "www.lovelyskin.com",
+          "title": "Dr. Dennis Gross Skincare SpectraLite Faceware Pro | LovelySkin",
+          "url": "https://www.lovelyskin.com/o/dr-dennis-gross-skincare-spectralite-faceware-pro",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "This LED mask delivers professional-grade light therapy to help smooth fine lines and wrinkles while firming the skin for a visibly younger-looking complexion. It's designed to clear mild to moderate breakouts, calm the look of redness and soften the appearance of sun spots, age spots and discoloration for a more even tone. Set Contains: Clinical Results: Key Features: Device Details: Includes a 1-year limited warran"
+        },
+        {
+          "domain": "www.nbcnews.com",
+          "title": "Dr. Dennis Gross DRx Pro LED Mask, Tested and Reviewed",
+          "url": "https://www.nbcnews.com/select/shopping/dr-dennis-gross-led-mask-review-rcna172027",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# What is the Dr. Dennis Gross DRx Spectralite Faceware Pro? The Dr. Dennis Gross DRx Spectralite Faceware Pro is a light therapy device that’s designed to boost collagen production in your skin and target bacteria using red and blue light, leading to improved skin texture, fewer fine lines, and clear, breakout-free skin, according to the brand. [...] The mask, which has FDA clearance and is suitable for all skin typ"
+        },
+        {
+          "domain": "www.planetbeauty.com",
+          "title": "Dr. Dennis Gross Limited Edition DRx SpectraLite FaceWare Pro - Holida – Planet Beauty",
+          "url": "https://www.planetbeauty.com/products/dr-dennis-gross-limited-edition-drx-spectralite-faceware-pro-holiday-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "What a lovely cleanser. Moisturizing with fine granules for gentle exfoliation. Leaves skins feeling clean, moist and really soft. Highly recommend! Love this cleanser. I have mature skin and usually need more moisturizing products, but this is perfect when I have breakouts. Leaves skin feeling clean and fresh but not dry. Love biolage shampoos and conditioners perfect, just what my wife wanted and it was at the best"
+        },
+        {
+          "domain": "www.instagram.com",
+          "title": "30%OFF Sitewide GiftedbyDrDennisGross https://go ... - Instagram",
+          "url": "https://www.instagram.com/reel/DgALzg2OV2j",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "30%OFF Sitewide #GiftedbyDrDennisGross https://go.shopmy.us/p-97856932. Meet your ultimate travel skincare essential: the DRx SpectraLite™"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Dr. Dennis Gross Skincare",
+          "url": "https://tavily.com/knowledge/company/lf7sOYLBdV3i",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Skincare ID: lf7sOYLBdV3i Website: www.drdennisgross.com Legal name: Dr. Dennis Gross Skincare™ LLC Headquarters: New York, United States LinkedIn: www.linkedin.com/company/dr--dennis-gross-skincare · 43,039 followers Industry: Personal Care Product Manufacturing Industry codes: SIC 51, 512, NAICS 44, 446 Company type: Privately Held Parent company: Shiseido Co., Ltd (corp.shiseido.com) Business mo"
+        }
+      ]
+    },
+    {
+      "asin": "B0H3XNGXQ4",
+      "product_name": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz)",
+      "verified_product_title": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz)",
+      "posts": [
+        {
+          "title": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz) for Buyers Comparin",
+          "url": "https://www.honesttrove.com/2026/12/dr-dennis-gross-advanced-retinol.html",
+          "published": "2026-12-02T05:26:08.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.idealo.de",
+          "title": "Dr Dennis Gross Skincare Advanced Retinol + Ferulic Texture Renewal Serum (30ml) ab 115,00 € (Dezember 2026) | Preisvergleich bei idealo.de",
+          "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201963580_-advanced-retinol-ferulic-texture-renewal-serum-30ml-dr-dennis-gross-skincare.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr Dennis Gross Skincare Advanced Retinol + Ferulic Texture Renewal Serum (30ml) ## Top 10 Produkte Gesichtsseren ## Zuletzt angesehen 01. 1 La Roche Posay Hyalu B5 Suractivated Serum La Roche Posay Hyalu B5 Suractivated Serum ab 29,39 € 02. 2 Estée Lauder Advanced Night Repair Synchronized Multi-Recovery Complex Estée Lauder Advanced Night Repair Synchronized Multi-Recovery Complex ab 28,06 € 03. 3 Eucerin Anti-Pi"
+        },
+        {
+          "domain": "mecca.com",
+          "title": "Dr Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum",
+          "url": "https://mecca.com/en-au/dr-dennis-gross/advanced-retinol-ferulic-texture-renewal-serum-I-052374",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_OUT_OF_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "--- September 2026 Wk3 Miniherobanner Bbn Mobile 1125x267 Science, Not Miracles! Meet QMS Medicosmetics: next-gen collagen skincare. Shop now # Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (97 reviews) ## A daily facial serum to reduce fine lines. Select a quantity from the selection This product is no longer available. This product is out of stock. This item is available for Click & Collect (sub"
+        },
+        {
+          "domain": "eskinstore.com",
+          "title": "Advanced Retinol + Ferulic Texture Renewal Serum | Dr Dennis Gross | eSkinStore",
+          "url": "https://eskinstore.com/advanced-retinol-ferulic-texture-renewal-serum-P42423",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum 30 ml / 1 fl oz ## Instructions ## Description ## Details For AM/PM use. Massage 8-10 drops into clean, dry skin - and remember your neck and décolleté. For optimal results, apply after your Dr. Dennis Gross Skincare peel. Designed for morning use, this retinol treatment is formulated with our Phyto-Retinol Blend that contains antioxidants and botanic"
+        },
+        {
+          "domain": "www.instagram.com",
+          "title": "Dennis Gross New Products 2026",
+          "url": "https://www.instagram.com/popular/dennis-gross-new-products-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dennis Gross New Products 2026 ## denny dennis •Advanced Retinol+Ferulic Triple Corretion Eye Serum A fast absorbing serum with phyto-Retinol blend that clinically proven to treat the look of anging eyes in 3 ways - Firm, boost hydration, and reduce the look of wrinkles and crepiness. [...] Love the consistency of this products! It has smooth and soothing textures, doesn’t feel greasy at all. I’m very impressed and"
+        },
+        {
+          "domain": "www.sephora.com",
+          "title": "Advanced Retinol + Ferulic Texture Renewal Serum - Dr. Dennis Gross Skincare | Sephora",
+          "url": "https://www.sephora.com/ca/en/product/dr-dennis-gross-skincare-advanced-retinol-ferulic-texture-renewal-serum-P474826?skuId=2496412&icid2=seop_1_title",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Skincare Advanced Retinol + Ferulic Texture Renewal Serum Size: 1 oz/ 30 mL Size: 1 oz/ 30 mL Standard size ## Highlights Good for: Anti-Aging Good for: Pores Good for: Uneven Texture Good for: Acne/Blemishes Best for Oily, Combo, Normal Skin ## About the Product Item2496412 What it is: A gentle, daily texture-renewing serum powered by ingredients that promote clearer-looking skin and a visibly smo"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum 1 fl oz 30 ml | eBay",
+          "url": "https://www.ebay.com/itm/256676299826",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum 1 fl oz 30 ml ## Item specifics New: A brand-new, unused, unopened, undamaged item in its original packaging (where packaging is applicable). Packaging should be the same as what is found in a retail store, unless the item is handmade or was packaged by the manufacturer in non-retail packaging, such as an unprinted box or plastic bag. See the seller'"
+        }
+      ]
+    },
+    {
+      "asin": "B0H425MTND",
+      "product_name": "Dr. Dennis Gross All is Calm Holiday Gift Set",
+      "verified_product_title": "Dr. Dennis Gross All is Calm Holiday Gift Set",
+      "posts": [
+        {
+          "title": "Dr. Dennis Gross All is Calm Holiday Gift Set: The Questions Worth Asking First",
+          "url": "https://www.honesttrove.com/2026/12/dr-dennis-gross-all-is-calm-holiday.html",
+          "published": "2026-12-02T07:22:33.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.lovelyskin.com",
+          "title": "Dr. Dennis Gross Skincare All is Calm Kit - Limited Edition | LovelySkin",
+          "url": "https://www.lovelyskin.com/o/dr-dennis-gross-skincare-all-is-calm-kit-limited-edition",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Skip to navigation Skip to main content LovelySkin #1 Best Beauty Retailer | Newsweek Reader's Choice Award 2026 Today's Special Offer: 30% Off Cyber Week Sale + FREE $198 SkinMedica Gift Set Shop Now LovelySkin My Account - Login - Create Account - Order Status - Check Gift Card Balance 0 items in cart ## Your cart is empty Have an account? Log in to see your cart items. Log In - Brands Shop All Brands Search Our Br"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Limited Edition: All is Calm Gift Set ($56 Value) | Dr Dennis Gross",
+          "url": "https://www.drdennisgross.com/limited-edition%3A-all-is-calm-gift-set-%2456-value/695866597032.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Promotions Dr Dennis Gross Meet Your Skin Goals. For Life.™ Meet your replenishing routine for bright, clear, and balanced skin. Featuring our Alpha Beta Bestsellers, this set, perfect for day or night, gives you clear, calm and restored skin even during the busy holiday season. First cleanse and then apply our Universal Daily Peel to reveal a brighter, firmer, clearer complexion in just 2 minutes. Follow with our "
+        },
+        {
+          "domain": "www.kiehls.com",
+          "title": "All Is Calm & Soothed Holiday 2026 Cleansing Gift Set | Kiehl’s",
+          "url": "https://www.kiehls.com/gifts-and-value-sets/gifts-for-all/all-is-calm-and-soothed-gift-set/3605973115637.html?GeoRedirectOff=Off&gclsrc=aw.ds&bvstate=pg%3A2%2Fct%3Ar",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# All Is Calm & Soothed Gift Set $59 ($87 Value) A gift set of two Calendula favorites to gently cleanse and comfort skin. Average rating includes incentivized reviews 30% OFF $87 VALUE 30% OFF! DISCOUNT APPLIED IN CART FREE 5-PIECE GIFT WITH ORDERS $125+ FREE 5-PIECE GIFT WITH ORDERS $125+ \\You have chosen to pick up your item in store. If you would like to ship items to your home, you must create a separate order o"
+        },
+        {
+          "domain": "www.kiehls.com",
+          "title": "All Is Calm & Soothed Holiday 2026 Cleansing Gift Set | Kiehl’s",
+          "url": "https://www.kiehls.com/gifts-and-value-sets/gifts-for-all/all-is-calm-and-soothed-gift-set/WW0383KIE.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# All Is Calm & Soothed Gift Set $59 ($87 Value) A gift set of two Calendula favorites to gently cleanse and comfort skin. Average rating includes incentivized reviews $87 VALUE \\You have chosen to pick up your item in store. If you would like to ship items to your home, you must create a separate order or modify the entire order. 59 ## join my kiehl’s rewards Enjoy your rewards now: join to earn your first 50 BONUS "
+        },
+        {
+          "domain": "www.sephora.com",
+          "title": "All Is Calm Mini Gift Set - Dr. Dennis Gross Skincare | Sephora",
+          "url": "https://www.sephora.com/ca/en/product/ddg-hol26-all-is-calm-P526721",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Skincare All Is Calm Mini Gift Set ## About the Product Formulation: Wipes What Else You Need to Know: Featuring the Alpha Beta Bestsellers, this set, perfect for day or night, gives you visibly clear, calm, and restored skin even during the busy holiday season. Alpha Beta AHA/BHA Daily Cleansing Gel: Your essential daily cleanser. This pH-balanced, luxurious foaming gel intensely cleanses without "
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Shop All Dermatologist-Formulated Skincare | Dr. Dennis Gross",
+          "url": "https://www.drdennisgross.com/shop-all",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Our HSA/FSA eligible assortment has expanded SHOP NOW 30% Off Limited Edition: All is Calm Gift Set ($56 Value) Old price$45.00$31.50 now $31.50 , 4.8 1408 Ratings FSA Eligible Limited Edition: The Alpha Beta® Peel Vault ($250 Value) Old price$155.00$124.00 now $124.00 , 4.6 7481 Ratings TOP RATED Perfectly Dosed Treatment (Extra Strength 0.5%) Old price$42.00$29.40 now $29.40 , Top Rated AHA/BHA Daily Cleansing Ge"
+        },
+        {
+          "domain": "dermstreet.com",
+          "title": "Best Skincare Gift Sets of 2026 | DermStreet",
+          "url": "https://dermstreet.com/blogs/trends/best-skincare-gift-sets-holiday-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "888-249-2502 HOLIDAY SALE | UP TO 30% Off | SHOP NOW Same Day Shipping 0 Brands ALL BRANDS 111SKIN ALASTIN Skincare Alterna Augustinus Bader BABOR bareMinerals Caudalie Clinique Colorescience COSMEDIX Dermalogica Dr. Althea Dr. Dennis Gross Skincare Dr. Jart+ ELEMIS EltaMD Embryolisse Eminence Organic Skin Care Epicutis Epionce EVE LOM Farmacy Filorga Grande Cosmetics Hydrinity IMAGE Skincare iS Clinical K18 Biomimet"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Travel-Size Skincare & Mini Beauty Products | Dr. Dennis Gross",
+          "url": "https://www.drdennisgross.com/minis",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# List of Products ## Filter By 30% Off Limited Edition: All is Calm Gift Set ($56 Value) Old price$45.00$31.50 now $31.50 , 4.8 1408 Ratings BESTSELLER Universal Daily Peel Bestseller Plump + Repair Peptide Lip Treatment Tint - Color - 5 Colors Clear - - Clear - Berry - Beige - Brown - Pink"
+        }
+      ]
+    },
+    {
+      "asin": "B0H4H9TRD7",
+      "product_name": "View Knee Brace on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Health & Wellness for Gym Goers: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-health-wellness-for-gym-goers-3.html",
+          "published": "2026-11-16T05:44:01.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Technology - Detected: 253 - ssh · last seen 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0H5V6KWF5",
+      "product_name": "View Jigsaw on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Power Tools Roundup: 3 Picks With the Trade-Offs Stated",
+          "url": "https://www.honesttrove.com/2026/11/power-tools-roundup-3-picks-with-trade.html",
+          "published": "2026-11-13T09:44:19.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.gearplant.com",
+          "title": "\"Helium 10 Keyword Research 2026 Heated Apparel Amazon (Wholesale Buyer-Retailer View)\" - heated Clothing Manufacturer",
+          "url": "https://www.gearplant.com/helium-10-keyword-research-2026-heated-apparel-amazon-wholesale-buyer-retailer-view-2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Helium 10 Keyword Research 2026 for Heated Apparel Amazon: Wholesale Buyer-Retailer Playbook ## The 8-Cluster Keyword Density Architecture for the Wholesale Buyer Cluster 2 (manufacturer) is embedded in title + bullet 1 — the wholesale buyer writes “Manufactured by Vietnam OEM Factory with NNN Agreement” in bullet 1 to signal wholesale-buyer sourcing intent. Cluster 3 (OEM) is embedded in title + bullet 5 — the who"
+        },
+        {
+          "domain": "babycarrierindustryalliance.org",
+          "title": "Amazon is a product distributor, rules CPSC - Baby Carrier Industry Alliance",
+          "url": "https://babycarrierindustryalliance.org/2024/08/12/amazon-is-a-product-distributor-rules-cpsc",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# But I thought Amazon is a product distributor already? For years, Amazon has fought efforts to classify them as a retailer or distributor. Their argument has been that their business model is unique – that they are merely a “logistics provider” for third-party sellers in their Fulfilled by Amazon program. [...] # If Amazon is a product distributor, what does that mean for product recalls? If you are a manufacturer,"
+        },
+        {
+          "domain": "www.waredock.com",
+          "title": "Retailer vs Wholesaler vs Distributor vs Reseller – What’s the Difference? - Waredock",
+          "url": "https://www.waredock.com/magazine/retailer-vs-wholesaler-vs-distributor-vs-reseller",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Retailer vs Wholesaler vs Distributor vs Reseller – What’s the Difference? ## What is the difference between a Retailer and a Wholesaler? Each party marks up the price at their level, but the retailer’s markup per item is highest (since they sell to the end user), whereas the wholesaler’s markup is smaller but earned across a bigger batch of items​. Another difference is scope of products: wholesalers often carry a"
+        },
+        {
+          "domain": "smartspecscheck.co.uk",
+          "title": "RayNeo iO availability by country",
+          "url": "https://smartspecscheck.co.uk/availability/rayneo-io",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# RayNeo iO: where it is on sale, and for how much Dated status for every market we track. A status only changes when a manufacturer or retailer page says so; rumours go in the notes, never in the status. Subscribe to the RSS feed to be told when anything here moves. Prescription support and sources for this model · Check my prescription [...] ## Retailers, prices and prescription fitting \"Fits Rx\" means the retailer"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "www.einpresswire.com",
+          "title": "B Futurist appointed as official distributor for Lador Rotterdam, Netherlands",
+          "url": "https://www.einpresswire.com/article/891703544/b-futurist-appointed-as-official-distributor-for-lador-rotterdam-netherlands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# B Futurist appointed as official distributor for Lador Rotterdam, Netherlands We will integrate La'dor into our logistics and sales systems to facilitate market entry and regional availability.” [...] ROTTERDAM, SOUTH HOLLAND, NETHERLANDS, February 12, 2026 /EINPresswire.com/ -- B Futurist, a global brand partner based in Rotterdam, has signed an official distribution agreement with La'dor, a Korean haircare manufa"
+        },
+        {
+          "domain": "www.einpresswire.com",
+          "title": "B Futurist appointed as official distributor for Lador Rotterdam, Netherlands",
+          "url": "https://www.einpresswire.com/article-print/891703544/b-futurist-appointed-as-official-distributor-for-lador-rotterdam-netherlands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# B Futurist appointed as official distributor for Lador Rotterdam, Netherlands We will integrate La'dor into our logistics and sales systems to facilitate market entry and regional availability.” [...] ROTTERDAM, SOUTH HOLLAND, NETHERLANDS, February 12, 2026 /EINPresswire.com/ -- B Futurist, a global brand partner based in Rotterdam, has signed an official distribution agreement with La'dor, a Korean haircare manufa"
+        },
+        {
+          "domain": "natlawreview.com",
+          "title": "B Futurist appointed as official distributor for Lador Rotterdam",
+          "url": "https://natlawreview.com/press-releases/b-futurist-appointed-official-distributor-lador-rotterdam-netherlands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# B Futurist appointed as official distributor for Lador Rotterdam, Netherlands Press Release Date 02-12-2026 A Display of the Top Stock-Keeping Unit of the brand La'dor: Damage Protector Acid Shampoo, Wonder Hair Oil, Wonder Tear Treatment, and Perfumed Hair Oil. Featured top SKUs from La’dor B Futurist signs official distribution deal with La'dor, expanding Korean haircare across Europe through structured B2B rollo"
+        }
+      ]
+    },
+    {
+      "asin": "B0H74TG1JX",
+      "product_name": "Slow Feeder Bowl",
+      "verified_product_title": "Elevated Slow Feeder Dog Bowl, 6.1” Dog Food and Water Bowl Set with Stand",
+      "posts": [
+        {
+          "title": "Slow Feeder Bowl for Apartments: Judging Noise Level Honestly",
+          "url": "https://www.honesttrove.com/2026/11/slow-feeder-bowl-for-apartments-judging.html",
+          "published": "2026-11-24T23:22:33.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "iheartdogs.com",
+          "title": "12 Best Elevated Dog Feeders of 2026 - iHeartDogs.com",
+          "url": "https://iheartdogs.com/best-elevated-dog-feeders",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 12 Best Elevated Dog Feeders of 2026 [...] The Siooko Elevated Dog Bowls Medium Sized Dog is a wooden raised dog bowl stand that includes two stainless steel dog bowls for food and water. The elevated design of the bowls helps reduce strain on a dog’s neck and joints while also promoting healthy digestion. The stand has non-slip feet to prevent sliding and scratching, and the removable stainless steel bowls are eas"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "25+ Ceramic Raised Bowls for Dogs for sale | Updated Dec 2026",
+          "url": "https://www.ebay.com/b/Ceramic-Raised-Bowls-for-Dogs/177789/bn_7561869",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Brand New US $39.95 or Best Offer $7.75 shipping Ceramic Elevated Dog Bowl Set, 6.1''Raised Dog Food and Water Bowl Set with N... Brand New US $39.99 Free shipping Elevated Dog Bowls Raised Ceramic Dog Bowl for Medium Dogs 7.3” Dog Food Bowls Brand New US $83.78 Was: US $88.19 or Best Offer Free shipping LE TAUCI Ceramic Slow Feeder Dog Bowl with Wooden Stand Clover Green 3 Colorful Brand New US $73.99 or Best Offer "
+        },
+        {
+          "domain": "www.ebay.co.uk",
+          "title": "25+ Elevated Dog Bowls for sale | Updated Nov 2026",
+          "url": "https://www.ebay.co.uk/b/bn_7023441425",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "With Slow Feeder bowl And Non Spill Bowl, Elevated Dog Bowls. Brand new £21.50 or Best Offer 56 sold PawHut Raised Dog Bowls Pet Feeder Raised Elevated Stainless Steel Food Grey Brand new · PawHut (6) £21.99 to £28.99 (£21.99/Unit) Dog Cat Puppy Pet Bowl Silicon Non-Slip Maze Design Easy Clean Water Slow Feeder Brand new £8.99 £22.49 P&P Grey Elevated Dog Bowl Stand with 2 Removable Stainless Steel Bowls New (other) "
+        },
+        {
+          "domain": "www.enchantingpets.com",
+          "title": "Best Food And Water Bowls For Dogs - 2026 Reviews - Enchanting Pets",
+          "url": "https://www.enchantingpets.com/best-food-and-water-bowls-for-dogs",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Food And Water Bowls For Dogs – 2026 Reviews ## GORILLA GRIP Feeding Mat Set – Slip-Resistant Silicone Base A silicone feeding mat with two stainless steel bowls that prevents spills and sliding. The mat has a raised edge to contain messes, is scratch-resistant, and dishwasher-safe. Good for messy eaters or protecting floors. Jovrun adjustable elevated dog bowl stand with slow feeder bowl in black [...] ## Jov"
+        },
+        {
+          "domain": "petorixmarket.myshopify.com",
+          "title": "Top 6 Best Raised Slow Feeder Dog Bowl For 2026 – Petorix Market",
+          "url": "https://petorixmarket.myshopify.com/blogs/pet/best-raised-slow-feeder-dog-bowl",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# TOP 6 BEST RAISED SLOW FEEDER DOG BOWL FOR 2026 ## Key Specifications - Product type: Elevated slow feeder dog bowl - Height settings: Five - Feeding design: Slow feeder bowl - Intended animal: Dogs - Configuration: Adjustable feeding station ### Pros - Combines elevated feeding and slow feeding. - Five adjustable height settings. - Offers flexibility for growing dogs. - Dedicated slow feeder design. - Does not req"
+        },
+        {
+          "domain": "m.joybuy.co.uk",
+          "title": "Elevated Dog Bowl: 3 Best Picks for UK Pets in 2026",
+          "url": "https://m.joybuy.co.uk/blog/elevated-dog-bowl-uk-guide/LA75Wj3p",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Our Top Recommendations for Pet Feeding Solutions in 2026 ## For All-in-One Adjustability: Blinkit 2-in-1 Adjustable Slow Feeder & Water Bowl Why It Stands Out: This raised feeding station is a versatile, all-in-one system. It combines a slow feeder dog bowl with an anti-splash dog water bowl on a stand that offers four different height settings. This makes it a long-lasting investment that can adapt as your pet gr"
+        },
+        {
+          "domain": "top5best.com",
+          "title": "Top 5 Best Elevated Dog Bowl Stand (Experts Recommend (2026))",
+          "url": "https://top5best.com/elevated-dog-bowl-stand",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Elevated Dog Bowl Stand (Experts Recommend) URPOWER 2-in-1 Elevated Slow Feeder Dog Bowls with No Spill Dog Water Bowl 4 Height Adjustable Raised Dog Bowl Non-Slip Dog Food and Water Bowls with Stand for Small Medium Large Dogs, Cats and Pets [...] ## What We Like: Dog Bowl Stand for Large Dogs - Height 14-inch, Adjustable, Lockable Width 8-11inches Wide - Food and Water Feeder Holder - Bamboo ### Show M"
+        }
+      ]
+    },
+    {
+      "asin": "B0H7HFCZJW",
+      "product_name": "Stand Mixer",
+      "verified_product_title": "Kitchen in the box Stand Mixer 8.5 QT, 900 Watt Heavy Dough Mixer Black",
+      "posts": [
+        {
+          "title": "Stand Mixer: Judging Easy Cleaning Against Real Use",
+          "url": "https://www.honesttrove.com/2026/11/stand-mixer-judging-easy-cleaning.html",
+          "published": "2026-11-21T01:25:31.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "pricehistory.app",
+          "title": "Kitchen in the box Stand Mixer 8.5 QT, 900 Watt Heavy Dough Mixer Black - Price History",
+          "url": "https://pricehistory.app/p/kitchen-box-stand-mixer-8-5-qt-pGm7Rvce",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "28th Sep 2026, 02:04 PM Price may vary by location, shipping cost, and availability. 60% Off $159.99 $399.99 Highest: $189.99 Average: $140.56 Lowest: $113.99 Offer Price Prices Lowest: - Average: - Highest: - You can check the price history of Kitchen in the box Stand Mixer 8.5 QT, 900 Watt Heavy Dough Mixer Black here. This product's current Price in USA is $159.99. The average and highest prices are $140.56 and $1"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Kitchen in the box Stand Mixer 8.5 QT Review 2026 - Does 900W Handle Heavy Dough?",
+          "url": "https://www.youtube.com/watch?v=BtkmKdAu1ys",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Kitchen in the box Stand Mixer 8.5 QT Review 2026 - Does 900W Handle Heavy Dough? This review answers whether the 900 Watt motor and 8.5 Quart bowl actually cover heavy dough and family batches. The 8.5 Quart Stainless Steel Bowl holds enough dough for 2 to 6 people, so a single batch can cover a small family loaf or a layer cake. This is for households that bake heavy dough more than once a week and have counter s"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Kitchen in the box Stand Mixer 8.5 QT Review 2026",
+          "url": "https://www.youtube.com/watch?v=Ok1DxfjyRfM",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Kitchen in the box Stand Mixer 8.5 QT Review 2026 Kitchen in the box Stand Mixer 8.5 QT deal check for 2026: 900 W copper motor torque and 8.5 Quart dishwasher-safe bowl. The trade-off: capacity ceiling for larger batches. Check the current Amazon price: As an Amazon Associate I earn from qualifying purchases. This is an affiliate link, at no extra cost to you. Amazon pricing shifts: verify the live figure before y"
+        },
+        {
+          "domain": "thegracefulkitchen.net",
+          "title": "12 Best Stand Mixers for Heavy Bread Dough in 2026 - The Graceful Kitchen",
+          "url": "https://thegracefulkitchen.net/best-stand-mixer-for-heavy-bread-dough",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 12 Best Stand Mixers for Heavy Bread Dough in 2026 ## Our Best Stand Mixer Picks | Kitchen in the Box 8.5 Qt Stand Mixer with Accessories | Heavy-Duty Performance | Capacity: 8.5-quart | Motor Power: 900W | Speed Settings: 6-speed + pulse | VIEW LATEST PRICE | See Our Full Breakdown | | Stand Mixer with Stainless Steel Cladding and 6.5QT Bowl | Innovative Cooling | Capacity: 6.5-quart | Motor Power: Not specified ("
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Stand Mixers to Buy This Black Friday 2026: Don’t Miss Out!",
+          "url": "https://www.youtube.com/watch?v=Fpq9PVT77jM",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Stand Mixers to Buy This Black Friday 2026: Don’t Miss Out! ## Channel: farming simulator 2025 ### Transcript [2:30] Additionally, it includes a variety of attachments, allowing you to tackle a range of cooking tasks. Its solid build [2:37] and stylish design also add a touch of elegance to your kitchen. [2:42] Fourth in our lineup is the Kitchen in the Box stand mixer, which offers an impressive 8.5 QD capac"
+        }
+      ]
+    },
+    {
+      "asin": "B0HDJ496DX",
+      "product_name": "Cabinet Locks with Width Range: Does It Matter or Is It Marketing?",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Cabinet Locks with Width Range: Does It Matter or Is It Marketing?",
+          "url": "https://www.honesttrove.com/2026/11/cabinet-locks-with-width-range-does-it.html",
+          "published": "2026-11-14T05:42:51.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "cabinetlock.co",
+          "title": "CabinetLock Aluminum Door Lock Catalog 2026 - Website Edition",
+          "url": "https://cabinetlock.co/client-assets/cabinetlock/docs/catalog_aluminum-door-lock_en_cabinetlock_2026.pdf",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# www.cabinetlock.co www.cabinetlock.co www.cabinetlock.co |||CBL-DAL-002||| |---|---|---|---|---| | Unlock Way | | <sub>N/A</sub> | www.cabinetlock.co Weight | 2kg | | www.cabinetlock.co PCB Type | | N/A | Material | www.cabinetlock.co N/A | | Panel Size | | L: 319 W: 34 H: 20 | Color | Gunmetal/Silver | | Price | >500pcs 200~500pc s <200pcs | | Default Mortise Delivery Time Warranty Time | Aluminum Door 8530 3~7 wo"
+        },
+        {
+          "domain": "www.accio.com",
+          "title": "Bronze Cabinet Lock: Durable & Secure 2026",
+          "url": "https://www.accio.com/plp/bronze-cabinet-lock",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# bronze cabinet lock ## Key considerations Manufacturer Only 4.5+ Supplier Rating Standard Customizable Key Customizable Finish Customizable Size Customizable Material Customizable Package Customizable [...] ## All products 2/2 Matches all High Security ANSI Grade 2 Cylindrical Lock 2 Keys Cabinets Tool Boxes Game Machines Zinc Alloy Key Bright Chrome Plated Storage $1.75 Min. order: 50 pieces Guangzhou Tai Chang Me"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "The Top 5 Best Cabinet Locks in 2026 - Must Watch Before Buying!",
+          "url": "https://www.youtube.com/watch?v=M6e19DroCUo",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Top 5 Best Cabinet Locks in 2026 - Must Watch Before Buying! ## Choice Champions ### Transcript: With its compact dimensions, it easily fits into closets, shelves, or drawers remaining out of sight. Despite its small size, it provides 0.23 cubic feet of space for your cash, jewelry, and important documents. This safe features a classic flat key lock, offering straightforward and dependable security. It ensures "
+        },
+        {
+          "domain": "www.wayfair.com",
+          "title": "Prime-Line Drawer and Cabinet Lock  Secure Important Files and Drawers, 5/8 in., Diecast Housing with Brass Finish, Fits on 5/16 in. Max Panel Thickness (1 Kit) | Wayfair",
+          "url": "https://www.wayfair.com/home-improvement/pdp/prime-line-drawer-and-cabinet-lock-secure-important-files-and-drawers-58-in-diecast-housing-with-brass-finish-fits-on-516-in-max-panel-thickness-1-kit-defe1175.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# 30-Day Return Policy Credit Card Get $40 off your qualifying first order of $250+\\\\ with the Wayfair Credit Card! Valid through 5/7/2026.Get $40 off your qualifying first order of $100+\\\\ with the Wayfair Credit Card! Valid through 5/7/2026. Apply Now {MONTHLY\\_PAYMENT}$4{SUBTITLE\\_TEXT}in 4 interest-free paymentswithwithKlarnaororAfterpay ## Customer Reviews 5.0 Rated 5 out of 5 stars. 2 Reviews ---"
+        },
+        {
+          "domain": "vmaisi8.com",
+          "title": "Top 10 Best Adhesive Cabinet Locks in 2026 – Vmaisi Safety",
+          "url": "https://vmaisi8.com/blogs/helpful-ideas/top-10-best-adhesive-cabinet-locks",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 10 Best Adhesive Cabinet Locks in 2026 Adhesive cabinet locks matter most when a child begins crawling, pulling up, or quietly testing every cabinet door in the kitchen. Lower cabinets often hold cleaners, trash bags, dishwasher pods, tools, cosmetics, medicines, or sharp utensils, and a simple no-drill lock can add an important layer of child resistance without putting holes in your cabinets. [...] ## Best adh"
+        },
+        {
+          "domain": "www.accio.com",
+          "title": "Exterior Cabinet Lock 2026: Secure & Smart Solutions",
+          "url": "https://www.accio.com/business/exterior-cabinet-lock",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Business Research Report on Exterior Cabinet Locks Key market drivers include a heightening focus on home security (prioritized by 74% of consumers) and the integration of smart home technologies Businessresearchinsights. Consumer preferences are shifting towards weather-resistant materials like stainless steel and marine-grade polymers, which account for 65% of buyer preferences in the outdoor counter cabinet sect"
+        },
+        {
+          "domain": "cabinetlock.co",
+          "title": "Best Digital Cabinet Lock Guide 2026 | Technology Comparison & Buying Tips | CabinetLock",
+          "url": "https://cabinetlock.co/blog/best-digital-cabinet-lock",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Best Digital Cabinet Lock Buying Guide for 2026: Types, Features, and Top Picks ## What Makes the Best Digital Cabinet Lock in 2026 | Evaluation Factor | What to Look For | Why It Matters | | --- | --- | --- | | Construction Material | Zinc alloy, stainless steel, reinforced polymer | Impacts tamper resistance and durability | | IP Rating | IP54 minimum, IP65 for humid environments | Ensures reliability in vari"
+        },
+        {
+          "domain": "www.renxinlocks.com",
+          "title": "2026 Best Sliding Lock Suppliers for Global Buyers",
+          "url": "https://www.renxinlocks.com/blog/2026-sliding-lock-suppliers-for-global-buyers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 2026 Best Sliding Lock Suppliers for Global Buyers ## Leading Sliding Lock Suppliers to Consider in 2026 In 2026, global buyers should compare sliding lock suppliers by product fit, manufacturing consistency, and service—not catalog size alone. A supplier may offer compact cabinet bolts, heavy-duty gate locks, or adjustable models for different panel thicknesses. Check the stated dimensions against your drawings. A"
+        }
+      ]
+    },
+    {
+      "asin": "B0HN2BBK86",
+      "product_name": "View Power Rack on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Home Fitness Gear: 3 Picks Compared Honestly",
+          "url": "https://www.honesttrove.com/2026/11/best-home-fitness-gear-3-picks-compared.html",
+          "published": "2026-11-15T07:45:57.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.accio.com",
+          "title": "Best Power Rack for Home Gyms in 2026",
+          "url": "https://www.accio.com/business/best-power-rack",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# best power rack ## Hot Selling Product Overview | Candidate | Target Persona | Market Performance | VoC Themes | | --- | --- | --- | --- | | All-in-One Trainers | Consumers seeking maximum value/variety | Rapid Growth; Major Fitness models (F22) show high Amazon/TikTok volume. | Praise for \"gym-in-a-box\" convenience; some concerns over cable assembly. | | Folding/Space-Savers | Garage/Apartment owners | Steady Dema"
+        },
+        {
+          "domain": "www.accio.com",
+          "title": "Best Multi Function Power Racks 2026",
+          "url": "https://www.accio.com/business/multi-function-power-racks",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Business Research Report: Multi-Function Power Racks ## Hot Selling Product Overview ### Market Trend Summary | Candidate | Target Persona | Market Performance | VoC themes | |---|---|---|---| | Budget Home Gym Cages | Casual home users & Beginners | High volume on Amazon; price-sensitive segment Amazon. | Ease of assembly, value for money, but concerns over wobbling under heavy load. | | Space-Saving Systems | Apa"
+        },
+        {
+          "domain": "www.garagegympower.com",
+          "title": "Best Power Racks for Home Gyms: Fit, Safety and Compatibility",
+          "url": "https://www.garagegympower.com/best-power-racks",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Power Racks for Home Gyms ## Power-rack terms that can change the purchase ### 11-gauge / 12-gauge steel Gauge is not a standalone durability score. How we chose these four ## Availability first, popularity in its proper place We mapped leading manufacturer-direct US rack stores and a multi-brand UK specialist, then checked each exact model on July 14, 2026. Every recommendation was orderable and had an observ"
+        },
+        {
+          "domain": "dealsucker.com",
+          "title": "5 Best Power Racks in 2026 — The Ultimate Guide for Every Budget - Deal Sucker",
+          "url": "https://dealsucker.com/vetted/5-best-power-racks-in-2026-the-ultimate-guide-for-every-budget",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 5 Best Power Racks in 2026 — The Ultimate Guide for Every Budget ## Our Top Best Power Racks Picks Best for: Home gym enthusiasts seeking a space-efficient, all-in-one training station with maximum exercise options. Not ideal for: Small apartments or users with limited space who need a compact, lightweight rack. * Weight Capacity:1500 lbs * Dimensions:56.5”L × 67.5”W × 86.4”H * Internal Dimensions:41” × 60” * Weigh"
+        },
+        {
+          "domain": "ayoubcomputers.com",
+          "title": "Power Rack | AYOUB COMPUTERS | LEBANON",
+          "url": "https://ayoubcomputers.com/power-rack",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Power Rack ## Description The Power Rack is a heavy-duty strength training frame designed for safe and effective weightlifting workouts. Built to support a wide range of compound exercises, it allows users to train with confidence while maintaining proper form and safety. Ideal for squats, bench presses, pull-ups, and other strength routines, it’s a core piece of equipment for serious home gyms."
+        }
+      ]
+    },
+    {
+      "asin": "B001HN5H4S",
+      "product_name": "Lens Pen",
+      "verified_product_title": "Leupold Lens Pen, Matte",
+      "posts": [
+        {
+          "title": "Lens Pen: Judging Lint Free Wipes Against Real Use",
+          "url": "https://www.honesttrove.com/2026/11/lens-pen-judging-lint-free-wipes.html",
+          "published": "2026-11-18T01:45:33.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.ebay.com",
+          "title": "Leupold Lens Pen, Matte - eBay",
+          "url": "https://www.ebay.com/itm/227521727018",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Brand New — Unopened in Original Manufacturer Packaging. Item reference: B001HN5H4S. Have one to sell? Sell now. Shipping, returns, and payments. Est. delivery."
+        },
+        {
+          "domain": "www.leupold.com",
+          "title": "Optic Lens Pen | Leupold",
+          "url": "https://www.leupold.com/optic-lens-pen",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The Optic Lens Pen is a compact, two-step tool praised for its effectiveness in cleaning lenses. Customers highlight its efficiency and the convenience of its"
+        },
+        {
+          "domain": "sportsmensoutpost.com",
+          "title": "Leupold Lens Cleaning Pen - Wolcott - Sportsmen's Outpost",
+          "url": "https://sportsmensoutpost.com/p/leupold-lens-cleaning-pen/48807",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Our price on the Leupold Lens Cleaning Pen is $15.99. The Leupold Lens Cleaning Pen from Leupold is available from Sportsmen's Outpost in Wolcott, Connecticut."
+        },
+        {
+          "domain": "www.adorama.com",
+          "title": "Leupold Lens Cleaning Pen, Glossy Black - Adorama",
+          "url": "https://www.adorama.com/leupold-lens-cleaning-pen-optics-tool-glossy-black/p/ld48807",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Achieve streak-free clarity on your rifle scope lenses quickly and easily. This lens cleaning tool is great for maintaining binoculars and spotting scopes."
+        },
+        {
+          "domain": "www.leupold.com",
+          "title": "Home page",
+          "url": "https://www.leupold.com",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_OUT_OF_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# FEATURED PRODUCTS 5. Profile of DeSoto polarized prescription ready sunglasses for fishing, hunting and shooting in color Matte Black with Emerald Mirror lenses. DeSoto - Matte Black, Emerald Mirror $189.99 Add to Compare 6. Left angle view of BX-2 Alpine HD 10x42mm hunting binoculars. BX-2 Alpine HD 10x42mm $249.99 Out of stock Add to Compare 7. Front angled view Leupold RX-1400 Rangefinder. RX-1400i TBR/W Gen 2 $"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Leupold Lenspen - Lens Cleaning System",
+          "url": "https://www.youtube.com/watch?v=qyLnTNuttTE",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Leupold Lenspen - Lens Cleaning System The Lenspen from Leupold is a great tool for cleaning the lenses of your scope or spotting scope without any damage. The Lenspen is very compact and easy to use...every shooter should own one. There is a very fine brush to remove dust in the first step of cleaning and then there is a pad with graphite to remove fingerprints and so on. Leupold, Lenspen, Cleaning, scope, spottin"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Leupold + Stevens, Inc.",
+          "url": "https://tavily.com/knowledge/company/5mPooXHKkj7z",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Leupold + Stevens, Inc. ID: 5mPooXHKkj7z Website: www.leupold.com Headquarters: Beaverton, OR, United States LinkedIn: www.linkedin.com/company/leupold-%26-stevens-inc- · 48,822 followers Industry: Sporting Goods Manufacturing Industry codes: SIC 34, 348, NAICS 33, 332 Company type: Privately Held Founded: 1907 Business model: B2C SaaS: no [...] Social profiles: www.facebook.com/leupoldoptics, www.twitter.com/leupo"
+        }
+      ]
+    },
+    {
+      "asin": "B004L1W56G",
+      "product_name": "MOSECYOU Deadbolt Lockout Device : What It Blocks and How It Works",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "MOSECYOU Deadbolt Lockout Device Review: What It Blocks and How It Works",
+          "url": "https://www.honesttrove.com/2026/11/before-you-buy-deadbolt-for-key-losing.html",
+          "published": "2026-11-16T09:43:33.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": []
+    },
+    {
+      "asin": "B0092L64M6",
+      "product_name": "View Travel Yoga Mat on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Home Fitness Gear: 3 Picks Compared Honestly",
+          "url": "https://www.honesttrove.com/2026/11/best-home-fitness-gear-3-picks-compared.html",
+          "published": "2026-11-15T07:45:57.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "solsalute.com",
+          "title": "The 6 Best Travel Yoga Mats 2026: A Traveling Yoga Teacher's Favorites",
+          "url": "https://solsalute.com/blog/guide-to-choosing-the-best-travel-yoga-mat",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Best Travel Yoga Mats [Updated 2026] ## My Favorite Travel Yoga Mats [2026 Edition] ### 2. Manduka EKO superlite Travel Mat Get it on Amazon GET Manduka Direct PSST! HEY! Stay with me to the end of this post for my recipe for all-natural homemade mat cleaner! ### 3. Jade Voyager Fold Up Yoga Mat Jade’s Voyager mat is an extremely lightweight yoga mat at only 1.5 pounds. The mat folds up compactly to easily fit "
+        },
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Manduka | eKO Superlite Travel Yoga Mat | Charcoal | 71 x 24 in, 1.5mm | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts | camelcamelcamel.com",
+          "url": "https://camelcamelcamel.com/product/B07WWC5B95",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Manduka | eKO Superlite Travel Yoga Mat | Charcoal | 71 x 24 in, 1.5mm | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts ## Manduka | eKO Superlite Travel Yoga Mat | Charcoal | 71 x 24 in, 1.5mm ID: 129382201 UPC: 846698095559 EAN: 084669809555 PRODUCT GROUP: Sports CATEGORY: Sports MANUFACTURER: Manduka MODEL: 136011077 [...] ## Amazon Price History | Pric"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "TOP 5 Best Travel Yoga Mat 2026 - YouTube",
+          "url": "https://www.youtube.com/watch?v=tf0xeUE6H8Y",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Disclosure: “As an Amazon Affiliate Program I earn from qualifying purchases.” . 1."
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] Social profiles: www.facebook.com/amazon, www.twitte"
+        }
+      ]
+    },
+    {
+      "asin": "B00BAGTNAQ",
+      "product_name": "View Pet Hair Remover on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Lint Remover vs Pet Hair Remover: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/lint-remover-vs-pet-hair-remover.html",
+          "published": "2026-11-21T03:24:09.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "ChomChom Roller Pet Hair Remover – Original Size Reusable Lint Roller for Cat & Dog Hair on Furniture, Couch, Carpet, Car, Rugs & Bedding – Portable, Eco-Friendly (White)",
+          "url": "https://camelcamelcamel.com/product/B00BAGTNAQ",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "ID: 18020321 UPC: 641517551892 EAN: 0641517551892 PRODUCT GROUP: Pet Products CATEGORY: Hair Removal Mitts & Rollers MANUFACTURER: ChomChom Roller MODEL: 2323445 View all sizes / colors ### Amazon Price History This is our record of Amazon price changes for ChomChom Roller Pet Hair Remover – Original Size Reusable Lint Roller for Cat & Dog Hair on Furniture, Couch, Carpet, Car, Rugs & Bedding – Portable, Eco-Friendly"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Pet Hair Scraper: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/pet-hair-scraper",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Selling Pet Hair Scraper: See Top Product Rankings by Sales Volume & Market Trends Based on monthly sales analytics, our Shoppers' Top Picks highlights that ASIN B00BAGTNAQ currently leads the pet hair scraper market with 20K monthly sales, followed closely by B0FD9MGDKV with 10K monthly sales and B0FWBBRCLJ with 9K monthly sales. Meanwhile, ASIN B074CHX3HH stands out as the fastest-growing product, achieving "
+        },
+        {
+          "domain": "strongmocha.com",
+          "title": "15 Best Pet Hair Removers for Sofas That Really Work in 2026 - StrongMocha",
+          "url": "https://strongmocha.com/vetted/best-pet-hair-removers-for-sofa",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 15 Best Pet Hair Removers for Sofas That Really Work in 2026 See on Amazon → Pet owners seeking an easy-to-monitor, reusable roller for regular maintenance on furniture and clothing BLACK+DECKER Pet Hair Remover Reusable and eco-friendly, no sticky tape needed View on Amazon → Pet owners who need a multi-tool set for different surfaces and heavy fur, with a focus on durability Pet Hair Remover 3-Pack Effective at r"
+        },
+        {
+          "domain": "www.instagram.com",
+          "title": "best pet hair removal products 2026",
+          "url": "https://www.instagram.com/popular/best-pet-hair-removal-products-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# best pet hair removal products 2026 - Best Vacuums: - Dyson Animal V11 Cordless Vacuum Cleaner - a powerful vacuum with multiple heads and smart suction. - Bissell Pet Hair Eraser Lithium Ion Cordless Pet Hand Vacuum - a motorized brush that makes removing pet hair easy. - Best Value: - Lilly Brush Mini Pet Hair Detailer - a simple yet effective tool for keeping your car hair-free. - Carrand Lint & Hair Removal Bru"
+        }
+      ]
+    },
+    {
+      "asin": "B00CPKH9Y8",
+      "product_name": "Dr. Dennis Gross Alpha Beta Extra Strength Daily Peel (60 Treatments)",
+      "verified_product_title": "Dr. Dennis Gross Alpha Beta Extra Strength Daily Peel (60 Treatments)",
+      "posts": [
+        {
+          "title": "Before You Buy Dr. Dennis Gross Alpha Beta Extra Strength Daily Peel (60 Treatments): The Hones",
+          "url": "https://www.honesttrove.com/2026/12/before-you-buy-dr-dennis-gross-alpha.html",
+          "published": "2026-12-02T09:22:53.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.ebay.com",
+          "title": "Dr. Dennis Gross Skincare Alpha Beta Extra Strength Daily Peel | 60 Treatments 827138740161| eBay",
+          "url": "https://www.ebay.com/itm/306549541762",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Skincare Alpha Beta Extra Strength Daily Peel / 60 Treatments ## Item specifics New: A brand-new, unused, unopened, undamaged item in its original packaging (where packaging is applicable). Packaging should be the same as what is found in a retail store, unless the item is handmade or was packaged by the manufacturer in non-retail packaging, such as an unprinted box or plastic bag. See the seller's"
+        },
+        {
+          "domain": "www.strawberrynet.com",
+          "title": "Dr Dennis Gross Alpha Beta Extra Strength Daily Peel 60 Treatments 닥터 데니스 그로스 - 알파 베타 엑스트라 스트렝스 데일리 필 60 Treatments | 스트로베리넷 KR",
+          "url": "https://www.strawberrynet.com/ko-KR/dr-dennis-gross-alpha-beta-extra-strength-daily-peel-60-treatments/213227",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "HOTHOTRestockRestock 이 제품 공유: # 닥터 데니스 그로스 Dr Dennis Gross닥터 데니스 그로스 - 알파 베타 엑스트라 스트렝스 데일리 필 60 Treatments 닥터 데니스 그로스 Dr Dennis Gross 닥터 데니스 그로스 - 알파 베타 엑스트라 스트렝스 데일리 필 60 Treatments 60 Treatments 크기: 60 Treatments Weight: 0.47KG ₩206,300 소비자 권장가격 ₩209,800 로그인/ 계정 만들기to unlock exclusive point discount! ✨12.12 ! Spend US$284 and Get a US$24 Cash Voucher ​ [...] ## 제품설명 - 닥터 데니스 그로스 - 알파 베타 엑스트라 스트렝스 데일리 필 60 Treatment"
+        },
+        {
+          "domain": "www.fragrancenet.com",
+          "title": "Dr Dennis Gross Alpha Beta Extra Strength Daily Peel | Free US Shipping | FragranceNet.com",
+          "url": "https://www.fragrancenet.com/es/skincare/dr.-dennis-gross/dr-dennis-gross/alpha-beta-extra-strength-daily-peel",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Dr Dennis Gross ## Alpha Beta Extra Strength Daily Peel 60 Treatments Pay in 4 interest-free payments of $37.75 with oror ... Sign up and purchase to earn755 reward pointsⓘ product description - A more powerful version of Alpha Beta Daily Face Peel - Offers higher concentrations of Alpha Beta® Acids - Contains new anti-aging boosters to give a stronger peel without irritation or recovery time - Eliminates fine line"
+        },
+        {
+          "domain": "ontrendbeauty.com.au",
+          "title": "Dr Dennis Gross Alpha Beta Peel Extra Strength Daily Peel 60 Packettes – On Trend Beauty",
+          "url": "https://ontrendbeauty.com.au/products/dr-dennis-gross-alpha-beta-peel-extra-strength-daily-peel-60-packettes",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr Dennis Gross Alpha Beta Peel Extra Strength Daily Peel 60 Packettes Couldn't load pickup availability The Alpha Beta Extra Strength Daily Peel is specially formulated for combination, balanced or oily skin. This easy 2-step peel is designed to minimise the appearance of uneven skin tone and texture. Softens the appearance of fine lines, the look of wrinkles and enlarged pores. Cleans away dead skin, excess oil a"
+        },
+        {
+          "domain": "www.lookfantastic.com",
+          "title": "Dr Dennis Gross Skincare Alpha Beta Extra Strength Daily Peel (Pack of 60) | LOOKFANTASTIC",
+          "url": "https://www.lookfantastic.com/p/dr-dennis-gross-skincare-alpha-beta-extra-strength-daily-peel-pack-of-60/11422035",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr Dennis Gross Skincare Alpha Beta Extra Strength Daily Peel (Pack of 60) Improve skin tone and texture with the Dr Dennis Gross Skincare Skincare Alpha Beta Extra Strength Daily Peel; a powerful, two-step treatment that works to combat common concerns, including wrinkles, dark spots and visible pores. Easy and safe to use at home, the pre-soaked facial peel pads utilise Alpha and Beta Hydroxy Acids to exfoliate s"
+        }
+      ]
+    },
+    {
+      "asin": "B00GSFSFF8",
+      "product_name": "View Cutting Mat on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Crafts & Hobbies for Electronics Hobbies: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-crafts-hobbies-for-electronics.html",
+          "published": "2026-11-23T03:25:52.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Products and services Business areas: Warehouse A"
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
