@@ -34,5 +34,10 @@
   "review_required": false,
   "product_review_required": false,
   "products_audited_at": 1795515513,
-  "stock_check_max_age_seconds": 86400
+  "stock_check_max_age_seconds": 86400,
+  "hero_image": {
+    "rights": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "added_at": "2026-12-11T17:55:48Z"
+  }
 }

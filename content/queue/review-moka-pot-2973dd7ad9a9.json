@@ -30,5 +30,10 @@
   "draft": false,
   "product_links_verified": true,
   "editorial_review_required": false,
-  "review_required": false
+  "review_required": false,
+  "hero_image": {
+    "rights": "Wikimedia Commons",
+    "license": "CC0",
+    "added_at": "2026-12-11T17:55:49Z"
+  }
 }

@@ -44,5 +44,10 @@
   "review_required": true,
   "product_review_required": true,
   "manual_title_resolution_required": true,
-  "review_note": "The ASIN was supplied, but the exact product title has not yet been resolved. Do not publish until the product identity and article wording are corrected."
+  "review_note": "The ASIN was supplied, but the exact product title has not yet been resolved. Do not publish until the product identity and article wording are corrected.",
+  "hero_image": {
+    "rights": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "added_at": "2026-12-11T17:55:54Z"
+  }
 }
