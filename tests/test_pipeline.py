@@ -34,6 +34,7 @@ import topic_planner                         # noqa: E402
 import util                                  # noqa: E402
 import ai_writer                            # noqa: E402
 import product_resolver                    # noqa: E402
+import images as images_mod                  # noqa: E402
 from ai_writer import normalise, validate    # noqa: E402
 
 util.QUEUE_DIR = _TMP / "queue"
@@ -1152,6 +1153,54 @@ class TestProductResolution(unittest.TestCase):
         self.assertEqual(len(resolved), 2)
         self.assertTrue(all(item.get("asin_verified") is not True for item in resolved))
         self.assertTrue(all(not item.get("url") for item in resolved))
+
+
+class TestLicensedImages(unittest.TestCase):
+    def test_only_commercial_open_licenses_are_accepted(self):
+        for license_name in (
+            "CC0 1.0",
+            "Public domain",
+            "Public domain mark 1.0",
+            "CC BY 4.0",
+            "CC BY-SA 3.0",
+        ):
+            with self.subTest(license=license_name):
+                self.assertTrue(images_mod.is_commercial_license_allowed(license_name))
+        for license_name in (
+            "CC BY-NC 4.0",
+            "CC BY-NC-SA 4.0",
+            "CC BY-ND 4.0",
+            "All rights reserved",
+            "",
+        ):
+            with self.subTest(license=license_name):
+                self.assertFalse(images_mod.is_commercial_license_allowed(license_name))
+
+    def test_commons_hero_shows_image_source_author_and_license(self):
+        hero = images_mod._hero_from_commons({
+            "url": "https://upload.wikimedia.org/wikipedia/commons/example.jpg",
+            "alt": "A desk lamp",
+            "artist": "Jane Photographer",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Desk_lamp.jpg",
+        }, "Desk lamp review")
+        self.assertIn('data-image-rights="Wikimedia Commons"', hero)
+        self.assertIn('data-image-license="CC BY 4.0"', hero)
+        self.assertIn("Jane Photographer", hero)
+        self.assertIn("Wikimedia Commons", hero)
+        self.assertIn("creativecommons.org/licenses/by/4.0", hero)
+
+    def test_unverified_source_uses_original_svg_artwork_fallback(self):
+        cfg = fresh_cfg()["images"]
+        with patch.object(images_mod, "_load_cache", return_value={}), \
+             patch.object(images_mod, "_search_commons", return_value=None), \
+             patch.object(images_mod, "_save_cache"):
+            hero = images_mod.hero_html("unusual product topic", "Unusual Product Guide", cfg)
+        self.assertIn('data-image-rights="Original Honest Trove artwork"', hero)
+        self.assertIn('data-image-license="Original artwork"', hero)
+        self.assertIn("<svg", hero)
+        self.assertIn("Original artwork created for Honest Trove", hero)
 
 
 class TestAffiliateLinks(unittest.TestCase):
