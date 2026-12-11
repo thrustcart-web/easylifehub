@@ -74,8 +74,33 @@ def extract_anchor_hrefs(fragment: str) -> list[str]:
     return hrefs
 
 
+def is_image_attribution_link(attrs: str, href: str) -> bool:
+    if not re.search(r"""\bdata-image-attribution\s*=\s*["']1["']""", attrs or "", re.I):
+        return False
+    try:
+        host = (urlsplit(html.unescape(str(href or ""))).hostname or "").lower()
+    except ValueError:
+        return False
+    return host in {"commons.wikimedia.org", "creativecommons.org"}
+
+
+def image_attribution_hrefs(fragment: str) -> list[str]:
+    links: list[str] = []
+    for match in re.finditer(r"<a\b([^>]*)>", fragment or "", re.I | re.S):
+        attrs = match.group(1) or ""
+        href_match = re.search(
+            r"""\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""",
+            attrs,
+            re.I | re.S,
+        )
+        href = next((part for part in href_match.groups() if part is not None), "") if href_match else ""
+        if href and is_image_attribution_link(attrs, href):
+            links.append(href)
+    return links
+
+
 def strip_non_amazon_links(fragment: str) -> str:
-    """Remove click targets that are not Amazon-owned; retain their visible text."""
+    """Remove unrelated click targets but retain Amazon and licensed image credits."""
     anchor_re = re.compile(r"<a\b([^>]*)>(.*?)</a\s*>", re.I | re.S)
 
     def replace(match: re.Match[str]) -> str:
@@ -86,10 +111,10 @@ def strip_non_amazon_links(fragment: str) -> str:
             re.I | re.S,
         )
         href = next((part for part in href_match.groups() if part is not None), "") if href_match else ""
-        return match.group(0) if href and is_amazon_url(href) else match.group(2)
+        keep = href and (is_amazon_url(href) or is_image_attribution_link(attrs, href))
+        return match.group(0) if keep else match.group(2)
 
     return anchor_re.sub(replace, str(fragment or ""))
-
 
 def article_text(fragment: str) -> str:
     value = re.sub(r"<(script|style)\b[^>]*>[\s\S]*?</\1\s*>", " ", fragment or "", flags=re.I)
@@ -316,8 +341,11 @@ def enhance_html(original: str, additions: dict) -> str:
     after_amazon = [href for href in after_hrefs if is_amazon_url(href)]
     if before_amazon != after_amazon:
         raise ValueError("Amazon link preservation check failed")
-    if any(not is_amazon_url(href) for href in after_hrefs):
-        raise ValueError("a non-Amazon link remains")
+    if image_attribution_hrefs(original) != image_attribution_hrefs(value):
+        raise ValueError("licensed image attribution links changed during enhancement")
+    allowed_image_hrefs = set(image_attribution_hrefs(value))
+    if any(not is_amazon_url(href) and href not in allowed_image_hrefs for href in after_hrefs):
+        raise ValueError("an unapproved non-Amazon link remains")
     return value
 
 
