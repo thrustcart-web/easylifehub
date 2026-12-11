@@ -1,0 +1,59 @@
+name: backfill-queue-images
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/backfill_queue_images.py"
+      - "scripts/images.py"
+      - "scripts/render.py"
+      - ".github/workflows/backfill-queue-images.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate
+  cancel-in-progress: false
+
+jobs:
+  add-licensed-images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Add license-verified images to unpublished queue articles
+        run: python3 scripts/backfill_queue_images.py
+
+      - name: Commit queue HTML, image credits and image cache
+        run: |
+          git config user.name "honest-trove-image-bot"
+          git config user.email "honest-trove-image-bot@users.noreply.github.com"
+          git add -A -- content/queue .cache
+          if git diff --cached --quiet; then
+            echo "All unpublished queue articles already have a permitted hero image."
+            exit 0
+          fi
+          git commit -m "content: add licensed hero images to queued articles [skip ci]"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "::error::Could not rebase image updates."
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              echo "Licensed queue images committed."
+              exit 0
+            fi
+          done
+          echo "::error::Could not push image updates."
+          exit 1
