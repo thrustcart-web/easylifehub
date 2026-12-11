@@ -89,7 +89,7 @@ def _anchor(heading: str, idx: int) -> str:
 
 
 def _keep_amazon_links_only(html: str, expected_tag: str = "") -> str:
-    """Allow only renderer-created Amazon CTA buttons; unwrap every other link."""
+    """Allow renderer-owned Amazon CTAs and verified image-credit links only."""
     anchor_re = re.compile(r"<a\b([^>]*)>(.*?)</a\s*>", re.IGNORECASE | re.DOTALL)
     href_re = re.compile(
         r"""\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""",
@@ -99,10 +99,20 @@ def _keep_amazon_links_only(html: str, expected_tag: str = "") -> str:
     def replace_anchor(match: re.Match[str]) -> str:
         attrs = match.group(1) or ""
         inner = match.group(2) or ""
+        href_match = href_re.search(attrs)
+        if re.search(r"""\bdata-image-attribution\s*=\s*["']1["']""", attrs, re.I) and href_match:
+            attribution_href = unescape(next((part for part in href_match.groups() if part is not None), "")).strip()
+            try:
+                attribution_host = (urlsplit(attribution_href).hostname or "").lower()
+            except ValueError:
+                attribution_host = ""
+            if attribution_host in {"commons.wikimedia.org", "creativecommons.org"}:
+                return match.group(0)
+            return inner
+
         class_match = re.search(r"""\bclass\s*=\s*["']([^"']*)["']""", attrs, re.I)
         owner_match = re.search(r"""\bdata-owner\s*=\s*["']renderer["']""", attrs, re.I)
         classes = set((class_match.group(1) if class_match else "").split())
-        href_match = href_re.search(attrs)
         if "amazon-cta" not in classes or not owner_match or not href_match:
             return inner
         href = unescape(next((part for part in href_match.groups() if part is not None), "")).strip()
