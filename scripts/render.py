@@ -120,8 +120,8 @@ def _keep_amazon_links_only(html: str, expected_tag: str = "") -> str:
 
     return anchor_re.sub(replace_anchor, str(html or ""))
 
-def _amazon_button(url: str, label: str = "View on Amazon", expected_tag: str = "") -> str:
-    """Build a green, renderer-owned CTA for one verified Amazon product."""
+def _amazon_anchor(url: str, label: str, expected_tag: str, asin: str = "") -> str:
+    """Build the renderer-owned green Amazon CTA anchor after stock is confirmed."""
     try:
         parsed = urlsplit(unescape(str(url or "")))
         host = (parsed.hostname or "").lower()
@@ -132,31 +132,127 @@ def _amazon_button(url: str, label: str = "View on Amazon", expected_tag: str = 
     tags = parse_qs(parsed.query).get("tag", [])
     if not (valid_host and valid_path and expected_tag and expected_tag in tags):
         return ""
+    product_asin = str(asin or parsed.path.split("/")[-1]).upper()
     safe_url = html_escape(str(url), quote=True)
     safe_label = html_escape(str(label), quote=True)
     return (
-        '<div class="amazon-cta-wrap" style="text-align:center;margin:28px 0;">'
-        f'<a class="amazon-cta" data-owner="renderer" href="{safe_url}" target="_blank" '
-        'rel="nofollow sponsored noopener" '
+        f'<a class="amazon-cta" data-owner="renderer" data-product-asin="{html_escape(product_asin, quote=True)}" '
+        f'href="{safe_url}" target="_blank" rel="nofollow sponsored noopener" '
         'style="display:inline-block;background-color:#2e8b27;color:#ffffff;'
         'padding:14px 32px;font-size:16px;font-weight:bold;text-decoration:none;'
         'border-radius:6px;">'
-        f'{safe_label}</a></div>'
+        f'{safe_label}</a>'
+    )
+
+
+def _amazon_button(url: str, label: str = "View on Amazon", expected_tag: str = "", asin: str = "") -> str:
+    """Build a green, renderer-owned CTA wrapper for one Amazon product."""
+    anchor = _amazon_anchor(url, label, expected_tag, asin)
+    if not anchor:
+        return ""
+    return '<div class="amazon-cta-wrap" style="text-align:center;margin:28px 0;">' + anchor + "</div>"
+
+
+def _pending_amazon_button(index: int, name: str) -> str:
+    """Non-clickable placeholder retained in queue until a daily lookup finds an ASIN."""
+    safe_name = html_escape(str(name or "product"), quote=True)
+    return (
+        f'<div class="amazon-cta-wrap amazon-cta-pending-wrap" data-pending-product-index="{int(index)}" '
+        'style="text-align:center;margin:28px 0;">'
+        f'<span class="amazon-cta-pending" data-owner="renderer" '
+        'style="display:inline-block;background-color:#eef2f6;color:#475467;'
+        'padding:14px 32px;font-size:14px;font-weight:600;border-radius:6px;">'
+        f'Amazon product link pending automatic ASIN check: {safe_name}</span></div>'
     )
 
 
 def _amazon_buttons(items: list[dict], aff: Affiliate) -> str:
-    """Render one CTA per verified product; reused mid-article and at the end."""
+    """Render verified links or pending placeholders, reused mid-article and at the end."""
     buttons = []
     multiple = len(items) > 1
-    for item in items:
+    for index, item in enumerate(items):
         name = (item.get("display_name") or item.get("name") or "Product").strip()
         label = f"View {name} on Amazon" if multiple else "View on Amazon"
-        button = _amazon_button(aff.url_for(item), label, aff.tag)
+        url = aff.url_for(item)
+        button = _amazon_button(url, label, aff.tag, str(item.get("asin") or ""))
         if not button:
-            raise ValueError(f"Cannot create Amazon CTA for {name}: invalid direct product URL.")
+            button = _pending_amazon_button(index, name)
         buttons.append(button)
     return '<div class="amazon-cta-group">' + "".join(buttons) + "</div>"
+
+
+def refresh_product_ctas(
+    html: str,
+    old_item: dict,
+    new_item: dict,
+    index: int,
+    aff: Affiliate,
+) -> str:
+    """Activate, refresh or disable both CTAs for one item after the daily ASIN audit."""
+    value = str(html or "")
+    name = str(new_item.get("display_name") or new_item.get("name") or old_item.get("name") or "Product")
+    multiple_label = f"View {name} on Amazon"
+    label = multiple_label if len((new_item.get("_article_items") or [])) > 1 else "View on Amazon"
+    asin = str(new_item.get("asin") or old_item.get("asin") or "").upper()
+    url = aff.url_for(new_item) if _trusted_for_cta(new_item) else ""
+    anchor = _amazon_anchor(url, label, aff.tag, asin) if url else ""
+    available = bool(anchor)
+    pending_span = (
+        f'<span class="amazon-unavailable amazon-cta-pending" data-owner="renderer" '
+        f'data-product-asin="{html_escape(asin, quote=True)}" '
+        'style="display:inline-block;background-color:#eef2f6;color:#475467;'
+        'padding:14px 32px;font-size:14px;font-weight:600;border-radius:6px;">'
+        f'Amazon availability check pending: {html_escape(name)}</span>'
+    )
+
+    # Articles generated during an API outage contain index-based placeholders.
+    placeholder_pattern = re.compile(
+        r'<div\b(?=[^>]*\bdata-pending-product-index=["\']' + str(int(index)) +
+        r'["\'])[^>]*>[\s\S]*?</div>', re.I
+    )
+    replacement = (
+        '<div class="amazon-cta-wrap" style="text-align:center;margin:28px 0;">' + anchor + "</div>"
+        if available else _pending_amazon_button(index, name)
+    )
+    value = placeholder_pattern.sub(lambda _: replacement, value)
+
+    old_url = str(old_item.get("url") or aff.url_for(old_item) or "").replace("&amp;", "&").strip()
+    if old_url:
+        def replace_anchor(match):
+            tag = match.group(0)
+            href_match = re.search(r"""\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""", tag, re.I)
+            href = unescape(next((part for part in href_match.groups() if part is not None), "")).replace("&amp;", "&").strip() if href_match else ""
+            if href != old_url:
+                return tag
+            return anchor if available else pending_span
+
+        value = re.sub(r"<a\b[^>]*>.*?</a\s*>", replace_anchor, value, flags=re.I | re.S)
+
+    if asin:
+        span_pattern = re.compile(
+            r'<span\b(?=[^>]*\bdata-product-asin=["\']' + re.escape(asin) +
+            r'["\'])[^>]*>.*?</span\s*>', re.I | re.S
+        )
+        value = span_pattern.sub(lambda _: anchor if available else pending_span, value)
+    return value
+
+
+def _trusted_for_cta(item: dict) -> bool:
+    asin = str(item.get("asin") or "").strip().upper()
+    title = str(item.get("verified_product_title") or "")
+    name = str(item.get("display_name") or item.get("name") or "").strip()
+    status = str(item.get("availability_type") or "").upper()
+    source = str(item.get("stock_source") or "").lower()
+    checked = int(item.get("stock_checked_at") or 0)
+    import time as _time
+    return (
+        bool(re.fullmatch(r"[A-Z0-9]{10}", asin))
+        and bool(title)
+        and status in {"IN_STOCK", "INSTOCK", "INSTOCKSCARCE"}
+        and source in {"serpapi", "apify"}
+        and checked > 0
+        and 0 <= _time.time() - checked <= 24 * 60 * 60
+    )
 
 def _affiliate_link_disclosure(aff: Affiliate) -> str:
     """Render the clear affiliate disclosure immediately before each Amazon CTA group."""
@@ -357,9 +453,15 @@ def render_html(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: str
     amazon_disclosure = "As an Amazon Associate I earn from qualifying purchases."
     parts.append(f"<p><em>{html_escape(amazon_disclosure)}</em></p>")
 
-    # Verify every product URL before writing any CTA into the post.
+    # Known ASINs receive direct links. Items without an ASIN retain a
+    # non-clickable placeholder that the daily audit can activate later.
     for item in items:
         product_url = aff.url_for(item)
+        if not product_url:
+            asin = str(item.get("asin") or "").strip().upper()
+            if not re.fullmatch(r"[A-Z0-9]{10}", asin):
+                continue
+            raise ValueError(f"Known ASIN has no valid Amazon detail-page URL: {item.get('name', '')}")
         parsed_product_url = urlsplit(product_url)
         tags = parse_qs(parsed_product_url.query).get("tag", [])
         if (
@@ -368,7 +470,7 @@ def render_html(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: str
             or not aff.tag
             or aff.tag not in tags
         ):
-            raise ValueError(f"Product has no verified Amazon detail-page URL: {item.get('name', '')}")
+            raise ValueError(f"Product has an invalid Amazon detail-page URL: {item.get('name', '')}")
 
     renderable_sections = []
     for section in article.get("sections", []):
