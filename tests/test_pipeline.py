@@ -410,7 +410,7 @@ class TestProductResolution(unittest.TestCase):
         self.assertIsNone(product_resolver._parse_usd_price("$49.99 - $59.99"))
         self.assertIsNone(product_resolver._parse_usd_price({"value": "€89.99", "currency": "EUR"}))
 
-    def test_manually_verified_asin_skips_search_and_stock_provider_calls(self):
+    def test_catalogue_asin_is_preserved_but_stock_requires_daily_audit(self):
         asin = "B0HDVVDGZW"
         item = {
             "name": "Dyson Airwrap Multi-Styler",
@@ -428,9 +428,9 @@ class TestProductResolution(unittest.TestCase):
         self.assertEqual(resolved[0]["asin"], asin)
         self.assertTrue(resolved[0]["asin_verified"])
         self.assertTrue(resolved[0]["manual_verified"])
-        self.assertEqual(resolved[0]["stock_source"], "manual")
-        self.assertEqual(resolved[0]["availability_type"], "IN_STOCK")
-        self.assertTrue(product_resolver._trusted_item(resolved[0]))
+        self.assertEqual(resolved[0]["stock_source"], "pending_audit")
+        self.assertEqual(resolved[0]["availability_type"], "UNKNOWN")
+        self.assertFalse(product_resolver._trusted_item(resolved[0]))
 
     def test_duplicate_manual_asin_is_rejected_without_fallback_search(self):
         asin = "B0HDVVDGZW"
@@ -1120,7 +1120,7 @@ class TestProductResolution(unittest.TestCase):
             else:
                 os.environ["PRODUCT_DISCOVERY_PROVIDER"] = old
 
-    def test_apify_account_limit_error_stops_remaining_product_searches(self):
+    def test_apify_account_limit_error_allows_articles_to_queue_unresolved(self):
         original_search = product_resolver._search_amazon
         calls = []
 
@@ -1134,11 +1134,10 @@ class TestProductResolution(unittest.TestCase):
         os.environ["APIFY_SPEND_ENABLED"] = "true"
         os.environ["PRODUCT_DISCOVERY_PROVIDER"] = "apify"
         try:
-            with self.assertRaisesRegex(product_resolver.ProductResolutionError, "403"):
-                product_resolver.resolve_items([
-                    {"display_name": "Desk Organizer", "search_term": "desk organizer"},
-                    {"display_name": "Pen Holder", "search_term": "pen holder"},
-                ], api_token="fake-token", cache={}, allow_unresolved=True)
+            resolved = product_resolver.resolve_items([
+                {"display_name": "Desk Organizer", "search_term": "desk organizer"},
+                {"display_name": "Pen Holder", "search_term": "pen holder"},
+            ], api_token="fake-token", cache={}, allow_unresolved=True)
         finally:
             product_resolver._search_amazon = original_search
             if old_spend is None:
@@ -1150,6 +1149,9 @@ class TestProductResolution(unittest.TestCase):
             else:
                 os.environ["PRODUCT_DISCOVERY_PROVIDER"] = old_provider
         self.assertEqual(calls, ["desk organizer"])
+        self.assertEqual(len(resolved), 2)
+        self.assertTrue(all(item.get("asin_verified") is not True for item in resolved))
+        self.assertTrue(all(not item.get("url") for item in resolved))
 
 
 class TestAffiliateLinks(unittest.TestCase):
@@ -1453,7 +1455,7 @@ class TestAIPath(unittest.TestCase):
         original_resolver = gen.resolve_topic_items
         ai_writer.generate_json = explode
 
-        def attach_verified_test_asins(topic):
+        def attach_verified_test_asins(topic, allow_unresolved=False):
             for index, item in enumerate(topic.get("items", []), start=1):
                 item["asin"] = f"B0TEST{index:04d}"
                 item["asin_verified"] = True
