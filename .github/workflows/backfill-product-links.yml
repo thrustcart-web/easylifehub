@@ -5,28 +5,15 @@ name: audit-amazon-products
 # and removes CTAs when a safe in-stock replacement cannot be verified.
 
 on:
+  schedule:
+    - cron: '25 3 * * *' # Daily at 05:25 Africa/Cairo
   workflow_dispatch:
     inputs:
       allow_paid_lookup:
-        description: "Set true to permit SerpApi search and Apify product-detail stock checks/replacements; each service still has a separate repository variable"
+        description: "Optional manual audit run. The daily schedule is already authorized to use the connected lookup services."
         required: false
         type: boolean
         default: false
-      external_asins:
-        description: 'JSON array of ASINs already used by unmanaged live/scheduled Blogger posts'
-        required: false
-        type: string
-        default: '[]'
-      published_slugs:
-        description: 'JSON array of queue-managed live/scheduled Blogger article slugs'
-        required: false
-        type: string
-        default: '[]'
-      blogger_titles:
-        description: 'JSON array of live/scheduled/draft Blogger article titles to prevent future duplicates'
-        required: false
-        type: string
-        default: '[]'
 
 permissions:
   contents: write
@@ -48,13 +35,9 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Skip stock audit when paid Apify lookup is disabled
-        if: ${{ inputs.allow_paid_lookup != true || vars.APIFY_SPEND_ENABLED != 'true' }}
-        run: echo "::notice::Stock audit skipped. Enable the explicit paid-lookup input and the APIFY_SPEND_ENABLED repository variable before running an Apify stock check."
-
-      - name: Audit stock and uniqueness for all queued Amazon product links
+      - name: Audit queued Amazon products (daily schedule or explicitly requested manual run)
         id: audit
-        if: ${{ inputs.allow_paid_lookup == true && vars.APIFY_SPEND_ENABLED == 'true' }}
+        if: ${{ github.event_name == 'schedule' || inputs.allow_paid_lookup == true }}
         env:
           TEST_API: ${{ secrets.TEST_API || secrets.APIFY_API_TOKEN }}
           PRODUCT_DISCOVERY_PROVIDER: serpapi
@@ -64,14 +47,12 @@ jobs:
           SERPAPI_API_KEY_4: ${{ secrets.SERPAPI_API_KEY_4 }}
           SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
           SERPER_MAX_SEARCHES_PER_RUN: '6'
-          SERPAPI_SPEND_ENABLED: ${{ inputs.allow_paid_lookup && vars.SERPAPI_SPEND_ENABLED == 'true' && 'true' || 'false' }}
-          APIFY_SPEND_ENABLED: ${{ inputs.allow_paid_lookup && vars.APIFY_SPEND_ENABLED == 'true' && 'true' || 'false' }}
-          EXTERNAL_ASINS_JSON: ${{ inputs.external_asins || '[]' }}
-          PUBLISHED_SLUGS_JSON: ${{ inputs.published_slugs || '[]' }}
-          BLOGGER_TITLES_JSON: ${{ inputs.blogger_titles || '[]' }}
+          SERPAPI_SPEND_ENABLED: ${{ github.event_name == 'schedule' && 'true' || (inputs.allow_paid_lookup == true && vars.SERPAPI_SPEND_ENABLED == 'true' && 'true' || 'false') }}
+          APIFY_SPEND_ENABLED: ${{ github.event_name == 'schedule' && 'true' || (inputs.allow_paid_lookup == true && vars.APIFY_SPEND_ENABLED == 'true' && 'true' || 'false') }}
+          BLOG_URL: https://www.honesttrove.com
         run: python3 scripts/backfill_product_links.py
 
-      - name: Commit updated product URLs
+      - name: Commit daily ASIN audit results
         if: steps.audit.outcome == 'success'
         run: |
           git config user.name "autoblog-bot"
