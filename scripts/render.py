@@ -187,12 +187,12 @@ def refresh_product_ctas(
     new_item: dict,
     index: int,
     aff: Affiliate,
+    multiple: bool = False,
 ) -> str:
     """Activate, refresh or disable both CTAs for one item after the daily ASIN audit."""
     value = str(html or "")
     name = str(new_item.get("display_name") or new_item.get("name") or old_item.get("name") or "Product")
-    multiple_label = f"View {name} on Amazon"
-    label = multiple_label if len((new_item.get("_article_items") or [])) > 1 else "View on Amazon"
+    label = f"View {name} on Amazon" if multiple else "View on Amazon"
     asin = str(new_item.get("asin") or old_item.get("asin") or "").upper()
     url = aff.url_for(new_item) if _trusted_for_cta(new_item) else ""
     anchor = _amazon_anchor(url, label, aff.tag, asin) if url else ""
