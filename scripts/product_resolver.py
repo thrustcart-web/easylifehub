@@ -1228,19 +1228,22 @@ def resolve_items(
             }
         return remaining
 
+    primary_globally_failed = False
     for search_term, indexes in pending.items():
         primary_error = None
         unresolved = list(indexes)
-        if primary_enabled:
+        if primary_enabled and not primary_globally_failed:
             try:
                 primary_rows = _search_amazon(search_term, api_token)
                 unresolved = apply_rows(primary_rows, provider, unresolved)
             except ProductResolutionError as exc:
                 primary_error = exc
                 log.warning("Amazon primary search failed | %s | %s", search_term, exc)
+                if allow_unresolved and _is_global_provider_error(exc):
+                    primary_globally_failed = True
         else:
             primary_error = ProductResolutionError(
-                f"{provider} is not enabled for this run; trying only an explicitly enabled fallback"
+                f"{provider} is unavailable for this run; using pending queue entries where allowed"
             )
 
         if unresolved and primary_error and _is_global_provider_error(primary_error) and not fallback_providers and not allow_unresolved:
@@ -1264,6 +1267,9 @@ def resolve_items(
                         fallback_providers = [name for name in fallback_providers if name != "serper"]
                         continue
                     if allow_unresolved:
+                        fallback_providers = [
+                            name for name in fallback_providers if name != fallback_provider
+                        ]
                         break
                     raise
                 continue
