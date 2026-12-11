@@ -78,15 +78,21 @@ class PublishedEnhancementTests(unittest.TestCase):
         self.assertEqual(len(result["faq"]), 3)
         self.assertGreaterEqual(result["word_count"], 210)
 
-    def test_non_amazon_links_are_unwrapped_but_amazon_links_remain(self):
+    def test_non_amazon_links_are_unwrapped_but_amazon_and_image_credits_remain(self):
         source = (
             '<p>Read <a href="https://example.com/guide">the guide</a> first.</p>'
             '<p><a href="https://www.amazon.com/dp/B012345678?tag=hotr0e-20">View on Amazon</a></p>'
+            '<figure><figcaption>Photo by Artist on '
+            '<a data-image-attribution="1" href="https://commons.wikimedia.org/wiki/File:Example.jpg">Wikimedia Commons</a>'
+            ' · <a data-image-attribution="1" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>'
+            '</figcaption></figure>'
         )
         cleaned = strip_non_amazon_links(source)
         self.assertNotIn('href="https://example.com/guide"', cleaned)
         self.assertIn("the guide", cleaned)
         self.assertIn('href="https://www.amazon.com/dp/B012345678?tag=hotr0e-20"', cleaned)
+        self.assertIn('href="https://commons.wikimedia.org/wiki/File:Example.jpg"', cleaned)
+        self.assertIn('href="https://creativecommons.org/licenses/by/4.0/"', cleaned)
 
     def test_enhancement_keeps_existing_structure_and_amazon_href_exactly(self):
         amazon = 'href="https://www.amazon.com/dp/B012345678?tag=hotr0e-20"'
