@@ -1448,12 +1448,13 @@ def audit_queue_products() -> dict:
     """Recheck stock, remove duplicate ASIN families, and rewrite every queued article's CTAs."""
     from affiliate import Affiliate
     from util import QUEUE_DIR, load_config, load_state
-    from render import rebuild_index
+    from render import rebuild_index, refresh_product_ctas
 
     cfg = load_config()
     aff = Affiliate(cfg)
     files = []
     metadata_by_path = {}
+    published_slugs = set(_published_priority())
     for meta_path in QUEUE_DIR.glob("*.json"):
         if meta_path.name in {"index.json", "product-audit.json"}:
             continue
@@ -1462,6 +1463,8 @@ def audit_queue_products() -> dict:
         except (OSError, json.JSONDecodeError):
             continue
         if not isinstance(meta, dict) or not (meta.get("items") or []):
+            continue
+        if str(meta.get("slug") or meta_path.stem) in published_slugs:
             continue
         files.append(meta_path)
         metadata_by_path[meta_path] = meta
@@ -1485,7 +1488,7 @@ def audit_queue_products() -> dict:
         for row in (state.get("generated") or [])
         if isinstance(row, dict)
     }
-    published_order = _published_priority()
+    published_order = list(published_slugs)
     protected_slugs = set(published_order)
     duplicate_queue_slugs = _remove_duplicate_pending_queue_articles(files, metadata_by_path, protected_slugs)
     if duplicate_queue_slugs:
@@ -1506,45 +1509,66 @@ def audit_queue_products() -> dict:
     ))
 
     external_asins = sorted(_json_string_set("EXTERNAL_ASINS_JSON"))
-    all_existing_asins = set(external_asins)
+    all_existing_asins: set[str] = set()
+    product_names_by_asin: dict[str, str] = {}
     for meta in metadata_by_path.values():
         for item in meta.get("items") or []:
             asin = str(item.get("asin") or "").strip().upper()
-            if ASIN_RE.fullmatch(asin) and item.get("manual_verified") is not True:
+            if ASIN_RE.fullmatch(asin):
                 all_existing_asins.add(asin)
+                product_names_by_asin.setdefault(
+                    asin, str(item.get("search_term") or item.get("display_name") or item.get("name") or "")
+                )
 
-    # User-verified ASINs are deliberately excluded from Apify bulk lookups.
-    # Only non-manual and external ASINs consume the automated audit allowance.
-    if all_existing_asins and (
-        not audit_api_token or not _provider_spending_enabled("apify")
-    ):
-        raise ProductResolutionError(
-            "Apify stock audit is required for non-manual products. "
-            "Set TEST_API/APIFY_API_TOKEN and APIFY_SPEND_ENABLED=true, or keep the affected items manually verified."
-        )
-    stock_by_asin = (
-        _apify_get_items_by_asin(sorted(all_existing_asins), audit_api_token)
-        if all_existing_asins else {}
-    )
+    # Use Apify product-page details first. If its subscription/quota is
+    # unavailable, try SerpApi and accept only the exact same ASIN with stock.
+    stock_by_asin: dict[str, dict] = {}
+    apify_enabled = bool(audit_api_token) and _provider_spending_enabled("apify")
+    if all_existing_asins and apify_enabled:
+        try:
+            stock_by_asin = _apify_get_items_by_asin(sorted(all_existing_asins), audit_api_token)
+            log.info("Apify daily stock check returned %d of %d ASINs.", len(stock_by_asin), len(all_existing_asins))
+        except ProductResolutionError as exc:
+            log.warning("Apify daily stock check unavailable; trying SerpApi fallback: %s", exc)
+
+    serpapi_keys = _serpapi_api_keys()
+    serpapi_enabled = bool(serpapi_keys) and _provider_spending_enabled("serpapi")
+    if all_existing_asins - set(stock_by_asin) and serpapi_enabled:
+        for asin in sorted(all_existing_asins - set(stock_by_asin)):
+            query = f'{product_names_by_asin.get(asin, "")} {asin}'.strip()
+            for api_key in serpapi_keys:
+                try:
+                    rows = _search_amazon_serpapi(query, api_key)
+                except ProductResolutionError as exc:
+                    log.warning("SerpApi daily stock check failed for %s: %s", asin, str(exc)[:180])
+                    if _is_global_provider_error(exc):
+                        break
+                    continue
+                exact = next(
+                    (row for row in rows if str(row.get("asin") or "").upper() == asin),
+                    None,
+                )
+                if exact and title_matches(
+                    product_names_by_asin.get(asin, ""), str(exact.get("title") or "")
+                ):
+                    stock_by_asin[asin] = exact
+                    break
     if all_existing_asins and not stock_by_asin:
-        raise ProductResolutionError(
-            "Apify returned zero readable product-detail records. "
-            "Aborting the audit without rewriting queue links; check API access, request limits and response data."
+        log.warning(
+            "No automated stock provider returned results. Articles will remain queued; "
+            "generation and the daily audit schedule can continue."
         )
     used_asins = set(external_asins)
     used_parents = set()
-    external_products = {}
-    for asin in external_asins:
-        row = stock_by_asin.get(asin) or {}
-        parent = str(row.get("parent_asin") or asin).upper()
-        external_products[asin] = {
-            "parent_asin": parent,
-            "availability_type": str(row.get("availability_type") or "UNKNOWN"),
-            "stock_checked_at": int(row.get("stock_checked_at") or time.time()),
-            "stock_source": str(row.get("stock_source") or "apify"),
+    external_products = {
+        asin: {
+            "parent_asin": asin,
+            "availability_type": "RESERVED_EXTERNAL",
+            "stock_checked_at": 0,
+            "stock_source": "published_blog",
         }
-        if ASIN_RE.fullmatch(parent):
-            used_parents.add(parent)
+        for asin in external_asins
+    }
 
     cache = _load_cache()
     updated_articles = 0
@@ -1570,34 +1594,15 @@ def audit_queue_products() -> dict:
             parent = str((official or {}).get("parent_asin") or old_item.get("parent_asin") or old_asin).strip().upper()
 
             candidate = None
-            manual_verified = old_item.get("manual_verified") is True
             can_keep = (
                 bool(official)
                 and official.get("availability_type") in STOCK_ALLOWED
-                and str(official.get("stock_source") or "").lower() == "apify"
+                and str(official.get("stock_source") or "").lower() in {"apify", "serpapi"}
                 and title_matches(name, str(official.get("title") or ""))
                 and old_asin not in used_asins
                 and parent not in used_parents
             )
-            if manual_verified:
-                if ASIN_RE.fullmatch(old_asin) and old_asin not in used_asins and parent not in used_parents:
-                    candidate = dict(old_item)
-                    candidate.update({
-                        "asin": old_asin,
-                        "parent_asin": parent if ASIN_RE.fullmatch(parent) else old_asin,
-                        "asin_verified": True,
-                        "verified_product_title": str(old_item.get("verified_product_title") or name),
-                        "availability_type": "IN_STOCK",
-                        "stock_checked_at": int(old_item.get("stock_checked_at") or now),
-                        "stock_source": "manual",
-                        "manual_verified": True,
-                    })
-                    kept_existing += 1
-                    log.info("  MANUAL PRODUCT PRESERVED: %s | ASIN=%s | no automated recheck", name, old_asin)
-                else:
-                    duplicate_or_oos += 1
-                    log.warning("  MANUAL PRODUCT DUPLICATE/INVALID: %s | ASIN=%s", name, old_asin)
-            elif can_keep:
+            if can_keep:
                 candidate = dict(old_item)
                 candidate.update({
                     "asin": old_asin,
@@ -1669,28 +1674,45 @@ def audit_queue_products() -> dict:
             else:
                 unresolved_items += 1
                 candidate = dict(old_item)
-                candidate["asin_verified"] = False
-                candidate["availability_type"] = str((official or {}).get("availability_type") or "UNKNOWN")
-                candidate["stock_checked_at"] = int((official or {}).get("stock_checked_at") or now)
-                candidate["parent_asin"] = parent or old_asin
-                candidate["url"] = ""
-                if old_asin:
+                if ASIN_RE.fullmatch(old_asin):
+                    # No response is not evidence of an out-of-stock offer.
+                    # Preserve the known ASIN but keep it blocked until a later
+                    # scheduled run confirms live Amazon availability.
+                    candidate["asin_verified"] = (
+                        old_item.get("asin_verified") is True
+                        or old_item.get("manual_verified") is True
+                    )
+                    candidate["verified_product_title"] = str(
+                        old_item.get("verified_product_title") or name
+                    )
+                    candidate["availability_type"] = str(
+                        (official or {}).get("availability_type") or "UNKNOWN"
+                    ).upper()
+                    candidate["stock_checked_at"] = int((official or {}).get("stock_checked_at") or 0)
+                    candidate["stock_source"] = str(
+                        (official or {}).get("stock_source") or "pending_audit"
+                    ).lower()
+                    candidate["parent_asin"] = parent or old_asin
+                    candidate["url"] = aff.url_for(candidate) if candidate["asin_verified"] else ""
                     used_asins.add(old_asin)
-                if parent and ASIN_RE.fullmatch(parent):
-                    used_parents.add(parent)
+                    if parent and ASIN_RE.fullmatch(parent):
+                        used_parents.add(parent)
+                else:
+                    candidate["asin_verified"] = False
+                    candidate["availability_type"] = "UNKNOWN"
+                    candidate["stock_checked_at"] = 0
+                    candidate["stock_source"] = "pending_audit"
+                    candidate["url"] = ""
             new_items.append(candidate)
 
         all_valid = bool(new_items) and all(_trusted_item(item) for item in new_items)
         html_path = QUEUE_DIR / str(meta.get("html_file") or f"{slug}.html")
         if html_path.exists():
             body = html_path.read_text(encoding="utf-8")
-            for old_item, new_item, old_url in zip(old_items, new_items, old_urls):
-                new_url = aff.url_for(new_item) if _trusted_item(new_item) else ""
-                if old_url and new_url:
-                    body = body.replace(html_lib.escape(old_url, quote=True), html_lib.escape(new_url, quote=True))
-                    body = body.replace(old_url, html_lib.escape(new_url, quote=True))
-                elif old_url:
-                    body = _disable_amazon_link(body, old_url)
+            for index, (old_item, new_item, old_url) in enumerate(zip(old_items, new_items, old_urls)):
+                body = refresh_product_ctas(
+                    body, old_item, new_item, index, aff, multiple=(len(new_items) > 1)
+                )
             html_path.write_text(body, encoding="utf-8")
             md_path = html_path.with_suffix(".md")
             if md_path.exists():
@@ -1718,6 +1740,13 @@ def audit_queue_products() -> dict:
         "checked_at": now,
         "stock_check_max_age_seconds": STOCK_MAX_AGE_SECONDS,
         "articles_checked": updated_articles,
+        "unique_queue_asins_requested": len(all_existing_asins),
+        "asin_checks_returned": len(stock_by_asin),
+        "stock_sources_used": sorted({
+            str(row.get("stock_source") or "")
+            for row in stock_by_asin.values()
+            if row.get("stock_source")
+        }),
         "queue_duplicate_articles_removed": len(duplicate_queue_slugs),
         "removed_duplicate_slugs": duplicate_queue_slugs,
         "blogger_titles_reserved": len(blogger_titles),
