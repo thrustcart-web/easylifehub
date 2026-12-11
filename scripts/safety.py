@@ -127,13 +127,25 @@ def quality_gate(html: str, article: dict, cfg: dict, expected_product_count: in
         tags = parse_qs(parsed.query).get("tag", []) if parsed else []
         if not expected_tag or expected_tag not in tags:
             reasons.append("Amazon link missing the configured Associates tracking tag")
-    if expected_product_count is not None and len(linked_asins) < int(expected_product_count):
+    pending_indices = re.findall(
+        r'data-pending-product-index=["\'](\d+)["\']', html, re.I
+    )
+    pending_product_count = len(set(pending_indices))
+    if expected_product_count is not None and (
+        len(linked_asins) + pending_product_count < int(expected_product_count)
+    ):
         reasons.append(
-            f"missing direct product links: {len(linked_asins)} of {int(expected_product_count)} products"
+            f"missing product link or pending ASIN placeholder: "
+            f"{len(linked_asins) + pending_product_count} of {int(expected_product_count)} products"
         )
     for asin, count in linked_asin_counts.items():
         if count < 2:
             reasons.append(f"Amazon CTA for {asin} must appear in the middle and at the end")
+    for index in set(pending_indices):
+        if pending_indices.count(index) < 2:
+            reasons.append(
+                f"pending ASIN placeholder {index} must appear in the middle and at the end"
+            )
     if link_count > LINK_SPAM_THRESHOLD:
         reasons.append(f"link stuffing: {link_count} affiliate links")
 
