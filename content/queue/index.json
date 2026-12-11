@@ -1,72 +1,7 @@
 {
   "repo_raw_base": "https://raw.githubusercontent.com/thrustcart-web/easylifehub/main",
-  "count": 101,
+  "count": 100,
   "posts": [
-    {
-      "slug": "vevor-4-tube-shoe-dryer-review-b0fp4sdg7g",
-      "title": "VEVOR Shoe Dryer Guide: PSD-011AC Specs, 4-Tube Variants & Safe Use",
-      "meta_description": "A reference guide to the VEVOR shoe dryer listing: PSD-011AC specifications, 4-tube variation differences, warm-air operation, UVA claims, voltage, and safe footwear use.",
-      "template": "review",
-      "niche": "home & household",
-      "keyword": "VEVOR shoe dryer PSD-011AC",
-      "labels": [
-        "Reviews",
-        "Home & Household"
-      ],
-      "source": "manual:user",
-      "provider": "manual",
-      "words": 2395,
-      "selection_policy_version": 2,
-      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
-      "cluster_id": "vevor-shoe-dryer-psd-011ac",
-      "cluster_name": "VEVOR shoe dryer and footwear care",
-      "cluster_role": "product-reference-guide",
-      "search_intent": "commercial-investigation",
-      "research_sources": [
-        "https://www.vevor.com/shoe-dryers-c_13350/vevor-portable-shoe-dryer-boot-dryer-with-quick-even-drying-black-orange-p_010550802071",
-        "https://eur.vevor.com/shoe-dryers-c_13350/vevor-portable-shoe-dryer-boot-dryer-with-quick-even-drying-black-orange-p_010447247426",
-        "https://vevorshop.lv/vevor/mdm-goods-service-prod/SHOEDRYER%EF%BC%8CPSD-011AC%EF%BC%88SKU1~3%EF%BC%89_1729508765280.pdf",
-        "https://global.danner.com/danner-care/footwear-care",
-        "https://www.rei.com/learn/expert-advice/how-to-care-for-leather-hiking-boots.html",
-        "https://www.pexels.com/photo/shoes-on-windowsill-17867600/",
-        "https://www.pexels.com/license/",
-        "https://www.amazon.com/dp/B0FP4SDG7G"
-      ],
-      "research_note_count": 8,
-      "faq_count": 6,
-      "selection_priority": 10000,
-      "items": [
-        {
-          "name": "VEVOR Modern Detachable Shoe Dryer — Amazon 4 Tubes Plus selection",
-          "asin": "B0FP4SDG7G",
-          "asin_verified": true,
-          "verified_product_title": "VEVOR Modern Detachable 4 Tubes Dryers with V0-Rated Fire-Retardant Materials, Quick Drying for Work Boots, Sneakers, Gloves, Helmets, Black & Orange, 15.2 × 9.4 × 20.9 in",
-          "parent_asin": "B0FP4SDG7G",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796748474,
-          "stock_source": "manual",
-          "price_usd": null,
-          "price_checked_at": 0,
-          "price_source": "",
-          "selection_override": true,
-          "strict_asin": true,
-          "manual_verified": true,
-          "selection_priority": 100,
-          "search_term": "VEVOR shoe dryer PSD-011AC 4 Tubes Plus",
-          "url": "https://link.amazon/B0es2duFa"
-        }
-      ],
-      "html_file": "vevor-4-tube-shoe-dryer-review-b0fp4sdg7g.html",
-      "layout_version": 4,
-      "draft": false,
-      "product_links_verified": true,
-      "editorial_review_required": false,
-      "review_required": false,
-      "product_review_required": false,
-      "products_audited_at": 1796748474,
-      "stock_check_max_age_seconds": 86400,
-      "publish_next": true
-    },
     {
       "slug": "review-babylisspro-barberology-fx3-professional-57765719e467",
       "title": "Before You Buy BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB) for Buyers ",
