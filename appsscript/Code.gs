@@ -415,10 +415,8 @@ function productItemStockReady_(item) {
   if (!item) return false;
   var source = String(item.stock_source || '').toLowerCase();
   var status = String(item.availability_type || '').toUpperCase();
-  if (item.manual_verified === true && source === 'manual') {
-    return /^[A-Z0-9]{10}$/.test(String(item.asin || '')) &&
-      !!AMAZON_STOCK_ALLOWED[status];
-  }
+  // manual_verified records the ASIN's origin, not perpetual stock evidence.
+  // Every product, including user-curated ASINs, needs a fresh automated check.
   if (source !== 'serpapi' && source !== 'apify') return false;
   var checkedAt = Number(item.stock_checked_at || 0);
   var age = Math.floor(Date.now() / 1000) - checkedAt;
@@ -766,16 +764,48 @@ function publishNext_(howMany) {
     Math.ceil((alreadyToday + 1) * manualPerDay / maxPerDay)
   );
   var preferManual = manualAlreadyToday < manualTargetForNext;
+
+  // Do not let an empty/unverified article stream block every other eligible post.
+  // Preserve the 4/day manual cap; the alternate stream is only a fallback.
+  var hasPreferredCandidate = posts.some(function (meta) {
+    return meta && meta.slug &&
+      isManualArticle_(meta) === preferManual &&
+      meta.review_required !== true &&
+      Number(meta.layout_version || 0) >= 4 &&
+      productLinksReady_(meta) &&
+      !isPublished_(meta.slug) &&
+      !isDraftedSlug_(meta.slug);
+  });
+  if (!hasPreferredCandidate) {
+    var fallbackIsManual = !preferManual;
+    var manualCapAllowsFallback = !fallbackIsManual || manualAlreadyToday < manualPerDay;
+    var hasFallbackCandidate = manualCapAllowsFallback && posts.some(function (meta) {
+      return meta && meta.slug &&
+        isManualArticle_(meta) === fallbackIsManual &&
+        meta.review_required !== true &&
+        Number(meta.layout_version || 0) >= 4 &&
+        productLinksReady_(meta) &&
+        !isPublished_(meta.slug) &&
+        !isDraftedSlug_(meta.slug);
+    });
+    if (hasFallbackCandidate) {
+      Logger.log(
+        'Required ' + (preferManual ? 'MANUAL' : 'REGULAR') +
+        ' stream has no eligible article; temporarily using ' +
+        (fallbackIsManual ? 'MANUAL' : 'REGULAR') + ' fallback.'
+      );
+      preferManual = fallbackIsManual;
+    }
+  }
+
   Logger.log(
     'Daily mix: total=' + alreadyToday + '/' + maxPerDay +
     ', manual=' + manualAlreadyToday + '/' + manualPerDay +
-    ', next required type=' + (preferManual ? 'MANUAL' : 'REGULAR')
+    ', next selected type=' + (preferManual ? 'MANUAL' : 'REGULAR')
   );
 
-  // Keep selection priority within each type, but never consume a regular slot
-  // when the next scheduled slot is due for a manual article (or vice versa).
+  // Keep selection priority within each type. Pinned articles remain first.
   posts.sort(function (a, b) {
-    // A specifically pinned article is published before the normal daily mix.
     var aPinned = a && a.publish_next === true ? 1 : 0;
     var bPinned = b && b.publish_next === true ? 1 : 0;
     if (aPinned !== bPinned) return bPinned - aPinned;
