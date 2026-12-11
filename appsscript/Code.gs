@@ -332,6 +332,8 @@ function sanitizePostHtml_(html) {
     var hostMatch = href.match(/^https?:\/\/([^\/?#:]+)(?::\d+)?/i);
     var host = hostMatch ? hostMatch[1].toLowerCase() : '';
     if (host === 'amazon.com' || /\.amazon\.com$/.test(host) || host === 'amzn.to' || host === 'amzn.com' || host === 'link.amazon') return full;
+    var imageCredit = /\bdata-image-attribution\s*=\s*["']1["']/i.test(attrs || '');
+    if (imageCredit && (host === 'commons.wikimedia.org' || host === 'creativecommons.org')) return full;
     return inner || '';
   });
 
@@ -2090,13 +2092,28 @@ function enhancementIsAmazonHref_(href) {
 
 function enhancementSameAmazonLinks_(before, after) {
   var first = enhancementAnchorHrefs_(before).filter(enhancementIsAmazonHref_);
-  var secondAll = enhancementAnchorHrefs_(after);
-  var second = secondAll.filter(enhancementIsAmazonHref_);
-  if (first.length !== second.length) return false;
+  var secondAmazon = enhancementAnchorHrefs_(after).filter(enhancementIsAmazonHref_);
+  if (first.length !== secondAmazon.length) return false;
   for (var i = 0; i < first.length; i++) {
-    if (first[i] !== second[i]) return false;
+    if (first[i] !== secondAmazon[i]) return false;
   }
-  return secondAll.every(enhancementIsAmazonHref_);
+
+  // Commons/Creative Commons links are permitted only when explicitly marked
+  // as image-license attribution by the renderer.
+  var allAnchorsAreAllowed = true;
+  String(after || '').replace(/<a\b([^>]*)>/gi, function (tag, attrs) {
+    var match = /\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(attrs || '');
+    var href = match ? String(match[1] || match[2] || match[3] || '').replace(/&amp;/gi, '&') : '';
+    if (enhancementIsAmazonHref_(href)) return tag;
+    var marked = /\bdata-image-attribution\s*=\s*["']1["']/i.test(attrs || '');
+    var hostMatch = /^https?:\/\/([^\/?#]+)/i.exec(href);
+    var host = hostMatch ? hostMatch[1].toLowerCase().replace(/:\d+$/, '') : '';
+    if (!(marked && (host === 'commons.wikimedia.org' || host === 'creativecommons.org'))) {
+      allAnchorsAreAllowed = false;
+    }
+    return tag;
+  });
+  return allAnchorsAreAllowed;
 }
 
 /**
