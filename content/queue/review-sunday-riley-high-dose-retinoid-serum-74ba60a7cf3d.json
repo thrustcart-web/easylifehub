@@ -1,0 +1,53 @@
+{
+  "slug": "review-sunday-riley-high-dose-retinoid-serum-74ba60a7cf3d",
+  "title": "Sunday Riley High Dose Retinoid Serum Review: What I Would Check Before Buying",
+  "meta_description": "A clear guide to the Sunday Riley High Dose Retinoid Serum, covering its purpose, routine integration, packaging, and key checks before you decide to buy.",
+  "template": "review",
+  "niche": "beauty & skincare",
+  "keyword": "Sunday Riley High Dose Retinoid Serum",
+  "labels": [
+    "Reviews",
+    "Beauty & Skincare"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 773,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "beauty-skincare-serum",
+  "cluster_name": "beauty & skincare | serum",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [],
+  "research_note_count": 0,
+  "faq_count": 5,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "Sunday Riley High Dose Retinoid Serum",
+      "asin": "B07T53TFGM",
+      "asin_verified": true,
+      "verified_product_title": "Sunday Riley High Dose Retinoid Serum",
+      "parent_asin": "B07T53TFGM",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1796984709,
+      "stock_source": "manual",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "Sunday Riley High Dose Retinoid Serum",
+      "url": "https://www.amazon.com/dp/B07T53TFGM?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-sunday-riley-high-dose-retinoid-serum-74ba60a7cf3d.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": true,
+  "editorial_review_required": false,
+  "review_required": false
+}

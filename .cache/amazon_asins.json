@@ -13,12 +13,12 @@
     "parent_asin": "B01E3EHRFY",
     "title": "Wise Owl Outfitters Camping Hammock, Single Hammock for Outside, 400 lb",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796869617,
+    "stock_checked_at": 1796984859,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-10T02:26:57Z"
+    "verified_at": "2026-12-11T10:27:39Z"
   },
   "daypack": {
     "asin": "B0CM5LHPL1",
@@ -224,13 +224,16 @@
     "verified_at": "2026-11-24T10:23:23Z"
   },
   "cotton sheets": {
-    "asin": "B073GWMZX8",
-    "parent_asin": "B073GWMZX8",
-    "title": "Woolrich Cotton Sheet Set Cottage Charms Print, 100% Cotton Flannel Sheets Warm & Fuzzy Bedding Set Queen Size Sheets, Fitted Pocket Fits Up to 14\" Mattress, Queen Blue Winter Frost, 4 Piece",
+    "asin": "B07RY59C3W",
+    "parent_asin": "B07RY59C3W",
+    "title": "LANE LINEN Queen Sheets 100% Organic Cotton 4pc Percale Cooling - White",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795385965,
-    "stock_source": "serpapi",
-    "verified_at": "2026-11-22T22:19:25Z"
+    "stock_checked_at": 1796984958,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-11T10:29:18Z"
   },
   "weighted blanket": {
     "asin": "B07MP2R8X5",
@@ -379,12 +382,16 @@
     "verified_at": "2026-11-15T22:37:23Z"
   },
   "white noise machine": {
-    "asin": "B0FL16C5FZ",
-    "parent_asin": "B0GQK5CKGF",
-    "title": "Babysense PRO Full HD 5.5\" Split Screen Baby Monitor with 2 Cameras, 6-Color Night Light, White Noise, Sound & Light Machine, 20-Hour Battery, Hack-Proof Non-WiFi Secure Connection",
+    "asin": "B00A2JBMRE",
+    "parent_asin": "B00A2JBMRE",
+    "title": "Homedics SoundSleep White Noise Sound Machine, Silver",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1794868639,
-    "verified_at": "2026-11-16T22:37:25Z"
+    "stock_checked_at": 1796984936,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-11T10:28:56Z"
   },
   "mesh office chair": {
     "asin": "B07Y8BXBX8",
@@ -2157,16 +2164,16 @@
     "verified_at": "2026-12-06T18:24:44Z"
   },
   "tape measure": {
-    "asin": "B07WF9TKNN",
-    "parent_asin": "B07WF9TKNN",
-    "title": "Klein Tools 9225 Tape Measure, Heavy-Duty Magnetic Double-Hook, 25-Foot",
+    "asin": "B0CDMH28SY",
+    "parent_asin": "B0CDMH28SY",
+    "title": "Klein Tools 9525 Tape Measure, Compact Double-Hook, 25-Foot",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796638685,
+    "stock_checked_at": 1796984866,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-07T10:18:05Z"
+    "verified_at": "2026-12-11T10:27:46Z"
   },
   "car seat cover": {
     "asin": "B0C8D1BGJ4",
@@ -2473,24 +2480,24 @@
     "parent_asin": "B00018RRRK",
     "title": "Cuisinart Supreme Grind Electric Burr Coffee Grinder, 18 Settings, DBM-8P1",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796812072,
+    "stock_checked_at": 1796984977,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-09T10:27:52Z"
+    "verified_at": "2026-12-11T10:29:37Z"
   },
   "electric kettle": {
-    "asin": "B0C5Z8VCHX",
-    "parent_asin": "B0C5Z8VCHX",
-    "title": "Chefman Electric Kettle, 1.8L 1500W, Hot Water Boiler, Removable Lid for Easy Cleaning, Auto Shut Off, Boil-Dry Protection, Stainless Steel Filter, BPA Free, Borosilicate Glass Electric Tea Kettle",
+    "asin": "B08PP48979",
+    "parent_asin": "B08PP48979",
+    "title": "Cosori Electric Kettle, No Plastic Contact with Water, 1.7L, Black",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796869647,
+    "stock_checked_at": 1796984991,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-10T02:27:27Z"
+    "verified_at": "2026-12-11T10:29:51Z"
   },
   "building blocks": {
     "asin": "B0GLNF9Q2J",
@@ -2707,5 +2714,101 @@
     "price_checked_at": null,
     "price_source": null,
     "verified_at": "2026-12-10T18:32:38Z"
+  },
+  "blackout curtains": {
+    "asin": "B0BR3Q4LXR",
+    "parent_asin": "B0BR3Q4LXR",
+    "title": "Linen Textured Total Blackout Curtains for Bedroom 84 Inches Long, Oatmeal",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796984824,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-11T10:27:04Z"
+  },
+  "nail clipper": {
+    "asin": "B075N83693",
+    "parent_asin": "B075N83693",
+    "title": "gonicc Professional Dog & Cat, Small Animals Nail Clippers & Trimmers",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796984841,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-11T10:27:21Z"
+  },
+  "dog crate": {
+    "asin": "B0H1MQBR9H",
+    "parent_asin": "B0H1MQBR9H",
+    "title": "AMERLIFE 95\" Dog Crate Furniture, Multi-Functional TV Stand with Storage",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796984851,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-11T10:27:31Z"
+  },
+  "paint sprayer": {
+    "asin": "B0HJGBC3J2",
+    "parent_asin": "B0HJGBC3J2",
+    "title": "1000W HVLP Paint Sprayer, Electric Paint Gun with 1400ML Container, 4 Copper Nozzles & 3 Spray Patterns, Adjustable Flow Control for pait grids，Furniture, Cabinets, Fence & DIY, Blue",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796984885,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-11T10:28:05Z"
+  },
+  "utility knife": {
+    "asin": "B097SXK3FG",
+    "parent_asin": "B097SXK3FG",
+    "title": "WORKPRO Premium Utility Knife, Retractable All Metal Heavy Duty Box Cutter, Quick Change Blade Razor Knife, with 10 Extra Blades",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796984910,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-11T10:28:30Z"
+  },
+  "spatula set": {
+    "asin": "B0F6N349VN",
+    "parent_asin": "B0F6N349VN",
+    "title": "5 Pieces Silicone Spatulas Set, Heat Resistant Rubber Spatula",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796984920,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-11T10:28:40Z"
+  },
+  "sleep mask": {
+    "asin": "B0HC25TLYP",
+    "parent_asin": "B0HC25TLYP",
+    "title": "Satin Sleep Eye Mask for Men Women Mr and Mrs Blindfolds for Party Games 2P",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796984950,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-11T10:29:10Z"
+  },
+  "spice grinder": {
+    "asin": "B07Z8G97PY",
+    "parent_asin": "B07Z8G97PY",
+    "title": "BLACK+DECKER One-Touch Coffee & Spice Grinder with Stainless Steel Blades",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1796984967,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-11T10:29:27Z"
   }
 }

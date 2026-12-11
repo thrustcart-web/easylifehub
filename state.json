@@ -1448,6 +1448,42 @@
       "ts": "2026-12-10T18:29:35Z",
       "source": "ai:gemini",
       "words": 729
+    },
+    {
+      "slug": "review-dermaflash-luxe-device-exfoliating-and-d-4b798f64e276",
+      "title": "Is DERMAFLASH LUXE+ Device, Exfoliating and Dermaplaning Tool Worth It? A Buyer's Assessment",
+      "template": "review",
+      "keyword": "DERMAFLASH LUXE+ Device, Exfoliating and Dermaplaning Tool",
+      "ts": "2026-12-11T10:23:39Z",
+      "source": "ai:groq",
+      "words": 984
+    },
+    {
+      "slug": "review-babylisspro-barberology-fx3-professional-57765719e467",
+      "title": "Before You Buy BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB) for Buyers ",
+      "template": "review",
+      "keyword": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)",
+      "ts": "2026-12-11T10:25:09Z",
+      "source": "ai:gemini",
+      "words": 915
+    },
+    {
+      "slug": "review-sunday-riley-high-dose-retinoid-serum-74ba60a7cf3d",
+      "title": "Sunday Riley High Dose Retinoid Serum Review: What I Would Check Before Buying",
+      "template": "review",
+      "keyword": "Sunday Riley High Dose Retinoid Serum",
+      "ts": "2026-12-11T10:25:16Z",
+      "source": "ai:groq",
+      "words": 773
+    },
+    {
+      "slug": "review-embryolisse-lait-creme-concentre-multifu-238d614e2416",
+      "title": "Embryolisse Lait Creme Concentre Multifunction Moisturizer: An Honest Look at the Trade-Offs",
+      "template": "review",
+      "keyword": "Embryolisse Lait Creme Concentre Multifunction Moisturizer",
+      "ts": "2026-12-11T10:26:53Z",
+      "source": "ai:gemini",
+      "words": 761
     }
   ],
   "published": [],
@@ -1612,7 +1648,11 @@
     "review-roche-posay-moisturizer-niacinamide-non-2a6254194df5",
     "review-dermaflash-dermapore-ultrasonic-2-in-1-p-4ee374f6a0b0",
     "review-sunday-riley-correct-brightening-depuffi-06318e1aa914",
-    "review-roche-posay-toleriane-sensitive-moisturi-c46aa743f8b8"
+    "review-roche-posay-toleriane-sensitive-moisturi-c46aa743f8b8",
+    "review-dermaflash-luxe-device-exfoliating-and-d-4b798f64e276",
+    "review-babylisspro-barberology-fx3-professional-57765719e467",
+    "review-sunday-riley-high-dose-retinoid-serum-74ba60a7cf3d",
+    "review-embryolisse-lait-creme-concentre-multifu-238d614e2416"
   ],
   "keywords_used": {
     "Electronics": "2026-11-04",
@@ -1762,7 +1802,7 @@
     "Litter Scoop": "2026-11-06",
     "litter scoop for multi cat homes": "2026-11-06",
     "sleep:cotton sheets|duvet|weighted blanket": "2026-11-06",
-    "Cotton Sheets": "2026-11-06",
+    "Cotton Sheets": "2026-12-11",
     "cotton sheets for cold climates": "2026-11-06",
     "Weighted Blanket": "2026-11-06",
     "weighted blanket for anxious sleepers": "2026-11-06",
@@ -1882,7 +1922,7 @@
     "home office:mesh office chair|ring light|white noise machine": "2026-11-15",
     "Mesh Office Chair": "2026-11-15",
     "mesh office chair for long workdays": "2026-11-15",
-    "White Noise Machine": "2026-11-15",
+    "White Noise Machine": "2026-12-11",
     "white noise machine for dual monitor setups": "2026-11-15",
     "led strip lights": "2026-11-16",
     "LED Strip Lights": "2026-11-16",
@@ -2066,10 +2106,10 @@
     "LYMA Laser PRO, Cold Laser for Face, Neck & Body (FDA-Cleared)": "2026-12-04",
     "LYMA Laser, Cold Laser for Face & Targeted Areas of Concern, FDA-Cleared": "2026-12-05",
     "Dr. Dennis Gross DRx SpectraLite dpl FaceWare Pro LED Device": "2026-12-05",
-    "DERMAFLASH LUXE+ Device, Exfoliating and Dermaplaning Tool": "2026-12-05",
+    "DERMAFLASH LUXE+ Device, Exfoliating and Dermaplaning Tool": "2026-12-11",
     "Murad Retinal Resculpt Neck & Decollete Lifting Serum (1 fl oz)": "2026-12-05",
     "Obagi Medical ELASTIderm Lift Up & Sculpt Facial Moisturizer (1.7 oz)": "2026-12-05",
-    "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)": "2026-12-10",
+    "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB)": "2026-12-11",
     "PMD Beauty Personal Microderm Classic At-Home Microdermabrasion Kit": "2026-12-05",
     "PMD Beauty SMAS Lifting Massage Band": "2026-12-05",
     "DERMAFLASH LUXE+ Sonic Dermaplaning Tool for Face": "2026-12-06",
@@ -2094,7 +2134,7 @@
     "T3 AireBrush Duo Blow Dry Brush": "2026-12-07",
     "T3 SinglePass StyleMax Professional 1 inch Flat Iron": "2026-12-07",
     "T3 Aire 360 Ceramic Air Styler Blowout System": "2026-12-07",
-    "Tape Measure": "2026-12-07",
+    "Tape Measure": "2026-12-11",
     "Stain Pen": "2026-12-07",
     "Baby Sound Machine": "2026-12-07",
     "Baby Bottle": "2026-12-07",
@@ -2124,14 +2164,14 @@
     "Socket Set": "2026-12-09",
     "Work Light": "2026-12-09",
     "Garden Trowel": "2026-12-10",
-    "Coffee Grinder": "2026-12-09",
-    "Electric Kettle": "2026-12-10",
+    "Coffee Grinder": "2026-12-11",
+    "Electric Kettle": "2026-12-11",
     "Food Storage Containers": "2026-12-09",
     "Building Blocks": "2026-12-09",
     "Toddler Learning Tower": "2026-12-09",
     "Box Grater": "2026-12-09",
     "Roche Posay Moisturizer Niacinamide Non Comedogenic Moisturizing": "2026-12-10",
-    "Hammock": "2026-12-10",
+    "Hammock": "2026-12-11",
     "Vegetable Chopper": "2026-12-10",
     "Kitchen Scale": "2026-12-10",
     "Bird Netting": "2026-12-10",
@@ -2145,7 +2185,15 @@
     "Coffee Scale": "2026-12-10",
     "Travel Coffee Grinder": "2026-12-10",
     "Pet Shampoo": "2026-12-10",
-    "Baby Bottle Sterilizer": "2026-12-10"
+    "Baby Bottle Sterilizer": "2026-12-10",
+    "Sunday Riley High Dose Retinoid Serum": "2026-12-11",
+    "Embryolisse Lait Creme Concentre Multifunction Moisturizer": "2026-12-11",
+    "Blackout Curtains": "2026-12-11",
+    "Paint Sprayer": "2026-12-11",
+    "Utility Knife": "2026-12-11",
+    "Spatula Set": "2026-12-11",
+    "Sleep Mask": "2026-12-11",
+    "Spice Grinder": "2026-12-11"
   },
   "titles_used": [
     "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
@@ -2666,7 +2714,24 @@
     "{P}: The Questions Worth Asking First",
     "{A} vs {B}: Deciding Between Two Good Options",
     "{A} vs {B}: Which One Should You Actually Buy?",
-    "{P} for {AUD}: Judging {FEAT} Honestly"
+    "{P} for {AUD}: Judging {FEAT} Honestly",
+    "{P} Explained: What You Are Really Paying For",
+    "Is {A} {P} Worth It? A Buyer's Assessment",
+    "Before You Buy {A} {P} for {AUD}: Read This",
+    "Best {P} for {AUD}: What Actually Matters",
+    "{P} Review: What I Would Check Before Buying",
+    "{P}: An Honest Look at the Trade-Offs",
+    "Choosing {A} {P} for {AUD}: Trade-Offs Included",
+    "{F}: {N} Candidates Judged on the Same Criteria",
+    "{A} vs {B}: Which One Should You Actually Buy?",
+    "Is {A} {P} Worth It for {AUD}? The Honest Answer",
+    "{P} Review: Who It Is For and Who Should Skip It",
+    "{N} {F} Compared: Where Each One Wins and Loses",
+    "{A} or {B}? The Honest Comparison",
+    "{P} Explained: What You Are Really Paying For",
+    "Best {F}{AUD}: {N} Picks, Ranked by What Matters",
+    "{A} vs {B}: Deciding Between Two Good Options",
+    "{P} for {AUD}: An Honest Buying Guide"
   ],
   "last_publish_ts": null,
   "failures": {
@@ -2675,7 +2740,7 @@
     "last_error": null
   },
   "counters": {
-    "total_generated": 161,
+    "total_generated": 165,
     "total_published": 0
   },
   "blogger_titles": [
