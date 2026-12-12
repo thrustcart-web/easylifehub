@@ -262,12 +262,32 @@ function affiliateSearchQuery_(title, labels) {
   return result.slice(0, 7).join(' ') || 'home and lifestyle products';
 }
 
-/** Adds one clearly labelled, relevant Amazon search-results link when none exists. */
-function ensureAtLeastOneAmazonAffiliateLink_(title, html, labels) {
-  var value = String(html || '');
-  if (hasHonestTroveAmazonLink_(value)) return value;
+/** Returns true when this exact relevant Amazon search link already exists. */
+function hasAmazonSearchLink_(html, query) {
+  var value = String(html || '').replace(/&amp;|&#0*38;/gi, '&');
+  var anchors = value.match(/<a\b[^>]*>/gi) || [];
+  for (var i = 0; i < anchors.length; i++) {
+    var match = /\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(anchors[i]);
+    var href = String(match && (match[1] || match[2] || match[3]) || '');
+    if (!/^https:\/\/www\.amazon\.com\/s\?/i.test(href) ||
+        !/[?&]tag=hotr0e-20(?:[&#]|$)/i.test(href)) continue;
+    var search = /[?&]k=([^&]+)/i.exec(href);
+    if (!search) continue;
+    var actual = '';
+    try { actual = decodeURIComponent(search[1].replace(/\+/g, ' ')); }
+    catch (err) { actual = search[1].replace(/\+/g, ' '); }
+    if (actual.toLowerCase() === String(query || '').toLowerCase()) return true;
+  }
+  return false;
+}
 
+/** Adds a clearly labelled, relevant Amazon search-results link when needed. */
+function ensureAtLeastOneAmazonAffiliateLink_(title, html, labels, forceRelevantSearch) {
+  var value = String(html || '');
   var query = affiliateSearchQuery_(title, labels);
+  if (hasAmazonSearchLink_(value, query)) return value;
+  if (!forceRelevantSearch && hasHonestTroveAmazonLink_(value)) return value;
+
   var href = 'https://www.amazon.com/s?k=' + encodeURIComponent(query) +
     '&tag=' + AMAZON_ASSOCIATE_TAG_;
   var block = affiliateLinkDisclosureHtml_() +
@@ -1731,7 +1751,18 @@ function applyAffiliateLinksToAllExistingPosts() {
     posts.forEach(function (post) {
       var before = String(post.content || '');
       var hadAffiliate = hasHonestTroveAmazonLink_(before);
-      var after = ensureAtLeastOneAmazonAffiliateLink_(post.title, before, post.labels || []);
+      var titleText = String(post.title || '');
+      var labels = post.labels || [];
+      var isTvInputLagGuide = /input\\s+lag|input\\s+delay|tv\\s+latency/i.test(titleText) &&
+        /\\b(tv|television)\\b/i.test(titleText);
+      if (!isTvInputLagGuide) {
+        isTvInputLagGuide = labels.some(function (label) {
+          return String(label || '').toLowerCase() === 'tv input lag';
+        });
+      }
+      var query = affiliateSearchQuery_(titleText, labels);
+      var hadRelevantSearch = hasAmazonSearchLink_(before, query);
+      var after = ensureAtLeastOneAmazonAffiliateLink_(titleText, before, labels, isTvInputLagGuide);
       after = ensureAffiliateDisclosures_(after);
       if (after === before) {
         if (hadAffiliate) alreadyTagged++;
@@ -1742,8 +1773,10 @@ function applyAffiliateLinksToAllExistingPosts() {
           content: after
         });
         updated++;
-        if (!hadAffiliate) linksAdded++;
-        Logger.log((hadAffiliate ? 'DISCLOSURE UPDATED: ' : 'AFFILIATE LINK ADDED: ') +
+        if (!hadAffiliate || (isTvInputLagGuide && !hadRelevantSearch)) linksAdded++;
+        Logger.log((isTvInputLagGuide && !hadRelevantSearch
+          ? 'RELEVANT AFFILIATE SEARCH LINK ADDED: '
+          : hadAffiliate ? 'DISCLOSURE UPDATED: ' : 'AFFILIATE LINK ADDED: ') +
           String(post.title || post.id));
         Utilities.sleep(250);
       } catch (err) {
