@@ -1,8 +1,8 @@
 """Niche Pursuits-informed editorial framework for product-review content.
 
-This module turns each planned topic into a buyer-focused brief and records its
-topic-cluster role. It deliberately does not add internal links: Honest Trove's
-current publishing rules allow Amazon product CTAs only.
+This module creates buyer-focused briefs and consistent topic-cluster metadata.
+Blogger Apps Script injects descriptive same-cluster internal links after
+publication; the language model never fabricates or writes those URLs.
 """
 from __future__ import annotations
 
@@ -25,7 +25,7 @@ BRAND_CLUSTERS = [
     ("drybar", "Drybar", ("drybar",)),
     ("murad", "Murad", ("murad",)),
     ("obagi", "Obagi", ("obagi",)),
-    ("elemIs", "ELEMIS", ("elemis",)),
+    ("elemis", "ELEMIS", ("elemis",)),
 ]
 
 
@@ -117,7 +117,7 @@ def build_editorial_brief(topic: dict) -> str:
         "Use alternatives or comparisons only when the products are genuinely comparable and the supporting facts are available.",
         "Use the primary phrase naturally and cover closely related questions without keyword stuffing.",
         "Do not include prices, discounts, star ratings, review counts, customer-review summaries, a table of contents, or non-Amazon links.",
-        "Do not add internal links. Cluster membership is planning metadata only under the current site-link rules.",
+        "Do not write URLs or links in the article. The Blogger publisher adds descriptive internal links only to matching cluster pages after publication.",
         "Finish with 3-5 useful FAQs that answer distinct buyer questions rather than repeat the article."
     ]
 
