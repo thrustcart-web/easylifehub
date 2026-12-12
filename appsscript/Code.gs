@@ -214,91 +214,33 @@ function affiliateLinkDisclosureHtml_() {
 
 var AMAZON_ASSOCIATE_TAG_ = 'hotr0e-20';
 
-/** Returns true only when the post already contains a tracked Honest Trove Amazon link. */
+/** Returns true only for a specific Amazon product detail page or Amazon-owned short product URL. */
 function hasHonestTroveAmazonLink_(html) {
   var value = String(html || '').replace(/&amp;|&#0*38;/gi, '&');
   var anchors = value.match(/<a\b[^>]*>/gi) || [];
   for (var i = 0; i < anchors.length; i++) {
     var match = /\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(anchors[i]);
-    var href = String(match && (match[1] || match[2] || match[3]) || '');
-    if (/^https?:\/\/(?:www\.)?amazon\.com\//i.test(href) &&
-        /[?&]tag=hotr0e-20(?:[&#]|$)/i.test(href)) return true;
-    if (/^https?:\/\/amzn\.to\//i.test(href) &&
-        /[?&]tag=hotr0e-20(?:[&#]|$)/i.test(href)) return true;
+    var href = String(match && (match[1] || match[2] || match[3]) || '').trim();
+    var directProduct = /^https?:\/\/(?:www\.)?amazon\.com\/(?:dp|gp\/product)\/[A-Z0-9]{10}(?:[/?&#]|$)/i.test(href);
+    var amazonShortProduct = /^https:\/\/link\.amazon\/[A-Za-z0-9]{6,16}(?:[/?#]|$)/i.test(href);
+    if ((directProduct && /[?&]tag=hotr0e-20(?:[&#]|$)/i.test(href)) || amazonShortProduct) return true;
   }
   return false;
 }
 
-/** Choose a relevant Amazon product-search category without inventing an ASIN. */
-function affiliateSearchQuery_(title, labels) {
-  var source = String(title || '') + ' ' + (labels || []).join(' ');
-  if (/input\s+lag|input\s+delay|tv\s+latency/i.test(source) && /\b(tv|television)\b/i.test(source)) {
-    return 'gaming TVs';
-  }
-  if (/gaming\s+monitor/i.test(source)) return 'gaming monitors';
-  if (/monitor\s+arm/i.test(source)) return 'monitor arms';
-  if (/screen\s+glare|screen\s+reflection/i.test(source)) return 'anti glare monitor filters';
-  if (/cable\s+management/i.test(source)) return 'desk cable management accessories';
-  if (/desk\s+measur/i.test(source)) return 'tape measures';
-  if (/kitchen|meal\s+prep/i.test(source)) return 'kitchen food preparation tools';
-  if (/cleaning\s+suppl|cleaning\s+storage/i.test(source)) return 'cleaning caddies and organizers';
-  if (/home\s+workout|home\s+fitness/i.test(source)) return 'home workout mats and storage';
-
-  var text = String(title || '') + ' ' + (labels || []).join(' ');
-  text = text.replace(/what i would check|what buyers should know|an honest look|a practical guide|complete guide/gi, ' ');
-  var words = text.toLowerCase().match(/[a-z0-9]+/g) || [];
-  var stop = {
-    a:1, an:1, the:1, and:1, or:1, for:1, of:1, to:1, in:1, on:1, with:1, without:1,
-    how:1, what:1, why:1, when:1, where:1, is:1, are:1, does:1, do:1, can:1, should:1,
-    it:1, its:1, this:1, that:1, your:1, you:1, buyers:1, buyer:1, comparing:1, compare:1,
-    review:1, reviews:1, worth:1, honest:1, look:1, guide:1, practical:1, choosing:1,
-    choose:1, understanding:1, reduce:1, matter:1, before:1, first:1, best:1
-  };
-  var result = [];
-  words.forEach(function (word) {
-    if (word.length < 3 || stop[word] || result.indexOf(word) !== -1) return;
-    result.push(word);
-  });
-  return result.slice(0, 7).join(' ') || 'home and lifestyle products';
-}
-
-/** Returns true when this exact relevant Amazon search link already exists. */
-function hasAmazonSearchLink_(html, query) {
-  var value = String(html || '').replace(/&amp;|&#0*38;/gi, '&');
-  var anchors = value.match(/<a\b[^>]*>/gi) || [];
-  for (var i = 0; i < anchors.length; i++) {
-    var match = /\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(anchors[i]);
-    var href = String(match && (match[1] || match[2] || match[3]) || '');
-    if (!/^https:\/\/www\.amazon\.com\/s\?/i.test(href) ||
-        !/[?&]tag=hotr0e-20(?:[&#]|$)/i.test(href)) continue;
-    var search = /[?&]k=([^&]+)/i.exec(href);
-    if (!search) continue;
-    var actual = '';
-    try { actual = decodeURIComponent(search[1].replace(/\+/g, ' ')); }
-    catch (err) { actual = search[1].replace(/\+/g, ' '); }
-    if (actual.toLowerCase() === String(query || '').toLowerCase()) return true;
-  }
-  return false;
-}
-
-/** Adds a clearly labelled, relevant Amazon search-results link when needed. */
-function ensureAtLeastOneAmazonAffiliateLink_(title, html, labels, forceRelevantSearch) {
+/**
+ * Never manufactures affiliate destinations. A post must arrive with a
+ * specific product page URL already supplied by verified product metadata.
+ */
+function ensureAtLeastOneAmazonAffiliateLink_(title, html, labels) {
   var value = String(html || '');
-  var query = affiliateSearchQuery_(title, labels);
-  if (hasAmazonSearchLink_(value, query)) return value;
-  if (!forceRelevantSearch && hasHonestTroveAmazonLink_(value)) return value;
-
-  var href = 'https://www.amazon.com/s?k=' + encodeURIComponent(query) +
-    '&tag=' + AMAZON_ASSOCIATE_TAG_;
-  var block = affiliateLinkDisclosureHtml_() +
-    '<div class="ht-related-amazon-products" style="margin:24px 0;padding:14px 16px;border:1px solid #e5e7eb;border-radius:8px;">' +
-    '<p style="margin:0;"><strong>Related products:</strong> ' +
-    '<a href="' + href.replace(/&/g, '&amp;') + '" target="_blank" rel="nofollow sponsored">' +
-    'Browse ' + query + ' on Amazon</a>.</p></div>';
-
-  var lastDiv = value.toLowerCase().lastIndexOf('</div>');
-  if (lastDiv >= 0) return value.slice(0, lastDiv) + block + value.slice(lastDiv);
-  return value + '\n' + block;
+  if (/https?:\/\/(?:www\.)?amazon\.com\/s(?:\/|\?)/i.test(value)) {
+    throw new Error('Publishing blocked: Amazon search-result links are prohibited. Use a specific product detail page.');
+  }
+  if (!hasHonestTroveAmazonLink_(value)) {
+    throw new Error('Publishing blocked: no tracked link to a specific Amazon product detail page was found.');
+  }
+  return value;
 }
 
 /**
@@ -423,7 +365,10 @@ function sanitizePostHtml_(html) {
 
     var hostMatch = href.match(/^https?:\/\/([^\/?#:]+)(?::\d+)?/i);
     var host = hostMatch ? hostMatch[1].toLowerCase() : '';
-    if (host === 'amazon.com' || /\.amazon\.com$/.test(host) || host === 'amzn.to' || host === 'amzn.com' || host === 'link.amazon') return full;
+    if (host === 'amazon.com' || /\.amazon\.com$/.test(host) || host === 'amzn.to' || host === 'amzn.com' || host === 'link.amazon') {
+      if (/^https?:\/\/(?:www\.)?amazon\.com\/s(?:\/|\?)/i.test(href)) return inner || '';
+      return full;
+    }
     var imageCredit = /\bdata-image-attribution\s*=\s*["']1["']/i.test(attrs || '');
     if (imageCredit && (host === 'commons.wikimedia.org' || host === 'creativecommons.org')) return full;
     var editorialSource = /\bdata-ht-source\s*=\s*["']1["']/i.test(attrs || '');
@@ -719,20 +664,14 @@ function productLinksReady_(meta) {
  * buttons (mid-article and final CTA). All other anchors and naked URLs fail.
  */
 function isEditorialQueueArticle_(meta) {
-  return !!(meta &&
-    meta.content_type === 'editorial' &&
-    meta.editorial_only === true &&
-    meta.publishable === true &&
-    meta.review_required !== true &&
-    meta.editorial_review_required !== true &&
-    Number(meta.layout_version || 0) >= 5 &&
-    Array.isArray(meta.items) &&
-    meta.items.length === 0 &&
-    Number(meta.words || 0) >= 650);
+  // Disabled by the mandatory product-specific affiliate-link policy.
+  // Editorial drafts cannot publish until they carry a verified product ASIN,
+  // a direct Amazon product URL and fresh availability evidence.
+  return false;
 }
 
 function queuePostReady_(meta) {
-  return isEditorialQueueArticle_(meta) || productLinksReady_(meta);
+  return productLinksReady_(meta);
 }
 
 /**
@@ -1731,77 +1670,77 @@ function retagBloggerAmazonLinks() {
  *
  * Run once after updating this Code.gs in the Apps Script project.
  */
-function applyAffiliateLinksToAllExistingPosts() {
+/**
+ * Remove Amazon search-results affiliate URLs from LIVE, SCHEDULED and DRAFT
+ * posts. Existing specific product links and the rest of the article are kept.
+ */
+function removeAmazonSearchAffiliateLinksFromAllPosts() {
   var lock = LockService.getScriptLock();
-  if (!lock.tryLock(5000)) throw new Error('Affiliate-link backfill skipped: another execution is running.');
+  if (!lock.tryLock(5000)) throw new Error('Amazon search-link cleanup skipped: another execution is running.');
   try {
-    var statuses = ['LIVE', 'SCHEDULED', 'DRAFT'];
-    var posts = [];
-    var seen = {};
-    statuses.forEach(function (status) {
-      listBlogPostsByStatus_(status).forEach(function (post) {
-        if (post && post.id && !seen[String(post.id)]) {
-          seen[String(post.id)] = true;
-          posts.push(post);
-        }
-      });
-    });
+    var posts = listBlogPostsByStatus_('LIVE')
+      .concat(listBlogPostsByStatus_('SCHEDULED'))
+      .concat(listBlogPostsByStatus_('DRAFT'));
+    var updatedPosts = 0;
+    var removedLinks = 0;
+    var errors = 0;
 
-    var updated = 0, alreadyTagged = 0, linksAdded = 0, errors = 0;
-    posts.forEach(function (post) {
+    posts.forEach(function(post) {
+      if (!post || !post.id) return;
       var before = String(post.content || '');
-      var hadAffiliate = hasHonestTroveAmazonLink_(before);
-      var titleText = String(post.title || '');
-      var labels = post.labels || [];
-      var isTvInputLagGuide = /input\\s+lag|input\\s+delay|tv\\s+latency/i.test(titleText) &&
-        /\\b(tv|television)\\b/i.test(titleText);
-      if (!isTvInputLagGuide) {
-        isTvInputLagGuide = labels.some(function (label) {
-          return String(label || '').toLowerCase() === 'tv input lag';
-        });
-      }
-      var query = affiliateSearchQuery_(titleText, labels);
-      var hadRelevantSearch = hasAmazonSearchLink_(before, query);
-      var after = ensureAtLeastOneAmazonAffiliateLink_(titleText, before, labels, isTvInputLagGuide);
-      after = ensureAffiliateDisclosures_(after);
-      if (after === before) {
-        if (hadAffiliate) alreadyTagged++;
-        return;
-      }
+      var after = before.replace(
+        /<div\b[^>]*class=["'][^"']*\bht-related-amazon-products\b[^"']*["'][^>]*>[\s\S]*?<\/div\s*>/gi,
+        function(block) {
+          if (!/https?:\/\/(?:www\.)?amazon\.com\/s(?:\/|\?)/i.test(block)) return block;
+          var anchors = block.match(/<a\b[^>]*href=["']https?:\/\/(?:www\.)?amazon\.com\/s(?:\/|\?)[^"']*["'][^>]*>/gi) || [];
+          removedLinks += anchors.length;
+          return '';
+        }
+      );
+      after = after.replace(/<a\b([^>]*)>([\s\S]*?)<\/a\s*>/gi, function(full, attrs, inner) {
+        var match = /\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(attrs || '');
+        var href = String(match && (match[1] || match[2] || match[3]) || '').replace(/&amp;/gi, '&');
+        if (/^https?:\/\/(?:www\.)?amazon\.com\/s(?:\/|\?)/i.test(href)) {
+          removedLinks++;
+          return inner || '';
+        }
+        return full;
+      });
+
+      if (after === before) return;
       try {
-        bloggerCall_('PATCH', '/blogs/' + cfg('BLOG_ID') + '/posts/' + post.id, {
-          content: after
-        });
-        updated++;
-        if (!hadAffiliate || (isTvInputLagGuide && !hadRelevantSearch)) linksAdded++;
-        Logger.log((isTvInputLagGuide && !hadRelevantSearch
-          ? 'RELEVANT AFFILIATE SEARCH LINK ADDED: '
-          : hadAffiliate ? 'DISCLOSURE UPDATED: ' : 'AFFILIATE LINK ADDED: ') +
-          String(post.title || post.id));
+        bloggerCall_('PATCH', '/blogs/' + cfg('BLOG_ID') + '/posts/' + post.id, { content: after });
+        updatedPosts++;
+        Logger.log('AMAZON SEARCH LINK REMOVED: ' + post.title + ' | ' + post._easyLifeStatus);
         Utilities.sleep(250);
       } catch (err) {
         errors++;
-        Logger.log('AFFILIATE BACKFILL FAILED: ' + String(post.title || post.id) +
-          ' | ' + String(err).slice(0, 300));
+        Logger.log('AMAZON SEARCH LINK CLEANUP FAILED: ' + post.title + ' | ' + String(err).slice(0, 300));
       }
     });
 
     var result = {
       scanned: posts.length,
-      updated: updated,
-      affiliateLinksAdded: linksAdded,
-      alreadyTagged: alreadyTagged,
+      updatedPosts: updatedPosts,
+      searchLinksRemoved: removedLinks,
       errors: errors,
       finished: new Date().toISOString()
     };
-    P.setProperty('AFFILIATE_LINK_BACKFILL_RESULT', JSON.stringify(result));
-    Logger.log('AFFILIATE LINK BACKFILL FINISHED: scanned=' + result.scanned +
-      ', updated=' + updated + ', affiliate links added=' + linksAdded +
-      ', already tagged=' + alreadyTagged + ', errors=' + errors);
+    Logger.log('AMAZON SEARCH LINK CLEANUP FINISHED: ' + JSON.stringify(result));
+    Logger.log('No replacement was guessed. Posts without a specific product ASIN remain flagged for product matching.');
     return result;
   } finally {
     lock.releaseLock();
   }
+}
+
+/**
+ * Backwards-compatible name. It now only removes prohibited search links;
+ * it never inserts search URLs or invents product destinations.
+ */
+function applyAffiliateLinksToAllExistingPosts() {
+  Logger.log('Automatic search-link insertion is disabled. Running search-link cleanup only.');
+  return removeAmazonSearchAffiliateLinksFromAllPosts();
 }
 
 function refreshBloggerTitlesOnly() {
