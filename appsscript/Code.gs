@@ -612,21 +612,73 @@ function productLinksReady_(meta) {
  * Each verified Amazon product must have exactly two renderer-owned green
  * buttons (mid-article and final CTA). All other anchors and naked URLs fail.
  */
+function isEditorialQueueArticle_(meta) {
+  return !!(meta &&
+    meta.content_type === 'editorial' &&
+    meta.editorial_only === true &&
+    meta.publishable === true &&
+    meta.review_required !== true &&
+    meta.editorial_review_required !== true &&
+    Number(meta.layout_version || 0) >= 5 &&
+    Array.isArray(meta.items) &&
+    meta.items.length === 0 &&
+    Number(meta.words || 0) >= 650);
+}
+
+function queuePostReady_(meta) {
+  return isEditorialQueueArticle_(meta) || productLinksReady_(meta);
+}
+
+function editorialArticleLayoutReady_(html, meta) {
+  if (!isEditorialQueueArticle_(meta)) return false;
+  var value = String(html || '');
+  if (/table\s+of\s+contents|class=["'][^"']*\btoc\b|aria-label=["']table of contents/i.test(value)) return false;
+  if (/amazon-cta|data-owner=["']renderer["']|amazon\.com\/dp\//i.test(value)) return false;
+
+  var valid = true;
+  value.replace(/<a\b([^>]*)>/gi, function (tag, attrs) {
+    var hrefMatch = /\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(attrs || '');
+    var href = hrefMatch ? String(hrefMatch[1] || hrefMatch[2] || hrefMatch[3] || '').replace(/&amp;/gi, '&') : '';
+    var markedImageCredit = /\bdata-image-attribution\s*=\s*["']1["']/i.test(attrs || '');
+    if (markedImageCredit) {
+      var hostMatch = /^https?:\/\/([^\/?#]+)/i.exec(href);
+      var host = hostMatch ? hostMatch[1].toLowerCase().replace(/:\d+$/, '') : '';
+      if (host !== 'commons.wikimedia.org' && host !== 'creativecommons.org') valid = false;
+    } else if (!isInternalBlogHref_(href)) {
+      valid = false;
+    }
+    return tag;
+  });
+  if (!valid) return false;
+
+  var textOnly = value
+    .replace(/<a\b[^>]*>[\s\S]*?<\/a\s*>/gi, ' ')
+    .replace(/<figure\b[^>]*data-image-rights=["'](?:Wikimedia Commons|Original Honest Trove artwork)["'][\s\S]*?<\/figure>/gi, ' ')
+    .replace(/<svg\b[^>]*>[\s\S]*?<\/svg\s*>/gi, ' ')
+    .replace(/<img\b[^>]*>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;|&#160;/gi, ' ');
+  if (/(?:https?:\/\/|www\.)\S+/i.test(textOnly)) return false;
+  var words = textOnly.match(/[A-Za-z0-9][A-Za-z0-9'’-]*/g) || [];
+  return words.length >= 550 && /<h2\b/i.test(value);
+}
+
 function amazonButtonLayoutReady_(html, meta) {
   var value = String(html || '');
   var items = (meta && meta.items) || [];
   if (!items.length) return false;
+  if (isEditorialQueueArticle_(meta)) return false;
   if (/table\s+of\s+contents|class=["'][^"']*\btoc\b|aria-label=["']table of contents/i.test(value)) return false;
 
   var withoutAnchors = value.replace(/<a\b[^>]*>[\s\S]*?<\/a\s*>/gi, '');
-  // Allow only the exact Pexels stock image licensed for this article.
-  // Other naked external URLs remain blocked.
-  withoutAnchors = withoutAnchors.replace(/<img\b[^>]*>/gi, function (tag) {
-    var srcMatch = tag.match(/\bsrc\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i);
-    var src = String(srcMatch && (srcMatch[1] || srcMatch[2] || srcMatch[3]) || '')
-      .replace(/&amp;/gi, '&').trim();
-    return src === "https://images.pexels.com/photos/17867600/pexels-photo-17867600/free-photo-of-shoes-on-windowsill.jpeg?auto=compress&dpr=1&h=750&w=1260" ? '' : tag;
-  });
+  // Only an explicitly rights-labelled Commons/PDM or original SVG hero may
+  // contain external image markup in an affiliate article.
+  withoutAnchors = withoutAnchors.replace(
+    /<figure\b(?=[^>]*\bdata-image-rights=["'](?:Wikimedia Commons|Original Honest Trove artwork)["'])[^>]*>[\s\S]*?<\/figure>/gi,
+    ''
+  );
+  withoutAnchors = withoutAnchors.replace(/<img\b[^>]*>/gi, '');
+  withoutAnchors = withoutAnchors.replace(/<svg\b[^>]*>[\s\S]*?<\/svg\s*>/gi, '');
   if (/(?:https?:\/\/|www\.)\S+/i.test(withoutAnchors)) return false;
 
   var expected = {};
@@ -637,7 +689,20 @@ function amazonButtonLayoutReady_(html, meta) {
   });
   if (Object.keys(expected).length !== items.length) return false;
 
-  var anchors = value.match(/<a\b[^>]*>/gi) || [];
+  var allAnchors = value.match(/<a\b[^>]*>/gi) || [];
+  var anchors = [];
+  for (var j = 0; j < allAnchors.length; j++) {
+    var imageAttrs = allAnchors[j];
+    if (/\bdata-image-attribution\s*=\s*["']1["']/i.test(imageAttrs)) {
+      var imageHrefMatch = imageAttrs.match(/\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i);
+      var imageHref = imageHrefMatch ? String(imageHrefMatch[1] || imageHrefMatch[2] || imageHrefMatch[3] || '').replace(/&amp;/gi, '&') : '';
+      var imageHostMatch = /^https?:\/\/([^\/?#]+)/i.exec(imageHref);
+      var imageHost = imageHostMatch ? imageHostMatch[1].toLowerCase().replace(/:\d+$/, '') : '';
+      if (imageHost !== 'commons.wikimedia.org' && imageHost !== 'creativecommons.org') return false;
+      continue;
+    }
+    anchors.push(imageAttrs);
+  }
   if (anchors.length !== items.length * 2) return false;
   for (var i = 0; i < anchors.length; i++) {
     var attrs = anchors[i];
