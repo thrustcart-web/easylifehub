@@ -11,6 +11,51 @@ from util import slugify
 
 FRAMEWORK_VERSION = "honest-trove-review-framework-2026-12-v1"
 
+BRAND_CLUSTERS = [
+    ("dr-dennis-gross", "Dr. Dennis Gross", ("dr. dennis gross", "dr dennis gross")),
+    ("alastin", "ALASTIN", ("alastin",)),
+    ("dermaflash", "DERMAFLASH", ("dermaflash",)),
+    ("nuface", "NuFACE", ("nuface",)),
+    ("sunday-riley", "Sunday Riley", ("sunday riley",)),
+    ("roche-posay", "La Roche-Posay", ("la roche-posay", "roche posay")),
+    ("pmd-beauty", "PMD Beauty", ("pmd beauty",)),
+    ("dyson", "Dyson", ("dyson",)),
+    ("t3", "T3", ("t3 ",)),
+    ("ghd", "ghd", ("ghd ",)),
+    ("drybar", "Drybar", ("drybar",)),
+    ("murad", "Murad", ("murad",)),
+    ("obagi", "Obagi", ("obagi",)),
+    ("elemIs", "ELEMIS", ("elemis",)),
+]
+
+
+def _cluster_identity(topic: dict, niche: str, family: str, keyword: str) -> tuple[str, str, list[str]]:
+    """Prefer a real brand/product family over pack-size fragments such as '1 oz'."""
+    items = topic.get("items") or []
+    names = " ".join(
+        _text(item.get("display_name") or item.get("name"))
+        for item in items if isinstance(item, dict)
+    )
+    haystack = (names + " " + keyword).casefold()
+    family_key = re.sub(r"\b\d+(?:\.\d+)?\s*(?:fl\s*)?(?:oz|ml|l|g|kg|count|ct|pack)\b", " ", family, flags=re.I)
+    family_key = re.sub(r"\s+", " ", family_key).strip(" -")
+    brand_id = ""
+    brand_label = ""
+    for candidate_id, candidate_label, markers in BRAND_CLUSTERS:
+        if any(marker in haystack for marker in markers):
+            brand_id, brand_label = candidate_id, candidate_label
+            break
+    identity = brand_id or family_key or keyword or "products"
+    label_identity = brand_label or (family_key.title() if family_key else keyword.title())
+    cluster_id = slugify(f"{niche}-{identity}", 56) or slugify(niche, 40)
+    cluster_label = f"{niche.title()} · {label_identity}"
+    terms = []
+    for value in (brand_label, family_key, keyword):
+        cleaned = _text(value)
+        if cleaned and cleaned.casefold() not in {x.casefold() for x in terms}:
+            terms.append(cleaned)
+    return cluster_id, cluster_label, terms[:8]
+
 
 def _text(value: object) -> str:
     return re.sub(r"\s+", " ", str(value or "")).strip()
@@ -31,10 +76,13 @@ def decorate_topic(topic: dict) -> dict:
             "guide": "informational",
         }.get(template, "commercial-investigation")
 
-    cluster_label = f"{niche} | {family}"
-    cluster_id = slugify(f"{niche}-{family}", 56) or slugify(niche, 40)
+    inferred_id, inferred_label, inferred_terms = _cluster_identity(topic, niche, family, _text(topic.get("keyword") or ""))
+    cluster_label = _text(topic.get("cluster_label") or inferred_label)
+    cluster_id = _text(topic.get("cluster_id") or inferred_id)
     topic["cluster_id"] = cluster_id
-    topic["cluster_name"] = cluster_label
+    topic["cluster_label"] = cluster_label
+    topic["cluster_terms"] = topic.get("cluster_terms") or inferred_terms
+    topic["cluster_name"] = f"{niche} | {cluster_label}"
     topic["cluster_role"] = {
         "review": "individual-product-review",
         "comparison": "head-to-head-supporting-article",
