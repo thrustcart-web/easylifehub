@@ -820,6 +820,29 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
         key = _title_key(title)
         if key:
             seen_title_keys.add(key)
+
+    # Prevent the same exact product/ASIN or primary search phrase from being
+    # regenerated through a different headline pattern.
+    seen_asins: set[str] = set()
+    seen_keyword_keys: set[str] = set()
+    for generated in state.get("generated", []):
+        keyword_key = _title_key(generated.get("keyword") or "")
+        if keyword_key:
+            seen_keyword_keys.add(keyword_key)
+    for queued_meta in queue_dir.glob("*.json"):
+        if queued_meta.name in {"index.json", "product-audit.json"}:
+            continue
+        try:
+            queued = json.loads(queued_meta.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        keyword_key = _title_key(queued.get("keyword") or "")
+        if keyword_key:
+            seen_keyword_keys.add(keyword_key)
+        for item in queued.get("items") or []:
+            asin = str(item.get("asin") or "").strip().upper() if isinstance(item, dict) else ""
+            if re.fullmatch(r"[A-Z0-9]{10}", asin):
+                seen_asins.add(asin)
     recent_families = [g.get("family") for g in state.get("generated", [])[-3:]]
 
     products = load_products()
@@ -845,6 +868,8 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
     fresh_products = [
         p for p in eligible_products
         if _cooled(p["name"], used, cooldown)
+        and str(p.get("asin") or "").strip().upper() not in seen_asins
+        and _title_key(p.get("name") or "") not in seen_keyword_keys
     ]
     if require_explicit_rate and eligible_products and not fresh_products:
         log.info("No unused non-manual catalogue products currently meet the price and commission rules; continuing with eligible keyword topics.")
@@ -897,6 +922,10 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
             title_key = _title_key(topic["title"])
             if topic["slug"] in generated_slugs or not title_key or title_key in seen_title_keys:
                 continue
+            product_asin = str(product.get("asin") or "").strip().upper()
+            if product_asin:
+                seen_asins.add(product_asin)
+            seen_keyword_keys.add(_title_key(topic.get("keyword") or ""))
             topic = decorate_topic(topic)
             topics.append(topic)
             seen_titles.add(topic["title"].strip().lower())
@@ -1012,12 +1041,20 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
             continue
 
         title_key = _title_key(topic["title"])
-        if topic["slug"] in generated_slugs or not title_key or title_key in seen_title_keys:
+        keyword_key = _title_key(topic.get("keyword") or "")
+        if (topic["slug"] in generated_slugs or not title_key or title_key in seen_title_keys
+                or (keyword_key and keyword_key in seen_keyword_keys)):
             continue
         topic = decorate_topic(topic)
         topics.append(topic)
         seen_titles.add(topic["title"].strip().lower())
         seen_title_keys.add(title_key)
+        if keyword_key:
+            seen_keyword_keys.add(keyword_key)
+        for item in topic.get("items", []):
+            asin = str(item.get("asin") or "").strip().upper()
+            if re.fullmatch(r"[A-Z0-9]{10}", asin):
+                seen_asins.add(asin)
         recent_templates.append(topic["template"])
         recent_families.append(family)
 
