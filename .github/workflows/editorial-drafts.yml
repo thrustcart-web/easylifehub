@@ -6,6 +6,9 @@ on:
   push:
     paths:
       - 'data/editorial_topics.json'
+      - 'scripts/editorial_generator.py'
+      - 'tests/test_editorial_generator.py'
+      - '.github/workflows/editorial-drafts.yml'
   schedule:
     - cron: '0 6 * * *' # 08:00 Africa/Cairo
   workflow_dispatch:
@@ -19,7 +22,9 @@ permissions:
   contents: write
 
 concurrency:
-  group: editorial-drafts
+  # Queue writes share the main content-generation lane to avoid racing the
+  # product refill workflow while both rebuild content/queue/index.json.
+  group: generate
   cancel-in-progress: false
 
 jobs:
@@ -32,7 +37,7 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Generate product-independent editorial drafts
+      - name: Generate editorial drafts and explicitly approved informational queue posts
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
@@ -45,7 +50,7 @@ jobs:
         run: |
           git config user.name "honest-trove-bot"
           git config user.email "honest-trove-bot@users.noreply.github.com"
-          git add -A -- content/editorial-drafts
+          git add -A -- content/editorial-drafts content/queue
           if git diff --cached --quiet; then
             echo "No new editorial drafts were produced."
           else
@@ -61,8 +66,10 @@ jobs:
             python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
           import json
           data = json.load(open("content/editorial-drafts/index.json", encoding="utf-8"))
-          print(f"Draft-only articles in archive: **{data.get('count', 0)}**")
-          print("Blogger affiliate auto-publishing: **disabled for this draft set**")
+          print(f"Editorial archive entries: **{data.get('count', 0)}**")
+          publishable = [p for p in data.get("posts", []) if p.get("publishable") is True]
+          print(f"Publishable guides queued for Blogger: **{len(publishable)}**")
+          print("Only topics explicitly marked publishable enter content/queue; other drafts remain separate.")
           for post in data.get("posts", [])[-3:]:
               print(f"- {post.get('title')} ({post.get('words', 0)} words)")
           PY
