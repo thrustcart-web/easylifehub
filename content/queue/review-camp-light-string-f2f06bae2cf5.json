@@ -1,0 +1,53 @@
+{
+  "slug": "review-camp-light-string-f2f06bae2cf5",
+  "title": "Camp Light String: An Honest Look at the Trade-Offs",
+  "meta_description": "Evaluate the Camp Light String for camping with practical checks on water resistance, power sources, attachment options, and campsite lighting layout.",
+  "template": "review",
+  "niche": "outdoor",
+  "keyword": "camp light string for camping",
+  "labels": [
+    "Reviews",
+    "Outdoor"
+  ],
+  "source": "ai:gemini",
+  "provider": "gemini",
+  "words": 849,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "outdoor-string",
+  "cluster_name": "outdoor | string",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [],
+  "research_note_count": 0,
+  "faq_count": 4,
+  "selection_priority": 0,
+  "items": [
+    {
+      "name": "Camp Light String",
+      "asin": "",
+      "asin_verified": false,
+      "verified_product_title": "",
+      "parent_asin": "",
+      "availability_type": "UNKNOWN",
+      "stock_checked_at": 0,
+      "stock_source": "",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 3.0,
+      "selection_override": false,
+      "strict_asin": false,
+      "manual_verified": false,
+      "selection_priority": 0,
+      "search_term": "camp light string for camping",
+      "url": ""
+    }
+  ],
+  "html_file": "review-camp-light-string-f2f06bae2cf5.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": false,
+  "editorial_review_required": false,
+  "review_required": true
+}

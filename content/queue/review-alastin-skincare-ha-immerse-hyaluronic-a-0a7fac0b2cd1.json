@@ -1,0 +1,53 @@
+{
+  "slug": "review-alastin-skincare-ha-immerse-hyaluronic-a-0a7fac0b2cd1",
+  "title": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz) Review: What I Would",
+  "meta_description": "A practical review of ALASTIN HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz), covering benefits, usage tips, and key checks before buying.",
+  "template": "review",
+  "niche": "beauty & skincare",
+  "keyword": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz)",
+  "labels": [
+    "Reviews",
+    "Beauty & Skincare"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 777,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "beauty-skincare-1-oz",
+  "cluster_name": "beauty & skincare | (1 oz)",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [],
+  "research_note_count": 0,
+  "faq_count": 4,
+  "selection_priority": 200,
+  "items": [
+    {
+      "name": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz)",
+      "asin": "B0G4Q5285V",
+      "asin_verified": true,
+      "verified_product_title": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz)",
+      "parent_asin": "B0G4Q5285V",
+      "availability_type": "UNKNOWN",
+      "stock_checked_at": 0,
+      "stock_source": "pending_audit",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 200,
+      "search_term": "ALASTIN Skincare HA IMMERSE Hyaluronic Acid Moisturizing Face Serum (1 oz)",
+      "url": "https://www.amazon.com/dp/B0G4Q5285V?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-alastin-skincare-ha-immerse-hyaluronic-a-0a7fac0b2cd1.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": false,
+  "editorial_review_required": false,
+  "review_required": true
+}

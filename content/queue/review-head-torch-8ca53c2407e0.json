@@ -1,0 +1,53 @@
+{
+  "slug": "review-head-torch-8ca53c2407e0",
+  "title": "Choosing A Head Torch: Six Things That Actually Matter",
+  "meta_description": "Find out what truly matters when choosing a head torch for evening projects, from impact resistance to battery life and mounting comfort for safety.",
+  "template": "review",
+  "niche": "tools",
+  "keyword": "head torch for evening projects",
+  "labels": [
+    "Reviews",
+    "Tools"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 717,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "tools-torch",
+  "cluster_name": "tools | torch",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [],
+  "research_note_count": 0,
+  "faq_count": 4,
+  "selection_priority": 0,
+  "items": [
+    {
+      "name": "Head Torch",
+      "asin": "",
+      "asin_verified": false,
+      "verified_product_title": "",
+      "parent_asin": "",
+      "availability_type": "UNKNOWN",
+      "stock_checked_at": 0,
+      "stock_source": "",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 3.0,
+      "selection_override": false,
+      "strict_asin": false,
+      "manual_verified": false,
+      "selection_priority": 0,
+      "search_term": "head torch for evening projects",
+      "url": ""
+    }
+  ],
+  "html_file": "review-head-torch-8ca53c2407e0.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": false,
+  "editorial_review_required": false,
+  "review_required": true
+}

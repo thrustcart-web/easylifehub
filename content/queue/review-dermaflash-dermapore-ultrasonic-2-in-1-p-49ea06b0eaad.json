@@ -1,0 +1,61 @@
+{
+  "slug": "review-dermaflash-dermapore-ultrasonic-2-in-1-p-49ea06b0eaad",
+  "title": "Is DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush) Worth It",
+  "meta_description": "Read our buyer guide on the DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 tool in Blush. Learn about its dual extraction modes, setup checks, and maintenance.",
+  "template": "review",
+  "niche": "beauty devices",
+  "keyword": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
+  "labels": [
+    "Reviews",
+    "Beauty Devices"
+  ],
+  "source": "ai:gemini",
+  "provider": "gemini",
+  "words": 854,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "beauty-devices-blush",
+  "cluster_name": "beauty devices | (blush)",
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [
+    {
+      "matched_product": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
+      "source_title": "DERMAFLASH DERMAPORE+ Skin Care Device, Ultrasonic 2-in-1 Pore Extract – furnelvix",
+      "source_domain": "furnelvix.com",
+      "source_url": "https://furnelvix.com/en/products/dermaflash-dermapore-skin-care-device-ultrasonic-2in1-pore-extractor-skincare-infuser-blush",
+      "source_type": "independent-reference"
+    }
+  ],
+  "research_note_count": 1,
+  "faq_count": 4,
+  "selection_priority": 200,
+  "items": [
+    {
+      "name": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
+      "asin": "B0CDF3T3JS",
+      "asin_verified": true,
+      "verified_product_title": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
+      "parent_asin": "B0CDF3T3JS",
+      "availability_type": "UNKNOWN",
+      "stock_checked_at": 0,
+      "stock_source": "pending_audit",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 200,
+      "search_term": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Blush)",
+      "url": "https://www.amazon.com/dp/B0CDF3T3JS?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-dermaflash-dermapore-ultrasonic-2-in-1-p-49ea06b0eaad.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": false,
+  "editorial_review_required": false,
+  "review_required": true
+}

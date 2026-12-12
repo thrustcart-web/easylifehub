@@ -188,13 +188,16 @@
     "verified_at": "2026-11-06T02:08:17Z"
   },
   "clothes brush": {
-    "asin": "B0037AMY6S",
-    "parent_asin": "B0037AMY6S",
-    "title": "KENT CR8 Clothes Brush, 100% Natural Black Boar Bristle Lint Remover for Cashmere, Wool, and Silk for Keeping Fabrics Free from Fibres, Fluff and Pet Hair. Luxury Three Veneered Woods. Made in England",
+    "asin": "B09Q2TM4Z7",
+    "parent_asin": "B09Q2TM4Z7",
+    "title": "Clothes Brush, Boar Bristle Lint Brush for Suits, Cashmere, Wool, Velvet, Suede and Pet Hair, Large Black Walnut Wood Handle",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795342416,
+    "stock_checked_at": 1797042737,
     "stock_source": "apify",
-    "verified_at": "2026-11-22T10:19:48Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-12T02:32:17Z"
   },
   "clothes line": {
     "asin": "B0DQJ61TZJ",
@@ -351,13 +354,16 @@
     "verified_at": "2026-12-07T10:20:33Z"
   },
   "drying rack": {
-    "asin": "B001AWZM3C",
-    "parent_asin": "B001AWZM3C",
-    "title": "Household Essentials 5175 Collapsible Expandable Metal Clothes Drying Rack, Antique Bronze, STORAGE",
+    "asin": "B00H7P1GPO",
+    "parent_asin": "B00H7P1GPO",
+    "title": "Amazon Basics Foldable Portable Clothes Drying Rack for Indoor Air Drying, Collapsible Design, 14.5\" D x 29.5\" W x 41.8\" H, White",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795244167,
-    "stock_source": "serpapi",
-    "verified_at": "2026-11-21T06:56:07Z"
+    "stock_checked_at": 1797042792,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-12T02:33:12Z"
   },
   "spray mop": {
     "asin": "B0FGD54HRY",
@@ -1112,12 +1118,12 @@
     "parent_asin": "B0FRM82YBD",
     "title": "Beautiful Storage Basket Set of 3 - Sturdy Jute Rope Baskets for Shelves",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796537958,
+    "stock_checked_at": 1797042634,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-06T06:19:18Z"
+    "verified_at": "2026-12-12T02:30:34Z"
   },
   "entryway organiser": {
     "asin": "B0CRVDFZVK",
@@ -1198,11 +1204,15 @@
   },
   "espresso tamper": {
     "asin": "B0HCVJPS41",
-    "parent_asin": "B0HCVHK8XC",
-    "title": "Maclia Espresso Tamper 51mm, Stainless Steel Coffee Tamper with Wood Handle | Espresso Press Tool for 51mm Portafilter, Coffee Machine Accessories and Barista Tools for Home Baristas",
+    "parent_asin": "B0HCVJPS41",
+    "title": "Espresso Tamper 51mm, Stainless Steel Coffee Tamper with Wood Handle",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1794782241,
-    "verified_at": "2026-11-15T22:37:26Z"
+    "stock_checked_at": 1797042684,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-12T02:31:24Z"
   },
   "steam wand machine": {
     "asin": "B0F12TWP55",
@@ -1371,13 +1381,16 @@
     "verified_at": "2026-11-24T10:21:33Z"
   },
   "under bed storage": {
-    "asin": "B01H2NVSG2",
-    "parent_asin": "B01H2NVSG2",
-    "title": "IRIS USA 40 Qt. Under Bed Storage Bin with Lids, Gray/Clear",
+    "asin": "B0FDWLX8QP",
+    "parent_asin": "B0FDWLX8QP",
+    "title": "ukeetap 8 Pack Extra Large Under Bed Storage Bags with Lids, Clear",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795385653,
+    "stock_checked_at": 1797042728,
     "stock_source": "apify",
-    "verified_at": "2026-11-22T22:20:28Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-12T02:32:08Z"
   },
   "storage bins": {
     "asin": "B0F1J1LHD6",
@@ -1469,13 +1482,16 @@
     "verified_at": "2026-11-17T10:11:03Z"
   },
   "curtain rods": {
-    "asin": "B0F6LM95F2",
-    "parent_asin": "B0F6LM95F2",
-    "title": "YaFex Curtain Rods 32-144 Inch, Heavy Duty 1 Inch Adjustable Curtain Rod for Windows, Black Extra Long Window Treatment Rods, Modern Design, Easy Installation",
+    "asin": "B0D9JQ21YX",
+    "parent_asin": "B0D9JQ21YX",
+    "title": "Bay Window Curtain Rods, U shaped Adjustable Curved Curtain Rods for Windows 59 to 184 Inches, Black 1 inch Renter Friendly Heavy Duty Curtain Rods with Brackets for Bedroom, Living Room Curtains",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795343007,
+    "stock_checked_at": 1797042624,
     "stock_source": "apify",
-    "verified_at": "2026-11-22T10:23:27Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-12T02:30:24Z"
   },
   "table lamp": {
     "asin": "B0FS1JXJZJ",
@@ -2404,16 +2420,16 @@
     "verified_at": "2026-12-08T18:30:24Z"
   },
   "kids water bottle": {
-    "asin": "B0H694DN2K",
-    "parent_asin": "B0H694DN2K",
-    "title": "Owala FreeSip Kids Stainless Steel Water Bottle 16 oz Trail On",
+    "asin": "B0C76CC69J",
+    "parent_asin": "B0C76CC69J",
+    "title": "Owala Tumbler Kids Stainless Steel Water Bottle 12 oz Lilac Rocket",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796927566,
+    "stock_checked_at": 1797042811,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-10T18:32:46Z"
+    "verified_at": "2026-12-12T02:33:31Z"
   },
   "stick vacuum": {
     "asin": "B0HGXLZ3L6",
@@ -2512,16 +2528,16 @@
     "verified_at": "2026-12-09T10:28:38Z"
   },
   "toddler learning tower": {
-    "asin": "B0FMRDDRZK",
-    "parent_asin": "B0FMRDDRZK",
-    "title": "labebe Toddler Standing Tower for 12M+, Montessori Foldable Learning Standing Tower with Blackboard, Anti-tip Structure Design,Wooden Kitchen Step Helper Stool for 1-3 Year Old Boy Girl Gift",
+    "asin": "B08MTXWK9L",
+    "parent_asin": "B08MTXWK9L",
+    "title": "Kitchen Step Stool for Toddlers with Non-Slip Mat, WOOD CITY Wooden Kids Montessori Learning Stool Tower, Toddler Standing Tower Helper for Kitchen Counter and Bathroom Sink(White)",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796812141,
+    "stock_checked_at": 1797042802,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-09T10:29:01Z"
+    "verified_at": "2026-12-12T02:33:22Z"
   },
   "box grater": {
     "asin": "B0CLB61K3H",
@@ -2596,16 +2612,16 @@
     "verified_at": "2026-12-10T02:29:20Z"
   },
   "resistance bands set": {
-    "asin": "B08DLXZKF7",
-    "parent_asin": "B08DLXZKF7",
-    "title": "Resistance Bands Exercise Bands Set, 5-Levels for Home Gym, Yoga & Pilates",
+    "asin": "B01AVDVHTI",
+    "parent_asin": "B01AVDVHTI",
+    "title": "Fit Simplify Resistance Loop Exercise Bands with Instruction Guide and Carry Bag, Set of 5",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796869775,
+    "stock_checked_at": 1797042840,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-10T02:29:35Z"
+    "verified_at": "2026-12-12T02:34:00Z"
   },
   "massage gun": {
     "asin": "B0BWYVNYW1",
@@ -2810,5 +2826,29 @@
     "price_checked_at": null,
     "price_source": null,
     "verified_at": "2026-12-11T10:29:27Z"
+  },
+  "tamper": {
+    "asin": "B09C5PWJXL",
+    "parent_asin": "B09C5PWJXL",
+    "title": "Normcore V4 Coffee Tamper 53.3mm - Spring-Loaded Tamper - Barista Espresso Tamper with 15lb / 25lb / 30lbs Replacement Springs - Anodized Aluminum Handle and Stand - Flat Base, Black",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797042669,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-12T02:31:09Z"
+  },
+  "hooded towel": {
+    "asin": "B08MWPT14G",
+    "parent_asin": "B08MWPT14G",
+    "title": "SUN CUBE Surf Poncho Changing Robe with Hood, Wetsuit Changing Hooded Towel",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797042823,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-12T02:33:43Z"
   }
 }
