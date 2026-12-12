@@ -212,6 +212,75 @@ function affiliateLinkDisclosureHtml_() {
     AFFILIATE_LINK_DISCLOSURE_ + '</p>';
 }
 
+var AMAZON_ASSOCIATE_TAG_ = 'hotr0e-20';
+
+/** Returns true only when the post already contains a tracked Honest Trove Amazon link. */
+function hasHonestTroveAmazonLink_(html) {
+  var value = String(html || '').replace(/&amp;|&#0*38;/gi, '&');
+  var anchors = value.match(/<a\b[^>]*>/gi) || [];
+  for (var i = 0; i < anchors.length; i++) {
+    var match = /\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(anchors[i]);
+    var href = String(match && (match[1] || match[2] || match[3]) || '');
+    if (/^https?:\/\/(?:www\.)?amazon\.com\//i.test(href) &&
+        /[?&]tag=hotr0e-20(?:[&#]|$)/i.test(href)) return true;
+    if (/^https?:\/\/amzn\.to\//i.test(href) &&
+        /[?&]tag=hotr0e-20(?:[&#]|$)/i.test(href)) return true;
+  }
+  return false;
+}
+
+/** Choose a relevant Amazon product-search category without inventing an ASIN. */
+function affiliateSearchQuery_(title, labels) {
+  var source = String(title || '') + ' ' + (labels || []).join(' ');
+  if (/input\s+lag|input\s+delay|tv\s+latency/i.test(source) && /\b(tv|television)\b/i.test(source)) {
+    return 'gaming TVs';
+  }
+  if (/gaming\s+monitor/i.test(source)) return 'gaming monitors';
+  if (/monitor\s+arm/i.test(source)) return 'monitor arms';
+  if (/screen\s+glare|screen\s+reflection/i.test(source)) return 'anti glare monitor filters';
+  if (/cable\s+management/i.test(source)) return 'desk cable management accessories';
+  if (/desk\s+measur/i.test(source)) return 'tape measures';
+  if (/kitchen|meal\s+prep/i.test(source)) return 'kitchen food preparation tools';
+  if (/cleaning\s+suppl|cleaning\s+storage/i.test(source)) return 'cleaning caddies and organizers';
+  if (/home\s+workout|home\s+fitness/i.test(source)) return 'home workout mats and storage';
+
+  var text = String(title || '') + ' ' + (labels || []).join(' ');
+  text = text.replace(/what i would check|what buyers should know|an honest look|a practical guide|complete guide/gi, ' ');
+  var words = text.toLowerCase().match(/[a-z0-9]+/g) || [];
+  var stop = {
+    a:1, an:1, the:1, and:1, or:1, for:1, of:1, to:1, in:1, on:1, with:1, without:1,
+    how:1, what:1, why:1, when:1, where:1, is:1, are:1, does:1, do:1, can:1, should:1,
+    it:1, its:1, this:1, that:1, your:1, you:1, buyers:1, buyer:1, comparing:1, compare:1,
+    review:1, reviews:1, worth:1, honest:1, look:1, guide:1, practical:1, choosing:1,
+    choose:1, understanding:1, reduce:1, matter:1, before:1, first:1, best:1
+  };
+  var result = [];
+  words.forEach(function (word) {
+    if (word.length < 3 || stop[word] || result.indexOf(word) !== -1) return;
+    result.push(word);
+  });
+  return result.slice(0, 7).join(' ') || 'home and lifestyle products';
+}
+
+/** Adds one clearly labelled, relevant Amazon search-results link when none exists. */
+function ensureAtLeastOneAmazonAffiliateLink_(title, html, labels) {
+  var value = String(html || '');
+  if (hasHonestTroveAmazonLink_(value)) return value;
+
+  var query = affiliateSearchQuery_(title, labels);
+  var href = 'https://www.amazon.com/s?k=' + encodeURIComponent(query) +
+    '&tag=' + AMAZON_ASSOCIATE_TAG_;
+  var block = affiliateLinkDisclosureHtml_() +
+    '<div class="ht-related-amazon-products" style="margin:24px 0;padding:14px 16px;border:1px solid #e5e7eb;border-radius:8px;">' +
+    '<p style="margin:0;"><strong>Related products:</strong> ' +
+    '<a href="' + href.replace(/&/g, '&amp;') + '" target="_blank" rel="nofollow sponsored">' +
+    'Browse ' + query + ' on Amazon</a>.</p></div>';
+
+  var lastDiv = value.toLowerCase().lastIndexOf('</div>');
+  if (lastDiv >= 0) return value.slice(0, lastDiv) + block + value.slice(lastDiv);
+  return value + '\n' + block;
+}
+
 /**
  * Makes the required Amazon identification statement visible and adds a
  * link-level disclosure immediately before every renderer-owned Amazon CTA.
@@ -261,14 +330,16 @@ function ensureAffiliateDisclosures_(html) {
 }
 
 function insertPost_(title, html, labels, editorialOnly) {
-  var finalHtml = editorialOnly === true ? String(html || '') : ensureAffiliateDisclosures_(html);
+  var linkedHtml = ensureAtLeastOneAmazonAffiliateLink_(title, html, labels);
+  var finalHtml = ensureAffiliateDisclosures_(linkedHtml);
   return bloggerCall_('POST', '/blogs/' + cfg('BLOG_ID') + '/posts',
     { title: title, content: finalHtml, labels: labels || [] });
 }
 
 function updatePost_(postId, title, html, labels) {
+  var linkedHtml = ensureAtLeastOneAmazonAffiliateLink_(title, html, labels);
   return bloggerCall_('PUT', '/blogs/' + cfg('BLOG_ID') + '/posts/' + postId,
-    { title: title, content: ensureAffiliateDisclosures_(html), labels: labels || [] });
+    { title: title, content: ensureAffiliateDisclosures_(linkedHtml), labels: labels || [] });
 }
 
 // ------------------------------------------------- links, related, hub page --
@@ -711,7 +782,10 @@ function editorialArticleLayoutReady_(html, meta) {
     var hrefMatch = /\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(attrs || '');
     var href = hrefMatch ? String(hrefMatch[1] || hrefMatch[2] || hrefMatch[3] || '').replace(/&amp;/gi, '&') : '';
     var markedSource = /\bdata-ht-source\s*=\s*["']1["']/i.test(attrs || '');
-    if (!isInternalBlogHref_(href) && !(markedSource && isApprovedEditorialSourceHref_(href))) valid = false;
+    var allowedAffiliateSearch = /^https:\/\/www\.amazon\.com\/s\?k=[^&]+&tag=hotr0e-20$/i.test(href);
+    if (!isInternalBlogHref_(href) &&
+        !(markedSource && isApprovedEditorialSourceHref_(href)) &&
+        !allowedAffiliateSearch) valid = false;
     return tag;
   });
   if (!valid) return false;
@@ -1627,6 +1701,74 @@ function retagBloggerAmazonLinks() {
     titleCount: Object.keys(titles).length,
     blogUrl: currentUrl
   };
+}
+
+
+/**
+ * Backfill a relevant, tagged Amazon affiliate link into every existing Blogger
+ * post (LIVE, SCHEDULED and DRAFT). Safe to repeat; posts with the current tag
+ * are left intact.
+ *
+ * Run once after updating this Code.gs in the Apps Script project.
+ */
+function applyAffiliateLinksToAllExistingPosts() {
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(5000)) throw new Error('Affiliate-link backfill skipped: another execution is running.');
+  try {
+    var statuses = ['LIVE', 'SCHEDULED', 'DRAFT'];
+    var posts = [];
+    var seen = {};
+    statuses.forEach(function (status) {
+      listBlogPostsByStatus_(status).forEach(function (post) {
+        if (post && post.id && !seen[String(post.id)]) {
+          seen[String(post.id)] = true;
+          posts.push(post);
+        }
+      });
+    });
+
+    var updated = 0, alreadyTagged = 0, linksAdded = 0, errors = 0;
+    posts.forEach(function (post) {
+      var before = String(post.content || '');
+      var hadAffiliate = hasHonestTroveAmazonLink_(before);
+      var after = ensureAtLeastOneAmazonAffiliateLink_(post.title, before, post.labels || []);
+      after = ensureAffiliateDisclosures_(after);
+      if (after === before) {
+        if (hadAffiliate) alreadyTagged++;
+        return;
+      }
+      try {
+        bloggerCall_('PATCH', '/blogs/' + cfg('BLOG_ID') + '/posts/' + post.id, {
+          content: after
+        });
+        updated++;
+        if (!hadAffiliate) linksAdded++;
+        Logger.log((hadAffiliate ? 'DISCLOSURE UPDATED: ' : 'AFFILIATE LINK ADDED: ') +
+          String(post.title || post.id));
+        Utilities.sleep(250);
+      } catch (err) {
+        errors++;
+        Logger.log('AFFILIATE BACKFILL FAILED: ' + String(post.title || post.id) +
+          ' | ' + String(err).slice(0, 300));
+      }
+    });
+
+    var result = {
+      scanned: posts.length,
+      updated: updated,
+      affiliateLinksAdded: linksAdded,
+      alreadyTagged: alreadyTagged,
+      errors: errors,
+      finished: new Date().toISOString()
+    };
+    P.setProperty('AFFILIATE_LINK_BACKFILL_RESULT', JSON.stringify(result));
+    Logger.log('AFFILIATE LINK BACKFILL FINISHED: scanned=' + result.scanned +
+      ', updated=' + updated + ', affiliate links added=' + linksAdded +
+      ', already tagged=' + alreadyTagged + ', errors=' + errors);
+    return result;
+  } finally {
+    lock.releaseLock();
+  }
 }
 
 function refreshBloggerTitlesOnly() {
@@ -3324,6 +3466,10 @@ function applySearchConsoleContentRefreshes() {
         if (!enhancementSameAmazonLinks_(String(post.content || ''), revisedHtml)) {
           throw new Error('Search Console refresh would change or remove an existing Amazon link.');
         }
+        revisedHtml = ensureAtLeastOneAmazonAffiliateLink_(
+          String(target.new_title || meta.title || post.title), revisedHtml, labels
+        );
+        revisedHtml = ensureAffiliateDisclosures_(revisedHtml);
         var updatedPost = bloggerCall_('PATCH', '/blogs/' + cfg('BLOG_ID') + '/posts/' + post.id, {
           title: String(target.new_title || meta.title || post.title),
           content: revisedHtml,
