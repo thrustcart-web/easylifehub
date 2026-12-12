@@ -629,33 +629,80 @@ function queuePostReady_(meta) {
   return isEditorialQueueArticle_(meta) || productLinksReady_(meta);
 }
 
+/**
+ * Strip only hero figures with an explicit, permitted licence and verify the
+ * actual image host and attribution links. Never allow arbitrary <img> URLs.
+ */
+function removePermittedHeroFigures_(html) {
+  var valid = true;
+  var count = 0;
+  var value = String(html || '').replace(/<figure\b([^>]*)>([\s\S]*?)<\/figure\s*>/gi,
+    function (full, attrs, inner) {
+      var rightsMatch = /\bdata-image-rights\s*=\s*(?:"([^"]*)"|'([^']*)')/i.exec(attrs || '');
+      var licenseMatch = /\bdata-image-license\s*=\s*(?:"([^"]*)"|'([^']*)')/i.exec(attrs || '');
+      var rights = String(rightsMatch && (rightsMatch[1] || rightsMatch[2]) || '').trim();
+      var license = String(licenseMatch && (licenseMatch[1] || licenseMatch[2]) || '').trim();
+      var images = inner.match(/<img\b[^>]*>/gi) || [];
+      var svgs = inner.match(/<svg\b[^>]*>[\s\S]*?<\/svg\s*>/gi) || [];
+      var permitted = false;
+
+      if (rights === 'Original Honest Trove artwork' && license === 'Original artwork') {
+        permitted = images.length === 0 && svgs.length > 0;
+      } else if (rights === 'Wikimedia Commons' &&
+          /^(?:CC0|Public domain|Public Domain Mark|CC BY(?:-SA)?(?:\s|$))/i.test(license) &&
+          !/\b(?:NC|ND)\b/i.test(license) && images.length > 0) {
+        permitted = images.every(function (tag) {
+          var srcMatch = /\bsrc\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(tag);
+          var src = String(srcMatch && (srcMatch[1] || srcMatch[2] || srcMatch[3]) || '').replace(/&amp;/gi, '&');
+          return /^https:\/\/upload\.wikimedia\.org\//i.test(src);
+        });
+        var badAttribution = false;
+        inner.replace(/<a\b([^>]*)>/gi, function (tag, linkAttrs) {
+          var hrefMatch = /\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(linkAttrs || '');
+          var href = String(hrefMatch && (hrefMatch[1] || hrefMatch[2] || hrefMatch[3]) || '').replace(/&amp;/gi, '&');
+          var marked = /\bdata-image-attribution\s*=\s*["']1["']/i.test(linkAttrs || '');
+          var hostMatch = /^https?:\/\/([^\/?#]+)/i.exec(href);
+          var host = hostMatch ? hostMatch[1].toLowerCase().replace(/:\d+$/, '') : '';
+          if (!marked || (host !== 'commons.wikimedia.org' && host !== 'creativecommons.org')) badAttribution = true;
+          return tag;
+        });
+        permitted = permitted && !badAttribution;
+      }
+      if (!permitted) {
+        valid = false;
+        return full;
+      }
+      count++;
+      return ' ';
+    }
+  );
+  if (/<figure\b/i.test(value)) valid = false;
+  return { html: value, valid: valid, count: count };
+}
+
 function editorialArticleLayoutReady_(html, meta) {
   if (!isEditorialQueueArticle_(meta)) return false;
   var value = String(html || '');
   if (/table\s+of\s+contents|class=["'][^"']*\btoc\b|aria-label=["']table of contents/i.test(value)) return false;
   if (/amazon-cta|data-owner=["']renderer["']|amazon\.com\/dp\//i.test(value)) return false;
 
+  var heroCheck = removePermittedHeroFigures_(value);
+  if (!heroCheck.valid || !heroCheck.count) return false;
+  value = heroCheck.html;
+  if (/<img\b/i.test(value)) return false;
+
   var valid = true;
   value.replace(/<a\b([^>]*)>/gi, function (tag, attrs) {
     var hrefMatch = /\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(attrs || '');
     var href = hrefMatch ? String(hrefMatch[1] || hrefMatch[2] || hrefMatch[3] || '').replace(/&amp;/gi, '&') : '';
-    var markedImageCredit = /\bdata-image-attribution\s*=\s*["']1["']/i.test(attrs || '');
-    if (markedImageCredit) {
-      var hostMatch = /^https?:\/\/([^\/?#]+)/i.exec(href);
-      var host = hostMatch ? hostMatch[1].toLowerCase().replace(/:\d+$/, '') : '';
-      if (host !== 'commons.wikimedia.org' && host !== 'creativecommons.org') valid = false;
-    } else if (!isInternalBlogHref_(href)) {
-      valid = false;
-    }
+    if (!isInternalBlogHref_(href)) valid = false;
     return tag;
   });
   if (!valid) return false;
 
   var textOnly = value
     .replace(/<a\b[^>]*>[\s\S]*?<\/a\s*>/gi, ' ')
-    .replace(/<figure\b[^>]*data-image-rights=["'](?:Wikimedia Commons|Original Honest Trove artwork)["'][\s\S]*?<\/figure>/gi, ' ')
     .replace(/<svg\b[^>]*>[\s\S]*?<\/svg\s*>/gi, ' ')
-    .replace(/<img\b[^>]*>/gi, ' ')
     .replace(/<[^>]+>/g, ' ')
     .replace(/&nbsp;|&#160;/gi, ' ');
   if (/(?:https?:\/\/|www\.)\S+/i.test(textOnly)) return false;
@@ -670,14 +717,11 @@ function amazonButtonLayoutReady_(html, meta) {
   if (isEditorialQueueArticle_(meta)) return false;
   if (/table\s+of\s+contents|class=["'][^"']*\btoc\b|aria-label=["']table of contents/i.test(value)) return false;
 
+  var heroCheck = removePermittedHeroFigures_(value);
+  if (!heroCheck.valid) return false;
+  value = heroCheck.html;
+  if (/<img\b/i.test(value)) return false;
   var withoutAnchors = value.replace(/<a\b[^>]*>[\s\S]*?<\/a\s*>/gi, '');
-  // Only an explicitly rights-labelled Commons/PDM or original SVG hero may
-  // contain external image markup in an affiliate article.
-  withoutAnchors = withoutAnchors.replace(
-    /<figure\b(?=[^>]*\bdata-image-rights=["'](?:Wikimedia Commons|Original Honest Trove artwork)["'])[^>]*>[\s\S]*?<\/figure>/gi,
-    ''
-  );
-  withoutAnchors = withoutAnchors.replace(/<img\b[^>]*>/gi, '');
   withoutAnchors = withoutAnchors.replace(/<svg\b[^>]*>[\s\S]*?<\/svg\s*>/gi, '');
   if (/(?:https?:\/\/|www\.)\S+/i.test(withoutAnchors)) return false;
 
@@ -701,7 +745,7 @@ function amazonButtonLayoutReady_(html, meta) {
       if (imageHost !== 'commons.wikimedia.org' && imageHost !== 'creativecommons.org') return false;
       continue;
     }
-    anchors.push(imageAttrs);
+    anchors.push(allAnchors[j]);
   }
   if (anchors.length !== items.length * 2) return false;
   for (var i = 0; i < anchors.length; i++) {
