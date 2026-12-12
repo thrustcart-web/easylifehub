@@ -46,11 +46,13 @@ class EditorialGeneratorTests(unittest.TestCase):
             ],
         }
 
-    def test_editorial_html_has_no_links_or_affiliate_ctas(self):
+    def test_editorial_html_has_relevant_amazon_affiliate_link(self):
         body = eg.render_html(self.article)
-        self.assertNotRegex(body, r"<a\b")
+        self.assertRegex(body, r'<a\b[^>]*href="https://www\.amazon\.com/s\?k=monitor\+arms&amp;tag=hotr0e-20"')
+        self.assertIn("Browse monitor arms on Amazon", body)
+        self.assertIn("Disclosure: This article contains affiliate links.", body)
+        self.assertIn("As an Amazon Associate I earn from qualifying purchases.", body)
         self.assertNotIn("amazon-cta", body)
-        self.assertNotIn("affiliate disclosure", body.lower())
         self.assertIn("<h2", body)
         self.assertIn("Final Thoughts", body)
 
