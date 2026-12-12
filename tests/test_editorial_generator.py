@@ -75,6 +75,29 @@ class EditorialGeneratorTests(unittest.TestCase):
         self.assertTrue(meta["cluster_id"])
         self.assertIn("framework", meta["editorial_framework_version"])
 
+    def test_explicitly_publishable_topics_get_original_art_and_queue_metadata(self):
+        topic = dict(
+            self.topic,
+            publishable=True,
+            cluster_id="tv-input-lag",
+            cluster_label="TV Input Lag",
+            cluster_role="pillar",
+            cluster_terms=["tv input lag", "tv input delay"],
+            labels=["Guides", "Gaming", "TV Input Lag"],
+        )
+        body = eg.render_html(self.article, topic)
+        meta = eg._metadata(self.article, topic, "groq", body)
+        self.assertIn('data-image-rights="Original Honest Trove artwork"', body)
+        self.assertIn('data-image-license="Original artwork"', body)
+        self.assertIn('data-related="1"', body)
+        self.assertTrue(meta["publishable"])
+        self.assertFalse(meta["draft"])
+        self.assertFalse(meta["review_required"])
+        self.assertEqual(meta["items"], [])
+        self.assertEqual(meta["layout_version"], 5)
+        self.assertEqual(meta["cluster_id"], "tv-input-lag")
+        self.assertIn("TV Input Lag", meta["labels"])
+
     def test_topic_selection_skips_previous_drafts_and_caps_batch(self):
         topics = [dict(self.topic, slug=f"topic-{i}") for i in range(5)]
         state = {"generated_slugs": ["topic-0", "topic-2"]}
