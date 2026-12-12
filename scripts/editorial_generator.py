@@ -20,7 +20,9 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from ai_writer import AIError, normalise, validate
 from providers import available_providers, generate_json
-from util import load_config, log, slugify, stable_id, word_count
+from util import QUEUE_DIR, load_config, log, slugify, stable_id, word_count
+import render as queue_render
+from images import svg_card
 
 TOPICS_PATH = ROOT / "data" / "editorial_topics.json"
 OUT_DIR = ROOT / "content" / "editorial-drafts"
@@ -67,6 +69,15 @@ def load_topics() -> list[dict]:
             "keyword": keyword,
             "niche": str(row.get("niche") or "general").strip(),
             "editorial_brief": str(row.get("editorial_brief") or "").strip(),
+            "publishable": row.get("publishable") is True,
+            "cluster_id": str(row.get("cluster_id") or "").strip(),
+            "cluster_label": str(row.get("cluster_label") or "").strip(),
+            "cluster_role": str(row.get("cluster_role") or "").strip(),
+            "cluster_terms": [str(x).strip() for x in (row.get("cluster_terms") or []) if str(x).strip()],
+            "target_queries": [str(x).strip() for x in (row.get("target_queries") or []) if str(x).strip()],
+            "research_notes": [str(x).strip() for x in (row.get("research_notes") or []) if str(x).strip()],
+            "research_sources": row.get("research_sources") or [],
+            "labels": [str(x).strip() for x in (row.get("labels") or []) if str(x).strip()],
         })
     return out
 
@@ -128,6 +139,10 @@ JSON schema:
 PRIMARY SEARCH PHRASE: {topic['keyword']}
 SECTION / NICHE: {topic['niche']}
 EDITORIAL BRIEF: {topic['editorial_brief']}
+RESEARCH BASIS (use these factual guardrails; do not copy wording and do not invent beyond them):
+{chr(10).join('- ' + item for item in topic.get('research_notes', [])) or 'No external factual notes supplied. Explain only general principles and tell readers what to verify.'}
+TARGET QUERY VARIANTS (address naturally where relevant, not as a list):
+{', '.join(topic.get('target_queries', [])) or topic['keyword']}
 
 Write a practical guide for readers researching this question. Do not turn it into a product roundup.
 No named products and no purchase links. Where equipment is discussed, compare general setup types and
@@ -184,12 +199,20 @@ def _generate_article(topic: dict, cfg: dict) -> tuple[dict, str]:
     raise AIError("Editorial article failed validation: " + "; ".join(last_problems[:8]))
 
 
-def render_html(article: dict) -> str:
+def render_html(article: dict, topic: dict | None = None) -> str:
+    topic = topic or {}
     parts = [
         '<div class="post-body" style="font-family:Arial,sans-serif;line-height:1.75;color:#202124;font-size:17px;">'
     ]
     for paragraph in article.get("intro", [])[:3]:
         parts.append(f'<p style="margin:0 0 18px;">{escape(str(paragraph))}</p>')
+    if topic.get("publishable"):
+        parts.append(
+            '<figure class="hero hero-svg" data-image-rights="Original Honest Trove artwork" '
+            'data-image-license="Original artwork">'
+            + svg_card(str(topic.get("title") or article.get("title") or "Honest Trove Guide"))
+            + '<figcaption class="img-credit">Original artwork created for Honest Trove.</figcaption></figure>'
+        )
     for section in article.get("sections", []):
         heading = str(section.get("heading") or "").strip()
         if not heading:
@@ -224,6 +247,8 @@ def render_html(article: dict) -> str:
         for item in faqs[:3]:
             parts.append(f'<h3 style="font-size:18px;">{escape(str(item.get("q") or ""))}</h3>')
             parts.append(f'<p style="margin:0 0 18px;">{escape(str(item.get("a") or ""))}</p>')
+    if topic.get("cluster_id"):
+        parts.append('<div class="related" data-related="1"></div>')
     parts.append("</div>")
     return "\n".join(parts)
 
@@ -252,6 +277,10 @@ def render_markdown(article: dict, topic: dict) -> str:
 
 
 def _metadata(article: dict, topic: dict, provider: str, body: str) -> dict:
+    publishable = topic.get("publishable") is True
+    default_label = str(topic.get("niche") or "general").title()
+    labels = topic.get("labels") or ["Guides", default_label]
+    cluster_id = str(topic.get("cluster_id") or slugify(f"{topic.get('niche') or 'general'}-{topic.get('keyword') or topic.get('slug')}", 56))
     return {
         "slug": topic["slug"],
         "title": article["title"],
@@ -259,26 +288,30 @@ def _metadata(article: dict, topic: dict, provider: str, body: str) -> dict:
         "template": "editorial",
         "niche": topic.get("niche", "general"),
         "keyword": topic.get("keyword", ""),
-        "cluster_id": slugify(f"{topic.get('niche') or 'general'}-{topic.get('keyword') or topic.get('slug')}", 56),
-        "cluster_name": f"{topic.get('niche') or 'General'} | {topic.get('keyword') or topic.get('title')}",
-        "cluster_role": "informational-supporting-guide",
+        "cluster_id": cluster_id,
+        "cluster_name": f"{topic.get('niche') or 'General'} | {topic.get('cluster_label') or topic.get('keyword') or topic.get('title')}",
+        "cluster_label": str(topic.get("cluster_label") or ""),
+        "cluster_terms": topic.get("cluster_terms") or [],
+        "target_queries": topic.get("target_queries") or [topic.get("keyword", "")],
+        "cluster_role": str(topic.get("cluster_role") or "informational-supporting-guide"),
         "search_intent": "informational",
         "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
-        "labels": ["Guides", str(topic.get("niche") or "general").title()],
+        "labels": labels,
         "source": f"ai:{provider}",
         "provider": provider,
         "words": word_count(body),
         "items": [],
         "html_file": f"{topic['slug']}.html",
-        "layout_version": 0,
+        "layout_version": 5 if publishable else 0,
         "content_type": "editorial",
         "editorial_only": True,
         "product_links_verified": False,
         "stock_verification_required": False,
-        "review_required": True,
-        "editorial_review_required": True,
-        "draft": True,
-        "publishable": False,
+        "review_required": not publishable,
+        "editorial_review_required": not publishable,
+        "draft": not publishable,
+        "publishable": publishable,
+        "hero_image": {"rights": "Original Honest Trove artwork", "license": "Original artwork"} if publishable else {},
     }
 
 
@@ -295,7 +328,7 @@ def generate_batch(count: int = 2) -> dict:
     created = []
     for topic in chosen:
         article, provider = _generate_article(topic, cfg)
-        body = render_html(article)
+        body = render_html(article, topic)
         if re.search(r"<a\b|(?:https?://|www\.)", body, re.I):
             raise ValueError(f"Editorial draft {topic['slug']} unexpectedly contains a hyperlink or URL.")
         if re.search(r"\b(?:Amazon|ASIN|in stock|out of stock|available now)\b", body, re.I):
@@ -304,9 +337,15 @@ def generate_batch(count: int = 2) -> dict:
             raise ValueError(f"Editorial draft {topic['slug']} is below {MIN_EDITORIAL_WORDS} words.")
 
         meta = _metadata(article, topic, provider, body)
-        (OUT_DIR / f"{topic['slug']}.html").write_text(body + "\n", encoding="utf-8")
-        (OUT_DIR / f"{topic['slug']}.md").write_text(render_markdown(article, topic), encoding="utf-8")
-        _write_json(OUT_DIR / f"{topic['slug']}.json", meta)
+        if topic.get("publishable") is True:
+            QUEUE_DIR.mkdir(parents=True, exist_ok=True)
+            (QUEUE_DIR / f"{topic['slug']}.html").write_text(body + "\n", encoding="utf-8")
+            (QUEUE_DIR / f"{topic['slug']}.md").write_text(render_markdown(article, topic), encoding="utf-8")
+            _write_json(QUEUE_DIR / f"{topic['slug']}.json", meta)
+        else:
+            (OUT_DIR / f"{topic['slug']}.html").write_text(body + "\n", encoding="utf-8")
+            (OUT_DIR / f"{topic['slug']}.md").write_text(render_markdown(article, topic), encoding="utf-8")
+            _write_json(OUT_DIR / f"{topic['slug']}.json", meta)
         state.setdefault("generated_slugs", []).append(topic["slug"])
         state.setdefault("generated", []).append({
             "slug": topic["slug"], "title": article["title"],
@@ -314,8 +353,11 @@ def generate_batch(count: int = 2) -> dict:
             "created_at": datetime.now(timezone.utc).isoformat(),
         })
         created.append({"slug": topic["slug"], "title": article["title"], "words": meta["words"], "provider": provider})
-        log.info("  editorial draft saved: %s (%d words; %s)", topic["slug"], meta["words"], provider)
+        destination = "publishable queue" if topic.get("publishable") is True else "editorial draft"
+        log.info("  %s saved: %s (%d words; %s)", destination, topic["slug"], meta["words"], provider)
 
+    if any(topic.get("publishable") is True for topic in chosen):
+        queue_render.rebuild_index(cfg)
     _write_json(STATE_PATH, state)
     entries = []
     for path in sorted(OUT_DIR.glob("*.json")):
@@ -325,10 +367,10 @@ def generate_batch(count: int = 2) -> dict:
         if entry:
             entries.append(entry)
     _write_json(INDEX_PATH, {
-        "type": "editorial-drafts-only",
+        "type": "editorial-drafts-and-publishable-guides",
         "count": len(entries),
         "posts": entries,
-        "publishing": "disabled: product-free editorial drafts are not sent to the Blogger affiliate publisher",
+        "publishing": "Only topics explicitly marked publishable are also written to the Blogger queue; other editorial drafts remain unpublished.",
     })
     return {"generated": len(created), "titles": created}
 
