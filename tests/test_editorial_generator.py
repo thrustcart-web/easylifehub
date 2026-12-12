@@ -46,13 +46,13 @@ class EditorialGeneratorTests(unittest.TestCase):
             ],
         }
 
-    def test_editorial_html_has_relevant_amazon_affiliate_link(self):
+    def test_editorial_html_never_generates_search_or_product_links(self):
         body = eg.render_html(self.article)
-        self.assertRegex(body, r'<a\b[^>]*href="https://www\.amazon\.com/s\?k=monitor\+arms&amp;tag=hotr0e-20"')
-        self.assertIn("Browse monitor arms on Amazon", body)
-        self.assertIn("Disclosure: This article contains affiliate links.", body)
-        self.assertIn("As an Amazon Associate I earn from qualifying purchases.", body)
+        self.assertNotRegex(body, r'amazon\\.com/s')
+        self.assertNotIn("Browse monitor arms on Amazon", body)
+        self.assertNotIn("affiliate-link-disclosure", body)
         self.assertNotIn("amazon-cta", body)
+        self.assertNotRegex(body, r'<a\\b')
         self.assertIn("<h2", body)
         self.assertIn("Final Thoughts", body)
 
@@ -77,7 +77,7 @@ class EditorialGeneratorTests(unittest.TestCase):
         self.assertTrue(meta["cluster_id"])
         self.assertIn("framework", meta["editorial_framework_version"])
 
-    def test_explicitly_publishable_topics_get_original_art_and_queue_metadata(self):
+    def test_editorial_topics_are_held_until_a_verified_product_is_assigned(self):
         topic = dict(
             self.topic,
             publishable=True,
@@ -92,11 +92,12 @@ class EditorialGeneratorTests(unittest.TestCase):
         self.assertIn('data-image-rights="Original Honest Trove artwork"', body)
         self.assertIn('data-image-license="Original artwork"', body)
         self.assertIn('data-related="1"', body)
-        self.assertTrue(meta["publishable"])
-        self.assertFalse(meta["draft"])
-        self.assertFalse(meta["review_required"])
+        self.assertFalse(meta["publishable"])
+        self.assertTrue(meta["draft"])
+        self.assertTrue(meta["review_required"])
         self.assertEqual(meta["items"], [])
-        self.assertEqual(meta["layout_version"], 5)
+        self.assertEqual(meta["layout_version"], 0)
+        self.assertTrue(meta["product_assignment_required"])
         self.assertEqual(meta["cluster_id"], "tv-input-lag")
         self.assertIn("TV Input Lag", meta["labels"])
 
