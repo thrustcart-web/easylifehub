@@ -561,7 +561,13 @@ def render_html(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: str
     for paragraph in conclusion[:2]:
         parts.append(f"<p>{paragraph}</p>")
 
-    # The second CTA placement is always the final element in the article body.
+    # Related cluster links are injected by the Blogger publisher using LIVE
+    # posts with matching cluster metadata. The empty placeholder keeps the
+    # generation stage independent of Blogger URLs.
+    if topic.get("cluster_id"):
+        parts.append('<div class="related" data-related="1"></div>')
+
+    # The second CTA placement remains the final affiliate element.
     parts.append(_amazon_cta_block(items, aff))
 
     # Only renderer-generated green Amazon buttons may remain clickable.
@@ -616,7 +622,10 @@ def save_article(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: st
         "template": topic.get("template"),
         "niche": topic.get("niche"),
         "keyword": topic.get("keyword"),
-        "labels": [cfg.get("content", {}).get("label", "Reviews"), (topic.get("niche") or "general").title()],
+        "labels": list(dict.fromkeys(
+            [cfg.get("content", {}).get("label", "Reviews"), (topic.get("niche") or "general").title()]
+            + ([topic.get("cluster_label")] if topic.get("cluster_label") else [])
+        )),
         "source": article.get("_source"),
         "provider": article.get("_provider", ""),
         "words": word_count(html),
@@ -624,6 +633,9 @@ def save_article(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: st
         "editorial_framework_version": topic.get("editorial_framework_version") or FRAMEWORK_VERSION,
         "cluster_id": topic.get("cluster_id", ""),
         "cluster_name": topic.get("cluster_name", ""),
+        "cluster_label": topic.get("cluster_label", ""),
+        "cluster_terms": topic.get("cluster_terms", []),
+        "target_queries": topic.get("target_queries", []),
         "cluster_role": topic.get("cluster_role", ""),
         "search_intent": topic.get("search_intent", ""),
         "research_sources": research_source_manifest(topic),
