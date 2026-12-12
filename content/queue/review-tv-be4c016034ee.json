@@ -1,43 +1,73 @@
 {
   "slug": "review-tv-be4c016034ee",
-  "title": "Does Input Lag Matter in A TV? An Honest Look",
-  "meta_description": "Explore how input lag affects gaming TVs, what specs to check, and why the JARHETUN TV stand suits small‑desk setups while preserving performance.",
-  "template": "review",
+  "title": "TV Input Lag for Gaming: What It Is and How to Reduce Delay",
+  "meta_description": "Learn what TV input lag means for gaming, how Game Mode and signal settings affect delay, and what to compare before choosing a television.",
+  "template": "editorial",
   "niche": "gaming",
-  "keyword": "tv for small desks",
+  "keyword": "tv input lag",
   "labels": [
-    "Reviews",
-    "Gaming"
+    "Guides",
+    "Gaming",
+    "TV Input Lag"
   ],
-  "source": "ai:groq",
-  "provider": "groq",
-  "words": 690,
-  "items": [
+  "source": "editorial:search-console-refresh",
+  "provider": "editorial",
+  "words": 1267,
+  "editorial_framework_version": "honest-trove-search-intent-v1",
+  "cluster_id": "tv-input-lag",
+  "cluster_name": "Gaming | TV Input Lag",
+  "cluster_label": "TV Input Lag",
+  "cluster_terms": [
+    "tv input lag",
+    "input lag on tv",
+    "tv input delay",
+    "tv latency",
+    "game mode",
+    "gaming"
+  ],
+  "cluster_role": "pillar",
+  "search_intent": "informational",
+  "target_queries": [
+    "tv input lag",
+    "input lag on tv",
+    "is there input lag when playing on a tv",
+    "tv input delay",
+    "tv latency",
+    "tv input lag for gaming",
+    "do big tvs have input lag"
+  ],
+  "research_sources": [
     {
-      "name": "TV",
-      "asin": "B0F9Z3H6YG",
-      "asin_verified": true,
-      "verified_product_title": "INSIGNIA 24” Class F20 Series LED HD Smart Fire TV, Voice Remote with Alexa, Free & Live TV",
-      "parent_asin": "B0F9Z3H6YG",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1795515718,
-      "search_term": "tv for small desks",
-      "url": "https://www.amazon.com/dp/B0F9Z3H6YG?tag=hotr0e-20",
-      "stock_source": "apify"
+      "source_domain": "rtings.com",
+      "source_title": "Our TV Input Tests: Input Lag",
+      "source_url": "https://www.rtings.com/tv/tests/inputs/input-lag"
+    },
+    {
+      "source_domain": "sony.com",
+      "source_title": "How to reduce input lag when using the Game setting",
+      "source_url": "https://www.sony.com/electronics/support/televisions-projectors-lcd-tvs/fd-285/articles/00160270"
+    },
+    {
+      "source_domain": "lg.com",
+      "source_title": "How to enable ALLM and Game Optimizer",
+      "source_url": "https://www.lg.com/us/support/help-library/lg-tv-how-to-enable-allm-automatic-low-latency-mode-game-optimizer-and-game-dashboard-CT10000030-20154860259552"
     }
   ],
+  "research_note_count": 3,
+  "faq_count": 5,
+  "items": [],
   "html_file": "review-tv-be4c016034ee.html",
-  "layout_version": 4,
-  "draft": false,
-  "product_links_verified": true,
-  "editorial_review_required": false,
+  "layout_version": 5,
+  "content_type": "editorial",
+  "editorial_only": true,
+  "product_links_verified": false,
+  "stock_verification_required": false,
   "review_required": false,
-  "product_review_required": false,
-  "products_audited_at": 1795515513,
-  "stock_check_max_age_seconds": 86400,
+  "editorial_review_required": false,
+  "draft": false,
+  "publishable": false,
   "hero_image": {
-    "rights": "Wikimedia Commons",
-    "license": "Public domain",
-    "added_at": "2026-12-11T17:55:58Z"
+    "rights": "Original Honest Trove artwork",
+    "license": "Original artwork"
   }
 }
