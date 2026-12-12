@@ -205,6 +205,76 @@ URL_RE = re.compile(r"\b(?:https?://|www\.)\S+", re.I)
 MARKDOWN_LINK_RE = re.compile(r"\[[^\]]+\]\(https?://[^)]+\)", re.I)
 
 
+# ------------------------------------------------------ topic fact fidelity --
+COMMON_ACRONYMS = {
+    "OLED", "LCD", "LED", "HDMI", "USB", "USB-C", "VESA", "TV", "PC", "CPU", "GPU",
+    "FPS", "HDR", "ALLM", "VRR", "AC", "DC", "WiFi", "Wi-Fi", "FAQ", "FAQS", "FDA",
+}
+
+
+def validate_topic_fidelity(article: dict, topic: dict) -> list[str]:
+    """Reject conspicuous named-product and numeric-spec claims absent from source data."""
+    items = topic.get("items") or []
+    if not items:
+        return []
+    source_parts = [
+        str(topic.get("title") or ""), str(topic.get("keyword") or ""),
+        str(topic.get("editorial_brief") or ""),
+    ]
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        for key in (
+            "name", "display_name", "verified_product_title", "feature", "audience",
+            "notes", "search_term", "specs",
+        ):
+            value = item.get(key)
+            if value:
+                source_parts.append(str(value))
+    for note in topic.get("tavily_research_notes") or []:
+        if isinstance(note, dict) and note.get("facts"):
+            source_parts.append(str(note["facts"]))
+    source_lower = " ".join(source_parts).casefold()
+
+    article_text = " ".join([
+        str(article.get("title") or ""),
+        " ".join(str(x) for x in article.get("intro") or []),
+        " ".join(
+            str(section.get("heading") or "") + " " +
+            " ".join(str(x) for x in section.get("paragraphs") or []) + " " +
+            " ".join(str(x) for x in section.get("bullets") or [])
+            for section in article.get("sections") or [] if isinstance(section, dict)
+        ),
+        " ".join(str(x) for x in article.get("audience_fit") or []),
+        " ".join(str(x) for x in article.get("conclusion") or []),
+        " ".join(str(x.get("q") or "") + " " + str(x.get("a") or "")
+                 for x in article.get("faq") or [] if isinstance(x, dict)),
+    ])
+    problems = []
+
+    allowed_brands = {
+        token.casefold()
+        for token in re.findall(r"\b[A-Z][A-Z0-9&-]{4,}\b", " ".join(source_parts))
+    }
+    for token in re.findall(r"\b[A-Z][A-Z0-9&-]{4,}\b", article_text):
+        if token not in COMMON_ACRONYMS and token.casefold() not in allowed_brands:
+            problems.append(f"unverified brand/model name: {token}")
+            break
+
+    unit_pattern = re.compile(
+        r"\b\d+(?:\.\d+)?\s?(?:inches?|inch|in\b|hz\b|khz\b|ghz\b|ms\b|milliseconds?|"
+        r"mm\b|cm\b|kg\b|lbs?\b|watts?\b|mah\b|hours?\b|minutes?\b|mins?\b|"
+        r"volts?\b|amps?\b|ml\b|fl\s?oz\b|oz\b|litres?\b|liters?\b)",
+        re.I,
+    )
+    for match in unit_pattern.finditer(article_text):
+        claim = re.sub(r"\s+", " ", match.group(0)).casefold()
+        if claim not in source_lower:
+            problems.append(f"unverified numeric specification: {match.group(0)}")
+            break
+    return problems
+
+
 # ----------------------------------------------------------------- prompts --
 def _template_brief(template: str, items: list[dict], topic: dict | None = None) -> str:
     names = ", ".join((i.get("display_name") or i.get("name", "")) for i in items)
@@ -285,7 +355,10 @@ HARD RULES - violating any of these makes the article unusable and it will be re
 14. The first introduction paragraph must directly answer the reader's central buying question in plain language (about 35-60 words), before adding context.
 15. Each main section's first paragraph must answer or resolve the question implied by its heading; use natural question-led headings when helpful.
 16. Cover the real intent behind the topic, including who the product suits, what to compare, compatibility checks and ownership considerations. Do not repeat the same keyword unnaturally.
-17. Write for people first and make answers clear enough to stand alone when quoted by answer engines. This is useful structure, not a promise of AI citations or rankings.
+17. The first paragraph must answer the exact search question, not introduce a different product angle or repeat the title. Use each heading to resolve a distinct reader question. A reader should not need to search again to understand the decision.
+18. Never introduce another brand, model, accessory, product name, or specific product feature that is not in the supplied item data or research notes. If the data only confirms a product name, say what cannot be verified and give the reader a useful checklist; do not invent a complete feature review.
+19. Do not use category-level generalisations as if they were facts about the named model. Do not confuse input lag with response time, capacity with output, or a product accessory with the product being reviewed.
+20. Write for people first and make answers clear enough to stand alone when quoted by answer engines. This is useful structure, not a promise of AI citations or rankings.
 18. Write a unique meta description of 145-160 characters that accurately summarizes the article and includes the topic naturally.
 19. Use the REQUIRED TITLE exactly as given. Do not rewrite it, do not add a year.
 20. Never include hyperlinks, internal links, external links, bare URLs, Markdown links, HTML anchors, or a Table of Contents. Amazon links are inserted later by the renderer as green buttons; do not write any link yourself.
@@ -593,6 +666,10 @@ def write_article(topic: dict, cfg: dict) -> tuple[dict, str]:
         try:
             article = normalise(raw, topic)
             ok, problems = validate(article, cfg)
+            fidelity_problems = validate_topic_fidelity(article, topic)
+            if fidelity_problems:
+                problems.extend(fidelity_problems)
+                ok = False
         except Exception as exc:  # noqa: BLE001 - malformed output is one provider's failure
             log.warning("  could not read model reply from %s: %s: %s",
                         provider, type(exc).__name__, str(exc)[:160])
