@@ -14,7 +14,6 @@ import sys
 from datetime import datetime, timezone
 from html import escape
 from pathlib import Path
-from urllib.parse import quote_plus
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -31,65 +30,6 @@ STATE_PATH = OUT_DIR / "state.json"
 INDEX_PATH = OUT_DIR / "index.json"
 MAX_BATCH = 3
 MIN_EDITORIAL_WORDS = 650
-
-AMAZON_ASSOCIATE_TAG = "hotr0e-20"
-
-
-def affiliate_search_query(topic: dict, article: dict) -> str:
-    source = " ".join([
-        str(topic.get("keyword") or ""),
-        str(topic.get("title") or ""),
-        str(article.get("title") or ""),
-        str(topic.get("niche") or ""),
-    ]).lower()
-    if re.search(r"input\s+lag|input\s+delay|tv\s+latency", source) and re.search(r"\b(tv|television)\b", source):
-        return "gaming TVs"
-    if re.search(r"\bgaming\s+monitor\b", source):
-        return "gaming monitors"
-    if re.search(r"\bmonitor\s+arm\b", source):
-        return "monitor arms"
-    if re.search(r"screen\s+glare|screen\s+reflection", source):
-        return "anti glare monitor filters"
-    if re.search(r"cable\s+management", source):
-        return "desk cable management accessories"
-    if re.search(r"desk\s+measur", source):
-        return "tape measures"
-    if re.search(r"kitchen|meal\s+prep", source):
-        return "kitchen food preparation tools"
-    if re.search(r"cleaning\s+suppl|cleaning\s+storage", source):
-        return "cleaning caddies and organizers"
-    if re.search(r"home\s+workout|home\s+fitness", source):
-        return "home workout mats and storage"
-
-    phrase = str(topic.get("keyword") or topic.get("title") or article.get("title") or "")
-    phrase = re.sub(
-        r"\b(?:how|to|what|why|when|where|is|are|does|do|can|should|the|a|an|and|or|for|of|in|on|with|without|guide|practical|review|honest|look|worth|it|buyers|comparing|compare|choosing|choose)\b",
-        " ",
-        phrase,
-        flags=re.I,
-    )
-    words = re.findall(r"[a-z0-9]+", phrase.lower())
-    unique = list(dict.fromkeys(word for word in words if len(word) > 2))
-    return " ".join(unique)[:80] or "home and lifestyle products"
-
-
-def affiliate_search_block(topic: dict, article: dict) -> str:
-    query = affiliate_search_query(topic, article)
-    href = "https://www.amazon.com/s?k=" + quote_plus(query) + "&tag=" + AMAZON_ASSOCIATE_TAG
-    link_text = escape(f"Browse {query} on Amazon")
-    return (
-        '<p class="disclosure affiliate-link-disclosure" role="note" style="font-size:13px;line-height:1.5;">'
-        'Disclosure: This article contains affiliate links. We may earn a commission if you purchase through these links, at no additional cost to you.</p>'
-        '<div class="ht-related-amazon-products" style="margin:24px 0;padding:14px 16px;'
-        'border:1px solid #e5e7eb;border-radius:8px;">'
-        '<p><em>As an Amazon Associate I earn from qualifying purchases.</em></p>'
-        '<p><strong>Related products:</strong> '
-        f'<a href="{escape(href, quote=True)}" target="_blank" rel="nofollow sponsored">'
-        f'{link_text}</a>.</p>'
-        '</div>'
-    )
-
-
 
 
 def _load_json(path: Path, default):
@@ -307,7 +247,6 @@ def render_html(article: dict, topic: dict | None = None) -> str:
         for item in faqs[:3]:
             parts.append(f'<h3 style="font-size:18px;">{escape(str(item.get("q") or ""))}</h3>')
             parts.append(f'<p style="margin:0 0 18px;">{escape(str(item.get("a") or ""))}</p>')
-    parts.append(affiliate_search_block(topic, article))
     if topic.get("cluster_id"):
         parts.append('<div class="related" data-related="1"></div>')
     parts.append("</div>")
@@ -318,7 +257,7 @@ def render_markdown(article: dict, topic: dict) -> str:
     lines = [
         "# " + article["title"], "",
         "> " + article.get("meta_description", ""), "",
-        "**Editorial guide — the related product search is relevant to this topic; no stock claim is made.**", "",
+        "**Editorial draft — publication is held until a directly relevant Amazon product ASIN and current availability are verified.**", "",
     ]
     lines.extend(article.get("intro", []))
     lines.append("")
@@ -334,14 +273,12 @@ def render_markdown(article: dict, topic: dict) -> str:
         lines.extend(["", "## Frequently Asked Questions", ""])
         for item in article["faq"][:3]:
             lines.extend(["**" + item["q"] + "**", "", item["a"], ""])
-    query = affiliate_search_query(topic, article)
-    affiliate_url = "https://www.amazon.com/s?k=" + quote_plus(query) + "&tag=" + AMAZON_ASSOCIATE_TAG
-    lines.extend(["", "## Related Products", "", f"[Browse {query} on Amazon]({affiliate_url})", "", "As an Amazon Associate I earn from qualifying purchases."])
     return "\n".join(lines).rstrip() + "\n"
 
 
 def _metadata(article: dict, topic: dict, provider: str, body: str) -> dict:
-    publishable = topic.get("publishable") is True
+    # Editorial-only guides are held until a specific product ASIN and fresh stock evidence are attached.
+    publishable = False
     default_label = str(topic.get("niche") or "general").title()
     labels = topic.get("labels") or ["Guides", default_label]
     cluster_id = str(topic.get("cluster_id") or slugify(f"{topic.get('niche') or 'general'}-{topic.get('keyword') or topic.get('slug')}", 56))
@@ -366,15 +303,16 @@ def _metadata(article: dict, topic: dict, provider: str, body: str) -> dict:
         "words": word_count(body),
         "items": [],
         "html_file": f"{topic['slug']}.html",
-        "layout_version": 5 if publishable else 0,
+        "layout_version": 0,
         "content_type": "editorial",
         "editorial_only": True,
         "product_links_verified": False,
         "stock_verification_required": False,
-        "review_required": not publishable,
-        "editorial_review_required": not publishable,
-        "draft": not publishable,
-        "publishable": publishable,
+        "review_required": True,
+        "editorial_review_required": True,
+        "draft": True,
+        "publishable": False,
+        "product_assignment_required": True,
         "hero_image": {"rights": "Original Honest Trove artwork", "license": "Original artwork"} if publishable else {},
     }
 
@@ -395,8 +333,7 @@ def generate_batch(count: int = 2) -> dict:
         try:
             article, provider = _generate_article(topic, cfg)
             body = render_html(article, topic)
-            affiliate_block = affiliate_search_block(topic, article)
-            link_check_body = body.replace("http://www.w3.org/2000/svg", "").replace(affiliate_block, "")
+            link_check_body = body.replace("http://www.w3.org/2000/svg", "")
             if re.search(r"<a\b|(?:https?://|www\.)", link_check_body, re.I):
                 raise ValueError(f"Editorial draft {topic['slug']} unexpectedly contains an unapproved hyperlink or URL.")
             if re.search(r"\b(?:Amazon|ASIN|in stock|out of stock|available now)\b", link_check_body, re.I):
@@ -405,15 +342,9 @@ def generate_batch(count: int = 2) -> dict:
                 raise ValueError(f"Editorial draft {topic['slug']} is below {MIN_EDITORIAL_WORDS} words.")
 
             meta = _metadata(article, topic, provider, body)
-            if topic.get("publishable") is True:
-                QUEUE_DIR.mkdir(parents=True, exist_ok=True)
-                (QUEUE_DIR / f"{topic['slug']}.html").write_text(body + "\n", encoding="utf-8")
-                (QUEUE_DIR / f"{topic['slug']}.md").write_text(render_markdown(article, topic), encoding="utf-8")
-                _write_json(QUEUE_DIR / f"{topic['slug']}.json", meta)
-            else:
-                (OUT_DIR / f"{topic['slug']}.html").write_text(body + "\n", encoding="utf-8")
-                (OUT_DIR / f"{topic['slug']}.md").write_text(render_markdown(article, topic), encoding="utf-8")
-                _write_json(OUT_DIR / f"{topic['slug']}.json", meta)
+            (OUT_DIR / f"{topic['slug']}.html").write_text(body + "\n", encoding="utf-8")
+            (OUT_DIR / f"{topic['slug']}.md").write_text(render_markdown(article, topic), encoding="utf-8")
+            _write_json(OUT_DIR / f"{topic['slug']}.json", meta)
             state.setdefault("generated_slugs", []).append(topic["slug"])
             state.setdefault("generated", []).append({
                 "slug": topic["slug"], "title": article["title"],
@@ -421,7 +352,7 @@ def generate_batch(count: int = 2) -> dict:
                 "created_at": datetime.now(timezone.utc).isoformat(),
             })
             created.append({"slug": topic["slug"], "title": article["title"], "words": meta["words"], "provider": provider})
-            destination = "publishable queue" if topic.get("publishable") is True else "editorial draft"
+            destination = "editorial draft pending verified product assignment"
             log.info("  %s saved: %s (%d words; %s)", destination, topic["slug"], meta["words"], provider)
 
         except Exception as exc:
@@ -429,8 +360,6 @@ def generate_batch(count: int = 2) -> dict:
             failures.append(failure)
             log.warning("  topic skipped without cancelling the batch: %s | %s", topic["slug"], failure["error"])
             continue
-    if any(topic.get("publishable") is True for topic in chosen):
-        queue_render.rebuild_index(cfg)
     _write_json(STATE_PATH, state)
     entries = []
     for path in sorted(OUT_DIR.glob("*.json")):
@@ -443,7 +372,7 @@ def generate_batch(count: int = 2) -> dict:
         "type": "editorial-drafts-and-publishable-guides",
         "count": len(entries),
         "posts": entries,
-        "publishing": "Only topics explicitly marked publishable are also written to the Blogger queue; other editorial drafts remain unpublished.",
+        "publishing": "All editorial drafts remain unpublished until a relevant specific Amazon product ASIN and fresh stock evidence are attached.",
     })
     return {"generated": len(created), "titles": created, "failures": failures}
 
