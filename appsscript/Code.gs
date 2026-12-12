@@ -380,7 +380,8 @@ function clusterPostMatches_(post, meta) {
   if (!terms.length) return false;
   var hits = 0;
   terms.forEach(function (term) { if (blob.indexOf(term) !== -1) hits++; });
-  return hits >= 1 && (!clusterLabel || labels.indexOf(clusterLabel.toLowerCase()) !== -1);
+  var niche = String(meta.niche || '').toLowerCase().trim();
+  return hits >= 1 && (!niche || labels.indexOf(niche) !== -1 || blob.indexOf(niche) !== -1);
 }
 
 function clusterRelatedBlock_(meta, targets) {
@@ -399,8 +400,9 @@ function clusterRelatedBlock_(meta, targets) {
 
 function appendClusterBlock_(html, block) {
   var value = String(html || '');
-  if (!block) return value.replace(/<div\b[^>]*\bdata-related=["']1["'][^>]*>\s*<\/div>/gi, '');
+  value = value.replace(/<div\b(?=[^>]*\bdata-related-cluster=["'][^"']+["'])[^>]*>[\s\S]*?<\/div\s*>/gi, '');
   var placeholder = /<div\b[^>]*\bdata-related=["']1["'][^>]*>\s*<\/div>/i;
+  if (!block) return value.replace(placeholder, '');
   if (placeholder.test(value)) return value.replace(placeholder, block);
   if (value.indexOf(block) !== -1) return value;
   var lastDiv = value.toLowerCase().lastIndexOf('</div>');
