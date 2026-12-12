@@ -3501,6 +3501,8 @@ function repairMissingAmazonAffiliateLinksFromVerifiedManifest() {
   }
 
   var summary = {
+    blogPostsScanned: 0,
+    manifestEntries: 0,
     scanned: 0,
     updated: 0,
     alreadyLinked: 0,
@@ -3540,6 +3542,8 @@ function repairMissingAmazonAffiliateLinksFromVerifiedManifest() {
       });
     });
 
+    summary.blogPostsScanned = posts.length;
+    summary.manifestEntries = manifest.products.length;
     var assignedAsins = {};
     manifest.products.forEach(function(product) {
       summary.scanned++;
@@ -3671,6 +3675,14 @@ function repairMissingAmazonAffiliateLinksFromVerifiedManifest() {
       }
     });
 
+    var remainingTitles = posts.filter(function(post) {
+      return !hasHonestTroveAmazonLink_(String(post.content || ''));
+    }).map(function(post) {
+      return String(post._easyLifeStatus || 'UNKNOWN') + ' | ' + String(post.title || '(untitled)');
+    });
+    summary.remainingWithoutSpecificProductLink = remainingTitles.length;
+    Logger.log('POSTS STILL WITHOUT A SPECIFIC AMAZON PRODUCT LINK (' +
+      remainingTitles.length + '): ' + JSON.stringify(remainingTitles));
     Logger.log('VERIFIED AFFILIATE REPAIR FINISHED: ' + JSON.stringify(summary));
     return summary;
   } finally {
