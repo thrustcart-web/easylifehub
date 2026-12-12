@@ -260,9 +260,10 @@ function ensureAffiliateDisclosures_(html) {
   return value;
 }
 
-function insertPost_(title, html, labels) {
+function insertPost_(title, html, labels, editorialOnly) {
+  var finalHtml = editorialOnly === true ? String(html || '') : ensureAffiliateDisclosures_(html);
   return bloggerCall_('POST', '/blogs/' + cfg('BLOG_ID') + '/posts',
-    { title: title, content: ensureAffiliateDisclosures_(html), labels: labels || [] });
+    { title: title, content: finalHtml, labels: labels || [] });
 }
 
 function updatePost_(postId, title, html, labels) {
@@ -334,21 +335,134 @@ function sanitizePostHtml_(html) {
     if (host === 'amazon.com' || /\.amazon\.com$/.test(host) || host === 'amzn.to' || host === 'amzn.com' || host === 'link.amazon') return full;
     var imageCredit = /\bdata-image-attribution\s*=\s*["']1["']/i.test(attrs || '');
     if (imageCredit && (host === 'commons.wikimedia.org' || host === 'creativecommons.org')) return full;
+    if (isInternalBlogHref_(href)) return full;
     return inner || '';
   });
 
   return value.trim();
 }
 
+function isInternalBlogHref_(href) {
+  var value = String(href || '').trim();
+  if (!/^https?:\/\//i.test(value)) return false;
+  var match = /^https?:\/\/([^\/?#]+)/i.exec(value);
+  var host = match ? match[1].toLowerCase().replace(/:\d+$/, '') : '';
+  var base = String(blogUrl_() || '').replace(/\/$/, '');
+  var baseMatch = /^https?:\/\/([^\/?#]+)/i.exec(base);
+  var ownHost = baseMatch ? baseMatch[1].toLowerCase() : '';
+  return !!host && (host === ownHost || host === 'honesttrove.com' || host === 'www.honesttrove.com');
+}
+
+function clusterLabelFor_(meta) {
+  return String(meta && meta.cluster_label || '').trim();
+}
+
+function clusterPostMatches_(post, meta) {
+  if (!post || !meta) return false;
+  var clusterLabel = clusterLabelFor_(meta);
+  var labels = (post.labels || []).map(function (x) { return String(x).toLowerCase(); });
+  if (clusterLabel && labels.indexOf(clusterLabel.toLowerCase()) !== -1) return true;
+
+  var blob = (String(post.title || '') + ' ' + String(post.content || ''))
+    .replace(/<[^>]*>/g, ' ').replace(/&nbsp;|&#160;/gi, ' ')
+    .replace(/&amp;/gi, '&').toLowerCase();
+  var clusterId = String(meta.cluster_id || '').toLowerCase();
+  if (clusterId === 'tv-input-lag') {
+    return /input\s+lag|input\s+delay|tv\s+latency|television\s+latency/i.test(blob) &&
+      (/\btv\b|television|gaming/i.test(blob));
+  }
+  if (clusterId.indexOf('dr-dennis-gross') !== -1) return /dr\.?\s+dennis gross/i.test(blob);
+  if (clusterId.indexOf('alastin') !== -1) return /\balastin\b/i.test(blob);
+
+  var terms = (meta.cluster_terms || []).map(function (x) {
+    return String(x || '').toLowerCase().trim();
+  }).filter(function (x) { return x.length >= 4; });
+  if (!terms.length) return false;
+  var hits = 0;
+  terms.forEach(function (term) { if (blob.indexOf(term) !== -1) hits++; });
+  return hits >= 1 && (!clusterLabel || labels.indexOf(clusterLabel.toLowerCase()) !== -1);
+}
+
+function clusterRelatedBlock_(meta, targets) {
+  var label = clusterLabelFor_(meta);
+  if (!label || !targets || !targets.length) return '';
+  var list = targets.map(function (item) {
+    if (!item || !item.url || !item.title || !isInternalBlogHref_(item.url)) return '';
+    return '<li><a href="' + imageHtmlEscape_(item.url) + '">' +
+      imageHtmlEscape_(item.title) + '</a></li>';
+  }).filter(Boolean);
+  if (!list.length) return '';
+  return '<div class="related" data-related-cluster="' + imageHtmlEscape_(String(meta.cluster_id || '')) + '">' +
+    '<h3>More guides about ' + imageHtmlEscape_(label) + '</h3><ul>' +
+    list.join('') + '</ul></div>';
+}
+
+function appendClusterBlock_(html, block) {
+  var value = String(html || '');
+  if (!block) return value.replace(/<div\b[^>]*\bdata-related=["']1["'][^>]*>\s*<\/div>/gi, '');
+  var placeholder = /<div\b[^>]*\bdata-related=["']1["'][^>]*>\s*<\/div>/i;
+  if (placeholder.test(value)) return value.replace(placeholder, block);
+  if (value.indexOf(block) !== -1) return value;
+  var lastDiv = value.toLowerCase().lastIndexOf('</div>');
+  if (lastDiv >= 0) return value.slice(0, lastDiv) + block + value.slice(lastDiv);
+  return value + block;
+}
+
 /**
- * Fill the empty <div class="related"> placeholder with live posts that share
- * this article's label. Done after insert (not before) so the article never
- * links to itself, and via PUT so the published body carries the links Google
- * needs to see the internal-link graph.
+ * Add a small, highly relevant cluster link block after publication. It links
+ * the new page to existing cluster pages and adds a reciprocal link from each
+ * matching page back to the new one. No unrelated same-category links are used.
  */
 function appendRelated_(post, meta, labels) {
-  Logger.log('Related-post links are disabled by the fixed article layout.');
-  return null;
+  if (!post || !post.id || !meta || !meta.cluster_id || !clusterLabelFor_(meta)) return null;
+  try {
+    var live = listBlogPostsByStatus_('LIVE');
+    var peers = live.filter(function (candidate) {
+      return String(candidate.id) !== String(post.id) && candidate.url &&
+        clusterPostMatches_(candidate, meta);
+    }).slice(0, 5);
+
+    var current = post;
+    if (!current.content) {
+      current = bloggerCall_('GET', '/blogs/' + cfg('BLOG_ID') + '/posts/' + post.id);
+    }
+    var outbound = clusterRelatedBlock_(meta, peers);
+    var updatedHtml = appendClusterBlock_(String(current.content || ''), outbound);
+    var newLabels = (labels || current.labels || []).slice();
+    var clusterLabel = clusterLabelFor_(meta);
+    if (newLabels.map(String).map(function (x) { return x.toLowerCase(); }).indexOf(clusterLabel.toLowerCase()) === -1) {
+      newLabels.push(clusterLabel);
+    }
+    if (updatedHtml !== String(current.content || '') ||
+        JSON.stringify(newLabels) !== JSON.stringify(current.labels || [])) {
+      bloggerCall_('PATCH', '/blogs/' + cfg('BLOG_ID') + '/posts/' + post.id,
+        { content: updatedHtml, labels: newLabels });
+    }
+
+    var reverseBlock = clusterRelatedBlock_(meta, [{ title: post.title, url: post.url }]);
+    peers.forEach(function (peer) {
+      try {
+        var before = String(peer.content || '');
+        if (before.indexOf(String(post.url)) !== -1) return;
+        var after = appendClusterBlock_(before, reverseBlock);
+        var peerLabels = (peer.labels || []).slice();
+        if (peerLabels.map(String).map(function (x) { return x.toLowerCase(); }).indexOf(clusterLabel.toLowerCase()) === -1) {
+          peerLabels.push(clusterLabel);
+        }
+        bloggerCall_('PATCH', '/blogs/' + cfg('BLOG_ID') + '/posts/' + peer.id,
+          { content: after, labels: peerLabels });
+        Logger.log('CLUSTER LINK ADDED: ' + peer.title + ' -> ' + post.title);
+        Utilities.sleep(250);
+      } catch (peerError) {
+        Logger.log('RECIPROCAL CLUSTER LINK FAILED: ' + peer.title + ' | ' + String(peerError).slice(0, 200));
+      }
+    });
+    Logger.log('CLUSTER LINKS: ' + post.title + ' -> ' + peers.length + ' related page(s); cluster=' + clusterLabel);
+    return { linked: peers.length, cluster: clusterLabel };
+  } catch (err) {
+    Logger.log('CLUSTER LINKING FAILED (publication remains intact): ' + String(err).slice(0, 300));
+    return null;
+  }
 }
 
 /**
