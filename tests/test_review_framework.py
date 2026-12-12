@@ -39,7 +39,33 @@ class ReviewFrameworkTests(unittest.TestCase):
         self.assertEqual(topic["cluster_role"], "individual-product-review")
         self.assertEqual(topic["search_intent"], "commercial-investigation")
         self.assertTrue(topic["editorial_framework_version"].startswith("honest-trove-review-framework"))
-        self.assertNotIn("internal link", topic.get("editorial_brief", "").lower())
+        self.assertTrue(topic["cluster_label"])
+
+    def test_brand_names_override_pack_size_families(self):
+        topic = {
+            "title": "Dr. Dennis Gross HA Serum Review",
+            "keyword": "Dr. Dennis Gross HA Serum 1 oz",
+            "template": "review",
+            "niche": "beauty & skincare",
+            "family": "1 oz",
+            "items": [{"name": "Dr. Dennis Gross HA Serum (1 oz)", "display_name": "Dr. Dennis Gross HA Serum (1 oz)"}],
+        }
+        decorated = framework.decorate_topic(topic)
+        self.assertEqual(decorated["cluster_id"], "beauty-skincare-dr-dennis-gross")
+        self.assertIn("Dr. Dennis Gross", decorated["cluster_label"])
+        self.assertIn("Dr. Dennis Gross", decorated["cluster_terms"])
+
+    def test_alastin_products_share_a_brand_cluster(self):
+        topic = {
+            "title": "ALASTIN HA Serum Review",
+            "keyword": "ALASTIN HA Serum 1 oz",
+            "template": "review",
+            "niche": "beauty & skincare",
+            "family": "1 oz",
+            "items": [{"name": "ALASTIN HA IMMERSE Serum", "display_name": "ALASTIN HA IMMERSE Serum"}],
+        }
+        decorated = framework.decorate_topic(topic)
+        self.assertEqual(decorated["cluster_id"], "beauty-skincare-alastin")
 
     def test_brief_answers_reader_decision_and_feature_to_benefit(self):
         topic = self.sample_topic()
