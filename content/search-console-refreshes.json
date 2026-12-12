@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "purpose": "A short, evidence-led Search Console refresh manifest. Refreshes only exact LIVE Blogger titles and preserves their existing post IDs and publication URLs.",
+  "refreshes": [
+    {
+      "match_title": "Does Input Lag Matter in A TV? An Honest Look",
+      "new_title": "TV Input Lag for Gaming: What It Is and How to Reduce Delay",
+      "slug": "review-tv-be4c016034ee",
+      "html_file": "review-tv-be4c016034ee.html",
+      "cluster_id": "tv-input-lag",
+      "cluster_label": "TV Input Lag",
+      "cluster_terms": [
+        "tv input lag",
+        "input lag on tv",
+        "tv input delay",
+        "tv latency",
+        "game mode",
+        "gaming"
+      ],
+      "labels": [
+        "Guides",
+        "Gaming",
+        "TV Input Lag"
+      ],
+      "reason": "Search Console showed multiple related TV input-lag queries; the former article mixed the query with an unrelated TV-stand product and contained unsupported model claims."
+    }
+  ]
+}
