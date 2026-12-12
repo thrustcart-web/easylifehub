@@ -953,7 +953,7 @@ function publishNext_(howMany) {
       isManualArticle_(meta) === preferManual &&
       meta.review_required !== true &&
       Number(meta.layout_version || 0) >= 4 &&
-      productLinksReady_(meta) &&
+      queuePostReady_(meta) &&
       !isPublished_(meta.slug) &&
       !isDraftedSlug_(meta.slug);
   });
@@ -965,7 +965,7 @@ function publishNext_(howMany) {
         isManualArticle_(meta) === fallbackIsManual &&
         meta.review_required !== true &&
         Number(meta.layout_version || 0) >= 4 &&
-        productLinksReady_(meta) &&
+        queuePostReady_(meta) &&
         !isPublished_(meta.slug) &&
         !isDraftedSlug_(meta.slug);
     });
@@ -1026,7 +1026,8 @@ function publishNext_(howMany) {
     if (meta.publish_next === true) {
       Logger.log('PINNED NEXT ARTICLE: publishing ahead of the normal manual/regular mix: ' + meta.slug);
     }
-    if (!productLinksReady_(meta)) {
+    var editorialOnly = isEditorialQueueArticle_(meta);
+    if (!editorialOnly && !productLinksReady_(meta)) {
       Logger.log('Skipping article: fresh Amazon in-stock verification is missing or expired: ' + meta.slug);
       continue;
     }
@@ -1041,8 +1042,13 @@ function publishNext_(howMany) {
     if (countPublishedToday_() >= maxPerDay) break;
 
     var html = fetchText_(cfg('RAW_BASE') + '/' + cfg('QUEUE_DIR') + '/' + meta.html_file);
-    if (!amazonButtonLayoutReady_(html, meta)) {
-      Logger.log('Skipping article: Amazon CTA button layout is missing or contains other links: ' + meta.slug);
+    var layoutReady = editorialOnly
+      ? editorialArticleLayoutReady_(html, meta)
+      : amazonButtonLayoutReady_(html, meta);
+    if (!layoutReady) {
+      Logger.log('Skipping article: ' + (editorialOnly
+        ? 'editorial layout/link validation failed: '
+        : 'Amazon CTA button layout is missing or contains other links: ') + meta.slug);
       continue;
     }
     var titleKey = normalizedArticleTitleKey_(meta.title || '');
@@ -1054,7 +1060,8 @@ function publishNext_(howMany) {
     var labels = (meta.labels || []).filter(Boolean);
 
     html = sanitizePostHtml_(html);
-    var post = insertPost_(meta.title, html, labels);
+    var post = insertPost_(meta.title, html, labels, editorialOnly);
+    appendRelated_(post, meta, labels);
     var manualArticle = isManualArticle_(meta);
 
     // bonuses - never allowed to break the publish itself
@@ -1417,14 +1424,15 @@ function createQueuePreviewDraft() {
     if (!slug || isPublished_(slug) || reserved[String(slug)] || isDraftedSlug_(slug)) continue;
     var item = posts.filter(function (p) { return p && p.slug === slug; })[0];
     if (!item || item.review_required === true ||
-        !productLinksReady_(item) || Number(item.layout_version || 0) < 4) continue;
+        !queuePostReady_(item) || Number(item.layout_version || 0) < 4) continue;
     var titleKey = normalizedArticleTitleKey_(item.title || '');
     if (titleKey && titles[titleKey]) {
       Logger.log('Skipping duplicate Blogger title: ' + item.title);
       continue;
     }
     var html = fetchText_(cfg('RAW_BASE') + '/' + cfg('QUEUE_DIR') + '/' + item.html_file);
-    if (!amazonButtonLayoutReady_(html, item)) continue;
+    var itemEditorial = isEditorialQueueArticle_(item);
+    if (!(itemEditorial ? editorialArticleLayoutReady_(html, item) : amazonButtonLayoutReady_(html, item))) continue;
     if (isDuplicateArticleContent_(html, item.title, blogPosts)) {
       Logger.log('Skipping duplicate Blogger article body: ' + item.title);
       continue;
@@ -1437,7 +1445,8 @@ function createQueuePreviewDraft() {
   if (!candidate) {
     throw new Error('No new, unique, approved article with fresh verified Amazon links is available for preview.');
   }
-  var html = sanitizePostHtml_(ensureAffiliateDisclosures_(candidateHtml));
+  var candidateEditorial = isEditorialQueueArticle_(candidate);
+  var html = sanitizePostHtml_(candidateEditorial ? candidateHtml : ensureAffiliateDisclosures_(candidateHtml));
   var draft = bloggerCall_('POST', '/blogs/' + cfg('BLOG_ID') + '/posts',
     { title: candidate.title, content: html, labels: (candidate.labels || []).filter(Boolean) },
     { isDraft: true });
