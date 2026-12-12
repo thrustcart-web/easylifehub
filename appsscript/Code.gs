@@ -1683,6 +1683,8 @@ function removeAmazonSearchAffiliateLinksFromAllPosts() {
       .concat(listBlogPostsByStatus_('DRAFT'));
     var updatedPosts = 0;
     var removedLinks = 0;
+    var postsWithProductLink = 0;
+    var postsWithoutProductLink = 0;
     var errors = 0;
 
     posts.forEach(function(post) {
@@ -1707,6 +1709,9 @@ function removeAmazonSearchAffiliateLinksFromAllPosts() {
         return full;
       });
 
+      if (hasHonestTroveAmazonLink_(after)) postsWithProductLink++;
+      else postsWithoutProductLink++;
+
       if (after === before) return;
       try {
         bloggerCall_('PATCH', '/blogs/' + cfg('BLOG_ID') + '/posts/' + post.id, { content: after });
@@ -1723,6 +1728,8 @@ function removeAmazonSearchAffiliateLinksFromAllPosts() {
       scanned: posts.length,
       updatedPosts: updatedPosts,
       searchLinksRemoved: removedLinks,
+      postsWithSpecificProductLink: postsWithProductLink,
+      postsWithoutSpecificProductLink: postsWithoutProductLink,
       errors: errors,
       finished: new Date().toISOString()
     };
