@@ -329,7 +329,8 @@ def generate_batch(count: int = 2) -> dict:
     for topic in chosen:
         article, provider = _generate_article(topic, cfg)
         body = render_html(article, topic)
-        if re.search(r"<a\b|(?:https?://|www\.)", body, re.I):
+        link_check_body = body.replace("http://www.w3.org/2000/svg", "")
+        if re.search(r"<a\b|(?:https?://|www\.)", link_check_body, re.I):
             raise ValueError(f"Editorial draft {topic['slug']} unexpectedly contains a hyperlink or URL.")
         if re.search(r"\b(?:Amazon|ASIN|in stock|out of stock|available now)\b", body, re.I):
             raise ValueError(f"Editorial draft {topic['slug']} contains marketplace or stock language.")
