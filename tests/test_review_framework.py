@@ -76,6 +76,45 @@ class ReviewFrameworkTests(unittest.TestCase):
         self.assertIn("what to check before buying", brief.lower())
         self.assertIn("3-5 useful FAQs", brief)
 
+    def test_fact_fidelity_rejects_unverified_product_name_and_numeric_spec(self):
+        topic = {
+            "title": "TV Input Lag Guide",
+            "keyword": "tv input lag",
+            "items": [{"name": "Generic TV", "display_name": "Generic TV", "verified_product_title": "Generic TV"}],
+        }
+        article = {
+            "title": "TV Input Lag Guide",
+            "intro": ["The JARHETUN TV stand supports 55 inches and adds built-in lighting."],
+            "sections": [],
+            "audience_fit": [],
+            "conclusion": [],
+            "faq": [],
+        }
+        problems = ai_writer.validate_topic_fidelity(article, topic)
+        self.assertTrue(any("unverified brand/model" in item for item in problems))
+        self.assertTrue(any("unverified numeric specification" in item for item in problems))
+
+    def test_fact_fidelity_accepts_supported_brand_and_spec(self):
+        topic = {
+            "title": "Northstar Desk Lamp Review",
+            "keyword": "Northstar Desk Lamp",
+            "items": [{
+                "name": "Northstar Desk Lamp Model NL200",
+                "display_name": "Northstar Desk Lamp",
+                "verified_product_title": "Northstar Desk Lamp Model NL200",
+                "notes": "The lamp is 12 inches tall and uses a USB-C connection.",
+            }],
+        }
+        article = {
+            "title": "Northstar Desk Lamp Review",
+            "intro": ["The Northstar Desk Lamp Model NL200 is 12 inches tall and uses USB-C."],
+            "sections": [],
+            "audience_fit": [],
+            "conclusion": [],
+            "faq": [],
+        }
+        self.assertEqual(ai_writer.validate_topic_fidelity(article, topic), [])
+
     def test_prompt_receives_framework_and_research_caveat(self):
         topic = self.sample_topic()
         topic["tavily_research_notes"] = [{
