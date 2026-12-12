@@ -3484,3 +3484,196 @@ function applySearchConsoleContentRefreshes() {
     lock.releaseLock();
   }
 }
+
+
+/**
+ * Restore direct Amazon product CTAs in existing posts from an audited manifest.
+ * Never creates search URLs, never guesses ASINs, and requires fresh explicit
+ * Amazon IN_STOCK evidence plus a title/product identity match.
+ *
+ * Run once after this Code.gs and content/affiliate-repair/live-repair-manifest.json
+ * are available on the Apps Script project / GitHub main branch.
+ */
+function repairMissingAmazonAffiliateLinksFromVerifiedManifest() {
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(5000)) {
+    throw new Error('Affiliate repair skipped: another Apps Script execution is running.');
+  }
+
+  var summary = {
+    scanned: 0,
+    updated: 0,
+    alreadyLinked: 0,
+    skippedNoExactArticle: 0,
+    skippedIdentityOrStock: 0,
+    skippedDuplicateAsin: 0,
+    errors: 0
+  };
+
+  try {
+    var repo = String(cfg('GITHUB_REPO', 'thrustcart-web/easylifehub')).trim();
+    var manifestUrl = 'https://raw.githubusercontent.com/' + repo +
+      '/main/content/affiliate-repair/live-repair-manifest.json';
+    var response = UrlFetchApp.fetch(manifestUrl, { muteHttpExceptions: true });
+    var httpCode = response.getResponseCode();
+    if (httpCode < 200 || httpCode >= 300) {
+      throw new Error('Could not read verified repair manifest. HTTP ' + httpCode);
+    }
+
+    var manifest = JSON.parse(response.getContentText());
+    if (!manifest || manifest.version !== 1 || !Array.isArray(manifest.products)) {
+      throw new Error('Affiliate repair manifest has an invalid structure.');
+    }
+
+    var posts = listBlogPostsByStatus_('LIVE')
+      .concat(listBlogPostsByStatus_('SCHEDULED'))
+      .concat(listBlogPostsByStatus_('DRAFT'));
+
+    // Reserve every ASIN already linked anywhere on the blog. A product can
+    // only be assigned once by this repair and cannot displace an existing CTA.
+    var usedAsins = {};
+    posts.forEach(function(post) {
+      String(post.content || '').replace(/<a\b([^>]*)>/gi, function(tag, attrs) {
+        var asin = amazonLinkAsin_(attrs);
+        if (asin) usedAsins[asin] = true;
+        return tag;
+      });
+    });
+
+    var assignedAsins = {};
+    manifest.products.forEach(function(product) {
+      summary.scanned++;
+
+      var asin = String(product && product.asin || '').trim().toUpperCase();
+      var targetKey = normalizedArticleTitleKey_(product && product.post_title || '');
+      if (!targetKey || !/^[A-Z0-9]{10}$/.test(asin)) {
+        summary.skippedIdentityOrStock++;
+        Logger.log('AFFILIATE REPAIR SKIPPED: invalid manifest row for ASIN ' + asin);
+        return;
+      }
+
+      var matches = posts.filter(function(post) {
+        return normalizedArticleTitleKey_(post.title || '') === targetKey;
+      });
+      if (!matches.length) {
+        summary.skippedNoExactArticle++;
+        Logger.log('AFFILIATE REPAIR TARGET NOT FOUND: ' + product.post_title);
+        return;
+      }
+
+      // Prefer the already-published post when a title exists in more than one status.
+      var post = matches[0];
+      var before = String(post.content || '');
+      if (hasHonestTroveAmazonLink_(before)) {
+        summary.alreadyLinked++;
+        return;
+      }
+
+      if (/https?:\/\/(?:www\.)?amazon\.com\/s(?:\/|\?)/i.test(before)) {
+        summary.errors++;
+        Logger.log('AFFILIATE REPAIR BLOCKED: search URL still exists in ' + post.title);
+        return;
+      }
+
+      var verifiedTitle = normalizedArticleTitleKey_(product.verified_product_title || '');
+      var observedTitle = normalizedArticleTitleKey_(product.observed_amazon_title || '');
+      var identityPhrase = normalizedArticleTitleKey_(product.identity_phrase || '');
+      var identityOk = false;
+
+      if (String(product.identity_mode || '') === 'exact_title') {
+        identityOk = !!verifiedTitle && verifiedTitle === observedTitle;
+      } else if (String(product.identity_mode || '') === 'brand_model') {
+        identityOk = !!identityPhrase &&
+          verifiedTitle.indexOf(identityPhrase) !== -1 &&
+          observedTitle.indexOf(identityPhrase) !== -1;
+      }
+
+      var item = {
+        asin: asin,
+        asin_verified: true,
+        stock_source: product.stock_source,
+        availability_type: product.availability_type,
+        stock_checked_at: Number(product.stock_checked_at || 0),
+        url: 'https://www.amazon.com/dp/' + asin + '?tag=hotr0e-20'
+      };
+
+      var requiredPhrase = normalizedArticleTitleKey_(product.required_phrase || '');
+      var searchablePost = normalizedArticleTitleKey_(
+        String(post.title || '') + ' ' + before
+      );
+      var articleMatchesProduct = !!requiredPhrase &&
+        searchablePost.indexOf(requiredPhrase) !== -1;
+
+      if (!identityOk || !articleMatchesProduct ||
+          !productItemStockReady_(item) ||
+          !amazonAffiliateUrlReady_(item.url, item)) {
+        summary.skippedIdentityOrStock++;
+        Logger.log('AFFILIATE REPAIR SKIPPED: product identity/article/stock check failed | ' +
+          post.title + ' | ASIN=' + asin);
+        return;
+      }
+
+      if (usedAsins[asin] || assignedAsins[asin]) {
+        summary.skippedDuplicateAsin++;
+        Logger.log('AFFILIATE REPAIR SKIPPED: ASIN already used elsewhere | ' +
+          post.title + ' | ASIN=' + asin);
+        return;
+      }
+
+      var url = item.url;
+      var anchor = '<a class="amazon-cta" data-owner="renderer" href="' + url +
+        '" rel="nofollow sponsored noopener" target="_blank">View on Amazon</a>';
+      var placeholderCount = 0;
+      var after = before.replace(
+        /<span\b([^>]*)>([\s\S]*?)<\/span\s*>/gi,
+        function(full, attrs, inner) {
+          if (!/\bclass\s*=\s*["'][^"']*\bamazon-unavailable\b[^"']*["']/i.test(attrs || '')) {
+            return full;
+          }
+          placeholderCount++;
+          return anchor;
+        }
+      );
+
+      if (!placeholderCount) {
+        var ctaGroup = '<div class="amazon-cta-group">' +
+          '<div class="amazon-cta-wrap" style="text-align:center;margin:28px 0;">' +
+          anchor + '</div></div>';
+        var finalHeading = /<h2\b[^>]*>\s*(?:Final Thoughts|Final Verdict|Conclusion|The Verdict|Bottom Line)\s*<\/h2\s*>/i;
+        if (finalHeading.test(after)) {
+          after = after.replace(finalHeading, ctaGroup + '$&');
+        } else {
+          after += ctaGroup;
+        }
+      }
+
+      after = ensureAffiliateDisclosures_(after);
+      if (!hasHonestTroveAmazonLink_(after) ||
+          /https?:\/\/(?:www\.)?amazon\.com\/s(?:\/|\?)/i.test(after)) {
+        summary.errors++;
+        Logger.log('AFFILIATE REPAIR VALIDATION FAILED: ' + post.title);
+        return;
+      }
+
+      try {
+        bloggerCall_('PATCH', '/blogs/' + cfg('BLOG_ID') + '/posts/' + post.id, {
+          content: after
+        });
+        summary.updated++;
+        usedAsins[asin] = true;
+        assignedAsins[asin] = true;
+        Logger.log('AFFILIATE PRODUCT LINK RESTORED: ' + post.title +
+          ' | ASIN=' + asin + ' | placeholders=' + placeholderCount);
+        Utilities.sleep(250);
+      } catch (err) {
+        summary.errors++;
+        Logger.log('AFFILIATE REPAIR ERROR: ' + post.title + ' | ' + err);
+      }
+    });
+
+    Logger.log('VERIFIED AFFILIATE REPAIR FINISHED: ' + JSON.stringify(summary));
+    return summary;
+  } finally {
+    lock.releaseLock();
+  }
+}
