@@ -3143,3 +3143,123 @@ function publishedArticleImageUpdateStatus() {
   Logger.log('Published image update: ' + JSON.stringify(result));
   return result;
 }
+
+
+/**
+ * Apply narrowly scoped, Search Console-led editorial refreshes to existing LIVE
+ * Blogger posts. The manifest supplies the replacement title/body/labels; the
+ * old HTML is backed up to GitHub before any Blogger update is attempted.
+ *
+ * Run once after deploying this Code.gs revision. Existing post IDs and URLs
+ * remain unchanged; only title, content, and labels are patched.
+ */
+function applySearchConsoleContentRefreshes() {
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(5000)) throw new Error('Search Console refresh skipped: another execution is running.');
+  try {
+    var manifest = fetchJson_(cfg('RAW_BASE') + '/content/search-console-refreshes.json');
+    var refreshes = manifest && manifest.refreshes;
+    if (!Array.isArray(refreshes) || !refreshes.length) {
+      Logger.log('No Search Console refresh targets are configured.');
+      return { total: 0, updated: 0, skipped: 0, errors: 0 };
+    }
+
+    var livePosts = listBlogPostsByStatus_('LIVE');
+    var updated = 0;
+    var skipped = 0;
+    var errors = 0;
+
+    refreshes.forEach(function (target) {
+      try {
+        var matchKey = normalizedArticleTitleKey_(target.match_title || '');
+        var matches = livePosts.filter(function (post) {
+          return normalizedArticleTitleKey_(post.title || '') === matchKey;
+        });
+        if (matches.length !== 1) {
+          skipped++;
+          Logger.log('SEARCH CONSOLE REFRESH SKIPPED: exact LIVE title matched ' + matches.length +
+            ' posts | ' + String(target.match_title || ''));
+          return;
+        }
+
+        var post = matches[0];
+        if (String(post.title || '') === String(target.new_title || '') &&
+            String(post.content || '').indexOf('TV input lag is the delay') !== -1) {
+          skipped++;
+          Logger.log('SEARCH CONSOLE REFRESH ALREADY APPLIED: ' + target.new_title);
+          return;
+        }
+
+        var metaPath = cfg('RAW_BASE') + '/content/queue/' + String(target.slug || '') + '.json';
+        var meta = fetchJson_(metaPath);
+        if (!meta || String(meta.slug || '') !== String(target.slug || '') ||
+            meta.content_type !== 'editorial' || meta.editorial_only !== true ||
+            Number(meta.layout_version || 0) < 5 || !Array.isArray(meta.items) || meta.items.length !== 0) {
+          throw new Error('Queue metadata is not a product-free editorial refresh for this slug.');
+        }
+
+        var html = fetchText_(cfg('RAW_BASE') + '/content/queue/' + String(target.html_file || ''));
+        var validationMeta = JSON.parse(JSON.stringify(meta));
+        validationMeta.publishable = true;
+        validationMeta.review_required = false;
+        validationMeta.editorial_review_required = false;
+        if (!editorialArticleLayoutReady_(html, validationMeta)) {
+          throw new Error('Replacement editorial HTML failed safety/layout validation.');
+        }
+
+        var labels = (target.labels || meta.labels || []).filter(Boolean);
+        var clusterLabel = String(target.cluster_label || meta.cluster_label || '').trim();
+        if (clusterLabel && labels.map(String).map(function (x) { return x.toLowerCase(); }).indexOf(clusterLabel.toLowerCase()) === -1) {
+          labels.push(clusterLabel);
+        }
+
+        var backupPath = 'content/search-console-backups/' +
+          Utilities.formatDate(new Date(), 'UTC', 'yyyyMMdd-HHmmss') + '-' +
+          String(post.id) + '.json';
+        enhancementGitHubPutJson_(backupPath, {
+          post_id: String(post.id),
+          old_title: String(post.title || ''),
+          old_url: String(post.url || ''),
+          old_labels: post.labels || [],
+          old_content: String(post.content || ''),
+          captured_at: new Date().toISOString(),
+          refresh_slug: String(target.slug || ''),
+          reason: String(target.reason || 'Search Console intent refresh')
+        }, 'backup: preserve original Blogger article before Search Console refresh');
+
+        var revisedHtml = sanitizePostHtml_(html);
+        var updatedPost = bloggerCall_('PATCH', '/blogs/' + cfg('BLOG_ID') + '/posts/' + post.id, {
+          title: String(target.new_title || meta.title || post.title),
+          content: revisedHtml,
+          labels: labels
+        });
+        updated++;
+        Logger.log('SEARCH CONSOLE ARTICLE REFRESHED: ' + String(post.title) +
+          ' -> ' + String(target.new_title || meta.title) +
+          ' | preserved URL=' + String(post.url || '') +
+          ' | backup=' + backupPath);
+
+        var relatedMeta = JSON.parse(JSON.stringify(meta));
+        relatedMeta.cluster_id = String(target.cluster_id || meta.cluster_id || '');
+        relatedMeta.cluster_label = clusterLabel;
+        relatedMeta.cluster_terms = target.cluster_terms || meta.cluster_terms || [];
+        appendRelated_(updatedPost && updatedPost.id ? updatedPost : post, relatedMeta, labels);
+        Utilities.sleep(350);
+      } catch (targetError) {
+        errors++;
+        Logger.log('SEARCH CONSOLE REFRESH FAILED: ' + String(target.match_title || '') +
+          ' | ' + String(targetError).slice(0, 350));
+      }
+    });
+
+    P.setProperty('SEARCH_CONSOLE_REFRESH_LAST_DONE', new Date().toISOString());
+    P.setProperty('SEARCH_CONSOLE_REFRESH_LAST_RESULT', JSON.stringify({
+      total: refreshes.length, updated: updated, skipped: skipped, errors: errors
+    }));
+    Logger.log('SEARCH CONSOLE REFRESH FINISHED: total=' + refreshes.length +
+      ', updated=' + updated + ', skipped=' + skipped + ', errors=' + errors);
+    return { total: refreshes.length, updated: updated, skipped: skipped, errors: errors };
+  } finally {
+    lock.releaseLock();
+  }
+}
