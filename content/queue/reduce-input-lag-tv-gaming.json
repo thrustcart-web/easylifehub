@@ -1,0 +1,64 @@
+{
+  "slug": "reduce-input-lag-tv-gaming",
+  "title": "How to Reduce Input Lag on a TV for Gaming",
+  "meta_description": "A practical order for reducing TV input lag in gaming: Game Mode, ALLM support, HDMI input, refresh rate and picture processing.",
+  "template": "editorial",
+  "niche": "gaming",
+  "keyword": "how to reduce input lag on tv",
+  "cluster_id": "tv-input-lag",
+  "cluster_name": "Gaming | TV Input Lag",
+  "cluster_label": "TV Input Lag",
+  "cluster_terms": [
+    "tv input lag",
+    "input lag on tv",
+    "tv input delay",
+    "tv latency",
+    "game mode",
+    "gaming"
+  ],
+  "target_queries": [
+    "how to reduce input lag on tv",
+    "input delay tv gaming",
+    "how to turn on game mode on tv"
+  ],
+  "cluster_role": "informational-supporting-guide",
+  "search_intent": "informational",
+  "editorial_framework_version": "honest-trove-search-intent-v1",
+  "research_sources": [
+    {
+      "source_domain": "rtings.com",
+      "source_title": "Our TV Input Tests: Input Lag",
+      "source_url": "https://www.rtings.com/tv/tests/inputs/input-lag"
+    },
+    {
+      "source_domain": "sony.com",
+      "source_title": "How to reduce input lag when using the Game setting",
+      "source_url": "https://www.sony.com/electronics/support/televisions-projectors-lcd-tvs/fd-285/articles/00160270"
+    },
+    {
+      "source_domain": "lg.com",
+      "source_title": "How to enable ALLM and Game Optimizer",
+      "source_url": "https://www.lg.com/us/support/help-library/lg-tv-how-to-enable-allm-automatic-low-latency-mode-game-optimizer-and-game-dashboard-CT10000030-20154860259552"
+    }
+  ],
+  "research_note_count": 3,
+  "faq_count": 4,
+  "items": [],
+  "html_file": "reduce-input-lag-tv-gaming.html",
+  "layout_version": 5,
+  "content_type": "editorial",
+  "editorial_only": true,
+  "product_links_verified": false,
+  "stock_verification_required": false,
+  "review_required": false,
+  "editorial_review_required": false,
+  "draft": false,
+  "publishable": true,
+  "selection_priority": 9999,
+  "publish_next": true,
+  "hero_image": {
+    "rights": "Original Honest Trove artwork",
+    "license": "Original artwork"
+  },
+  "words": 1241
+}

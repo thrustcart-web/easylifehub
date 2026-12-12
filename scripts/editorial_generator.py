@@ -326,37 +326,44 @@ def generate_batch(count: int = 2) -> dict:
 
     cfg = load_config()
     created = []
+    failures = []
     for topic in chosen:
-        article, provider = _generate_article(topic, cfg)
-        body = render_html(article, topic)
-        link_check_body = body.replace("http://www.w3.org/2000/svg", "")
-        if re.search(r"<a\b|(?:https?://|www\.)", link_check_body, re.I):
-            raise ValueError(f"Editorial draft {topic['slug']} unexpectedly contains a hyperlink or URL.")
-        if re.search(r"\b(?:Amazon|ASIN|in stock|out of stock|available now)\b", body, re.I):
-            raise ValueError(f"Editorial draft {topic['slug']} contains marketplace or stock language.")
-        if word_count(body) < MIN_EDITORIAL_WORDS:
-            raise ValueError(f"Editorial draft {topic['slug']} is below {MIN_EDITORIAL_WORDS} words.")
+        try:
+            article, provider = _generate_article(topic, cfg)
+            body = render_html(article, topic)
+            link_check_body = body.replace("http://www.w3.org/2000/svg", "")
+            if re.search(r"<a\b|(?:https?://|www\.)", link_check_body, re.I):
+                raise ValueError(f"Editorial draft {topic['slug']} unexpectedly contains a hyperlink or URL.")
+            if re.search(r"\b(?:Amazon|ASIN|in stock|out of stock|available now)\b", body, re.I):
+                raise ValueError(f"Editorial draft {topic['slug']} contains marketplace or stock language.")
+            if word_count(body) < MIN_EDITORIAL_WORDS:
+                raise ValueError(f"Editorial draft {topic['slug']} is below {MIN_EDITORIAL_WORDS} words.")
 
-        meta = _metadata(article, topic, provider, body)
-        if topic.get("publishable") is True:
-            QUEUE_DIR.mkdir(parents=True, exist_ok=True)
-            (QUEUE_DIR / f"{topic['slug']}.html").write_text(body + "\n", encoding="utf-8")
-            (QUEUE_DIR / f"{topic['slug']}.md").write_text(render_markdown(article, topic), encoding="utf-8")
-            _write_json(QUEUE_DIR / f"{topic['slug']}.json", meta)
-        else:
-            (OUT_DIR / f"{topic['slug']}.html").write_text(body + "\n", encoding="utf-8")
-            (OUT_DIR / f"{topic['slug']}.md").write_text(render_markdown(article, topic), encoding="utf-8")
-            _write_json(OUT_DIR / f"{topic['slug']}.json", meta)
-        state.setdefault("generated_slugs", []).append(topic["slug"])
-        state.setdefault("generated", []).append({
-            "slug": topic["slug"], "title": article["title"],
-            "provider": provider, "words": meta["words"],
-            "created_at": datetime.now(timezone.utc).isoformat(),
-        })
-        created.append({"slug": topic["slug"], "title": article["title"], "words": meta["words"], "provider": provider})
-        destination = "publishable queue" if topic.get("publishable") is True else "editorial draft"
-        log.info("  %s saved: %s (%d words; %s)", destination, topic["slug"], meta["words"], provider)
+            meta = _metadata(article, topic, provider, body)
+            if topic.get("publishable") is True:
+                QUEUE_DIR.mkdir(parents=True, exist_ok=True)
+                (QUEUE_DIR / f"{topic['slug']}.html").write_text(body + "\n", encoding="utf-8")
+                (QUEUE_DIR / f"{topic['slug']}.md").write_text(render_markdown(article, topic), encoding="utf-8")
+                _write_json(QUEUE_DIR / f"{topic['slug']}.json", meta)
+            else:
+                (OUT_DIR / f"{topic['slug']}.html").write_text(body + "\n", encoding="utf-8")
+                (OUT_DIR / f"{topic['slug']}.md").write_text(render_markdown(article, topic), encoding="utf-8")
+                _write_json(OUT_DIR / f"{topic['slug']}.json", meta)
+            state.setdefault("generated_slugs", []).append(topic["slug"])
+            state.setdefault("generated", []).append({
+                "slug": topic["slug"], "title": article["title"],
+                "provider": provider, "words": meta["words"],
+                "created_at": datetime.now(timezone.utc).isoformat(),
+            })
+            created.append({"slug": topic["slug"], "title": article["title"], "words": meta["words"], "provider": provider})
+            destination = "publishable queue" if topic.get("publishable") is True else "editorial draft"
+            log.info("  %s saved: %s (%d words; %s)", destination, topic["slug"], meta["words"], provider)
 
+        except Exception as exc:
+            failure = {"slug": topic["slug"], "error": f"{type(exc).__name__}: {str(exc)[:240]}"}
+            failures.append(failure)
+            log.warning("  topic skipped without cancelling the batch: %s | %s", topic["slug"], failure["error"])
+            continue
     if any(topic.get("publishable") is True for topic in chosen):
         queue_render.rebuild_index(cfg)
     _write_json(STATE_PATH, state)
@@ -373,7 +380,7 @@ def generate_batch(count: int = 2) -> dict:
         "posts": entries,
         "publishing": "Only topics explicitly marked publishable are also written to the Blogger queue; other editorial drafts remain unpublished.",
     })
-    return {"generated": len(created), "titles": created}
+    return {"generated": len(created), "titles": created, "failures": failures}
 
 
 def main() -> int:

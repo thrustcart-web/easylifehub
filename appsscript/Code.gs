@@ -335,11 +335,24 @@ function sanitizePostHtml_(html) {
     if (host === 'amazon.com' || /\.amazon\.com$/.test(host) || host === 'amzn.to' || host === 'amzn.com' || host === 'link.amazon') return full;
     var imageCredit = /\bdata-image-attribution\s*=\s*["']1["']/i.test(attrs || '');
     if (imageCredit && (host === 'commons.wikimedia.org' || host === 'creativecommons.org')) return full;
+    var editorialSource = /\bdata-ht-source\s*=\s*["']1["']/i.test(attrs || '');
+    if (editorialSource && isApprovedEditorialSourceHref_(href)) return full;
     if (isInternalBlogHref_(href)) return full;
     return inner || '';
   });
 
   return value.trim();
+}
+
+function isApprovedEditorialSourceHref_(href) {
+  var value = String(href || '').trim();
+  if (!/^https:\/\//i.test(value)) return false;
+  var match = /^https:\/\/([^\/?#]+)/i.exec(value);
+  var host = match ? match[1].toLowerCase().replace(/:\d+$/, '') : '';
+  return host === 'rtings.com' || host === 'www.rtings.com' ||
+    host === 'sony.com' || host === 'www.sony.com' ||
+    host === 'lg.com' || host === 'www.lg.com' ||
+    host === 'support.lg.com';
 }
 
 function isInternalBlogHref_(href) {
@@ -697,7 +710,8 @@ function editorialArticleLayoutReady_(html, meta) {
   value.replace(/<a\b([^>]*)>/gi, function (tag, attrs) {
     var hrefMatch = /\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(attrs || '');
     var href = hrefMatch ? String(hrefMatch[1] || hrefMatch[2] || hrefMatch[3] || '').replace(/&amp;/gi, '&') : '';
-    if (!isInternalBlogHref_(href)) valid = false;
+    var markedSource = /\bdata-ht-source\s*=\s*["']1["']/i.test(attrs || '');
+    if (!isInternalBlogHref_(href) && !(markedSource && isApprovedEditorialSourceHref_(href))) valid = false;
     return tag;
   });
   if (!valid) return false;
@@ -2342,7 +2356,10 @@ function enhancementSameAmazonLinks_(before, after) {
     var marked = /\bdata-image-attribution\s*=\s*["']1["']/i.test(attrs || '');
     var hostMatch = /^https?:\/\/([^\/?#]+)/i.exec(href);
     var host = hostMatch ? hostMatch[1].toLowerCase().replace(/:\d+$/, '') : '';
-    if (!(marked && (host === 'commons.wikimedia.org' || host === 'creativecommons.org'))) {
+    var markedSource = /\bdata-ht-source\s*=\s*["']1["']/i.test(attrs || '');
+    if (!(marked && (host === 'commons.wikimedia.org' || host === 'creativecommons.org')) &&
+        !(markedSource && isApprovedEditorialSourceHref_(href)) &&
+        !isInternalBlogHref_(href)) {
       allAnchorsAreAllowed = false;
     }
     return tag;
@@ -3191,6 +3208,35 @@ function publishedArticleImageUpdateStatus() {
 }
 
 
+function extractRendererAmazonCtas_(html) {
+  var anchors = [];
+  String(html || '').replace(/<a\b([^>]*)>([\s\S]*?)<\/a\s*>/gi, function (full, attrs) {
+    var classes = /\bclass\s*=\s*["']([^"']*)["']/i.exec(attrs || '');
+    var owner = /\bdata-owner\s*=\s*["']renderer["']/i.test(attrs || '');
+    var hm = /\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(attrs || '');
+    var href = hm ? String(hm[1] || hm[2] || hm[3] || '').replace(/&amp;/gi, '&') : '';
+    var valid = /^https:\/\/(?:www\.)?amazon\.com\/dp\/[A-Z0-9]{10}(?:[?#]|$)/i.test(href) &&
+      /[?&]tag=hotr0e-20(?:&|$)/i.test(href);
+    if (classes && classes[1].split(/\s+/).indexOf('amazon-cta') !== -1 && owner && valid) anchors.push(full);
+    return full;
+  });
+  return anchors;
+}
+function preserveSearchConsoleAmazonCtas_(newHtml, oldHtml) {
+  var anchors = extractRendererAmazonCtas_(oldHtml), value = String(newHtml || '');
+  if (!anchors.length) return value;
+  if (/\bclass=["'][^"']*\bamazon-cta\b/i.test(value)) throw new Error('Replacement unexpectedly contains an Amazon CTA.');
+  function wrap(a) { return affiliateLinkDisclosureHtml_() + '<div class="amazon-cta-wrap" style="text-align:center;margin:28px 0;">' + a + '</div>'; }
+  var positions = [], re = /<h2\b/gi, m;
+  while ((m = re.exec(value)) !== null) positions.push(m.index);
+  var at = positions.length >= 4 ? positions[3] : (positions.length >= 2 ? positions[1] : -1);
+  var first = wrap(anchors[0]);
+  if (at >= 0) value = value.slice(0, at) + first + value.slice(at);
+  else { var close = value.indexOf('</div>'); value = close >= 0 ? value.slice(0,close)+first+value.slice(close) : first+value; }
+  if (anchors.length > 1) { var tail=anchors.slice(1).map(wrap).join(''), last=value.toLowerCase().lastIndexOf('</div>'); value=last>=0?value.slice(0,last)+tail+value.slice(last):value+tail; }
+  return value;
+}
+
 /**
  * Apply narrowly scoped, Search Console-led editorial refreshes to existing LIVE
  * Blogger posts. The manifest supplies the replacement title/body/labels; the
@@ -3274,6 +3320,10 @@ function applySearchConsoleContentRefreshes() {
         }, 'backup: preserve original Blogger article before Search Console refresh');
 
         var revisedHtml = sanitizePostHtml_(html);
+        revisedHtml = preserveSearchConsoleAmazonCtas_(revisedHtml, String(post.content || ''));
+        if (!enhancementSameAmazonLinks_(String(post.content || ''), revisedHtml)) {
+          throw new Error('Search Console refresh would change or remove an existing Amazon link.');
+        }
         var updatedPost = bloggerCall_('PATCH', '/blogs/' + cfg('BLOG_ID') + '/posts/' + post.id, {
           title: String(target.new_title || meta.title || post.title),
           content: revisedHtml,
