@@ -38,7 +38,7 @@ class Affiliate:
         self.base, self.country, self.currency = MARKETPLACES.get(self.market, MARKETPLACES["com"])
         self.rel = aff.get("link_rel", "nofollow sponsored noopener")
         self.disclosure = aff.get("disclosure", "")
-        self.use_search = bool(aff.get("use_search_links_when_no_asin", True))
+        self.use_search = False  # Search-result affiliate links are prohibited site-wide.
         if not self.tag or self.tag.startswith("YOURTAG"):
             log.warning("Affiliate tag not configured yet - links will be built without ?tag=")
 
