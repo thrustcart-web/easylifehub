@@ -1,0 +1,1195 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2026-12-13",
+  "created_at": "2026-12-13T18:01:05.138229+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 98,
+  "unique_products_found": 90,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 0,
+  "external_out_of_stock_signals": 0,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B086WH19WH",
+      "product_name": "View Heat Gun on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Power Tools for Curved Cuts: 3 Picks, Ranked by What Matters",
+          "url": "https://www.honesttrove.com/2026/11/best-power-tools-for-curved-cuts-3.html",
+          "published": "2026-11-23T05:26:04.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Best Heat Guns 2026 [watch before you buy]",
+          "url": "https://www.youtube.com/watch?v=B2_BSKpRA-Q",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Heat Guns 2026 [watch before you buy] Affiliate Disclosure: The ReeviewLab is part of the Amazon Services LLC Associates Program. As an Amazon Associate, I earn from qualifying purchases made through affiliate links. Your engagement with these links enables us to continue producing content that assists in your decision-making process. Thanks a lot for watching, if you are any questions feel free to ask in the "
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        }
+      ]
+    },
+    {
+      "asin": "B087767KNW",
+      "product_name": "Soldering Iron",
+      "verified_product_title": "Soldering Iron Kit, 60W Soldering Iron with 5pc Interchangeable Tips, 10-in-1 Adjustable Temperature Solder Welding Tools, Fast Heating, Electronic Repair, 110V",
+      "posts": [
+        {
+          "title": "Soldering Iron Review: What I Would Check Before Buying",
+          "url": "https://www.honesttrove.com/2026/11/soldering-iron-review-what-i-would.html",
+          "published": "2026-11-25T01:26:01.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "bestrevie.ws",
+          "title": "Amazon.com: Soldering Iron Kit, 60W Soldering Iron with 5pc Interchangeable Tips, 10-in-1 Adjustable Temperature Solder Welding Tools, Fast Heating, Electronic Repair, 110V : Tools & Home Improvement",
+          "url": "https://bestrevie.ws/B087767KNW/c99996cf6d37806b8f452d5fc032a87cdeffc578-MDkyMDI2?lid=126031",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "This product is compatible with outlets that support 110 volts and might require a converter when used outside of the United States. WARNING:Cancer and Reproductive Harm-www.P65Warnings.ca.gov. This soldering iron can accurately adjust the temperature and a flexible temperature range of 200℃-450℃/ 392°F-842°F. The four ventilation holes on the solder tip provide better heat dissipation than others. What's in the box?"
+        },
+        {
+          "domain": "weapongenetics.com",
+          "title": "12 Best Soldering Gun Kits for 2026",
+          "url": "https://weapongenetics.com/best-soldering-gun-kit",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 12 Best Soldering Gun Kits for 2026 ## 60W Soldering Iron Kit with 10-in-1 Tips, Adjustable Temp, 110V Soldering Iron Kit, 60W Soldering Iron with 5pc... Soldering Iron Kit, 60W Soldering Iron with 5pc... * 【Professional Function Design】This 60w 110v pencil-type soldering iron... * 【Heats Up Quickly & Heat Dissipation Efficiently 】Our soldering iron adopts... * 【Must-Have Soldering Iron Kit】Kit Includes soldering i"
+        },
+        {
+          "domain": "www.newegg.com",
+          "title": "Soldering Iron Kit, 60W Soldering Iron with 5pc Interchangeable Tips, 10-in-1 Adjustable Temperature Solder Welding Tools, Fast Heating, Electronic Repair, 110V - Newegg.com",
+          "url": "https://www.newegg.com/p/0J6-04NJ-00434",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "MINGQ Soldering Iron Kit is a big help in your soldering needs. Pencil style irons that is easy to use and and suitable for hobbiest use. With this multifunctional tool kit, you can repairing various electronics and circuit board, like welding, jewelry, guitar, watches, wiring, mobile device, computers hardware, small electronic work, TV capacitors or accessories, trinkets of children, crafts and more. [...] Learning"
+        },
+        {
+          "domain": "top5best.com",
+          "title": "Top 5 Best Soldering Iron Kit (Trusted Compilation) of 2026",
+          "url": "https://top5best.com/soldering-iron-kit",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Soldering Iron Kit (Trusted Compilation) ## What We Like: Soldering Iron Kit, 60W Soldering Iron with Interchangeable Iron Tips, 10 in 1 Adjustable Temperature Soldering Welding Iron Kit for any Hobby Enthusiast 110V US Plug ### Show More ▼ Compact yet capable, this 60W soldering iron kit covers a wide range of electronics tasks with 10 interchangeable tips and adjustable temperature from 200-450°C. Fast"
+        }
+      ]
+    },
+    {
+      "asin": "B08DG3GT9F",
+      "product_name": "Record Cleaning Kit",
+      "verified_product_title": "EVEO Vinyl Record Cleaning Kit - 4-in-1 Premium Vinyl Record Cleaner & Vinyl Cleaning Kit with Velvet Brush, Vinyl Cleaner Liquid, Duster & Turntable Stylus Gel",
+      "posts": [
+        {
+          "title": "Record Cleaning Kit for Beginners: An Honest Buying Guide",
+          "url": "https://www.honesttrove.com/2026/11/record-cleaning-kit-for-beginners.html",
+          "published": "2026-11-21T07:23:21.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Vinyl Cleaning Kit: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/vinyl-cleaning-kit",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Best Selling Vinyl Cleaning Kit: See Top Product Rankings by Sales Volume & Market Trends ## Top Selling Vinyl Cleaning Kit 3 EVEO Vinyl Record Cleaning Kit - 4-in-1 Premium Vinyl Record Cleaner & Vinyl Cleaning Kit with Velvet Brush, Vinyl Cleaner Liquid, Duster & Turntable Stylus Gel B08DG3GT9F $19.99 ★4.7 (14.5K) EVEO Vinyl Record Cleaning Kit - 4-in-1 Premium Vinyl Record Cleaner & Vinyl Cleaning Kit with Velve"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Vinyl Record Cleaner Kit: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/vinyl-record-cleaner-kit",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Best Selling Vinyl Record Cleaner Kit: See Top Product Rankings by Sales Volume & Market Trends ## Top Selling Vinyl Record Cleaner Kit 3 EVEO Vinyl Record Cleaning Kit - 4-in-1 Premium Vinyl Record Cleaner & Vinyl Cleaning Kit with Velvet Brush, Vinyl Cleaner Liquid, Duster & Turntable Stylus Gel B08DG3GT9F $19.99 ★4.7 (14.5K) EVEO Vinyl Record Cleaning Kit - 4-in-1 Premium Vinyl Record Cleaner & Vinyl Cleaning Ki"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Spin Clean Vinyl Record Cleaner: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/spin-clean-vinyl-record-cleaner",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Best Selling Spin Clean Vinyl Record Cleaner: See Top Product Rankings by Sales Volume & Market Trends ## Top Selling Spin Clean Vinyl Record Cleaner 25.2K Reviews 2 EVEO Vinyl Record Cleaning Kit - 4-in-1 Premium Vinyl Record Cleaner & Vinyl Cleaning Kit with Velvet Brush, Vinyl Cleaner Liquid, Duster & Turntable Stylus Gel B08DG3GT9F $19.99 ★4.7 (14.5K) EVEO Vinyl Record Cleaning Kit - 4-in-1 Premium Vinyl Record"
+        },
+        {
+          "domain": "www.shuttergroove.com",
+          "title": "10 Best Vinyl Record Cleaning Kits 2026 For Cleaner Sound",
+          "url": "https://www.shuttergroove.com/reviews/hi-fi/best-vinyl-record-cleaning-kits",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Eveo Vinyl Record Cleaning Kit EVEO Vinyl Record Cleaning Kit - 4-in-1 Premium Vinyl Record Cleaner & Vinyl Cleaning Kit with Velvet Brush, Vinyl Cleaner Liquid, Duster & Turntable Stylus Gel EVEO Vinyl Record Cleaning Kit - 4-in-1 Premium Vinyl Record Cleaner & Vinyl Cleaning Kit with Velvet Brush, Vinyl Cleaner Liquid, Duster & Turntable Stylus Gel [...] - The Only Vinyl Cleaning Kit You'll Ever Need: extreme car"
+        },
+        {
+          "domain": "www.thedealreview.co",
+          "title": "Top 10 Vinyl Record Cleaning Kits and Tools (2026)",
+          "url": "https://www.thedealreview.co/post/top-10-vinyl-record-cleaning-kits-and-tools-2026",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 10 Vinyl Record Cleaning Kits and Tools (2026) ## ⭐ Top Pick: Big Fudge record cleaning kit The anti-static, ultra-soft velvet brush and XL cleaning liquid handle dust, dirt, and fingerprints without risking scratches. A dedicated stylus brush helps keep the needle clear of particles so playback stays crisp. The included storage pouch keeps the essentials together, whether you’re cleaning by the turntable or on"
+        },
+        {
+          "domain": "eveo.store",
+          "title": "4-in-1 Premium Vinyl Record Cleaning Kit with Brush & Fluid | EVEO – EVEO TV",
+          "url": "https://eveo.store/products/4-1-vinyl-record-cleaning-kit",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 4-in-1 Premium Vinyl Record Cleaning Kit ## Preserve the Sound. Maintain the Groove. Trust EVEO 4-in-1 Vinyl Record Cleaning Kit. The EVEO Sound Lab 4-in-1 Vinyl Cleaning Kit is your complete solution for deep yet gentle vinyl maintenance. Housed in a sleek, protective black box, the kit includes a high-density velvet brush for surface dust, a precision stylus gel for needle care, a soft detail brush for delicate g"
+        },
+        {
+          "domain": "deadsetlive.com",
+          "title": "15 Best Record Cleaning Solution Kit Premiums for 2026 - Dead Set Live",
+          "url": "https://deadsetlive.com/vetted/best-record-cleaning-solution-kit-premium",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 15 Best Record Cleaning Solution Kit Premiums for 2026 ## Our Top Record Cleaning Solution Kit Picks | EVEO 4-in-1 Vinyl Record Cleaning Kit | Professional Grade | Included Tools: Velvet brush, vinyl cleaner liquid, stylus gel, stylus brush | Size/Volume: 50 ml (approx. 1.7 oz) | Compatibility: All vinyl types | VIEW LATEST PRICE | See Our Full Breakdown |"
+        }
+      ]
+    },
+    {
+      "asin": "B08GP6B5RL",
+      "product_name": "Seed Starting Tray",
+      "verified_product_title": "Gardzen 30 Pack 6-Cell Seed Starting Tray for Seedlings, Plant Starter Trays with Drainage Holes for Seed Germination, 5.4x3.7 inches, Black",
+      "posts": [
+        {
+          "title": "Before You Buy A Seed Starting Tray for Seed Starting: Read This",
+          "url": "https://www.honesttrove.com/2026/11/before-you-buy-seed-starting-tray-for.html",
+          "published": "2026-11-24T01:24:52.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Gardzen 30 Pack 6-Cell Seed Starting Tray for Seedlings, Plant Starter Trays with Drainage Holes for",
+          "url": "https://www.youtube.com/watch?v=Skb4tj4SXaE",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Gardzen 30 Pack 6-Cell Seed Starting Tray for Seedlings, Plant Starter Trays with Drainage Holes for ## Channel: Grab It Guide 1.16K subscribers 0 likes ### Description 5 views Posted: 2026-11-03 🛒 Get it here (affiliate link): High Quality and Durable - Our Gardzen Seed Start Trays are made from premium plastic material, ensuring long-lasting use for all your seed starting needs. These trays are designed to withst"
+        },
+        {
+          "domain": "www.findthisbest.com",
+          "title": "The 10 Best Plant Germination Trays of 2026 (Reviews) - FindThisBest",
+          "url": "https://www.findthisbest.com/best-plant-germination-trays",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Plant Germination Trays of 2026 ## Top 10 Plant Germination Trays ### Gardzen 30-Pack 6-Cell Seed Starting Trays The Gardzen Seed Starting Trays offer durable, high-quality plastic construction that stands up to regular use, making them a reliable choice for gardeners. Each tray cell provides enough room for your seedlings’ roots to grow strong, supporting healthy plant development. The thoughtful design inclu"
+        }
+      ]
+    },
+    {
+      "asin": "B08QXB9BH5",
+      "product_name": "Ninja Creami NC301",
+      "verified_product_title": "Ninja® CREAMi® 7-in-1 Ice Cream Maker,  Ice Cream, Gelato and more, NC301",
+      "posts": [
+        {
+          "title": "Choosing Ninja Creami NC301: Six Things That Actually Matter",
+          "url": "https://www.honesttrove.com/2026/11/choosing-ninja-creami-nc301-six-things.html",
+          "published": "2026-11-10T23:45:32.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.sharkninja.com",
+          "title": "Ninja Creami Ice Cream Maker | Homemade Ice-Cream",
+          "url": "https://www.sharkninja.com/ninja-creami-7-in-1-ice-cream-maker/NC301.html",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "$29.99 $19.99 $19.99 $14.99 $16.99 $10.99 $229.99 $229.99 $349.99 {\"slidesUrl\":\"\",\"resourcePath\":{\"image\":\" #1 Ice Cream Maker Brand 1st Gen # Ninja CREAMi® 7-in-1 Ice Cream Maker in Cloud Silver Model: NC301 Color : Cloud Silver The internet-famous frozen treat maker that transforms a solid base into dreamy, velvety perfection. Spin up 1000s of treats with 7 preset programs. CREAMi® gives you total control over what"
+        },
+        {
+          "domain": "www.target.com",
+          "title": "Ninja 0.5qt CREAMi Stainless Steel Ice Cream, Gelato and Sorbet Maker, 7 One-Touch Programs NC301: Soft Serve, 800W, Dishwasher-Safe : Target",
+          "url": "https://www.target.com/p/ninja-0-5qt-creami-stainless-steel-ice-cream-gelato-and-sorbet-maker-7-one-touch-programs-nc301/-/A-81665008",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Sponsored Ninja CREAMi 7-in-1 Ice Cream Maker, 1 of 17 Ninja CREAMi 7-in-1 Ice Cream Maker, 2 of 17, play video Ninja CREAMi 7-in-1 Ice Cream Maker, 3 of 17 Ninja CREAMi 7-in-1 Ice Cream Maker, 4 of 17 Ninja CREAMi 7-in-1 Ice Cream Maker, 5 of 17 Ninja CREAMi 7-in-1 Ice Cream Maker, 6 of 17 # Ninja 0.5qt CREAMi Stainless Steel Ice Cream, Gelato and Sorbet Maker, 7 One-Touch Programs NC301: Soft Serve, 800W, Dishwashe"
+        },
+        {
+          "domain": "www.sharkninja.com",
+          "title": "Ninja Ice Cream Maker | SharkNinja",
+          "url": "https://www.sharkninja.com/kitchen/frozen-treat-makers/ice-cream-makers",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Ninja Ice Cream Makers $279.99 ~~Price reduced from $379.98 to~~ $19.99 $19.99 $69.99 $34.99 $29.99 $29.99 $14.99 New Ninja CREAMi® 7-in-1 Ice Cream Maker #1 Ice Cream Maker Brand 2nd Gen Ninja CREAMi® 7-in-1 Ice Cream Maker Model: NC351PU * Best for Solo & couple households of 1-2 wanting everyday treats in newest design​ * 7 One-Touch Programs * Scooped Frozen Treats​ * Comes with (2) 16-oz Pints​ [...] * Best fo"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "I Tested ALL the Ninja Creami models And Found The BEST One For You",
+          "url": "https://www.youtube.com/watch?v=0u82kFQS-FI",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# I Tested ALL the Ninja Creami models And Found The BEST One For You ## Transcript We're actually missing two creamies, but I'll explain to you in just a moment as to why those aren't here. What we have here is the 301, the 501, the Creamy Breeze, and over here is the newest one, the Creamy Swirl. Like I said before, we're missing two models, and one of those is a variation of this machine. This is the Ninja Creamy "
+        },
+        {
+          "domain": "www.facebook.com",
+          "title": "Food Network on Facebook: \"Ninja Creami Ice Cream Maker\"",
+          "url": "https://www.facebook.com/FoodNetwork/videos/ninja-creami-ice-cream-maker/1711931146393613",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Food Network on Facebook: \"Ninja Creami Ice Cream Maker\" ## Comments - Ann Holman: I love mine. Use it all the time!! - Fer Mesen: Cristobal Matamoros - Alesha Gjesvold: Kim Saboe Shaw - Amjad Y. Yehia: Mine smells like it's burning. Literally from the first use it smelled like it was overheating. - Chris Heuberger: Natalie 🫢 - Denise Watson Andrews: These were all over the internet last year. Very expensive and it"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Testing a Ninja Creami Ice Cream Maker",
+          "url": "https://www.youtube.com/watch?v=y0K48ZQES7U",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Testing a Ninja Creami Ice Cream Maker You guys have been asking me to look at this appliance for absolutely ages! This is the Ninja Creami ice cream maker, in fact the Deluxe version that has larger tubs and more functionality. I popped out and got one to give you an honest review, see what you think! If you liked it this is the model I got (Amazon affiliate link so I may get a commission) My survey, takes 1 min t"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "CREAMI",
+          "url": "https://tavily.com/knowledge/company/hDc8hMfBKt5b",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# CREAMI ID: hDc8hMfBKt5b Headquarters: RANDBURG, Gauteng, South Africa LinkedIn: www.linkedin.com/company/creami · 3 followers [...] ## Headcount - Now: 0 · 0 yearly · 0 quarterly · 0 monthly - Eastern Asia: 1 - Eastern Europe: 0 - Latin America: 0 - Southern Europe: 0 - Sub Saharan Africa: 0 - Central Asia: 0 - Northern America: 0 - Australia New Zealand: 0 - Northern Europe: 0 - South Eastern Asia: 0 - Polynesia: "
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Ninja 🥷🏽 نينجا",
+          "url": "https://tavily.com/knowledge/company/60PQppoC6dNe",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Ninja 🥷🏽 نينجا ID: 60PQppoC6dNe Website: www.ananinja.com Legal name: Advanced Information Technology LLC Headquarters: Riyadh, Saudi Arabia LinkedIn: www.linkedin.com/company/ninja-app · 251,533 followers Industry: Internet Marketplace Platforms Company type: Privately Held Founded: 2022 Business model: B2C SaaS: no Social profiles: www.facebook.com/ninjaappksa, www.twitter.com/ninjaappksa, www.crunchbase.com/orga"
+        }
+      ]
+    },
+    {
+      "asin": "B08R6KMBQT",
+      "product_name": "Instant Pot",
+      "verified_product_title": "Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer, Stainless Steel",
+      "posts": [
+        {
+          "title": "Instant Pot: An Honest Look at the Trade-Offs",
+          "url": "https://www.honesttrove.com/2026/11/instant-pot-honest-look-at-trade-offs.html",
+          "published": "2026-11-17T07:43:31.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer, Stainless Steel | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts | camelcamelcamel.com",
+          "url": "https://camelcamelcamel.com/product/B08R6KMBQT",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer, Stainless Steel ## Amazon Price History | Price Type | Lowest Ever | Highest Ever | Current + | Average | |---|---|---|---|---| | Amazon | $58.99 (Mar 04, 2022) | $129.99 (Oct 25, 2026) | $59.99 (Nov 22, 2026) | $103.49 | | 3rd Party New | $59.99 (Nov 22, 2026) | $158.56 (Jul 12, 2025) | $59.99 (Nov 22, 2026) | $127.68 | | 3rd Party Used | $31.57 (Feb 29, 2024) | "
+        },
+        {
+          "domain": "pricehistory.app",
+          "title": "Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer, Stainless Steel - Price History",
+          "url": "https://pricehistory.app/p/instant-pot-vortex-plus-mini-4-qt-ymG6eJyp",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "27th Nov 2026, 07:37 PM Price may vary by location, shipping cost, and availability. 54% Off $59.99 $129.99 Highest: $157.73 Average: $91.66 Lowest: $44.99 Offer Price Prices Lowest: - Average: - Highest: - You can check the price history of Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer, Stainless Steel here. This product's current Price in USA is $59.99. The average and highest prices are $91.66 and $157.73 res"
+        },
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Instant Pot 4Qt Vortex 6-in-1 Mini Air Fryer, Custom Program Options | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts | camelcamelcamel.com",
+          "url": "https://camelcamelcamel.com/product/B0H72Q3JHJ",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Instant Pot 4Qt Vortex 6-in-1 Mini Air Fryer, Custom Program Options Instant Pot Vortex Plus 6Qt 6-in-1 Air Fryer Oven, Single Basket $129.99 Avg: N/A Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer, Stainless Steel (B08R6KMBQT) Amazon Price History, Amazon Price Tracking Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer, Stainless Steel $59.99 Avg: N/A Instant Pot Vortex XL 6 Qt 4-in-1 Air Fryer, Black (B07VM1"
+        },
+        {
+          "domain": "www.beastcompare.com",
+          "title": "Instant Pot Deals 2026: 5 Real Drops, Vortex XL at $74.99",
+          "url": "https://www.beastcompare.com/deals/amazon-instant-pot-deals",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# The best deals right now - SAVE $31Instant Pot Rio 6 Qt 7-in-1 Electric Pressure Cooker, BlackInstant Pot Rio 6 Qt 7-in-1 Electric Pressure Cooker, Black $79.99$110.9928% offLowest in 3 months$79.99 at Amazon - SAVE $31Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer, Stainless SteelInstant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer, Stainless Steel $59.99$90.9934% offLowest in 3 months$59.99 at Amazon"
+        }
+      ]
+    },
+    {
+      "asin": "B09BG54WLW",
+      "product_name": "Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel (7.5 fl oz) : What I Would Chec",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel (7.5 fl oz) Review: What I Would Chec",
+          "url": "https://www.honesttrove.com/2026/12/dr-dennis-gross-alpha-beta-pore.html",
+          "published": "2026-12-03T14:25:18.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "themadisonapothecary.com",
+          "title": "Dr Dennis Gross Alpha Beta® Pore Perfecting Cleansing Gel , 7.5 oz | The Madison Apothecary",
+          "url": "https://themadisonapothecary.com/products/dr-dennis-gross-alpha-beta%C2%AE-pore-perfecting-cleansing-gel-7-5-oz",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Dr Dennis Gross Alpha Beta® Pore Perfecting Cleansing Gel , 7.5 oz | The Madison Apothecary"
+        },
+        {
+          "domain": "fabufacespa.com",
+          "title": "Dr. Dennis Gross Alpha Beta® Pore Perfecting Cleansing Gel - FABU FACE SPA",
+          "url": "https://fabufacespa.com/product/dr-dennis-gross-alpha-beta-pore-perfecting-cleansing-gel",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "**OUR ONLINE STORE IS NOW LIVE! * 805 Church St, Decatur, GA. # Dr. Dennis Gross Alpha Beta® Pore Perfecting Cleansing Gel. SKU: 695866547911 Categories: Cleansers, Dr. Dennis Gross Skin Care, Skin Care. ## Description. A cleansing gel that exfoliates and tones with the power of hydroxy acids for a deep cleanse. Soap and sulfate free, this vegan formula works on all skin types to help minimize the look of pores while"
+        },
+        {
+          "domain": "dermstore.com",
+          "title": "Dr Dennis Gross Alpha Beta Pore Perfecting Refining Serum (1 fl. oz.) | Dermstore",
+          "url": "https://dermstore.com/p/dr-dennis-gross-skincare-alpha-beta-pore-perfecting-refining-serum/12042463",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Dr Dennis Gross Alpha Beta Pore Perfecting Refining Serum (1 fl. Dr Dennis Gross Alpha Beta Pore Perfecting Refining Serum (1 fl. # Dr Dennis Gross Alpha Beta Pore Perfecting Refining Serum (1 fl. Or 4 interest free payments of $17.00 with sezzle. Encourage a smoother complexion using Alpha Beta® Pore Perfecting & Refining Serum from Dr. Dennis Gross Skincare. Alpha beta acids® dissolve dead skin cells helping minimi"
+        },
+        {
+          "domain": "lovi.care",
+          "title": "Dr. Dennis Gross Alpha Beta® Pore Perfecting Cleansing Gel | Lovi",
+          "url": "https://lovi.care/skincare/in/p/dr-dennis-gross/alpha-beta-pore-perfecting-cleansing-gel",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Dr. Dennis Gross Alpha Beta® Pore Perfecting Cleansing Gel | Lovi"
+        },
+        {
+          "domain": "www.dermstore.com",
+          "title": "Dr Dennis Gross Alpha Beta Pore Perfecting Refining Serum (1 fl. oz.) | Dermstore",
+          "url": "https://www.dermstore.com/p/dr-dennis-gross-skincare-alpha-beta-pore-perfecting-refining-serum/12042463",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Title: Dr Dennis Gross Alpha Beta Pore Perfecting Refining Serum (1 fl. oz.) | Dermstore FREE US Shipping $50+ Auto-Replenishment 15% off First App Order Dermstore Rewards Pay using HSA/FSA. Dr Dennis Gross Alpha Beta Pore Perfecting Refining Serum (1 fl. # Dr Dennis Gross Alpha Beta Pore Perfecting Refining Serum (1 fl. ## A facial serum that refines the appearance of pores. * ✓ 15% off initial purchase and 15% savi"
+        },
+        {
+          "domain": "www.eskinstore.com",
+          "title": "Alpha Beta Pore Perfecting Cleansing Gel - Travel Size | Dr Dennis Gross | eSkinStore",
+          "url": "https://www.eskinstore.com/Alpha-Beta-Pore-Perfecting-Cleansing-Gel-TS-P53831",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Title: Alpha Beta Pore Perfecting Cleansing Gel - Travel Size | Dr Dennis Gross | eSkinStore ESK shopping ExperienceFree Shipping Over $200Free SamplesFree Gifts Over $120. Subscribe and receive promotional offers and stay up to date with new trends in beauty and well being. 10% OFF First Order with email subscription Free Standard Shipping On Orders Over $200 Free Samples With Every Order Free Gifts On Orders Over $"
+        },
+        {
+          "domain": "www.skinsafeproducts.com",
+          "title": "Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel, 7.5 fl oz Ingredients and Reviews",
+          "url": "https://www.skinsafeproducts.com/dr-dennis-gross-alpha-beta-pore-perfecting-cleansing-gel-7-5-fl-oz",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel, 7.5 fl oz Ingredients and Reviews"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Dr. Dennis Gross Skincare",
+          "url": "https://tavily.com/knowledge/company/lf7sOYLBdV3i",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Skincare ID: lf7sOYLBdV3i Website: www.drdennisgross.com Legal name: Dr. Dennis Gross Skincare™ LLC Headquarters: New York, United States LinkedIn: www.linkedin.com/company/dr--dennis-gross-skincare · 43,039 followers Industry: Personal Care Product Manufacturing Industry codes: SIC 51, 512, NAICS 44, 446 Company type: Privately Held Parent company: Shiseido Co., Ltd (corp.shiseido.com) Business mo"
+        }
+      ]
+    },
+    {
+      "asin": "B09DY7CCW5",
+      "product_name": "View Soldering Iron on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Crafts & Hobbies for Electronics Hobbies: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-crafts-hobbies-for-electronics.html",
+          "published": "2026-11-23T03:25:52.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "yihua-gz.com",
+          "title": "Best Electric Soldering Iron kit manufacturer",
+          "url": "https://yihua-gz.com/collections/soldering-iron",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Station Soldering Station Multi-Station Tweezer Soldering Station Hot Air Gun Rework Station Soldering Iron Desoldering Station BGA Rework Station Auto Solder Feeding station Preheating Station Wood Burning Tools Fume Extractor Plastic Repair Tools Dc Power Supply Spare Part About Us News Distributor Recruitment AUTHORIZED DISTRIBUTOR Contact Us Wholesale Home &gt; All Collections &gt; Soldering Iron Categories Preci"
+        },
+        {
+          "domain": "www.iwecomponents.com",
+          "title": "Soldering Tools Selangor, Malaysia, Kuala Lumpur (KL) Supplier, Supply, Manufacturer, Distributor, Retailer | IWE Components Sdn Bhd",
+          "url": "https://www.iwecomponents.com/index.php?ws=ourproducts&cid=84452&cat=Tools&subcat=Soldering&lang=en&PC=1",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Soldering Tools Selangor, Malaysia, Kuala Lumpur (KL) Supplier, Supply, Manufacturer, Distributor, Retailer | IWE Components Sdn Bhd + AC/DC Digital Multi Meters. Batu 5, Jalan Kelang Lama,. ## Soldering. | Hakko 936 Soldering Station | iroda SolderPro50 | iroda SolderPro70 | goot General Electronics Soldering Irons KS-100R |. | Add Quotation | Add Quotation | Add Quotation | Add Quotation |. | goot QUICK-HEAT"
+        },
+        {
+          "domain": "www.iwecomponents.com",
+          "title": "Soldering Tools Selangor, Malaysia, Kuala Lumpur (KL) Supplier, Supply, Manufacturer, Distributor, Retailer | IWE Components Sdn Bhd",
+          "url": "https://www.iwecomponents.com/index.php?ws=ourproducts&cid=84452&cat=Tools&subcat=Soldering&PC=1",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Soldering Tools Selangor, Malaysia, Kuala Lumpur (KL) Supplier, Supply, Manufacturer, Distributor, Retailer | IWE Components Sdn Bhd + AC/DC Digital Multi Meters. Batu 5, Jalan Kelang Lama,. ## Soldering. | Hakko 936 Soldering Station | iroda SolderPro50 | iroda SolderPro70 | goot General Electronics Soldering Irons KS-100R |. | Add Quotation | Add Quotation | Add Quotation | Add Quotation |. | goot QUICK-HEAT"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Soldering Iron Hakko Suppliers, Manufacturer, Distributor, Factories, Alibaba",
+          "url": "https://www.alibaba.com/soldering-iron-hakko-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Soldering Iron Hakko Suppliers, Manufacturer, Distributor, Factories, Alibaba Get Quotation Now | Buying Request Hub |. # soldering iron hakko suppliers. ## Shenzhen Solnde Communication Electronics Co., Ltd. BEST-802 ceramic heater element soldering iron. ### BEST-802 ceramic heater element **soldering** **iron**. Easy to operate manual- feed iron Hakko soldering at reasonable prices. High quality N2 iron Hak"
+        },
+        {
+          "domain": "m.iwecomponents.com",
+          "title": "Soldering Tools Selangor, Malaysia, Kuala Lumpur (KL) Supplier, Supply, Manufacturer, Distributor, Retailer | IWE Components Sdn Bhd",
+          "url": "https://m.iwecomponents.com/index.php?ws=ourproducts&cid=84452&cat=Tools&subcat=Soldering&lang=en",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Soldering Tools Selangor, Malaysia, Kuala Lumpur (KL) Supplier, Supply, Manufacturer, Distributor, Retailer | IWE Components Sdn Bhd IWE Components Sdn Bhd Request for Quotation items Home Products Tools Soldering Search Hakko 936 Soldering Station Add Quotation iroda SolderPro50 Add Quotation iroda SolderPro70 Add Quotation goot General Electronics Soldering Irons KS-100R Add Quotation goot QUICK-HEAT SOLDERI"
+        },
+        {
+          "domain": "www.soldering-iron-tips.com",
+          "title": "Japan Unix Soldering Tip – Soldering Iron Tips Manufacturer",
+          "url": "https://www.soldering-iron-tips.com/soldering-robot-tip/japan-unix-robot-soldering-tip",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Japan Unix Soldering Tip | p2d-n | | | | | | | | --- | --- | --- | --- | --- | --- | | Model | A | B(mm) | C(mm) | D(mm) | E(mm) | | P2D-N | 1 | 0.5 | 2 | 8 | 1 | | P3D-N | 1.5 | 0.5 | 3 | 10 | 1 | | P4D-N | 2.5 | 1 | 4 | 12 | 2 | | p2d-s | | | | | | | --- | --- | --- | --- | --- | | Model | A(mm) | B(mm) | C(mm) | D(mm) | | P2D-S | 2 | 0.5 | 8 | 2 | | P25D-S | 2.5 | 0.8 | 9 | 2 | | P3D-S | 3 | 1 | 10 | 2 | | P4D-S"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon ID: K3Dv448R4Obk Website: www.amazon.com Legal name: Amazon.com, Inc. Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,360,829 followers Industry: Software Development Company type: Public Company Business model: B2B, B2C SaaS: yes Social profiles: www.facebook.com/amazon, www.twitter.com/amazon, www.twitter.com/amazonnews, www.crunchbase.com/organization/amazon"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics ID: f2YvaDaDFHfm Website: www.amazon.jobs Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 181,829 followers Industry: Software Development Industry codes: SIC 73, 738, NAICS 54, 541 Company type: Public Company Business model: B2B SaaS: no [...] ## Products and services Business areas: Warehouse A"
+        }
+      ]
+    },
+    {
+      "asin": "B09GTRVJQM",
+      "product_name": "Is An Air Purifier Worth It? A Buyer's Assessment",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Is An Air Purifier Worth It? A Buyer's Assessment",
+          "url": "https://www.honesttrove.com/2026/11/is-air-purifier-worth-it-buyers.html",
+          "published": "2026-11-23T07:24:10.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "evalshare.com",
+          "title": "Best Levoit Air Purifiers 2026 — Complete Buyer's Guide",
+          "url": "https://evalshare.com/best-levoit-air-purifiers-2026-complete-buyers-guide",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Best Levoit Air Purifiers of 2026 ## Which Model Do You Need? Use Case Best Value Under $100 Core300-P · $89.99 ASIN: B07VVK39F7 · 1,073 ft² coverage Use Case For Bedrooms & Dorm Core Mini-P · $39.97 LEVOIT Core Mini-P Air Purifier — Budget Pick ASIN: B09GTRVJQM · 144 ft² · whisper-quiet Use Case Best for Quiet Sleep Core300-P · $89.99 ASIN: B07VVK39F7 · 24dB sleep mode Use Case For Home Office Core Mini-P · $39.97"
+        },
+        {
+          "domain": "purifierbeast.com",
+          "title": "IKEA Air Purifier Review 2026 — FÖRNUFTIG Worth Buying?",
+          "url": "https://purifierbeast.com/brands/ikea-air-purifier",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# IKEA Air Purifier Review 2026 — FÖRNUFTIG HEPA Tested Against Real Competitors ## IKEA The honest assessment before the detailed review: the FÖRNUFTIG is IKEA doing what IKEA does — a functional product at the lowest viable price with good industrial design, available without waiting for shipping. Its limitation is equally obvious: 108 sq ft is a small room by any definition. That coverage figure is manufacturer-st"
+        },
+        {
+          "domain": "m.joybuy.nl",
+          "title": "Best Air Purifier 2026: A Complete Buyer's Guide",
+          "url": "https://m.joybuy.nl/blog/best-air-purifier-buyers-guide/eg9FYH2Y",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Buying an Air Purifier in 2026: How to Make the Right Choice? Choosing an air purifier can feel like a complex puzzle. The market is saturated with models, all promising clean air, but the technical specifications can be overwhelming. CADR, HEPA, carbon filters, decibels... It's easy to get lost in the details and end up with a device that's too loud for the bedroom or too weak for the living room. This guide will "
+        },
+        {
+          "domain": "m.joybuy.fr",
+          "title": "Best Air Purifier 2026: Your Ultimate Buying Guide",
+          "url": "https://m.joybuy.fr/blog/best-air-purifier-guide-2026/YlswOdgV",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 2026 Air Purifier Buyer's Guide: How to Make the Right Choice? The quality of the air we breathe indoors has become a major concern for many households. Between seasonal pollen, infiltrating urban pollution, and the presence of pet hair or dust, finding an effective solution to purify your home is a practical step. An air purifier is a device designed to meet this need, but with so many options on the market, it's "
+        },
+        {
+          "domain": "airpurifierfaqs.com",
+          "title": "Best Budget Air Purifiers Worth Buying in 2026",
+          "url": "https://airpurifierfaqs.com/guides/best-budget-air-purifier",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Affordable Air Purifiers That Actually Work: Budget-Friendly Guide Purification technology has democratized access to respiratory wellness through targeted engineering. Units featuring certified filtration systems deliver essential functions of premium models at one-third the investment. Essential factors for air purifier assessment include: - Space compatibility metrics - Filter maintenance intervals - Position op"
+        },
+        {
+          "domain": "m.joybuy.nl",
+          "title": "Air Purifier Guide 2026: Top 3 Picks & Buyer's Tips",
+          "url": "https://m.joybuy.nl/blog/air-purifier-buyers-guide-2026/8B8ysr5Y",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# A Buyer's Guide to Air Purifiers in 2026 ## Our Selection of Air Purifiers for 2026 ### 1. ELECCI True HEPA Filter Air Purifier * Advantages: + High Capacity: The powerful motor ensures rapid air circulation, ideal for open-plan living areas or offices. + Multi-Filter System: In addition to its HEPA filter, the device is designed to tackle volatile organic compounds (VOCs), smoke, and odours. + Quiet Sleep Mode: In"
+        },
+        {
+          "domain": "www.joybuy.nl",
+          "title": "Air Purifier: The Ultimate Buyer's Guide for 2026",
+          "url": "https://www.joybuy.nl/blog/air-purifier-buyers-guide/1zx9UJuF",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Choosing an Air Purifier in 2026: A Practical Guide to Cleaner Air at Home The desire for cleaner air at home is a growing concern for many. Whether it's due to pollen during hay fever season, dust in an older house, or the presence of pets, indoor air quality is not always optimal. An air purifier can offer a solution, but the market is vast and specifications are often unclear, making it easy to make the wrong ch"
+        }
+      ]
+    },
+    {
+      "asin": "B09VPHVT2Z",
+      "product_name": "Before You Buy Anker 737 Power Bank 24K: The Honest Version",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Before You Buy Anker 737 Power Bank 24K: The Honest Version",
+          "url": "https://www.honesttrove.com/2026/11/before-you-buy-anker-737-power-bank-24k.html",
+          "published": "2026-11-09T03:45:04.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "frontdeskreview.com",
+          "title": "Anker 737 Power Bank PowerCore 24K: is it worth $109.99?",
+          "url": "https://frontdeskreview.com/product/power-banks/anker-737-powercore-24k",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Anker · Updated December 2026 # Anker 737 Power Bank PowerCore 24K: price, specs & release date Anker 737 Power Bank PowerCore 24K, released 2023. Every price and spec below is linked to its source and dated — no guesses. Source: anker.com · verified ·✓ corroborated · verify in ledger SilverDeskmark [...] ## Specifications Source: anker.com (read 2026-12-05) · corroborated by amazon.com (checked 2026-12-04 by an API "
+        },
+        {
+          "domain": "www.bestpricescanner.com",
+          "title": "Anker 737 Power Bank - Compare Prices",
+          "url": "https://www.bestpricescanner.com/product/B09VPHVT2Z",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "BestPriceScannerCompare prices. Save money. Anker 737 Power Bank, 140W Max 3-Port Laptop Portable Charger, 24,000mAh, Smart Display, Compatible with iPhone 16 / 15 / 14 Series, Vision Pro, Samsung, MacBook, and More Portable Power Stations # Anker 737 Power Bank byAnker Lowest Price Found $105.00 at eBay Buy at eBayCheck price on Amazon ASIN: B09VPHVT2Z•UPC: 194644098728•Category: Portable Power Stations•Manufacturer"
+        },
+        {
+          "domain": "smartgearselect.com",
+          "title": "Anker 737 Power Bank Review: 140W Portable Charger",
+          "url": "https://smartgearselect.com/anker-737-power-bank-review-the-digital-energy-hub",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 📌 The Bottom Line Smart Gear Select verdict: Still worth considering if you need 140W USB-C charging and 24,000mAh capacity and can find it at a competitive price. Anker 737 Power Bank (PowerCore 24K) Check current pricing and availability for the standalone Anker 737 Power Bank. Prices, stock and sellers may change. Verify that the listing is for the standalone Anker 737 Power Bank (PowerCore 24K), ASIN B09VPHVT2Z"
+        },
+        {
+          "domain": "www.ankerindonesia.com",
+          "title": "Anker 737 Power Bank (PowerCore 24K) – anker-id",
+          "url": "https://www.ankerindonesia.com/products/anker-737-power-bank-powercore-24k",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Anker 737 Power Bank (PowerCore 24K) ## ​​​​​​​Model Produk : A1289 - Pengisian Dua Arah yang Sangat Kuat : Dilengkapi dengan Power Delivery 3.1 terbaru dan teknologi dua arah untuk mengisi ulang pengisi daya portabel dengan cepat atau mendapatkan pengisian daya ultra-kuat 140W. - Kapasitas Tinggi dan Tahan Lama: Menampilkan kapasitas baterai 24.000 mAh dan daya tahan baterai 2x lebih lama, meningkatkan iPhone 13 h"
+        },
+        {
+          "domain": "guildoutfitters.com",
+          "title": "Anker 737 Power Bank (PowerCore 24K) – Guild Outfitters",
+          "url": "https://guildoutfitters.com/products/anker-737-power-bank-powercore-24k",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Anker 737 Power Bank (PowerCore 24K) – Guild Outfitters Buy One Get One Free on GUILD Switches! 4TH GEN TACOMA PRODUCTS NOW AVAILABLE. COME SEE US AT AN EXPO. ## Item added to your cart. # Anker 737 Power Bank (PowerCore 24K). Regular price ₱6,900.00 PHP. Regular price Sale price ₱6,900.00 PHP. Couldn't load pickup availability. * **Swift Power Anywhere:** Benefit from fast charging with 140W Power Delivery 3."
+        },
+        {
+          "domain": "encorepromo.us",
+          "title": "Custom Anker 737 Power Bank (PowerCore 24K) | Encore Promo",
+          "url": "https://encorepromo.us/products/anker-737-power-bank-powercore-24k",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Custom Anker 737 Power Bank (PowerCore 24K) | Encore Promo"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Anker & Co",
+          "url": "https://tavily.com/knowledge/company/6xOZp8sWBHB2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Anker & Co ID: 6xOZp8sWBHB2 Website: www.ankerco.com Headquarters: København Ø, Capital Region, Denmark LinkedIn: www.linkedin.com/company/ankerco · 3,457 followers Industry: Architecture and Planning Industry codes: SIC 36, 364, NAICS 33, 335 Company type: Privately Held Founded: 2014 Business model: B2B SaaS: no Description: Anker & Co supplies lighting products and lighting design consultations for designers, ar"
+        }
+      ]
+    },
+    {
+      "asin": "B09W9HV6MN",
+      "product_name": "View Ab Roller on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Home Fitness Gear: 3 Picks Compared Honestly",
+          "url": "https://www.honesttrove.com/2026/11/best-home-fitness-gear-3-picks-compared.html",
+          "published": "2026-11-15T07:45:57.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Ab Trainer: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/ab-trainer",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Selling Ab Trainer: See Top Product Rankings by Sales Volume & Market Trends Based on monthly sales analytics, our Shoppers' Top Picks highlights that ASIN B099JZT1WR currently leads the ab trainer market with 8K monthly sales, followed closely by B07RKW5H68 with 7K monthly sales and B0B73XM8ZB with 6K monthly sales. Meanwhile, ASIN B09W9HV6MN stands out as the fastest-growing product, achieving an impressive "
+        }
+      ]
+    },
+    {
+      "asin": "B09WZ748K1",
+      "product_name": "View Tweezers on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Personal Care Shortlist: 3 Options, Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/personal-care-shortlist-3-options-trade.html",
+          "published": "2026-11-21T23:23:33.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.digitec.ch",
+          "title": "The best Tweezers in 2026 on digitec",
+          "url": "https://www.digitec.ch/en/s1/producttype/toplist/relevance/tweezers-3549",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best-selling Tweezers ## 2. Goobay Tweezer set The tool set consists of 6 differently shaped, handy precision tweezers for tasks in model building, jewelry making, electronics, and cosmetics. The electrostatically conductive coating ensures potential equalization through electrostatic discharge (ESD) and prevents damage to electronic components. [...] ## 6. Tweezerman Small, slanted stainless steel tweezers With ha"
+        },
+        {
+          "domain": "www.cherrypicksreviews.com",
+          "title": "The 30 Best Hair Removal Tweezers of 2026 [Verified] - Cherry Picks",
+          "url": "https://www.cherrypicksreviews.com/hair-removal-tweezers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Hair Removal Tweezers (Jan. 2026) - Rated by CherryPicks' Experts ## Top 30 Hair Removal Tweezers on Amazon (Verified You can Buy) ### Tweezer Guru Tweezers for Women - Slant Pointed Precision Tweezers for Eyebrows & Ingrown Hair Removal - Blackhead and Splinter Tweezer with Sharp Needle Nose Point for Plucking (Black) TWEEZER GURU TGS-B 3.75 x 0.37 x 0.2 Inches 0.0188 Pounds #### Ratings for TWEEZER GURU (CPR"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Tweezers Sets & Eyebrow Razors 2026 - Perfect Grooming Tools for Every Need",
+          "url": "https://www.youtube.com/watch?v=lF6Jv8hdFw0",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Tweezers Sets & Eyebrow Razors 2026 - Perfect Grooming Tools for Every Need ## Channel: Top Picks Daily ### Description Looking for the best Tweezers Sets & Eyebrow Razors in 2026? In this video, we compare top-rated Tweezers Sets & Eyebrow Razors picks available on Amazon so you can quickly check the features, value, customer reviews, and current deals before buying. We selected these options based on p"
+        }
+      ]
+    },
+    {
+      "asin": "B09YW1BN1X",
+      "product_name": "DERMAFLASH LUXE+ Device, Exfoliating and Dermaplaning Tool",
+      "verified_product_title": "DERMAFLASH LUXE+ Device, Exfoliating and Dermaplaning Tool",
+      "posts": [
+        {
+          "title": "DERMAFLASH LUXE+ Device, Exfoliating and Dermaplaning Tool for Buyers Comparing At-home Dermapl",
+          "url": "https://www.honesttrove.com/2026/12/dermaflash-luxe-device-exfoliating-and.html",
+          "published": "2026-12-08T14:23:16.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.dermaflash.com",
+          "title": "What is the DERMAFLASH LUXE+? – Dermaflash",
+          "url": "https://www.dermaflash.com/pages/dermaflashluxe",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: What is the DERMAFLASH LUXE+? – Dermaflash Sonic Dermaplaning + Peach Fuzz Removal. This Safe + Gentle Exfoliating Treatment Uses Award-Winning Sonic Technology to Instantly Remove the Oldest Layer of Dead Skin Cells + Peach Fuzz. LUXE+ Award-Winning Sonic Technology exfoliates dead skin cells and removes dull build-up and vellus hair, instantly revealing a fresh layer of smooth, glowing skin. LUXE+ Sonic Derm"
+        },
+        {
+          "domain": "annakatherinepage.com",
+          "title": "Dermaflash vs Dermaplaning: Device, Razor, or Pro?",
+          "url": "https://annakatherinepage.com/dermaflash-vs-dermaplaning",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dermaflash vs Dermaplaning: Sonic Device, Manual Razor, or a Pro Appointment? So the real choice is between three ways to dermaplane: a guarded sonic device like the Dermaflash Luxe+, a manual blade or razor, or a professional appointment. For a weekly at-home routine with the smallest learning curve, the sonic device is the pick. A manual tool is the pick for a tight budget or a steady hand. A professional is the "
+        },
+        {
+          "domain": "rstyle.me",
+          "title": "DERMAFLASH LUXE+ Sonic Dermaplaning + Peach Fuzz Removal Set – Dermaflash",
+          "url": "https://rstyle.me/+FpD9mtvGdoRg_tr-vR2EWA?li=e0318ec8-6a66-11ef-831f-0a58a9feac02&lpm=opt-out&pt=product_gallery",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "DERMAFLASH LUXE+ - Lilac | LUXE+ Sonic Dermaplaning device in Lilac. DERMAFLASH LUXE+ - Lilac | LUXE+ Sonic Dermaplaning device in Lilac. DERMAFLASH LUXE+ - Lilac | LUXE+ Sonic Dermaplaning device in Lilac. DERMAFLASH LUXE+ - Lilac | LUXE+ Sonic Dermaplaning device in Lilac. DERMAFLASH LUXE+ - Lilac | LUXE+ Sonic Dermaplaning device in Lilac. DERMAFLASH LUXE+ - Lilac | LUXE+ Sonic Dermaplaning device in Lilac. DERMAF"
+        },
+        {
+          "domain": "go.shopmy.us",
+          "title": "DERMAFLASH LUXE+ Sonic Dermaplaning + Peach Fuzz Removal Set – Dermaflash",
+          "url": "https://go.shopmy.us/p-49253435",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: DERMAFLASH LUXE+ Sonic Dermaplaning + Peach Fuzz Removal Set – Dermaflash Pop Pink | LUXE+ Sonic Dermaplaning device in Pop Pink. #### DERMAFLASH LUXE+. Stone | Complete Sonic Skincare Set in Stone. #### COMPLETE SONIC SKINCARE SET. Sonic Dermaplaning: Your Secret To Smooth, Natural-Looking Holiday Makeup. Sonic Dermaplaning + Peach Fuzz Removal. Boost + Extend Sonic Device Results. Sonic Dermaplaning + Peach "
+        },
+        {
+          "domain": "go.shopmy.us",
+          "title": "DERMAFLASH LUXE+ Sonic Dermaplaning + Peach Fuzz Removal Set – Dermaflash",
+          "url": "https://go.shopmy.us/p-45565694",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: DERMAFLASH LUXE+ Sonic Dermaplaning + Peach Fuzz Removal Set – Dermaflash Pop Pink | LUXE+ Sonic Dermaplaning device in Pop Pink. #### DERMAFLASH LUXE+. Stone | Complete Sonic Skincare Set in Stone. #### COMPLETE SONIC SKINCARE SET. Sonic Dermaplaning: Your Secret To Smooth, Natural-Looking Holiday Makeup. Sonic Dermaplaning + Peach Fuzz Removal. Boost + Extend Sonic Device Results. Sonic Dermaplaning + Peach "
+        },
+        {
+          "domain": "beautydealsbff.com",
+          "title": "DERMAFLASH LUXE Sonic Dermaplaning Device 50% OFF - Beauty Deals BFF",
+          "url": "https://beautydealsbff.com/dermaflash-luxe-sonic-dermaplaning-device-50-off",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Affiliate links can be found on this post. Thanks for your support when shopping our direct affiliate links. What could be better than HALF OFF the bestselling original at-home dermaplaning tool? HALF OFF and FREE SHIPPING! The DERMAFLASH Navy Luxe Exfoliation & Peach Fuzz Removal Device is only $99.50 when you use the code NAVY50 at checkout PLUS you’ll get FREE SHIPPING! Prices below reflect discount with 50% OFF. "
+        }
+      ]
+    },
+    {
+      "asin": "B09ZRQKGQ3",
+      "product_name": "Key Holder",
+      "verified_product_title": "Lwenki Key Holder for Wall, Decorative Key and Mail Holder with Shelf Has Large Key Hooks for Bags, Coats – Paulownia Wood Key Hanger with Mounting Hardware (9.8”W x 6.7”H x 4.2”D) (Brown)",
+      "posts": [
+        {
+          "title": "Is A Key Holder Worth It for Small Entryways? The Honest Answer",
+          "url": "https://www.honesttrove.com/2026/11/is-key-holder-worth-it-for-small.html",
+          "published": "2026-11-17T01:46:03.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.tiktok.com",
+          "title": "Lwenki Key Holder for Wall, Decorative Key and Mail ... - TikTok",
+          "url": "https://www.tiktok.com/@eduardorangel0920/video/7304945503244930347",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "... Holder with Shelf Has Large Hooks for Bags, Coats, Umbrella – Paulownia Wood Key Hanger with Mounting Hardware (9.8”W x 6.7”H x 4.2”D)#Umbrella#"
+        },
+        {
+          "domain": "woodartsupply.com",
+          "title": "Lwenki Key Holder for Wall, Decorative Key and Mail Holder with Shelf",
+          "url": "https://woodartsupply.com/products/lwenki-key-holder-for-wall-decorative-key-and-mail-holder-with-shelf-has-large-key-hooks-for-bags-coats-paulownia-wood-key-hanger-with-mounting-hardware-9-8-w-x-6-7-h-x-4-2-d-brown",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Brand: Lwenki. Color: Brown. Features: KEEP TRACK OF KEYS and other items attractively with the Lwenki Key Holder for wall with shelf."
+        },
+        {
+          "domain": "www.lowes.com",
+          "title": "Etokfoks Brown Paulownia Wood Wall Mount Key Holder with Shelf ...",
+          "url": "https://www.lowes.com/pd/Etokfoks-Brown-Paulownia-Wood-Wall-Mount-Key-Holder-with-Shelf-5-Hooks-Mail-Organizer-Entryway-Home-Decor-Rack/105190325",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Wall-mounted key holder features 5 sturdy hooks and a top shelf to keep keys mail dog leashes and small items within easy reach. Crafted from paulownia wood"
+        },
+        {
+          "domain": "www.michaels.com",
+          "title": "Key Holder for Wall, Decorative Key and Mail Holder with Shelf Has ...",
+          "url": "https://www.michaels.com/product/key-holder-for-wall-decorative-key-and-mail-holder-with-shelf-has-large-key-hooks-for-bags-coats-paulownia-wood-key-hanger-with-mounting-hardware-98w-x-67h-x-42d-brown-255941168706863104",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "STRONG, LIGHTWEIGHT paulownia wood makes the Lwenki Mail and Key Holder for wall a warm and inviting focal point of your foyer. Unique knots and grain patterns"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "25+ Wooden Key Hooks Holders for sale | Updated Dec 2026 - eBay",
+          "url": "https://www.ebay.com/b/Wooden-Key-Hooks-Holders/31586/bn_7115646625",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Key Holder Wall Mount: Key and Mail Holder for Wall with 6 Hooks and Storage Dra. Brand New • Unbranded. US $33.99. Free shipping"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Key Hooks Wood Home Storage - Walmart",
+          "url": "https://www.walmart.com/c/kp/key-hooks-wood-home-storage",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Wooden Key Holder for Entryway Decor Wall Mounted Mail Organizer and Key Hanger with 4 Hooks. black, variant on Wooden Key Holder for Entryway Decor Wall"
+        }
+      ]
+    },
+    {
+      "asin": "B0B9NNWXVP",
+      "product_name": "MNN Portable Monitor",
+      "verified_product_title": "MNN 15.6\" 1080P Portable Monitor IPS USB-C HDMI Gaming Screen for Laptop",
+      "posts": [
+        {
+          "title": "Is A Portable Monitor Worth It? A Buyer's Assessment",
+          "url": "https://www.honesttrove.com/2026/11/is-portable-monitor-worth-it-buyers.html",
+          "published": "2026-11-11T03:45:46.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.thirstybear.com",
+          "title": "10 Best Portable Monitors (December 2026) Our Top Picks",
+          "url": "https://www.thirstybear.com/best-portable-monitors",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 1. MNN 15.6 Inch Portable Monitor — Budget Workhorse for Daily Productivity 1080P IPS panel Dual USB-C + HDMI 1.5 lb lightweight HDR support Check Price on Amazon #### Pros - Easy plug-and-play setup with no drivers - Lightweight at 1.5 pounds for travel - Full HD 1080P with vibrant colors - Smart cover doubles as stand - Works with laptops - phones - consoles [...] The 1080P IPS panel produces clean text and consi"
+        },
+        {
+          "domain": "topchoiceslab.com",
+          "title": "Best Portable Monitors in 2026 – Ranked",
+          "url": "https://topchoiceslab.com/guides/best-portable-monitors.php",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Best Portable Monitors in 2026 ## MNN Portable Monitor 15.6 Inch FHD 1080P USB-C HDMI IPS MNN 15.6-inch portable monitor with FHD 1080P IPS display, smart cover, built-in speakers, HDR, USB-C and HDMI connectivity. Plug and play for laptop, PC, phone, and Mac. ★★★★☆ 4.3/5 Best balance of performance, quality and value. * Under $50 * USB-C and HDMI * Smart cover included Check Best Price on Amazon Free shipping · Ea"
+        },
+        {
+          "domain": "ubuntuask.com",
+          "title": "What Is the Best Portable Monitor For Gaming?",
+          "url": "https://ubuntuask.com/blog/what-is-the-best-portable-monitor-for-gaming",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Portable Gaming Monitors to Buy in November 2026 ### MNN Portable Monitor 15.6inch FHD 1080P USB C HDMI Gaming Ultra-Slim IPS Display w/Smart Cover & Speakers,HDR Plug&Play, External Monitor for Laptop PC Phone Mac (15.6'' 1080P) - STUNNING FULL HD DISPLAY: ENJOY VIVID VISUALS WITH 1920 X 1080 RESOLUTION. - EFFORTLESS CONNECTIVITY: DUAL TYPE-C PORTS FOR SEAMLESS PLUG-AND-PLAY USE. - ULTRA-SLIM & PORTABLE: PERF"
+        },
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "MNN 15.6\" 1080P Portable Monitor IPS USB-C HDMI Gaming Screen for Laptop | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts | camelcamelcamel.com",
+          "url": "https://camelcamelcamel.com/product/B0B9NNWXVP",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "MNN 15.6\" 1080P Portable Monitor IPS USB-C HDMI Gaming Screen for Laptop | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts ## MNN 15.6\" 1080P Portable Monitor IPS USB-C HDMI Gaming Screen for Laptop ID: 199723296 UPC: 797505191943 EAN: 0797505191943 PRODUCT GROUP: PC Accessory CATEGORY: Monitors MANUFACTURER: MNN MODEL: 15 [...] ## Amazon Price History | Pr"
+        },
+        {
+          "domain": "www.thirstybear.com",
+          "title": "12 Best Amazon Prime Day Portable Monitor Deals (October 2026) Must-Buy Deals",
+          "url": "https://www.thirstybear.com/best-amazon-prime-day-portable-monitor-deals-2026",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# 1. MNN 15.6inch 1080P Portable Monitor – Best Budget Deal Under $50 ## MNN 15.6″ FHD 60Hz Portable Monitor USB-C HDMI IPS HDR Gaming Laptop #### Pros * Best value portable monitor on Amazon * Plug and play with single USB-C cable * Sharp 1080P IPS display with good color accuracy * Lightweight at 1.5 lbs for travel * Smart cover doubles as stand and screen protector #### Cons * Built-in speakers are tinny * Side ro"
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
