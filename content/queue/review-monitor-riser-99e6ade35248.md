@@ -49,6 +49,6 @@ Verifying adjustable features, footprint dimensions, and desk protection steps b
 
 ### Product Links
 
-- Monitor Riser: https://www.amazon.com/dp/B0HHQJQ78T?tag=hotr0e-20
+- Monitor Riser: https://www.amazon.com/dp/B0DB8F7GDN?tag=hotr0e-20
 
 Disclosure: This article contains affiliate links. We may earn a commission if you purchase through these links, at no additional cost to you.

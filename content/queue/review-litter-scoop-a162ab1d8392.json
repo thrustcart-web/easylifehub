@@ -15,14 +15,14 @@
   "items": [
     {
       "name": "Litter Scoop",
-      "asin": "B0DGXS5SKL",
+      "asin": "B0002DHA4O",
       "asin_verified": true,
-      "verified_product_title": "Cat Litter Scoop - Stainless Steel Metal Cat Litter Scoop-Kitty Metal Scooper-Sturdy Mesh Scooper - Mesh Shovel-Easy to Clean - Suitable for Cat Litter Box - Light Black",
+      "verified_product_title": "Petmate Scoop N' Hide Cat Litter Scoop with Discreet Holder, Brushed Nickel",
       "search_term": "litter scoop for multi cat homes",
-      "url": "https://www.amazon.com/dp/B0DGXS5SKL?tag=hotr0e-20",
+      "url": "https://www.amazon.com/dp/B0002DHA4O?tag=hotr0e-20",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1795515579,
-      "parent_asin": "B0DGXS5SKL",
+      "stock_checked_at": 1797186055,
+      "parent_asin": "B0002DHA4O",
       "stock_source": "apify"
     }
   ],
@@ -31,7 +31,7 @@
   "draft": false,
   "product_links_verified": true,
   "review_required": false,
-  "products_audited_at": 1795515513,
+  "products_audited_at": 1797185639,
   "stock_check_max_age_seconds": 86400,
   "editorial_review_required": false,
   "product_review_required": false,

@@ -20,20 +20,21 @@
       "verified_product_title": "Roborock Q7 L5 Robot Vacuum and Mop Combo, 8,000Pa Suction | Upgraded from Q5 Pro, Dual Anti-Tangle System, LiDAR Navigation, Multi-Level Mapping, Self-Charging Robotic Vacuum, Black",
       "search_term": "Roborock Q5 Pro Robot Vacuum and Mop Combo",
       "url": "",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1795515454,
-      "parent_asin": "B0F334DN9J"
+      "availability_type": "UNKNOWN",
+      "stock_checked_at": 0,
+      "parent_asin": "B0F334DN9J",
+      "stock_source": "pending_audit"
     },
     {
       "name": "Shark PowerDetect Stick Vacuum",
-      "asin": "B0GTC5R424",
+      "asin": "B0GY5FPP54",
       "asin_verified": true,
-      "verified_product_title": "Shark PowerDetect Speed Clean & Empty Cordless Stick Vacuum, IA3246IV",
+      "verified_product_title": "Shark PowerDetect Clean & Empty Cordless Stick Vacuum, HEPA Filter, IP3225",
       "search_term": "Shark PowerDetect Clean and Empty Cordless Stick Vacuum IP3251",
-      "url": "https://www.amazon.com/dp/B0GTC5R424?tag=hotr0e-20",
+      "url": "https://www.amazon.com/dp/B0GY5FPP54?tag=hotr0e-20",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1795515489,
-      "parent_asin": "B0GTC5R424",
+      "stock_checked_at": 1797185939,
+      "parent_asin": "B0GY5FPP54",
       "stock_source": "apify"
     }
   ],
@@ -42,7 +43,7 @@
   "draft": false,
   "product_links_verified": false,
   "review_required": true,
-  "products_audited_at": 1795515513,
+  "products_audited_at": 1797185639,
   "stock_check_max_age_seconds": 86400,
   "editorial_review_required": false,
   "product_review_required": true,

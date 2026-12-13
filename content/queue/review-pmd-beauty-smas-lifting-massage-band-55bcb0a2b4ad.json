@@ -27,11 +27,11 @@
       "name": "PMD Beauty SMAS Lifting Massage Band",
       "asin": "B0FPT69WY2",
       "asin_verified": true,
-      "verified_product_title": "PMD Beauty SMAS Lifting Massage Band",
+      "verified_product_title": "PMD Beauty SMAS Lifting Massage Band - Premium Compression Band with Hands-Free Facial Toning and Contouring Technology - with Lifting Collagen Ampoule Mist",
       "parent_asin": "B0FPT69WY2",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1796480238,
-      "stock_source": "manual",
+      "stock_checked_at": 1797185560,
+      "stock_source": "apify",
       "price_usd": null,
       "price_checked_at": 0,
       "price_source": "",
@@ -54,5 +54,8 @@
     "rights": "Original Honest Trove artwork",
     "license": "Original artwork",
     "added_at": "2026-12-11T17:53:09Z"
-  }
+  },
+  "product_review_required": false,
+  "products_audited_at": 1797185639,
+  "stock_check_max_age_seconds": 86400
 }

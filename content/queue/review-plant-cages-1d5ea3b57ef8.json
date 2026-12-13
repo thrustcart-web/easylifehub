@@ -20,9 +20,10 @@
       "verified_product_title": "2PCS Raised Garden Bed Cover, Pop Up Plant Protector Crop Cage",
       "parent_asin": "B0GW4YB5Q1",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1795546565,
+      "stock_checked_at": 1797185596,
       "search_term": "plant cages for raised beds",
-      "url": "https://www.amazon.com/dp/B0GW4YB5Q1?tag=hotr0e-20"
+      "url": "https://www.amazon.com/dp/B0GW4YB5Q1?tag=hotr0e-20",
+      "stock_source": "apify"
     }
   ],
   "html_file": "review-plant-cages-1d5ea3b57ef8.html",
@@ -35,5 +36,8 @@
     "rights": "Original Honest Trove artwork",
     "license": "Original artwork",
     "added_at": "2026-12-11T17:53:07Z"
-  }
+  },
+  "product_review_required": false,
+  "products_audited_at": 1797185639,
+  "stock_check_max_age_seconds": 86400
 }

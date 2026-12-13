@@ -15,14 +15,14 @@
   "items": [
     {
       "name": "Lens Pen",
-      "asin": "B001HN5H4S",
+      "asin": "B0C1GC6NDZ",
       "asin_verified": true,
-      "verified_product_title": "Leupold Lens Pen, Matte",
-      "parent_asin": "B001HN5H4S",
+      "verified_product_title": "K&F CONCEPT Professional Lens Cleaning Pen with Cleaning Soft Brush",
+      "parent_asin": "B0C1GC6NDZ",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1795515215,
+      "stock_checked_at": 1797186208,
       "search_term": "lens pen for dusty locations",
-      "url": "https://www.amazon.com/dp/B001HN5H4S?tag=hotr0e-20",
+      "url": "https://www.amazon.com/dp/B0C1GC6NDZ?tag=hotr0e-20",
       "stock_source": "apify"
     }
   ],
@@ -33,7 +33,7 @@
   "editorial_review_required": false,
   "review_required": false,
   "product_review_required": false,
-  "products_audited_at": 1795515513,
+  "products_audited_at": 1797185639,
   "stock_check_max_age_seconds": 86400,
   "hero_image": {
     "rights": "Original Honest Trove artwork",

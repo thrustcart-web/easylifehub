@@ -15,14 +15,14 @@
   "items": [
     {
       "name": "Drip Irrigation Kit",
-      "asin": "B0GKYHVDNQ",
+      "asin": "B0G2L59MYP",
       "asin_verified": true,
-      "verified_product_title": "RAINPOINT Easy-Setup Solar Drip Irrigation System Outdoor & Indoor, Automatic Plant Waterer Device Kit Beginner-Friendly Garden Raised Bed Grow Tent Water 10-15 Plants",
-      "parent_asin": "B0GKYHVDNQ",
+      "verified_product_title": "RAINPOINT Easy-Setup Automatic Plant Waterer Indoor for Pot Plant Adjustable Water Output,Battery Powered Outdoor IP54 Waterproof Drip Irrigation System Device Kit Beginner-Friendly Water 10-15 Plants",
+      "parent_asin": "B0G2L59MYP",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1795515472,
+      "stock_checked_at": 1797186312,
       "search_term": "drip irrigation kit for beginners",
-      "url": "https://www.amazon.com/dp/B0GKYHVDNQ?tag=hotr0e-20",
+      "url": "https://www.amazon.com/dp/B0G2L59MYP?tag=hotr0e-20",
       "stock_source": "apify"
     }
   ],
@@ -33,7 +33,7 @@
   "editorial_review_required": false,
   "review_required": false,
   "product_review_required": false,
-  "products_audited_at": 1795515513,
+  "products_audited_at": 1797185639,
   "stock_check_max_age_seconds": 86400,
   "hero_image": {
     "rights": "Original Honest Trove artwork",

@@ -15,14 +15,14 @@
   "items": [
     {
       "name": "Slow Feeder Bowl",
-      "asin": "B0H74TG1JX",
+      "asin": "B0C5HSCS8J",
       "asin_verified": true,
-      "verified_product_title": "Elevated Slow Feeder Dog Bowl, 6.1” Dog Food and Water Bowl Set with Stand",
-      "parent_asin": "B0H74TG1JX",
+      "verified_product_title": "MateeyLife 2-Pack Slow Feeder Dog Bowls, 2 Cups, Dog Puzzle Feeder Bowl",
+      "parent_asin": "B0C5HSCS8J",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1795515505,
+      "stock_checked_at": 1797186333,
       "search_term": "slow feeder bowl for apartments",
-      "url": "https://www.amazon.com/dp/B0H74TG1JX?tag=hotr0e-20",
+      "url": "https://www.amazon.com/dp/B0C5HSCS8J?tag=hotr0e-20",
       "stock_source": "apify"
     }
   ],
@@ -33,7 +33,7 @@
   "editorial_review_required": false,
   "review_required": false,
   "product_review_required": false,
-  "products_audited_at": 1795515513,
+  "products_audited_at": 1797185639,
   "stock_check_max_age_seconds": 86400,
   "hero_image": {
     "rights": "Wikimedia Commons",

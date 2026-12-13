@@ -49,6 +49,6 @@ Before purchasing, confirm the handle length and bristle composition on the curr
 
 ### Product Links
 
-- Paint Brush Set: https://www.amazon.com/dp/B0868QQ1X6?tag=hotr0e-20
+- Paint Brush Set: https://www.amazon.com/dp/B095M9LKPN?tag=hotr0e-20
 
 Disclosure: This article contains affiliate links. We may earn a commission if you purchase through these links, at no additional cost to you.

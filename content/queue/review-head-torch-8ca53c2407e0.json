@@ -31,7 +31,7 @@
       "parent_asin": "",
       "availability_type": "UNKNOWN",
       "stock_checked_at": 0,
-      "stock_source": "",
+      "stock_source": "pending_audit",
       "price_usd": null,
       "price_checked_at": 0,
       "price_source": "",
@@ -49,5 +49,8 @@
   "draft": false,
   "product_links_verified": false,
   "editorial_review_required": false,
-  "review_required": true
+  "review_required": true,
+  "product_review_required": true,
+  "products_audited_at": 1797185639,
+  "stock_check_max_age_seconds": 86400
 }

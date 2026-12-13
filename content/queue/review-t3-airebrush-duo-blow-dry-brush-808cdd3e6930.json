@@ -38,8 +38,8 @@
       "verified_product_title": "T3 AireBrush Duo Blow Dry Brush",
       "parent_asin": "B0GQK4GMJ8",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1796638596,
-      "stock_source": "manual",
+      "stock_checked_at": 1797185596,
+      "stock_source": "apify",
       "price_usd": null,
       "price_checked_at": 0,
       "price_source": "",
@@ -62,5 +62,8 @@
     "rights": "Original Honest Trove artwork",
     "license": "Original artwork",
     "added_at": "2026-12-11T17:53:27Z"
-  }
+  },
+  "product_review_required": false,
+  "products_audited_at": 1797185639,
+  "stock_check_max_age_seconds": 86400
 }

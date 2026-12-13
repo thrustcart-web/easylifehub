@@ -29,9 +29,9 @@
       "asin_verified": true,
       "verified_product_title": "T3 Featherweight 2 Hair Dryer",
       "parent_asin": "B00BIGARH6",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1796581070,
-      "stock_source": "manual",
+      "availability_type": "OUT_OF_STOCK",
+      "stock_checked_at": 1797184992,
+      "stock_source": "apify",
       "price_usd": null,
       "price_checked_at": 0,
       "price_source": "",
@@ -47,12 +47,15 @@
   "html_file": "review-t3-featherweight-2-hair-dryer-5ec0a1c59b5e.html",
   "layout_version": 4,
   "draft": false,
-  "product_links_verified": true,
+  "product_links_verified": false,
   "editorial_review_required": false,
-  "review_required": false,
+  "review_required": true,
   "hero_image": {
     "rights": "Original Honest Trove artwork",
     "license": "Original artwork",
     "added_at": "2026-12-11T17:53:29Z"
-  }
+  },
+  "product_review_required": true,
+  "products_audited_at": 1797185639,
+  "stock_check_max_age_seconds": 86400
 }

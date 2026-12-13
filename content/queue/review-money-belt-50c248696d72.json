@@ -15,14 +15,14 @@
   "items": [
     {
       "name": "Money Belt",
-      "asin": "B00WBMQ89C",
+      "asin": "B01MFBK7QN",
       "asin_verified": true,
-      "verified_product_title": "VENTURE 4TH Travel Money Belt, RFID Blocking Passport Holder - Black",
-      "parent_asin": "B00WBMQ89C",
+      "verified_product_title": "Hidden Money Belt for Travel for Men, Genuine Leather Belt with Hidden Zipper Pocket & Secret Storage",
+      "parent_asin": "B01MFBK7QN",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1795515223,
+      "stock_checked_at": 1797186232,
       "search_term": "money belt for business trips",
-      "url": "https://www.amazon.com/dp/B00WBMQ89C?tag=hotr0e-20",
+      "url": "https://www.amazon.com/dp/B01MFBK7QN?tag=hotr0e-20",
       "stock_source": "apify"
     }
   ],
@@ -33,7 +33,7 @@
   "editorial_review_required": false,
   "review_required": false,
   "product_review_required": false,
-  "products_audited_at": 1795515513,
+  "products_audited_at": 1797185639,
   "stock_check_max_age_seconds": 86400,
   "hero_image": {
     "rights": "Wikimedia Commons",

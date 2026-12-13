@@ -57,5 +57,8 @@
   "draft": false,
   "product_links_verified": false,
   "editorial_review_required": false,
-  "review_required": true
+  "review_required": true,
+  "product_review_required": true,
+  "products_audited_at": 1797185639,
+  "stock_check_max_age_seconds": 86400
 }

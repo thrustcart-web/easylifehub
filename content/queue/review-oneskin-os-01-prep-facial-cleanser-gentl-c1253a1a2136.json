@@ -59,8 +59,8 @@
       "verified_product_title": "OneSkin OS-01 PREP Facial Cleanser, Gentle Exfoliating Gel (6.76 fl oz)",
       "parent_asin": "B0BS4HST6J",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1796402615,
-      "stock_source": "manual",
+      "stock_checked_at": 1797185159,
+      "stock_source": "apify",
       "price_usd": null,
       "price_checked_at": 0,
       "price_source": "",
@@ -83,5 +83,8 @@
     "rights": "Wikimedia Commons",
     "license": "CC BY-SA 2.0",
     "added_at": "2026-12-11T17:55:52Z"
-  }
+  },
+  "product_review_required": false,
+  "products_audited_at": 1797185639,
+  "stock_check_max_age_seconds": 86400
 }

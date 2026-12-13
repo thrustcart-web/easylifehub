@@ -30,8 +30,8 @@
       "verified_product_title": "Murad Retinal Resculpt Neck & Decollete Lifting Serum (1 fl oz)",
       "parent_asin": "B0HFBFTXBS",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1796436884,
-      "stock_source": "manual",
+      "stock_checked_at": 1797185634,
+      "stock_source": "apify",
       "price_usd": null,
       "price_checked_at": 0,
       "price_source": "",
@@ -54,5 +54,8 @@
     "rights": "Wikimedia Commons",
     "license": "CC BY-SA 2.0",
     "added_at": "2026-12-11T17:55:51Z"
-  }
+  },
+  "product_review_required": false,
+  "products_audited_at": 1797185639,
+  "stock_check_max_age_seconds": 86400
 }

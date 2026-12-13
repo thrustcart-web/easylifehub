@@ -21,8 +21,9 @@
       "search_term": "Anker 737 Power Bank 24K PowerCore 24K",
       "url": "",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1795515372,
-      "parent_asin": "B09VPHVT2Z"
+      "stock_checked_at": 1797185130,
+      "parent_asin": "B09VPHVT2Z",
+      "stock_source": "apify"
     }
   ],
   "html_file": "seed-anker-737-power-bank-review.html",
@@ -30,7 +31,7 @@
   "draft": false,
   "product_links_verified": false,
   "review_required": true,
-  "products_audited_at": 1795515513,
+  "products_audited_at": 1797185639,
   "stock_check_max_age_seconds": 86400,
   "editorial_review_required": false,
   "product_review_required": true,

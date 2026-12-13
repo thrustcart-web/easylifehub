@@ -29,9 +29,9 @@
       "asin_verified": true,
       "verified_product_title": "Sunday Riley Genes Lactic Treatment",
       "parent_asin": "B0037LRZHA",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1796811942,
-      "stock_source": "manual",
+      "availability_type": "OUT_OF_STOCK",
+      "stock_checked_at": 1797184952,
+      "stock_source": "apify",
       "price_usd": null,
       "price_checked_at": 0,
       "price_source": "",
@@ -47,12 +47,15 @@
   "html_file": "review-sunday-riley-genes-lactic-treatment-cf0723d233f6.html",
   "layout_version": 4,
   "draft": false,
-  "product_links_verified": true,
+  "product_links_verified": false,
   "editorial_review_required": false,
-  "review_required": false,
+  "review_required": true,
   "hero_image": {
     "rights": "Wikimedia Commons",
     "license": "CC BY-SA 2.0",
     "added_at": "2026-12-11T17:55:57Z"
-  }
+  },
+  "product_review_required": true,
+  "products_audited_at": 1797185639,
+  "stock_check_max_age_seconds": 86400
 }

@@ -1,12 +1,12 @@
 {
   "mattress protector": {
-    "asin": "B0CP49PJRH",
-    "parent_asin": "B0CP49PJRH",
-    "title": "Queen Mattress Pad for Back & Hip Pain Relief, Pillow Top Cooling Bed Topper Quilted Fitted, Hotel Quality Deep Pocket Soft Queen Mattress Protector Cover Washable (60x80 inch, Grey)",
+    "asin": "B07HC2WHS1",
+    "parent_asin": "B07HC2WHS1",
+    "title": "PlushDeluxe Bamboo Waterproof Mattress Protector, Queen Size, Ultra Soft",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515589,
+    "stock_checked_at": 1797186027,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:19:49Z"
+    "verified_at": "2026-12-13T18:20:27Z"
   },
   "hammock": {
     "asin": "B01E3EHRFY",
@@ -33,34 +33,31 @@
     "verified_at": "2026-12-08T18:31:44Z"
   },
   "sleeping bag": {
-    "asin": "B077XQDZW4",
-    "parent_asin": "B077XQDZW4",
-    "title": "MalloMe Sleeping Bags for Adults Cold Weather & Warm - Backpacking Camping Sleeping Bag for Kids 10-12, Girls, Boys - Lightweight Compact Camping Essentials Gear Accessories Hiking Sleep Must Haves",
+    "asin": "B0756TV6XG",
+    "parent_asin": "B0756TV6XG",
+    "title": "Warm Weather Sleeping Bag - Portable, Waterproof, Compact Lightweight, Comfort with Compression Sack - Great for Outdoor Camping, Backpacking & Hiking-83 L x 30\" W Fits Adults",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796696347,
+    "stock_checked_at": 1797185747,
     "stock_source": "apify",
-    "price_usd": null,
-    "price_checked_at": null,
-    "price_source": null,
-    "verified_at": "2026-12-08T02:19:07Z"
+    "verified_at": "2026-12-13T18:15:47Z"
   },
   "compass": {
-    "asin": "B07FXH2CPT",
-    "parent_asin": "B07FXH2CPT",
-    "title": "Orienteering Compass - Hiking Backpacking Compass | Advanced Scout Compass Camping and Navigation | Boy Scout Compass Kids - Children Compasses for Map Reading - Baseplate Compass Survival",
+    "asin": "B097NKDLZY",
+    "parent_asin": "B097NKDLZY",
+    "title": "Orienteering Compass - Hiking Backpacking Compass - Advanced Scout Compass Camping and Navigation - Boy Scout Compass Kids - Childrens Compasses for Map Reading - Baseplate Compass Survival",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515237,
+    "stock_checked_at": 1797185887,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:22:47Z"
+    "verified_at": "2026-12-13T18:18:07Z"
   },
   "mortar and pestle": {
-    "asin": "B0084O4LIG",
-    "parent_asin": "B0084O4LIG",
-    "title": "HIC Kitchen Mortar and Pestle Set, Solid Carrara Marble, 3.8-Inch, Spice Herb Grinder, Pill Crusher, Nut Butter Maker",
+    "asin": "B07C8DMQ5X",
+    "parent_asin": "B07C8DMQ5X",
+    "title": "IMUSA USA Small Polished Mortar and Pestle, 3.75”, Granite",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515223,
+    "stock_checked_at": 1797186035,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:19:49Z"
+    "verified_at": "2026-12-13T18:20:35Z"
   },
   "portable power station": {
     "asin": "B082TMBYR6",
@@ -152,13 +149,13 @@
     "verified_at": "2026-11-15T22:37:21Z"
   },
   "plant pots": {
-    "asin": "B0BHSX8PYZ",
-    "parent_asin": "B0BHSX8PYZ",
-    "title": "3 Pack 10 inch Plant Pots with Drainage Holes & Saucer",
+    "asin": "B0DGXF9B8S",
+    "parent_asin": "B0DGXF9B8S",
+    "title": "Bamworld Plant Stand with Grow Light Plant Shelf for Mutiple Pots Large Plant Holder for Living Room Patio Boho Home Decor for Gardening Warm Light",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515399,
+    "stock_checked_at": 1797186045,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:19:59Z"
+    "verified_at": "2026-12-13T18:20:45Z"
   },
   "insulated lunch bag": {
     "asin": "B0B56CHMSC",
@@ -216,22 +213,22 @@
     "verified_at": "2026-11-22T10:19:48Z"
   },
   "litter scoop": {
-    "asin": "B0DGXS5SKL",
-    "parent_asin": "B0DGXS5SKL",
-    "title": "Cat Litter Scoop - Stainless Steel Metal Cat Litter Scoop-Kitty Metal Scooper-Sturdy Mesh Scooper - Mesh Shovel-Easy to Clean - Suitable for Cat Litter Box - Light Black",
+    "asin": "B0002DHA4O",
+    "parent_asin": "B0002DHA4O",
+    "title": "Petmate Scoop N' Hide Cat Litter Scoop with Discreet Holder, Brushed Nickel",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515579,
+    "stock_checked_at": 1797186055,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:19:39Z"
+    "verified_at": "2026-12-13T18:20:55Z"
   },
   "stud finder": {
-    "asin": "B0GZHZJP9K",
-    "parent_asin": "B0GZHZJP9K",
-    "title": "Stud Finder Multi-Mode Wall Scanner, High-Accuracy Sensor",
+    "asin": "B07QJD6VLL",
+    "parent_asin": "B07QJD6VLL",
+    "title": "CRAFTSMAN Stud Finder, 3/4-Inch Depth (CMHT77633)",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515498,
+    "stock_checked_at": 1797186064,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:23:23Z"
+    "verified_at": "2026-12-13T18:21:04Z"
   },
   "cotton sheets": {
     "asin": "B07RY59C3W",
@@ -292,16 +289,13 @@
     "verified_at": "2026-11-16T22:37:28Z"
   },
   "gym bag": {
-    "asin": "B07RQHPBHC",
-    "parent_asin": "B07RQHPBHC",
-    "title": "Fitgriff® Gym Bag for Men & Women with Shoe & Wet Compartment - Duffle Bag for Travel, Sports, Fitness & Workout",
+    "asin": "B09QKXMNRR",
+    "parent_asin": "B09QKXMNRR",
+    "title": "HOLYLUCK Drawstring Backpack Sports Gym Bag Water Resistant String Bag Cinch Sackpack with Side Zipper Pocket for Shopping Sport Yoga -black",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796696222,
+    "stock_checked_at": 1797185130,
     "stock_source": "apify",
-    "price_usd": null,
-    "price_checked_at": null,
-    "price_source": null,
-    "verified_at": "2026-12-08T02:17:02Z"
+    "verified_at": "2026-12-13T18:18:07Z"
   },
   "heart rate monitor": {
     "asin": "B07PM54P4N",
@@ -382,9 +376,9 @@
     "parent_asin": "B01L2HYPNW",
     "title": "Cascade Mountain Tech Lightweight Aircraft-Grade Aluminum Trekking Poles with Extended Down Grip Plus Tip Kit",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515767,
+    "stock_checked_at": 1797185020,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:22:47Z"
+    "verified_at": "2026-12-13T18:15:26Z"
   },
   "l shaped desk": {
     "asin": "B0FVXMDM4L",
@@ -455,9 +449,9 @@
     "parent_asin": "B0CTJF48C1",
     "title": "Core 300 Replacement Filter for LEVOIT Core 300-P Core 300S-P Air Purifier",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515420,
+    "stock_checked_at": 1797185205,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:22:28Z"
+    "verified_at": "2026-12-13T18:15:15Z"
   },
   "levoit core 300 air purifier true hepa bedroom": {
     "asin": "B07VVK39F7",
@@ -506,9 +500,9 @@
     "parent_asin": "B07QV16HKB",
     "title": "G4Free 20L Lightweight Packable Backpack Travel Hiking Daypack Foldable Backpack for Men Women",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515568,
+    "stock_checked_at": 1797185060,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:19:28Z"
+    "verified_at": "2026-12-13T18:13:59Z"
   },
   "g4free 20l lightweight packable backpack travel hiking daypack foldable": {
     "asin": "B07QV16HKB",
@@ -530,13 +524,13 @@
     "verified_at": "2026-11-06"
   },
   "land guard raised garden bed": {
-    "asin": "B0D7M6H1N5",
-    "parent_asin": "B0D7M6H1N5",
-    "title": "Land Guard 8ft Galvanized Raised Garden Bed Kit, Raised Garden Boxes Outdoor, Oval Metal Raised Garden Beds for Vegetables, Silver,108 Gallon Capacity(with 10 Connecting rods)",
+    "asin": "B0DX1L1SNL",
+    "parent_asin": "B0DX1L1SNL",
+    "title": "Land Guard 12×4×1ft Galvanized Raised Garden Bed Kit for Vegetables 2 Pack, Galvanized Super Large Metal Planter Raised Garden Boxes Outdoor (Gray)",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515427,
+    "stock_checked_at": 1797185668,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:20:10Z"
+    "verified_at": "2026-12-13T18:14:28Z"
   },
   "land guard 4x2 galvanized raised garden bed kit": {
     "asin": "B09C8HR4Z9",
@@ -544,13 +538,13 @@
     "verified_at": "2026-11-06"
   },
   "fit simplify resistance bands": {
-    "asin": "B0DXTY57D2",
-    "parent_asin": "B0DXTY57D2",
+    "asin": "B01AVDVHTI",
+    "parent_asin": "B01AVDVHTI",
     "title": "Fit Simplify Resistance Loop Exercise Bands with Instruction Guide and Carry Bag, Set of 5",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515628,
+    "stock_checked_at": 1797185985,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:20:28Z"
+    "verified_at": "2026-12-13T18:19:45Z"
   },
   "fit simplify resistance loop exercise bands set of 5": {
     "asin": "B01AVDVHTI",
@@ -558,13 +552,13 @@
     "verified_at": "2026-11-06"
   },
   "ring battery doorbell 2k": {
-    "asin": "B0G2D1R15Q",
-    "parent_asin": "B0G2D1R15Q",
-    "title": "Ring Battery Doorbell 2K (newest model), Matte Mocha",
+    "asin": "B0FHJ7TKZM",
+    "parent_asin": "B0FHJ7TKZM",
+    "title": "Ring Battery Doorbell 2K (newest model), Speckled Gray",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515649,
+    "stock_checked_at": 1797185715,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:20:49Z"
+    "verified_at": "2026-12-13T18:15:15Z"
   },
   "ring battery doorbell 2k 2nd generation": {
     "asin": "B0FHJ7TKZM",
@@ -765,13 +759,13 @@
     "verified_at": "2026-11-06"
   },
   "shark powerdetect stick vacuum": {
-    "asin": "B0GTC5R424",
-    "parent_asin": "B0GTC5R424",
-    "title": "Shark PowerDetect Speed Clean & Empty Cordless Stick Vacuum, IA3246IV",
+    "asin": "B0GY5FPP54",
+    "parent_asin": "B0GY5FPP54",
+    "title": "Shark PowerDetect Clean & Empty Cordless Stick Vacuum, HEPA Filter, IP3225",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515489,
+    "stock_checked_at": 1797185939,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:23:23Z"
+    "verified_at": "2026-12-13T18:18:59Z"
   },
   "shark powerdetect clean and empty cordless stick vacuum ip3251": {
     "asin": "B0DBVW1RFW",
@@ -783,9 +777,9 @@
     "parent_asin": "B08ZK13CJN",
     "title": "Breville BES500BTR Bambino Plus Espresso Machine, Black Truffle",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515353,
+    "stock_checked_at": 1797185112,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:22:57Z"
+    "verified_at": "2026-12-13T18:18:07Z"
   },
   "breville bes450bss bambino espresso machine": {
     "asin": "B0B1JPPG2L",
@@ -807,13 +801,13 @@
     "verified_at": "2026-11-06"
   },
   "pamray l shaped desk": {
-    "asin": "B0FVXMJC3R",
-    "parent_asin": "B0FVXMJC3R",
-    "title": "Pamray 40 Inch L Shaped Computer Desk with Reversible Side Storage Shelves, Small Corner Desk for Small Space Home Office, Writing Study Table PC Desk for Bedroom, Marble",
+    "asin": "B0FVXMDM4L",
+    "parent_asin": "B0FVXMDM4L",
+    "title": "Pamray 40 Inch L Shaped Computer Desk with Reversible Side Storage Shelves, Small Corner Desk for Small Space Home Office, Writing Study Table PC Desk for Bedroom, Black",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515461,
+    "stock_checked_at": 1797185957,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:23:23Z"
+    "verified_at": "2026-12-13T18:19:17Z"
   },
   "pamray 40 inch l shaped computer desk with reversible side storage shelves": {
     "asin": "B0FVXMDM4L",
@@ -859,9 +853,9 @@
     "parent_asin": "B08936QVJD",
     "title": "OneTigris Hideout Hammock Underquilt, Lightweight 4 Season Hammock Gear for Camping, Hiking, Backpacking, Travel, Beach, Backyard, Patio, Portable",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515777,
+    "stock_checked_at": 1797185084,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:22:57Z"
+    "verified_at": "2026-12-13T18:18:07Z"
   },
   "onetigris hideout hammock underquilt": {
     "asin": "B08936QVJD",
@@ -1053,13 +1047,13 @@
     "verified_at": "2026-11-24T10:20:49Z"
   },
   "nail drill": {
-    "asin": "B0D9QLMQB4",
-    "parent_asin": "B0D9QLMQB4",
-    "title": "Portable Electric Nail Drill, 35000 RPM Professional Electric Nail File, Cordless Nail Drill with Bits & Base (White & Pink)",
+    "asin": "B0BKGHSD3R",
+    "parent_asin": "B0BKGHSD3R",
+    "title": "COSLUS C20 Cordless Nail Drill Electric File, All-in-One Kit, Purple",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515427,
+    "stock_checked_at": 1797186095,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:20:49Z"
+    "verified_at": "2026-12-13T18:21:35Z"
   },
   "seed starting tray": {
     "asin": "B08GP6B5RL",
@@ -1112,13 +1106,13 @@
     "verified_at": "2026-11-15T22:37:26Z"
   },
   "stand mixer": {
-    "asin": "B0H7HFCZJW",
-    "parent_asin": "B0H7HFCZJW",
-    "title": "Kitchen in the box Stand Mixer 8.5 QT, 900 Watt Heavy Dough Mixer Black",
+    "asin": "B0758BQPY8",
+    "parent_asin": "B0758BQPY8",
+    "title": "Hamilton Beach 4 Qt Electric Stand Mixer With 7 Speeds, Easy-Carry Handle",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515505,
+    "stock_checked_at": 1797186104,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:21:33Z"
+    "verified_at": "2026-12-13T18:21:44Z"
   },
   "storage baskets": {
     "asin": "B0FRM82YBD",
@@ -1185,13 +1179,13 @@
     "verified_at": "2026-11-21T05:18:10Z"
   },
   "jump rope": {
-    "asin": "B0C4HKXGQJ",
-    "parent_asin": "B0C4HKXGQJ",
+    "asin": "B09DF9NWC7",
+    "parent_asin": "B09DF9NWC7",
     "title": "Jump Rope, Tangle-Free Rapid Speed Jumping Rope Cable with Ball Bearings for Women, Men, and Kids, Adjustable Steel Jump Rope with Foam Handles for Home Gym Exercise Fitness Workout Equipment & Slim Body",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515413,
+    "stock_checked_at": 1797186122,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:20:57Z"
+    "verified_at": "2026-12-13T18:22:02Z"
   },
   "orthopedic dog bed": {
     "asin": "B0BDLGZCTY",
@@ -1238,13 +1232,13 @@
     "verified_at": "2026-11-15T22:37:26Z"
   },
   "key holder": {
-    "asin": "B09ZRQKGQ3",
-    "parent_asin": "B09ZRQKGQ3",
-    "title": "Lwenki Key Holder for Wall, Decorative Key and Mail Holder with Shelf Has Large Key Hooks for Bags, Coats – Paulownia Wood Key Hanger with Mounting Hardware (9.8”W x 6.7”H x 4.2”D) (Brown)",
+    "asin": "B09ZRT5QPG",
+    "parent_asin": "B09ZRT5QPG",
+    "title": "Lwenki Key Holder for Wall, Decorative Key and Mail Holder with Shelf Has Large Hooks for Bags, Coats, Umbrella – Paulownia Wood Key Hanger with Mounting Hardware (9.8”W x 6.7”H x 4.2”D)",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515399,
+    "stock_checked_at": 1797186149,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:20:57Z"
+    "verified_at": "2026-12-13T18:22:29Z"
   },
   "monitor arm": {
     "asin": "B0FQM6QB48",
@@ -1336,31 +1330,31 @@
     "verified_at": "2026-11-21T10:21:37Z"
   },
   "lens pen": {
-    "asin": "B001HN5H4S",
-    "parent_asin": "B001HN5H4S",
-    "title": "Leupold Lens Pen, Matte",
+    "asin": "B0C1GC6NDZ",
+    "parent_asin": "B0C1GC6NDZ",
+    "title": "K&F CONCEPT Professional Lens Cleaning Pen with Cleaning Soft Brush",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515215,
+    "stock_checked_at": 1797186208,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:21:33Z"
+    "verified_at": "2026-12-13T18:23:28Z"
   },
   "hydration bladder": {
-    "asin": "B071DQSZB8",
-    "parent_asin": "B071DQSZB8",
+    "asin": "B0BZ4B5GNM",
+    "parent_asin": "B0BZ4B5GNM",
     "title": "Hydration Bladder, 1.5-2-3L Water Bladder for Hiking Backpack, BPA-Free Leak Proof Water Reservoir Storage Bag, Water Pouch Hydration Pack for Camping Cycling Running",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515231,
+    "stock_checked_at": 1797186409,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:23:23Z"
+    "verified_at": "2026-12-13T18:26:49Z"
   },
   "led strip lights": {
-    "asin": "B0GZNM5WBW",
-    "parent_asin": "B0GZNM5WBW",
-    "title": "Smart Plug-in Dual Motion Sensor COB LED Strip Light for Under Bed, Under Cabinet, Hallway, Closet, 19.6ft APP Control, 3000K Warm White",
+    "asin": "B09V366BDY",
+    "parent_asin": "B09V366BDY",
+    "title": "KSIPZE 100ft Led Strip Lights RGB Music Sync Color Changing Led Lights with Smart App Control Remote Led Lights for Bedroom Room Lighting Flexible Home Décor",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515681,
+    "stock_checked_at": 1797186217,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:21:21Z"
+    "verified_at": "2026-12-13T18:23:37Z"
   },
   "laptop sleeve": {
     "asin": "B07VGMWZ5Z",
@@ -1379,13 +1373,13 @@
     "verified_at": "2026-11-16T22:37:25Z"
   },
   "money belt": {
-    "asin": "B00WBMQ89C",
-    "parent_asin": "B00WBMQ89C",
-    "title": "VENTURE 4TH Travel Money Belt, RFID Blocking Passport Holder - Black",
+    "asin": "B01MFBK7QN",
+    "parent_asin": "B01MFBK7QN",
+    "title": "Hidden Money Belt for Travel for Men, Genuine Leather Belt with Hidden Zipper Pocket & Secret Storage",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515223,
+    "stock_checked_at": 1797186232,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:21:33Z"
+    "verified_at": "2026-12-13T18:23:52Z"
   },
   "under bed storage": {
     "asin": "B0FDWLX8QP",
@@ -1443,18 +1437,18 @@
     "parent_asin": "B0FVW82JFG",
     "title": "VocVoi Stainless Steel Pan, 12 Inch with Lid Stainless Steel Frying Pan",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515461,
+    "stock_checked_at": 1797185574,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:23:23Z"
+    "verified_at": "2026-12-13T18:23:52Z"
   },
   "instant pot": {
-    "asin": "B08R6KMBQT",
-    "parent_asin": "B08R6KMBQT",
-    "title": "Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer, Stainless Steel",
+    "asin": "B00FLYWNYQ",
+    "parent_asin": "B00FLYWNYQ",
+    "title": "Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker, Stainless Steel",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515671,
+    "stock_checked_at": 1797186249,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:21:11Z"
+    "verified_at": "2026-12-13T18:24:09Z"
   },
   "garden bench": {
     "asin": "B0CM97VCK8",
@@ -1545,13 +1539,13 @@
     "verified_at": "2026-11-21T05:19:08Z"
   },
   "record cleaning kit": {
-    "asin": "B08DG3GT9F",
-    "parent_asin": "B08DG3GT9F",
-    "title": "EVEO Vinyl Record Cleaning Kit - 4-in-1 Premium Vinyl Record Cleaner & Vinyl Cleaning Kit with Velvet Brush, Vinyl Cleaner Liquid, Duster & Turntable Stylus Gel",
+    "asin": "B0CWPLJ5X7",
+    "parent_asin": "B0CWPLJ5X7",
+    "title": "Stock Your Home Vinyl Record Cleaning Kit – 6-Piece Set with Vinyl Cleaner Spray, Anti-Static Velvet Brush, Needle Cleaning Gel & Brush, Drawstring Duster Bag",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515346,
+    "stock_checked_at": 1797186286,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:21:47Z"
+    "verified_at": "2026-12-13T18:24:46Z"
   },
   "bluetooth speaker": {
     "asin": "B0DQX1ZKS3",
@@ -1611,16 +1605,13 @@
     "verified_at": "2026-12-07T10:20:53Z"
   },
   "drip irrigation kit": {
-    "asin": "B0HG8KSKHJ",
-    "parent_asin": "B0HG8KSKHJ",
-    "title": "Automatic Plant Waterer for Indoor Plants, Drip Irrigation Kit for 15 Plant",
+    "asin": "B0G2L59MYP",
+    "parent_asin": "B0G2L59MYP",
+    "title": "RAINPOINT Easy-Setup Automatic Plant Waterer Indoor for Pot Plant Adjustable Water Output,Battery Powered Outdoor IP54 Waterproof Drip Irrigation System Device Kit Beginner-Friendly Water 10-15 Plants",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796811959,
+    "stock_checked_at": 1797186312,
     "stock_source": "apify",
-    "price_usd": null,
-    "price_checked_at": null,
-    "price_source": null,
-    "verified_at": "2026-12-09T10:25:59Z"
+    "verified_at": "2026-12-13T18:25:12Z"
   },
   "derma roller": {
     "asin": "B00JDI2ER2",
@@ -1641,13 +1632,13 @@
     "verified_at": "2026-11-22T10:24:48Z"
   },
   "paper shredder": {
-    "asin": "B0FW493N2S",
-    "parent_asin": "B0FW493N2S",
-    "title": "Bonsaii 240-Sheet Auto Feed Micro Cut Heavy Duty Paper Shredder for Office",
+    "asin": "B09N991KVT",
+    "parent_asin": "B09N991KVT",
+    "title": "Bonsaii 12-Sheet Cross Cut Paper Shredder, 5.5 Gal Home Office Heavy Duty Shredder for Paper, Credit Card, Mail, Staples, with Transparent Window, High Security Level P-4 (C275-A)",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515472,
+    "stock_checked_at": 1797186323,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:21:58Z"
+    "verified_at": "2026-12-13T18:25:23Z"
   },
   "steam iron": {
     "asin": "B0D9PZDF73",
@@ -1672,9 +1663,9 @@
     "parent_asin": "B0F1SZ8Z1G",
     "title": "VEVOR Spice Rack Organizer for Cabinet 23x16 in Spice Seasoning Organizer",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515725,
+    "stock_checked_at": 1797185412,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:22:05Z"
+    "verified_at": "2026-12-13T18:25:23Z"
   },
   "seat gap organizer": {
     "asin": "B0CBJTXH64",
@@ -1749,13 +1740,13 @@
     "verified_at": "2026-11-24T10:21:58Z"
   },
   "slow feeder bowl": {
-    "asin": "B0H74TG1JX",
-    "parent_asin": "B0H74TG1JX",
-    "title": "Elevated Slow Feeder Dog Bowl, 6.1” Dog Food and Water Bowl Set with Stand",
+    "asin": "B0C5HSCS8J",
+    "parent_asin": "B0C5HSCS8J",
+    "title": "MateeyLife 2-Pack Slow Feeder Dog Bowls, 2 Cups, Dog Puzzle Feeder Bowl",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515505,
+    "stock_checked_at": 1797186333,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:23:23Z"
+    "verified_at": "2026-12-13T18:25:33Z"
   },
   "circular saw": {
     "asin": "B0GWCXW55N",
@@ -1788,13 +1779,13 @@
     "verified_at": "2026-11-23T22:21:54Z"
   },
   "hub bridge": {
-    "asin": "B0GYRQ5SG1",
-    "parent_asin": "B0GYRQ5SG1",
-    "title": "Smart Bridge Hub compatible with Alexa, Google Home, Tuya App, Home Automation Controller for Motorized Blinds Shades",
+    "asin": "B0CM5JRY36",
+    "parent_asin": "B0CM5JRY36",
+    "title": "DENFOON Smart Bridge — HUB",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515733,
+    "stock_checked_at": 1797186353,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:22:13Z"
+    "verified_at": "2026-12-13T18:25:53Z"
   },
   "smart plant sensor": {
     "asin": "B0H5B65YX7",
@@ -1806,13 +1797,13 @@
     "verified_at": "2026-11-23T02:56:19Z"
   },
   "soldering iron": {
-    "asin": "B087767KNW",
-    "parent_asin": "B087767KNW",
-    "title": "Soldering Iron Kit, 60W Soldering Iron with 5pc Interchangeable Tips, 10-in-1 Adjustable Temperature Solder Welding Tools, Fast Heating, Electronic Repair, 110V",
+    "asin": "B08R3515SF",
+    "parent_asin": "B08R3515SF",
+    "title": "Soldering Iron Kit, 80W 110V LCD Digital Solder Iron Pen with Ceramic Heater, Portable Welding Tools with 5pcs Tips, Stand, Solders Wire, Sponge, Paste, for Metal,Electric Repairs, DIY",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515346,
+    "stock_checked_at": 1797186393,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:23:23Z"
+    "verified_at": "2026-12-13T18:26:33Z"
   },
   "acrylic paint set": {
     "asin": "B073BFF65P",
@@ -1914,22 +1905,22 @@
     "verified_at": "2026-11-24T10:23:23Z"
   },
   "paint brush set": {
-    "asin": "B0868QQ1X6",
-    "parent_asin": "B0868QQ1X6",
-    "title": "Professional Artist Paint Brush Set of 12 - Acrylic and Watercolor Brushes",
+    "asin": "B095M9LKPN",
+    "parent_asin": "B095M9LKPN",
+    "title": "Paint Brushes Set of 24 Pieces with Canvas Brush Case",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515322,
+    "stock_checked_at": 1797186427,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T10:23:23Z"
+    "verified_at": "2026-12-13T18:27:07Z"
   },
   "monitor riser": {
-    "asin": "B0HHQJQ78T",
-    "parent_asin": "B0HHQJQ78T",
-    "title": "17 Inch Adjustable Wood Computer Monitor Stand Riser, Office Desk Organizer and Accessories for Monitor, Laptop, PC, Printer, Office Desk Accessories Workspace Organizer for Home Office Supplies, Brown",
+    "asin": "B0DB8F7GDN",
+    "parent_asin": "B0DB8F7GDN",
+    "title": "Desk Organizer and Accessories, 2-Tier Computer Monitor Stand Riser with Drawer and 2 Pen Holders, Laptop Stand, Office Desk Accessories for Office Supplies, Black",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795546292,
+    "stock_checked_at": 1797186436,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T18:51:32Z"
+    "verified_at": "2026-12-13T18:27:16Z"
   },
   "controller charging dock": {
     "asin": "B07KYHBVYH",
@@ -1959,13 +1950,13 @@
     "verified_at": "2026-11-24T18:52:59Z"
   },
   "moka pot": {
-    "asin": "B001J1L59E",
-    "parent_asin": "B001J1L59E",
-    "title": "Primula Classic Stovetop Espresso and Coffee Maker, Moka Pot for Italian and Cuban Café Brewing, Greca Coffee Maker, Cafeteras, 6 Espresso Cups, Silver",
+    "asin": "B0HH81B8M1",
+    "parent_asin": "B0HH81B8M1",
+    "title": "The Moka Method: The Art of the Perfect Stovetop Pour: A Complete Guide to Brewing and Troubleshooting Your Moka Pot",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795546452,
+    "stock_checked_at": 1797186448,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T18:54:12Z"
+    "verified_at": "2026-12-13T18:27:28Z"
   },
   "red light panel": {
     "asin": "B07T81R1DX",
@@ -2017,9 +2008,9 @@
     "parent_asin": "B0GW4YB5Q1",
     "title": "2PCS Raised Garden Bed Cover, Pop Up Plant Protector Crop Cage",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795546565,
+    "stock_checked_at": 1797185596,
     "stock_source": "apify",
-    "verified_at": "2026-11-24T18:56:05Z"
+    "verified_at": "2026-12-13T18:27:28Z"
   },
   "baby food maker": {
     "asin": "B0FVSZTH4H",
@@ -2920,5 +2911,59 @@
     "price_checked_at": null,
     "price_source": null,
     "verified_at": "2026-12-13T06:30:06Z"
+  },
+  "dyson airwrap multi-styler": {
+    "asin": "B0HDVVDGZW",
+    "parent_asin": "B0HDVVDGZW",
+    "title": "Dyson Airwrap i.d. Multi-Styler, 6-in-1, Dryer, Curler, No Heat Damage",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797185621,
+    "stock_source": "apify",
+    "verified_at": "2026-12-13T18:28:50Z"
+  },
+  "dyson co-anda2x multi-styler": {
+    "asin": "B0H5FZ1G48",
+    "parent_asin": "B0H5FZ1G48",
+    "title": "Dyson Airwrap Co-anda2x™ Multi-Styler and Dryer (2026 Model)",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797185610,
+    "stock_source": "apify",
+    "verified_at": "2026-12-13T18:29:33Z"
+  },
+  "elemis dynamic resurfacing facial pads": {
+    "asin": "B07BH28VBB",
+    "parent_asin": "B07BH28VBB",
+    "title": "ELEMIS Dynamic Resurfacing Facial Pads, Gentle Textured Treatment",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797185054,
+    "stock_source": "apify",
+    "verified_at": "2026-12-13T18:31:02Z"
+  },
+  "pmd beauty personal microderm classic at-home microdermabrasion kit": {
+    "asin": "B005NQRPFO",
+    "parent_asin": "B005NQRPFO",
+    "title": "PMD Beauty Personal Microderm Classic - At-Home Use, Facial Exfoliator Tool, Microdermabrasion Machine Kit for Face and Body Skincare",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797184968,
+    "stock_source": "apify",
+    "verified_at": "2026-12-13T18:36:56Z"
+  },
+  "pmd beauty smas lifting massage band": {
+    "asin": "B0FPT69WY2",
+    "parent_asin": "B0FPT69WY2",
+    "title": "PMD Beauty SMAS Lifting Massage Band - Premium Compression Band with Hands-Free Facial Toning and Contouring Technology - with Lifting Collagen Ampoule Mist",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797185560,
+    "stock_source": "apify",
+    "verified_at": "2026-12-13T18:36:56Z"
+  },
+  "sunday riley genes lactic treatment": {
+    "asin": "B0B7KFT89F",
+    "parent_asin": "B0B7KFT89F",
+    "title": "Sunday Riley Good Genes All-in-One Lactic Acid Treatment Face Serum",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797187522,
+    "stock_source": "apify",
+    "verified_at": "2026-12-13T18:45:22Z"
   }
 }

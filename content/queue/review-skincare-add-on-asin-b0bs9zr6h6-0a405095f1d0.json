@@ -22,8 +22,8 @@
       "verified_product_title": "Skincare add-on ASIN B0BS9ZR6H6",
       "parent_asin": "B0BS9ZR6H6",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1796264201,
-      "stock_source": "manual",
+      "stock_checked_at": 1797185159,
+      "stock_source": "apify",
       "price_usd": null,
       "price_checked_at": 0,
       "price_source": "",
@@ -39,15 +39,17 @@
   "html_file": "review-skincare-add-on-asin-b0bs9zr6h6-0a405095f1d0.html",
   "layout_version": 4,
   "draft": false,
-  "product_links_verified": false,
+  "product_links_verified": true,
   "editorial_review_required": true,
   "review_required": true,
-  "product_review_required": true,
+  "product_review_required": false,
   "manual_title_resolution_required": true,
   "review_note": "The ASIN was supplied, but the exact product title has not yet been resolved. Do not publish until the product identity and article wording are corrected.",
   "hero_image": {
     "rights": "Wikimedia Commons",
     "license": "CC BY-SA 2.0",
     "added_at": "2026-12-11T17:55:54Z"
-  }
+  },
+  "products_audited_at": 1797185639,
+  "stock_check_max_age_seconds": 86400
 }

@@ -29,9 +29,9 @@
       "asin_verified": true,
       "verified_product_title": "Dr. Dennis Gross DRx SpectraLite dpl FaceWare Pro LED Device",
       "parent_asin": "B08NCRHNW9",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1796436818,
-      "stock_source": "manual",
+      "availability_type": "UNKNOWN",
+      "stock_checked_at": 0,
+      "stock_source": "pending_audit",
       "price_usd": null,
       "price_checked_at": 0,
       "price_source": "",
@@ -47,12 +47,15 @@
   "html_file": "review-dr-dennis-gross-drx-spectralite-dpl-face-fa9709abc289.html",
   "layout_version": 4,
   "draft": false,
-  "product_links_verified": true,
+  "product_links_verified": false,
   "editorial_review_required": false,
-  "review_required": false,
+  "review_required": true,
   "hero_image": {
     "rights": "Original Honest Trove artwork",
     "license": "Original artwork",
     "added_at": "2026-12-11T17:52:23Z"
-  }
+  },
+  "product_review_required": true,
+  "products_audited_at": 1797185639,
+  "stock_check_max_age_seconds": 86400
 }

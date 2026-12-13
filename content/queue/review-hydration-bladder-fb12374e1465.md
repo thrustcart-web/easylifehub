@@ -47,6 +47,6 @@ A well‑maintained bladder that fits your pack and meets your water intake goal
 
 ### Product Links
 
-- Hydration Bladder: https://www.amazon.com/dp/B071DQSZB8?tag=hotr0e-20
+- Hydration Bladder: https://www.amazon.com/dp/B0BZ4B5GNM?tag=hotr0e-20
 
 Disclosure: This article contains affiliate links. We may earn a commission if you purchase through these links, at no additional cost to you.

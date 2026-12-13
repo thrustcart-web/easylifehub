@@ -105,9 +105,9 @@
           "asin_verified": true,
           "verified_product_title": "DERMAFLASH DERMAPORE+ Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser (Stone)",
           "parent_asin": "B0CDF3MQKG",
-          "availability_type": "UNKNOWN",
-          "stock_checked_at": 0,
-          "stock_source": "pending_audit",
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1797185166,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -123,9 +123,12 @@
       "html_file": "review-dermaflash-dermapore-ultrasonic-2-in-1-p-9ee8a7ccc418.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": false,
+      "product_links_verified": true,
       "editorial_review_required": false,
-      "review_required": true
+      "review_required": false,
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-dermaflash-luxe-device-exfoliating-and-d-fddceab276b7",
@@ -186,7 +189,10 @@
       "draft": false,
       "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": true
+      "review_required": true,
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-dermaflash-luxe-sonic-dermaplaning-tool-fdf4a494da9c",
@@ -247,7 +253,10 @@
       "draft": false,
       "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": true
+      "review_required": true,
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-dr-dennis-gross-advanced-retinol-ferulic-2aeabda56fbf",
@@ -272,9 +281,9 @@
           "asin_verified": true,
           "verified_product_title": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz)",
           "parent_asin": "B0H3XNGXQ4",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796215212,
-          "stock_source": "manual",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -290,14 +299,17 @@
       "html_file": "review-dr-dennis-gross-advanced-retinol-ferulic-2aeabda56fbf.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:45Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-dr-dennis-gross-derminfusions-fill-repai-dbb290a56e6c",
@@ -323,8 +335,8 @@
           "verified_product_title": "Dr. Dennis Gross DermInfusions Fill + Repair Serum (1 fl oz)",
           "parent_asin": "B0D9ZXCNFV",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796215144,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185360,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -347,7 +359,10 @@
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:45Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-dr-dennis-gross-drx-spectralite-dpl-face-fa9709abc289",
@@ -380,9 +395,9 @@
           "asin_verified": true,
           "verified_product_title": "Dr. Dennis Gross DRx SpectraLite dpl FaceWare Pro LED Device",
           "parent_asin": "B08NCRHNW9",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796436818,
-          "stock_source": "manual",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -398,14 +413,17 @@
       "html_file": "review-dr-dennis-gross-drx-spectralite-dpl-face-fa9709abc289.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:52:23Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-dr-dennis-gross-drx-spectralite-eyecare-e8704e8419ed",
@@ -430,9 +448,9 @@
           "asin_verified": true,
           "verified_product_title": "Dr. Dennis Gross DRx SpectraLite EyeCare Max Pro LED Device",
           "parent_asin": "B0BWPJDQB1",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796213920,
-          "stock_source": "manual",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -448,14 +466,17 @@
       "html_file": "review-dr-dennis-gross-drx-spectralite-eyecare-e8704e8419ed.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:46Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-dr-dennis-gross-drx-spectralite-faceware-2f54eb31d264",
@@ -480,9 +501,9 @@
           "asin_verified": true,
           "verified_product_title": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro",
           "parent_asin": "B0H3XHRCXT",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796213906,
-          "stock_source": "manual",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -498,14 +519,17 @@
       "html_file": "review-dr-dennis-gross-drx-spectralite-faceware-2f54eb31d264.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:46Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-dr-dennis-gross-hyaluronic-marine-oil-fr-e92996df0d61",
@@ -530,9 +554,9 @@
           "asin_verified": true,
           "verified_product_title": "Dr. Dennis Gross Hyaluronic Marine Oil-Free Moisture Cushion (1.7 fl oz)",
           "parent_asin": "B074JCCQC6",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796214992,
-          "stock_source": "manual",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -548,14 +572,17 @@
       "html_file": "review-dr-dennis-gross-hyaluronic-marine-oil-fr-e92996df0d61.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:46Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-dr-dennis-gross-vitamin-c-lactic-dewy-de-3cda69f0836a",
@@ -581,8 +608,8 @@
           "verified_product_title": "Dr. Dennis Gross Vitamin C Lactic Dewy Deep Cream (2 oz)",
           "parent_asin": "B0B5FQ3VYK",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796214904,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185139,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -605,7 +632,10 @@
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:47Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-drip-irrigation-kit-46846b19bbd3",
@@ -624,14 +654,14 @@
       "items": [
         {
           "name": "Drip Irrigation Kit",
-          "asin": "B0GKYHVDNQ",
+          "asin": "B0G2L59MYP",
           "asin_verified": true,
-          "verified_product_title": "RAINPOINT Easy-Setup Solar Drip Irrigation System Outdoor & Indoor, Automatic Plant Waterer Device Kit Beginner-Friendly Garden Raised Bed Grow Tent Water 10-15 Plants",
-          "parent_asin": "B0GKYHVDNQ",
+          "verified_product_title": "RAINPOINT Easy-Setup Automatic Plant Waterer Indoor for Pot Plant Adjustable Water Output,Battery Powered Outdoor IP54 Waterproof Drip Irrigation System Device Kit Beginner-Friendly Water 10-15 Plants",
+          "parent_asin": "B0G2L59MYP",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515472,
+          "stock_checked_at": 1797186312,
           "search_term": "drip irrigation kit for beginners",
-          "url": "https://www.amazon.com/dp/B0GKYHVDNQ?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B0G2L59MYP?tag=hotr0e-20",
           "stock_source": "apify"
         }
       ],
@@ -642,7 +672,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
@@ -689,9 +719,9 @@
           "asin_verified": true,
           "verified_product_title": "Drybar Buttercup Blow Dryer",
           "parent_asin": "B00N94TC44",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796811819,
-          "stock_source": "manual",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -707,14 +737,17 @@
       "html_file": "review-drybar-buttercup-blow-dryer-8b9b1bf92611.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:52:31Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-drybar-the-double-shot-blow-dryer-brush-97dac496b53c",
@@ -756,8 +789,8 @@
           "verified_product_title": "Drybar The Double Shot Blow-Dryer Brush",
           "parent_asin": "B08XV5MF92",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796754214,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185112,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -780,7 +813,10 @@
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:52:32Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-drybar-the-single-shot-round-blow-dryer-6c474dc2fa76",
@@ -822,8 +858,8 @@
           "verified_product_title": "Drybar The Single Shot Round Blow-Dryer Brush",
           "parent_asin": "B0BG3GJBMR",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796754329,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185145,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -846,7 +882,10 @@
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:52:32Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-dyson-airwrap-multi-styler-459810b1bff2",
@@ -869,11 +908,11 @@
           "name": "Dyson Airwrap Multi-Styler",
           "asin": "B0HDVVDGZW",
           "asin_verified": true,
-          "verified_product_title": "Dyson Airwrap Multi-Styler",
+          "verified_product_title": "Dyson Airwrap i.d. Multi-Styler, 6-in-1, Dryer, Curler, No Heat Damage",
           "parent_asin": "B0HDVVDGZW",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796215276,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185621,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -896,7 +935,10 @@
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:52:33Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-dyson-co-anda2x-multi-styler-3eaef5aa34b5",
@@ -919,11 +961,11 @@
           "name": "Dyson Co-anda2x Multi-Styler",
           "asin": "B0H5FZ1G48",
           "asin_verified": true,
-          "verified_product_title": "Dyson Co-anda2x Multi-Styler",
+          "verified_product_title": "Dyson Airwrap Co-anda2x™ Multi-Styler and Dryer (2026 Model)",
           "parent_asin": "B0H5FZ1G48",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796321626,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185610,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -946,7 +988,10 @@
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:52:34Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-elemis-dynamic-resurfacing-facial-pads-395d9b6c8d82",
@@ -1006,11 +1051,11 @@
           "name": "ELEMIS Dynamic Resurfacing Facial Pads",
           "asin": "B07BH28VBB",
           "asin_verified": true,
-          "verified_product_title": "ELEMIS Dynamic Resurfacing Facial Pads",
+          "verified_product_title": "ELEMIS Dynamic Resurfacing Facial Pads, Gentle Textured Treatment",
           "parent_asin": "B07BH28VBB",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796402605,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185054,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -1033,7 +1078,10 @@
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:47Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-embryolisse-lait-creme-concentre-multifu-238d614e2416",
@@ -1066,9 +1114,9 @@
           "asin_verified": true,
           "verified_product_title": "Embryolisse Lait Creme Concentre Multifunction Moisturizer",
           "parent_asin": "B007PM1A82",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796984716,
-          "stock_source": "manual",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -1084,14 +1132,17 @@
       "html_file": "review-embryolisse-lait-creme-concentre-multifu-238d614e2416.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:47Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-estee-lauder-multi-effect-tri-peptide-co-8d946de6e63a",
@@ -1116,9 +1167,9 @@
           "asin_verified": true,
           "verified_product_title": "Estee Lauder Multi Effect Tri Peptide Combination",
           "parent_asin": "B07K1BYHFL",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796264325,
-          "stock_source": "manual",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -1134,14 +1185,17 @@
       "html_file": "review-estee-lauder-multi-effect-tri-peptide-co-8d946de6e63a.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:47Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-foldable-daypack-2da57045820c",
@@ -1166,9 +1220,9 @@
           "search_term": "G4Free 20L Lightweight Packable Backpack Travel Hiking Daypack Foldable",
           "url": "",
           "availability_type": "UNKNOWN",
-          "stock_checked_at": 1795515513,
+          "stock_checked_at": 0,
           "parent_asin": "B0DDXNWMQC",
-          "stock_source": "apify"
+          "stock_source": "pending_audit"
         }
       ],
       "html_file": "review-foldable-daypack-2da57045820c.html",
@@ -1176,7 +1230,7 @@
       "draft": false,
       "product_links_verified": false,
       "review_required": true,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": true,
@@ -1209,7 +1263,7 @@
           "search_term": "G4Free 20L Lightweight Packable Backpack Travel Hiking Daypack Foldable",
           "url": "https://www.amazon.com/dp/B07QV16HKB?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515568,
+          "stock_checked_at": 1797185060,
           "parent_asin": "B07QV16HKB",
           "stock_source": "apify"
         }
@@ -1219,7 +1273,7 @@
       "draft": false,
       "product_links_verified": true,
       "review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": false,
@@ -1261,8 +1315,8 @@
           "verified_product_title": "ghd Chronos Professional HD Motion-Responsive Styler",
           "parent_asin": "B0DYWQ7ZG8",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796696094,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185412,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -1285,7 +1339,10 @@
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:52:37Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-ghd-gold-styler-1-inch-flat-iron-36b05b2009e7",
@@ -1318,9 +1375,9 @@
           "asin_verified": true,
           "verified_product_title": "ghd Gold Styler 1 inch Flat Iron",
           "parent_asin": "B018NBXEK0",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796696190,
-          "stock_source": "manual",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -1336,14 +1393,17 @@
       "html_file": "review-ghd-gold-styler-1-inch-flat-iron-36b05b2009e7.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:52:38Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-ghd-helios-professional-hair-dryer-1aacbba6e814",
@@ -1377,8 +1437,8 @@
           "verified_product_title": "ghd Helios Professional Hair Dryer",
           "parent_asin": "B07Z8JZ6JY",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796696181,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185077,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -1401,7 +1461,10 @@
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:52:39Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-ghd-platinum-styler-1-inch-flat-iron-969e9a0243bf",
@@ -1434,9 +1497,9 @@
           "asin_verified": true,
           "verified_product_title": "ghd Platinum+ Styler 1 inch Flat Iron",
           "parent_asin": "B083XFM9B7",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796696079,
-          "stock_source": "manual",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -1452,14 +1515,17 @@
       "html_file": "review-ghd-platinum-styler-1-inch-flat-iron-969e9a0243bf.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:52:39Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-head-torch-8ca53c2407e0",
@@ -1494,7 +1560,7 @@
           "parent_asin": "",
           "availability_type": "UNKNOWN",
           "stock_checked_at": 0,
-          "stock_source": "",
+          "stock_source": "pending_audit",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -1512,7 +1578,10 @@
       "draft": false,
       "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": true
+      "review_required": true,
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-hub-bridge-7e88aa8f9f4b",
@@ -1531,14 +1600,14 @@
       "items": [
         {
           "name": "Hub Bridge",
-          "asin": "B0GYRQ5SG1",
+          "asin": "B0CM5JRY36",
           "asin_verified": true,
-          "verified_product_title": "Smart Bridge Hub compatible with Alexa, Google Home, Tuya App, Home Automation Controller for Motorized Blinds Shades",
-          "parent_asin": "B0GYRQ5SG1",
+          "verified_product_title": "DENFOON Smart Bridge — HUB",
+          "parent_asin": "B0CM5JRY36",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515733,
+          "stock_checked_at": 1797186353,
           "search_term": "hub bridge for multi room audio",
-          "url": "https://www.amazon.com/dp/B0GYRQ5SG1?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B0CM5JRY36?tag=hotr0e-20",
           "stock_source": "apify"
         }
       ],
@@ -1549,7 +1618,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Wikimedia Commons",
@@ -1574,14 +1643,14 @@
       "items": [
         {
           "name": "Hydration Bladder",
-          "asin": "B071DQSZB8",
+          "asin": "B0BZ4B5GNM",
           "asin_verified": true,
           "verified_product_title": "Hydration Bladder, 1.5-2-3L Water Bladder for Hiking Backpack, BPA-Free Leak Proof Water Reservoir Storage Bag, Water Pouch Hydration Pack for Camping Cycling Running",
-          "parent_asin": "B071DQSZB8",
+          "parent_asin": "B0BZ4B5GNM",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515231,
+          "stock_checked_at": 1797186409,
           "search_term": "hydration bladder for backpacking",
-          "url": "https://www.amazon.com/dp/B071DQSZB8?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B0BZ4B5GNM?tag=hotr0e-20",
           "stock_source": "apify"
         }
       ],
@@ -1592,7 +1661,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
@@ -1617,14 +1686,14 @@
       "items": [
         {
           "name": "Instant Pot",
-          "asin": "B08R6KMBQT",
+          "asin": "B00FLYWNYQ",
           "asin_verified": true,
-          "verified_product_title": "Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer, Stainless Steel",
-          "parent_asin": "B08R6KMBQT",
+          "verified_product_title": "Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker, Stainless Steel",
+          "parent_asin": "B00FLYWNYQ",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515671,
+          "stock_checked_at": 1797186249,
           "search_term": "instant pot for families of four",
-          "url": "https://www.amazon.com/dp/B08R6KMBQT?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B00FLYWNYQ?tag=hotr0e-20",
           "stock_source": "apify"
         }
       ],
@@ -1635,7 +1704,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Wikimedia Commons",
@@ -1660,14 +1729,14 @@
       "items": [
         {
           "name": "Jump Rope",
-          "asin": "B0C4HKXGQJ",
+          "asin": "B09DF9NWC7",
           "asin_verified": true,
           "verified_product_title": "Jump Rope, Tangle-Free Rapid Speed Jumping Rope Cable with Ball Bearings for Women, Men, and Kids, Adjustable Steel Jump Rope with Foam Handles for Home Gym Exercise Fitness Workout Equipment & Slim Body",
-          "parent_asin": "B0C4HKXGQJ",
+          "parent_asin": "B09DF9NWC7",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515413,
+          "stock_checked_at": 1797186122,
           "search_term": "jump rope for home gyms",
-          "url": "https://www.amazon.com/dp/B0C4HKXGQJ?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B09DF9NWC7?tag=hotr0e-20",
           "stock_source": "apify"
         }
       ],
@@ -1678,7 +1747,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Wikimedia Commons",
@@ -1703,14 +1772,14 @@
       "items": [
         {
           "name": "Key Holder",
-          "asin": "B09ZRQKGQ3",
+          "asin": "B09ZRT5QPG",
           "asin_verified": true,
-          "verified_product_title": "Lwenki Key Holder for Wall, Decorative Key and Mail Holder with Shelf Has Large Key Hooks for Bags, Coats – Paulownia Wood Key Hanger with Mounting Hardware (9.8”W x 6.7”H x 4.2”D) (Brown)",
-          "parent_asin": "B09ZRQKGQ3",
+          "verified_product_title": "Lwenki Key Holder for Wall, Decorative Key and Mail Holder with Shelf Has Large Hooks for Bags, Coats, Umbrella – Paulownia Wood Key Hanger with Mounting Hardware (9.8”W x 6.7”H x 4.2”D)",
+          "parent_asin": "B09ZRT5QPG",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515399,
+          "stock_checked_at": 1797186149,
           "search_term": "key holder for small entryways",
-          "url": "https://www.amazon.com/dp/B09ZRQKGQ3?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B09ZRT5QPG?tag=hotr0e-20",
           "stock_source": "apify"
         }
       ],
@@ -1721,7 +1790,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
@@ -1746,14 +1815,14 @@
       "items": [
         {
           "name": "LED Strip Lights",
-          "asin": "B0GZNM5WBW",
+          "asin": "B09V366BDY",
           "asin_verified": true,
-          "verified_product_title": "Smart Plug-in Dual Motion Sensor COB LED Strip Light for Under Bed, Under Cabinet, Hallway, Closet, 19.6ft APP Control, 3000K Warm White",
-          "parent_asin": "B0GZNM5WBW",
+          "verified_product_title": "KSIPZE 100ft Led Strip Lights RGB Music Sync Color Changing Led Lights with Smart App Control Remote Led Lights for Bedroom Room Lighting Flexible Home Décor",
+          "parent_asin": "B09V366BDY",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515681,
+          "stock_checked_at": 1797186217,
           "search_term": "led strip lights for dark hallways",
-          "url": "https://www.amazon.com/dp/B0GZNM5WBW?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B09V366BDY?tag=hotr0e-20",
           "stock_source": "apify"
         }
       ],
@@ -1764,7 +1833,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
@@ -1794,7 +1863,7 @@
           "verified_product_title": "3 Pack Legal Pads，8.5\" x 11\"Note Pad，Wide Ruled Pad，30 Sheets Per（White）",
           "parent_asin": "B0FR8Q9PSG",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515693,
+          "stock_checked_at": 1797185574,
           "search_term": "legal pad for bullet journalers",
           "url": "https://www.amazon.com/dp/B0FR8Q9PSG?tag=hotr0e-20",
           "stock_source": "apify"
@@ -1807,7 +1876,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Wikimedia Commons",
@@ -1832,14 +1901,14 @@
       "items": [
         {
           "name": "Lens Pen",
-          "asin": "B001HN5H4S",
+          "asin": "B0C1GC6NDZ",
           "asin_verified": true,
-          "verified_product_title": "Leupold Lens Pen, Matte",
-          "parent_asin": "B001HN5H4S",
+          "verified_product_title": "K&F CONCEPT Professional Lens Cleaning Pen with Cleaning Soft Brush",
+          "parent_asin": "B0C1GC6NDZ",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515215,
+          "stock_checked_at": 1797186208,
           "search_term": "lens pen for dusty locations",
-          "url": "https://www.amazon.com/dp/B001HN5H4S?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B0C1GC6NDZ?tag=hotr0e-20",
           "stock_source": "apify"
         }
       ],
@@ -1850,7 +1919,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
@@ -1881,7 +1950,7 @@
           "search_term": "LEVOIT Core 300-P Air Purifier",
           "url": "https://www.amazon.com/dp/B07RSZSYNC?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515303,
+          "stock_checked_at": 1797185069,
           "parent_asin": "B07RSZSYNC",
           "stock_source": "apify"
         }
@@ -1891,7 +1960,7 @@
       "draft": false,
       "product_links_verified": true,
       "review_required": true,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": true,
       "product_review_required": false,
@@ -1918,14 +1987,14 @@
       "items": [
         {
           "name": "Litter Scoop",
-          "asin": "B0DGXS5SKL",
+          "asin": "B0002DHA4O",
           "asin_verified": true,
-          "verified_product_title": "Cat Litter Scoop - Stainless Steel Metal Cat Litter Scoop-Kitty Metal Scooper-Sturdy Mesh Scooper - Mesh Shovel-Easy to Clean - Suitable for Cat Litter Box - Light Black",
+          "verified_product_title": "Petmate Scoop N' Hide Cat Litter Scoop with Discreet Holder, Brushed Nickel",
           "search_term": "litter scoop for multi cat homes",
-          "url": "https://www.amazon.com/dp/B0DGXS5SKL?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B0002DHA4O?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515579,
-          "parent_asin": "B0DGXS5SKL",
+          "stock_checked_at": 1797186055,
+          "parent_asin": "B0002DHA4O",
           "stock_source": "apify"
         }
       ],
@@ -1934,7 +2003,7 @@
       "draft": false,
       "product_links_verified": true,
       "review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": false,
@@ -1975,9 +2044,9 @@
           "asin_verified": true,
           "verified_product_title": "LYMA Laser, Cold Laser for Face & Targeted Areas of Concern, FDA-Cleared",
           "parent_asin": "B0DB3WWJD8",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796436811,
-          "stock_source": "manual",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -1993,14 +2062,17 @@
       "html_file": "review-lyma-laser-cold-laser-for-face-targeted-7557195cc83d.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:52:53Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-lyma-laser-pro-cold-laser-for-face-neck-f993b74f0b65",
@@ -2033,9 +2105,9 @@
           "asin_verified": true,
           "verified_product_title": "LYMA Laser PRO, Cold Laser for Face, Neck & Body (FDA-Cleared)",
           "parent_asin": "B0FC3M9ZC1",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796402863,
-          "stock_source": "manual",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -2051,14 +2123,17 @@
       "html_file": "review-lyma-laser-pro-cold-laser-for-face-neck-f993b74f0b65.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:52:54Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-mattress-protector-7baedfdfd6e4",
@@ -2077,14 +2152,14 @@
       "items": [
         {
           "name": "Mattress Protector",
-          "asin": "B0CP49PJRH",
+          "asin": "B07HC2WHS1",
           "asin_verified": true,
-          "verified_product_title": "Queen Mattress Pad for Back & Hip Pain Relief, Pillow Top Cooling Bed Topper Quilted Fitted, Hotel Quality Deep Pocket Soft Queen Mattress Protector Cover Washable (60x80 inch, Grey)",
+          "verified_product_title": "PlushDeluxe Bamboo Waterproof Mattress Protector, Queen Size, Ultra Soft",
           "search_term": "mattress protector for back sleepers",
-          "url": "https://www.amazon.com/dp/B0CP49PJRH?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B07HC2WHS1?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515589,
-          "parent_asin": "B0CP49PJRH",
+          "stock_checked_at": 1797186027,
+          "parent_asin": "B07HC2WHS1",
           "stock_source": "apify"
         }
       ],
@@ -2093,7 +2168,7 @@
       "draft": false,
       "product_links_verified": true,
       "review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": false,
@@ -2120,14 +2195,15 @@
       "items": [
         {
           "name": "Moka Pot",
-          "asin": "B001J1L59E",
+          "asin": "B0HH81B8M1",
           "asin_verified": true,
-          "verified_product_title": "Primula Classic Stovetop Espresso and Coffee Maker, Moka Pot for Italian and Cuban Café Brewing, Greca Coffee Maker, Cafeteras, 6 Espresso Cups, Silver",
-          "parent_asin": "B001J1L59E",
+          "verified_product_title": "The Moka Method: The Art of the Perfect Stovetop Pour: A Complete Guide to Brewing and Troubleshooting Your Moka Pot",
+          "parent_asin": "B0HH81B8M1",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795546452,
+          "stock_checked_at": 1797186448,
           "search_term": "moka pot for beginners",
-          "url": "https://www.amazon.com/dp/B001J1L59E?tag=hotr0e-20"
+          "url": "https://www.amazon.com/dp/B0HH81B8M1?tag=hotr0e-20",
+          "stock_source": "apify"
         }
       ],
       "html_file": "review-moka-pot-2973dd7ad9a9.html",
@@ -2140,7 +2216,10 @@
         "rights": "Wikimedia Commons",
         "license": "CC0",
         "added_at": "2026-12-11T17:55:49Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-money-belt-50c248696d72",
@@ -2159,14 +2238,14 @@
       "items": [
         {
           "name": "Money Belt",
-          "asin": "B00WBMQ89C",
+          "asin": "B01MFBK7QN",
           "asin_verified": true,
-          "verified_product_title": "VENTURE 4TH Travel Money Belt, RFID Blocking Passport Holder - Black",
-          "parent_asin": "B00WBMQ89C",
+          "verified_product_title": "Hidden Money Belt for Travel for Men, Genuine Leather Belt with Hidden Zipper Pocket & Secret Storage",
+          "parent_asin": "B01MFBK7QN",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515223,
+          "stock_checked_at": 1797186232,
           "search_term": "money belt for business trips",
-          "url": "https://www.amazon.com/dp/B00WBMQ89C?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B01MFBK7QN?tag=hotr0e-20",
           "stock_source": "apify"
         }
       ],
@@ -2177,7 +2256,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Wikimedia Commons",
@@ -2202,14 +2281,15 @@
       "items": [
         {
           "name": "Monitor Riser",
-          "asin": "B0HHQJQ78T",
+          "asin": "B0DB8F7GDN",
           "asin_verified": true,
-          "verified_product_title": "17 Inch Adjustable Wood Computer Monitor Stand Riser, Office Desk Organizer and Accessories for Monitor, Laptop, PC, Printer, Office Desk Accessories Workspace Organizer for Home Office Supplies, Brown",
-          "parent_asin": "B0HHQJQ78T",
+          "verified_product_title": "Desk Organizer and Accessories, 2-Tier Computer Monitor Stand Riser with Drawer and 2 Pen Holders, Laptop Stand, Office Desk Accessories for Office Supplies, Black",
+          "parent_asin": "B0DB8F7GDN",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795546292,
+          "stock_checked_at": 1797186436,
           "search_term": "monitor riser for home offices",
-          "url": "https://www.amazon.com/dp/B0HHQJQ78T?tag=hotr0e-20"
+          "url": "https://www.amazon.com/dp/B0DB8F7GDN?tag=hotr0e-20",
+          "stock_source": "apify"
         }
       ],
       "html_file": "review-monitor-riser-99e6ade35248.html",
@@ -2222,7 +2302,10 @@
         "rights": "Wikimedia Commons",
         "license": "CC BY 2.0",
         "added_at": "2026-12-11T17:55:50Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-mortar-and-pestle-3fbfd223937b",
@@ -2241,14 +2324,14 @@
       "items": [
         {
           "name": "Mortar and Pestle",
-          "asin": "B0084O4LIG",
+          "asin": "B07C8DMQ5X",
           "asin_verified": true,
-          "verified_product_title": "HIC Kitchen Mortar and Pestle Set, Solid Carrara Marble, 3.8-Inch, Spice Herb Grinder, Pill Crusher, Nut Butter Maker",
+          "verified_product_title": "IMUSA USA Small Polished Mortar and Pestle, 3.75”, Granite",
           "search_term": "mortar and pestle for spice grinding",
-          "url": "https://www.amazon.com/dp/B0084O4LIG?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B07C8DMQ5X?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515223,
-          "parent_asin": "B0084O4LIG",
+          "stock_checked_at": 1797186035,
+          "parent_asin": "B07C8DMQ5X",
           "stock_source": "apify"
         }
       ],
@@ -2257,7 +2340,7 @@
       "draft": false,
       "product_links_verified": true,
       "review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": false,
@@ -2299,8 +2382,8 @@
           "verified_product_title": "Murad Retinal Resculpt Neck & Decollete Lifting Serum (1 fl oz)",
           "parent_asin": "B0HFBFTXBS",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796436884,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185634,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -2323,7 +2406,10 @@
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:51Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-nail-drill-46cf2ffabf79",
@@ -2342,14 +2428,14 @@
       "items": [
         {
           "name": "Nail Drill",
-          "asin": "B0D9QLMQB4",
+          "asin": "B0BKGHSD3R",
           "asin_verified": true,
-          "verified_product_title": "Portable Electric Nail Drill, 35000 RPM Professional Electric Nail File, Cordless Nail Drill with Bits & Base (White & Pink)",
-          "parent_asin": "B0D9QLMQB4",
+          "verified_product_title": "COSLUS C20 Cordless Nail Drill Electric File, All-in-One Kit, Purple",
+          "parent_asin": "B0BKGHSD3R",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515427,
+          "stock_checked_at": 1797186095,
           "search_term": "nail drill for travellers",
-          "url": "https://www.amazon.com/dp/B0D9QLMQB4?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B0BKGHSD3R?tag=hotr0e-20",
           "stock_source": "apify"
         }
       ],
@@ -2360,7 +2446,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
@@ -2391,7 +2477,7 @@
           "search_term": "Ninja Creami NC301",
           "url": "https://www.amazon.com/dp/B08QXB9BH5?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515599,
+          "stock_checked_at": 1797185104,
           "parent_asin": "B08QXB9BH5",
           "stock_source": "apify"
         }
@@ -2401,7 +2487,7 @@
       "draft": false,
       "product_links_verified": true,
       "review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": false,
@@ -2434,9 +2520,9 @@
           "asin_verified": true,
           "verified_product_title": "NuFACE FIX Line Smoothing Device",
           "parent_asin": "B08BN5HNH6",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796379214,
-          "stock_source": "manual",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -2452,14 +2538,17 @@
       "html_file": "review-nuface-fix-line-smoothing-device-cc3033444fd5.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:53:00Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-nuface-hydrating-aqua-gel-activator-10-f-88ee0b5ffa55",
@@ -2485,8 +2574,8 @@
           "verified_product_title": "NuFACE Hydrating Aqua Gel Activator (10 fl oz)",
           "parent_asin": "B0CRXC2V1Q",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796379510,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185192,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -2509,7 +2598,10 @@
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:51Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-nuface-super-peptide-booster-serum-1-fl-17507033c9cd",
@@ -2534,9 +2626,9 @@
           "asin_verified": true,
           "verified_product_title": "NuFACE Super Peptide Booster Serum (1 fl oz)",
           "parent_asin": "B08JRYCR1C",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796379225,
-          "stock_source": "manual",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -2552,14 +2644,17 @@
       "html_file": "review-nuface-super-peptide-booster-serum-1-fl-17507033c9cd.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:51Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-nuface-trinity-facial-toning-device-star-4e697aa4bb0d",
@@ -2584,9 +2679,9 @@
           "asin_verified": true,
           "verified_product_title": "NuFACE Trinity Facial Toning Device (Starter Kit)",
           "parent_asin": "B09BGHVQQP",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796321905,
-          "stock_source": "manual",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -2602,14 +2697,17 @@
       "html_file": "review-nuface-trinity-facial-toning-device-star-4e697aa4bb0d.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:53:02Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-obagi-medical-elastiderm-lift-up-sculpt-323d5d47414f",
@@ -2643,8 +2741,8 @@
           "verified_product_title": "Obagi Medical ELASTIderm Lift Up & Sculpt Facial Moisturizer (1.7 oz)",
           "parent_asin": "B0DDMY1T5N",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796480077,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185383,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -2667,7 +2765,10 @@
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:52Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-oneskin-os-01-prep-facial-cleanser-gentl-c1253a1a2136",
@@ -2730,8 +2831,8 @@
           "verified_product_title": "OneSkin OS-01 PREP Facial Cleanser, Gentle Exfoliating Gel (6.76 fl oz)",
           "parent_asin": "B0BS4HST6J",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796402615,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185159,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -2754,7 +2855,10 @@
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:52Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-oxygen-mist-glide-laser-optimising-skinc-2250ebdb4bd5",
@@ -2787,9 +2891,9 @@
           "asin_verified": true,
           "verified_product_title": "Oxygen Mist & Glide, Laser-Optimising Skincare (40 ml + 50 ml)",
           "parent_asin": "B0DB48HTRX",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796537934,
-          "stock_source": "manual",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -2805,14 +2909,17 @@
       "html_file": "review-oxygen-mist-glide-laser-optimising-skinc-2250ebdb4bd5.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:52Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-paint-brush-set-8ac3cfa92ba1",
@@ -2831,14 +2938,14 @@
       "items": [
         {
           "name": "Paint Brush Set",
-          "asin": "B0868QQ1X6",
+          "asin": "B095M9LKPN",
           "asin_verified": true,
-          "verified_product_title": "Professional Artist Paint Brush Set of 12 - Acrylic and Watercolor Brushes",
-          "parent_asin": "B0868QQ1X6",
+          "verified_product_title": "Paint Brushes Set of 24 Pieces with Canvas Brush Case",
+          "parent_asin": "B095M9LKPN",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515322,
+          "stock_checked_at": 1797186427,
           "search_term": "paint brush set for large canvases",
-          "url": "https://www.amazon.com/dp/B0868QQ1X6?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B095M9LKPN?tag=hotr0e-20",
           "stock_source": "apify"
         }
       ],
@@ -2849,7 +2956,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Wikimedia Commons",
@@ -2874,14 +2981,14 @@
       "items": [
         {
           "name": "Paper Shredder",
-          "asin": "B0FW493N2S",
+          "asin": "B09N991KVT",
           "asin_verified": true,
-          "verified_product_title": "Bonsaii 240-Sheet Auto Feed Micro Cut Heavy Duty Paper Shredder for Office",
-          "parent_asin": "B0FW493N2S",
+          "verified_product_title": "Bonsaii 12-Sheet Cross Cut Paper Shredder, 5.5 Gal Home Office Heavy Duty Shredder for Paper, Credit Card, Mail, Staples, with Transparent Window, High Security Level P-4 (C275-A)",
+          "parent_asin": "B09N991KVT",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515472,
+          "stock_checked_at": 1797186323,
           "search_term": "paper shredder for small businesses",
-          "url": "https://www.amazon.com/dp/B0FW493N2S?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B09N991KVT?tag=hotr0e-20",
           "stock_source": "apify"
         }
       ],
@@ -2892,7 +2999,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Wikimedia Commons",
@@ -2922,9 +3029,10 @@
           "verified_product_title": "2PCS Raised Garden Bed Cover, Pop Up Plant Protector Crop Cage",
           "parent_asin": "B0GW4YB5Q1",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795546565,
+          "stock_checked_at": 1797185596,
           "search_term": "plant cages for raised beds",
-          "url": "https://www.amazon.com/dp/B0GW4YB5Q1?tag=hotr0e-20"
+          "url": "https://www.amazon.com/dp/B0GW4YB5Q1?tag=hotr0e-20",
+          "stock_source": "apify"
         }
       ],
       "html_file": "review-plant-cages-1d5ea3b57ef8.html",
@@ -2937,7 +3045,10 @@
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:53:07Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-plant-pots-ecc22dbb4c63",
@@ -2956,14 +3067,14 @@
       "items": [
         {
           "name": "Plant Pots",
-          "asin": "B0BHSX8PYZ",
+          "asin": "B0DGXF9B8S",
           "asin_verified": true,
-          "verified_product_title": "3 Pack 10 inch Plant Pots with Drainage Holes & Saucer",
+          "verified_product_title": "Bamworld Plant Stand with Grow Light Plant Shelf for Mutiple Pots Large Plant Holder for Living Room Patio Boho Home Decor for Gardening Warm Light",
           "search_term": "plant pots for low light rooms",
-          "url": "https://www.amazon.com/dp/B0BHSX8PYZ?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B0DGXF9B8S?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515399,
-          "parent_asin": "B0BHSX8PYZ",
+          "stock_checked_at": 1797186045,
+          "parent_asin": "B0DGXF9B8S",
           "stock_source": "apify"
         }
       ],
@@ -2972,7 +3083,7 @@
       "draft": false,
       "product_links_verified": true,
       "review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": false,
@@ -3011,11 +3122,11 @@
           "name": "PMD Beauty Personal Microderm Classic At-Home Microdermabrasion Kit",
           "asin": "B005NQRPFO",
           "asin_verified": true,
-          "verified_product_title": "PMD Beauty Personal Microderm Classic At-Home Microdermabrasion Kit",
+          "verified_product_title": "PMD Beauty Personal Microderm Classic - At-Home Use, Facial Exfoliator Tool, Microdermabrasion Machine Kit for Face and Body Skincare",
           "parent_asin": "B005NQRPFO",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796480090,
-          "stock_source": "manual",
+          "stock_checked_at": 1797184968,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -3038,7 +3149,10 @@
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:53:08Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-pmd-beauty-smas-lifting-massage-band-55bcb0a2b4ad",
@@ -3069,11 +3183,11 @@
           "name": "PMD Beauty SMAS Lifting Massage Band",
           "asin": "B0FPT69WY2",
           "asin_verified": true,
-          "verified_product_title": "PMD Beauty SMAS Lifting Massage Band",
+          "verified_product_title": "PMD Beauty SMAS Lifting Massage Band - Premium Compression Band with Hands-Free Facial Toning and Contouring Technology - with Lifting Collagen Ampoule Mist",
           "parent_asin": "B0FPT69WY2",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796480238,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185560,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -3096,7 +3210,10 @@
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:53:09Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-portable-monitor-ec1fcecd2d09",
@@ -3120,8 +3237,8 @@
           "verified_product_title": "MNN 15.6\" 1080P Portable Monitor IPS USB-C HDMI Gaming Screen for Laptop",
           "search_term": "MNN 15.6 FHD 60Hz Portable Monitor",
           "url": "",
-          "availability_type": "UNKNOWN",
-          "stock_checked_at": 1795515513,
+          "availability_type": "IN_STOCK",
+          "stock_checked_at": 1797185145,
           "parent_asin": "B0B9NNWXVP",
           "stock_source": "apify"
         }
@@ -3131,7 +3248,7 @@
       "draft": false,
       "product_links_verified": false,
       "review_required": true,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": true,
@@ -3158,14 +3275,14 @@
       "items": [
         {
           "name": "Land Guard Raised Garden Bed",
-          "asin": "B0D7M6H1N5",
+          "asin": "B0DX1L1SNL",
           "asin_verified": true,
-          "verified_product_title": "Land Guard 8ft Galvanized Raised Garden Bed Kit, Raised Garden Boxes Outdoor, Oval Metal Raised Garden Beds for Vegetables, Silver,108 Gallon Capacity(with 10 Connecting rods)",
+          "verified_product_title": "Land Guard 12×4×1ft Galvanized Raised Garden Bed Kit for Vegetables 2 Pack, Galvanized Super Large Metal Planter Raised Garden Boxes Outdoor (Gray)",
           "search_term": "Land Guard 4x2 Galvanized Raised Garden Bed Kit",
-          "url": "https://www.amazon.com/dp/B0D7M6H1N5?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B0DX1L1SNL?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515427,
-          "parent_asin": "B0D7M6H1N5",
+          "stock_checked_at": 1797185668,
+          "parent_asin": "B0DX1L1SNL",
           "stock_source": "apify"
         }
       ],
@@ -3174,7 +3291,7 @@
       "draft": false,
       "product_links_verified": true,
       "review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": false,
@@ -3201,14 +3318,14 @@
       "items": [
         {
           "name": "Record Cleaning Kit",
-          "asin": "B08DG3GT9F",
+          "asin": "B0CWPLJ5X7",
           "asin_verified": true,
-          "verified_product_title": "EVEO Vinyl Record Cleaning Kit - 4-in-1 Premium Vinyl Record Cleaner & Vinyl Cleaning Kit with Velvet Brush, Vinyl Cleaner Liquid, Duster & Turntable Stylus Gel",
-          "parent_asin": "B08DG3GT9F",
+          "verified_product_title": "Stock Your Home Vinyl Record Cleaning Kit – 6-Piece Set with Vinyl Cleaner Spray, Anti-Static Velvet Brush, Needle Cleaning Gel & Brush, Drawstring Duster Bag",
+          "parent_asin": "B0CWPLJ5X7",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515346,
+          "stock_checked_at": 1797186286,
           "search_term": "record cleaning kit for beginners",
-          "url": "https://www.amazon.com/dp/B08DG3GT9F?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B0CWPLJ5X7?tag=hotr0e-20",
           "stock_source": "apify"
         }
       ],
@@ -3219,7 +3336,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
@@ -3244,14 +3361,14 @@
       "items": [
         {
           "name": "Fit Simplify Resistance Bands",
-          "asin": "B07WV7F7VC",
+          "asin": "B01AVDVHTI",
           "asin_verified": true,
-          "verified_product_title": "Fit Simplify Resistance Loop Exercise Fitness Bands with Instruction Guide and Carry Bag, Set of 5",
+          "verified_product_title": "Fit Simplify Resistance Loop Exercise Bands with Instruction Guide and Carry Bag, Set of 5",
           "search_term": "Fit Simplify Resistance Loop Exercise Bands Set of 5",
-          "url": "https://www.amazon.com/dp/B07WV7F7VC?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B01AVDVHTI?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515322,
-          "parent_asin": "B07WV7F7VC",
+          "stock_checked_at": 1797185985,
+          "parent_asin": "B01AVDVHTI",
           "stock_source": "apify"
         }
       ],
@@ -3260,7 +3377,7 @@
       "draft": false,
       "product_links_verified": true,
       "review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": false,
@@ -3287,14 +3404,14 @@
       "items": [
         {
           "name": "Fit Simplify Resistance Bands",
-          "asin": "B0DXTY57D2",
+          "asin": "B089NCPHJX",
           "asin_verified": true,
           "verified_product_title": "Fit Simplify Resistance Loop Exercise Bands with Instruction Guide and Carry Bag, Set of 5",
           "search_term": "Fit Simplify Resistance Loop Exercise Bands Set of 5",
-          "url": "https://www.amazon.com/dp/B0DXTY57D2?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B089NCPHJX?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515628,
-          "parent_asin": "B0DXTY57D2",
+          "stock_checked_at": 1797185681,
+          "parent_asin": "B089NCPHJX",
           "stock_source": "apify"
         }
       ],
@@ -3303,7 +3420,7 @@
       "draft": false,
       "product_links_verified": true,
       "review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": false,
@@ -3345,8 +3462,8 @@
           "verified_product_title": "Roche Posay Moisturizer Niacinamide Non Comedogenic Moisturizing",
           "parent_asin": "B09N13T8TL",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796869600,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185124,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -3369,7 +3486,10 @@
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:53Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-roche-posay-toleriane-double-repair-mois-ca5d1773b1fd",
@@ -3402,9 +3522,9 @@
           "asin_verified": true,
           "verified_product_title": "Roche Posay Toleriane Double Repair Moisturizer",
           "parent_asin": "B01NCWV3KM",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796754336,
-          "stock_source": "manual",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -3420,14 +3540,17 @@
       "html_file": "review-roche-posay-toleriane-double-repair-mois-ca5d1773b1fd.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:53Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-roche-posay-toleriane-sensitive-moisturi-c46aa743f8b8",
@@ -3461,8 +3584,8 @@
           "verified_product_title": "Roche Posay Toleriane Sensitive Moisturizer Soothing",
           "parent_asin": "B004JKNYL4",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796927210,
-          "stock_source": "manual",
+          "stock_checked_at": 1797184968,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -3485,7 +3608,10 @@
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:54Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-seed-starting-tray-68c52545763d",
@@ -3509,7 +3635,7 @@
           "verified_product_title": "Gardzen 30 Pack 6-Cell Seed Starting Tray for Seedlings, Plant Starter Trays with Drainage Holes for Seed Germination, 5.4x3.7 inches, Black",
           "parent_asin": "B08GP6B5RL",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515353,
+          "stock_checked_at": 1797185095,
           "search_term": "seed starting tray",
           "url": "https://www.amazon.com/dp/B08GP6B5RL?tag=hotr0e-20",
           "stock_source": "apify"
@@ -3522,7 +3648,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
@@ -3554,8 +3680,8 @@
           "verified_product_title": "Skincare add-on ASIN B00YP3X5UU",
           "parent_asin": "B00YP3X5UU",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796264205,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185001,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -3571,17 +3697,19 @@
       "html_file": "review-skincare-add-on-asin-b00yp3x5uu-96ed3a0fe996.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": false,
+      "product_links_verified": true,
       "editorial_review_required": true,
       "review_required": true,
-      "product_review_required": true,
+      "product_review_required": false,
       "manual_title_resolution_required": true,
       "review_note": "The ASIN was supplied, but the exact product title has not yet been resolved. Do not publish until the product identity and article wording are corrected.",
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:54Z"
-      }
+      },
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-skincare-add-on-asin-b093w7cdwd-fa96abeee220",
@@ -3607,8 +3735,8 @@
           "verified_product_title": "Skincare add-on ASIN B093W7CDWD",
           "parent_asin": "B093W7CDWD",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796264336,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185124,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -3624,17 +3752,19 @@
       "html_file": "review-skincare-add-on-asin-b093w7cdwd-fa96abeee220.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": false,
+      "product_links_verified": true,
       "editorial_review_required": true,
       "review_required": true,
-      "product_review_required": true,
+      "product_review_required": false,
       "manual_title_resolution_required": true,
       "review_note": "The ASIN was supplied, but the exact product title has not yet been resolved. Do not publish until the product identity and article wording are corrected.",
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:54Z"
-      }
+      },
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-skincare-add-on-asin-b0bs9zr6h6-0a405095f1d0",
@@ -3660,8 +3790,8 @@
           "verified_product_title": "Skincare add-on ASIN B0BS9ZR6H6",
           "parent_asin": "B0BS9ZR6H6",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796264201,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185159,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -3677,17 +3807,19 @@
       "html_file": "review-skincare-add-on-asin-b0bs9zr6h6-0a405095f1d0.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": false,
+      "product_links_verified": true,
       "editorial_review_required": true,
       "review_required": true,
-      "product_review_required": true,
+      "product_review_required": false,
       "manual_title_resolution_required": true,
       "review_note": "The ASIN was supplied, but the exact product title has not yet been resolved. Do not publish until the product identity and article wording are corrected.",
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:54Z"
-      }
+      },
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-slow-feeder-bowl-87dbdc1c3f34",
@@ -3706,14 +3838,14 @@
       "items": [
         {
           "name": "Slow Feeder Bowl",
-          "asin": "B0H74TG1JX",
+          "asin": "B0C5HSCS8J",
           "asin_verified": true,
-          "verified_product_title": "Elevated Slow Feeder Dog Bowl, 6.1” Dog Food and Water Bowl Set with Stand",
-          "parent_asin": "B0H74TG1JX",
+          "verified_product_title": "MateeyLife 2-Pack Slow Feeder Dog Bowls, 2 Cups, Dog Puzzle Feeder Bowl",
+          "parent_asin": "B0C5HSCS8J",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515505,
+          "stock_checked_at": 1797186333,
           "search_term": "slow feeder bowl for apartments",
-          "url": "https://www.amazon.com/dp/B0H74TG1JX?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B0C5HSCS8J?tag=hotr0e-20",
           "stock_source": "apify"
         }
       ],
@@ -3724,7 +3856,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Wikimedia Commons",
@@ -3754,7 +3886,7 @@
           "verified_product_title": "Vornado 683DC Energy Smart Medium Pedestal Air Circulator Fan with Variable Speed Control,White",
           "parent_asin": "B01N4TZOHE",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515231,
+          "stock_checked_at": 1797185020,
           "search_term": "smart fan for energy savers",
           "url": "https://www.amazon.com/dp/B01N4TZOHE?tag=hotr0e-20",
           "stock_source": "apify"
@@ -3767,7 +3899,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Wikimedia Commons",
@@ -3792,14 +3924,14 @@
       "items": [
         {
           "name": "Soldering Iron",
-          "asin": "B087767KNW",
+          "asin": "B08R3515SF",
           "asin_verified": true,
-          "verified_product_title": "Soldering Iron Kit, 60W Soldering Iron with 5pc Interchangeable Tips, 10-in-1 Adjustable Temperature Solder Welding Tools, Fast Heating, Electronic Repair, 110V",
-          "parent_asin": "B087767KNW",
+          "verified_product_title": "Soldering Iron Kit, 80W 110V LCD Digital Solder Iron Pen with Ceramic Heater, Portable Welding Tools with 5pcs Tips, Stand, Solders Wire, Sponge, Paste, for Metal,Electric Repairs, DIY",
+          "parent_asin": "B08R3515SF",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515346,
+          "stock_checked_at": 1797186393,
           "search_term": "soldering iron for t shirt makers",
-          "url": "https://www.amazon.com/dp/B087767KNW?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B08R3515SF?tag=hotr0e-20",
           "stock_source": "apify"
         }
       ],
@@ -3810,7 +3942,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Wikimedia Commons",
@@ -3840,7 +3972,7 @@
           "verified_product_title": "VEVOR Spice Rack Organizer for Cabinet 23x16 in Spice Seasoning Organizer",
           "parent_asin": "B0F1SZ8Z1G",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515725,
+          "stock_checked_at": 1797185412,
           "search_term": "spice rack for bulk shoppers",
           "url": "https://www.amazon.com/dp/B0F1SZ8Z1G?tag=hotr0e-20",
           "stock_source": "apify"
@@ -3853,7 +3985,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Wikimedia Commons",
@@ -3883,7 +4015,7 @@
           "verified_product_title": "VocVoi Stainless Steel Pan, 12 Inch with Lid Stainless Steel Frying Pan",
           "parent_asin": "B0FVW82JFG",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515461,
+          "stock_checked_at": 1797185574,
           "search_term": "stainless steel pan for induction cooktops",
           "url": "https://www.amazon.com/dp/B0FVW82JFG?tag=hotr0e-20",
           "stock_source": "apify"
@@ -3896,7 +4028,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Wikimedia Commons",
@@ -3921,14 +4053,14 @@
       "items": [
         {
           "name": "Stand Mixer",
-          "asin": "B0H7HFCZJW",
+          "asin": "B0758BQPY8",
           "asin_verified": true,
-          "verified_product_title": "Kitchen in the box Stand Mixer 8.5 QT, 900 Watt Heavy Dough Mixer Black",
-          "parent_asin": "B0H7HFCZJW",
+          "verified_product_title": "Hamilton Beach 4 Qt Electric Stand Mixer With 7 Speeds, Easy-Carry Handle",
+          "parent_asin": "B0758BQPY8",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515505,
+          "stock_checked_at": 1797186104,
           "search_term": "stand mixer for families of four",
-          "url": "https://www.amazon.com/dp/B0H7HFCZJW?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B0758BQPY8?tag=hotr0e-20",
           "stock_source": "apify"
         }
       ],
@@ -3939,7 +4071,7 @@
       "editorial_review_required": false,
       "review_required": false,
       "product_review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
         "rights": "Wikimedia Commons",
@@ -3964,14 +4096,14 @@
       "items": [
         {
           "name": "Stud Finder",
-          "asin": "B0HQCDLJP9",
+          "asin": "B0H8RNLJWJ",
           "asin_verified": true,
-          "verified_product_title": "Stud Finder for Beginners: How to Find Wall Studs, Fix False Readings, and Mount Items with Confidence",
+          "verified_product_title": "Stud Finder Wall Scanner for Wood Metal Electric Wire Beam Joist",
           "search_term": "stud finder for diy beginners",
-          "url": "https://www.amazon.com/dp/B0HQCDLJP9?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B0H8RNLJWJ?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515513,
-          "parent_asin": "B0HQCDLJP9",
+          "stock_checked_at": 1797186016,
+          "parent_asin": "B0H8RNLJWJ",
           "stock_source": "apify"
         }
       ],
@@ -3980,7 +4112,7 @@
       "draft": false,
       "product_links_verified": true,
       "review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": false,
@@ -4007,14 +4139,14 @@
       "items": [
         {
           "name": "Stud Finder",
-          "asin": "B0GZHZJP9K",
+          "asin": "B07QJD6VLL",
           "asin_verified": true,
-          "verified_product_title": "Stud Finder Multi-Mode Wall Scanner, High-Accuracy Sensor",
+          "verified_product_title": "CRAFTSMAN Stud Finder, 3/4-Inch Depth (CMHT77633)",
           "search_term": "stud finder for diy beginners",
-          "url": "https://www.amazon.com/dp/B0GZHZJP9K?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B07QJD6VLL?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515498,
-          "parent_asin": "B0GZHZJP9K",
+          "stock_checked_at": 1797186064,
+          "parent_asin": "B07QJD6VLL",
           "stock_source": "apify"
         }
       ],
@@ -4023,7 +4155,7 @@
       "draft": false,
       "product_links_verified": true,
       "review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": false,
@@ -4065,8 +4197,8 @@
           "verified_product_title": "Sunday Riley Correct Brightening Depuffing",
           "parent_asin": "B07B8DZN6B",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796927165,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185054,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -4089,7 +4221,10 @@
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:57Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-sunday-riley-genes-lactic-treatment-67b9d435a2de",
@@ -4120,14 +4255,11 @@
           "name": "Sunday Riley Genes Lactic Treatment",
           "asin": "B0B7KFT89F",
           "asin_verified": true,
-          "verified_product_title": "Sunday Riley Genes Lactic Treatment",
+          "verified_product_title": "Sunday Riley Good Genes All-in-One Lactic Acid Treatment Face Serum",
           "parent_asin": "B0B7KFT89F",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796869527,
-          "stock_source": "manual",
-          "price_usd": null,
-          "price_checked_at": 0,
-          "price_source": "",
+          "stock_checked_at": 1797187522,
+          "stock_source": "apify",
           "commission_rate_percent": 0.0,
           "selection_override": true,
           "strict_asin": true,
@@ -4147,7 +4279,10 @@
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:57Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-sunday-riley-genes-lactic-treatment-cf0723d233f6",
@@ -4180,9 +4315,9 @@
           "asin_verified": true,
           "verified_product_title": "Sunday Riley Genes Lactic Treatment",
           "parent_asin": "B0037LRZHA",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796811942,
-          "stock_source": "manual",
+          "availability_type": "OUT_OF_STOCK",
+          "stock_checked_at": 1797184952,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -4198,14 +4333,17 @@
       "html_file": "review-sunday-riley-genes-lactic-treatment-cf0723d233f6.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:57Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-sunday-riley-genes-lactic-treatment-f89c95f3b9a1",
@@ -4236,11 +4374,11 @@
           "name": "Sunday Riley Genes Lactic Treatment",
           "asin": "B078MPKN8B",
           "asin_verified": true,
-          "verified_product_title": "Sunday Riley Genes Lactic Treatment",
+          "verified_product_title": "Sunday Riley Good Genes All-in-One Lactic Acid Treatment Face Serum",
           "parent_asin": "B078MPKN8B",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796869515,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185037,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -4263,7 +4401,10 @@
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:57Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-sunday-riley-high-dose-retinoid-serum-74ba60a7cf3d",
@@ -4297,8 +4438,8 @@
           "verified_product_title": "Sunday Riley High Dose Retinoid Serum",
           "parent_asin": "B07T53TFGM",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796984709,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185069,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -4321,7 +4462,10 @@
         "rights": "Wikimedia Commons",
         "license": "CC BY-SA 2.0",
         "added_at": "2026-12-11T17:55:58Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-t3-aire-360-ceramic-air-styler-blowout-s-8f8080f9a796",
@@ -4355,8 +4499,8 @@
           "verified_product_title": "T3 Aire 360 Ceramic Air Styler Blowout System",
           "parent_asin": "B0DD5V22JV",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796638611,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185383,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -4379,7 +4523,10 @@
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:53:26Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-t3-airebrush-duo-blow-dry-brush-808cdd3e6930",
@@ -4421,8 +4568,8 @@
           "verified_product_title": "T3 AireBrush Duo Blow Dry Brush",
           "parent_asin": "B0GQK4GMJ8",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796638596,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185596,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -4445,7 +4592,10 @@
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:53:27Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-t3-aireluxe-digital-ionic-professional-b-0cf607001c72",
@@ -4479,8 +4629,8 @@
           "verified_product_title": "T3 AireLuxe Digital Ionic Professional Blow Hair Dryer",
           "parent_asin": "B0CMJHP62X",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796581218,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185192,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -4503,7 +4653,10 @@
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:53:27Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-t3-cura-luxe-digital-ionic-professional-020d823ad9e6",
@@ -4529,8 +4682,8 @@
           "verified_product_title": "T3 Cura LUXE Digital Ionic Professional Hair Dryer",
           "parent_asin": "B07H6S3YB6",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796379518,
-          "stock_source": "manual",
+          "stock_checked_at": 1797185060,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -4553,7 +4706,10 @@
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:53:28Z"
-      }
+      },
+      "product_review_required": false,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-t3-featherweight-2-hair-dryer-5ec0a1c59b5e",
@@ -4586,9 +4742,9 @@
           "asin_verified": true,
           "verified_product_title": "T3 Featherweight 2 Hair Dryer",
           "parent_asin": "B00BIGARH6",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796581070,
-          "stock_source": "manual",
+          "availability_type": "OUT_OF_STOCK",
+          "stock_checked_at": 1797184992,
+          "stock_source": "apify",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -4604,14 +4760,17 @@
       "html_file": "review-t3-featherweight-2-hair-dryer-5ec0a1c59b5e.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:53:29Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-t3-singlepass-stylemax-professional-1-in-06141873ab27",
@@ -4652,9 +4811,9 @@
           "asin_verified": true,
           "verified_product_title": "T3 SinglePass StyleMax Professional 1 inch Flat Iron",
           "parent_asin": "B08XZ1YLJQ",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1796638605,
-          "stock_source": "manual",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
           "price_usd": null,
           "price_checked_at": 0,
           "price_source": "",
@@ -4670,14 +4829,17 @@
       "html_file": "review-t3-singlepass-stylemax-professional-1-in-06141873ab27.html",
       "layout_version": 4,
       "draft": false,
-      "product_links_verified": true,
+      "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": false,
+      "review_required": true,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
         "added_at": "2026-12-11T17:53:29Z"
-      }
+      },
+      "product_review_required": true,
+      "products_audited_at": 1797185639,
+      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-tv-be4c016034ee",
@@ -4769,14 +4931,14 @@
       "items": [
         {
           "name": "Ring Battery Doorbell 2K",
-          "asin": "B0G2D1R15Q",
+          "asin": "B0FHJ7TKZM",
           "asin_verified": true,
-          "verified_product_title": "Ring Battery Doorbell 2K (newest model), Matte Mocha",
+          "verified_product_title": "Ring Battery Doorbell 2K (newest model), Speckled Gray",
           "search_term": "Ring Battery Doorbell 2K 2nd Generation",
-          "url": "https://www.amazon.com/dp/B0G2D1R15Q?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B0FHJ7TKZM?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515649,
-          "parent_asin": "B0G2D1R15Q",
+          "stock_checked_at": 1797185715,
+          "parent_asin": "B0FHJ7TKZM",
           "stock_source": "apify"
         }
       ],
@@ -4785,7 +4947,7 @@
       "draft": false,
       "product_links_verified": true,
       "review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": false,
@@ -4818,7 +4980,7 @@
           "search_term": "LEVOIT Core 300-P Air Purifier",
           "url": "https://www.amazon.com/dp/B0CTJF48C1?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515420,
+          "stock_checked_at": 1797185205,
           "parent_asin": "B0CTJF48C1",
           "stock_source": "apify"
         }
@@ -4828,7 +4990,7 @@
       "draft": false,
       "product_links_verified": true,
       "review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": false,
@@ -4861,8 +5023,9 @@
           "search_term": "Anker 737 Power Bank 24K PowerCore 24K",
           "url": "",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515372,
-          "parent_asin": "B09VPHVT2Z"
+          "stock_checked_at": 1797185130,
+          "parent_asin": "B09VPHVT2Z",
+          "stock_source": "apify"
         }
       ],
       "html_file": "seed-anker-737-power-bank-review.html",
@@ -4870,7 +5033,7 @@
       "draft": false,
       "product_links_verified": false,
       "review_required": true,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": true,
@@ -4903,32 +5066,32 @@
           "search_term": "Cascade Mountain Tech Lightweight Aircraft Grade Aluminum Trekking Poles",
           "url": "https://www.amazon.com/dp/B01L2HYPNW?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515767,
+          "stock_checked_at": 1797185020,
           "parent_asin": "B01L2HYPNW",
           "stock_source": "apify"
         },
         {
           "name": "Sleeping Bag",
-          "asin": "B0DK6VHTL4",
+          "asin": "B0756TV6XG",
           "asin_verified": true,
           "verified_product_title": "Warm Weather Sleeping Bag - Portable, Waterproof, Compact Lightweight, Comfort with Compression Sack - Great for Outdoor Camping, Backpacking & Hiking-83 L x 30\" W Fits Adults",
           "search_term": "Ultralight Warm Weather Sleeping Bag",
-          "url": "https://www.amazon.com/dp/B0DK6VHTL4?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B0756TV6XG?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515447,
-          "parent_asin": "B0DK6VHTL4",
+          "stock_checked_at": 1797185747,
+          "parent_asin": "B0756TV6XG",
           "stock_source": "apify"
         },
         {
           "name": "Compass",
-          "asin": "B07FXH2CPT",
+          "asin": "B097NKDLZY",
           "asin_verified": true,
-          "verified_product_title": "Orienteering Compass - Hiking Backpacking Compass | Advanced Scout Compass Camping and Navigation | Boy Scout Compass Kids - Children Compasses for Map Reading - Baseplate Compass Survival",
+          "verified_product_title": "Orienteering Compass - Hiking Backpacking Compass - Advanced Scout Compass Camping and Navigation - Boy Scout Compass Kids - Childrens Compasses for Map Reading - Baseplate Compass Survival",
           "search_term": "Orienteering Compass Advanced Scout Compass for Hiking Camping Backpacking",
-          "url": "https://www.amazon.com/dp/B07FXH2CPT?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B097NKDLZY?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515237,
-          "parent_asin": "B07FXH2CPT",
+          "stock_checked_at": 1797185887,
+          "parent_asin": "B097NKDLZY",
           "stock_source": "apify"
         },
         {
@@ -4939,7 +5102,7 @@
           "search_term": "Sports Drawstring Backpack Swim Gym Bag",
           "url": "https://www.amazon.com/dp/B09QKXMNRR?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515372,
+          "stock_checked_at": 1797185130,
           "parent_asin": "B09QKXMNRR",
           "stock_source": "apify"
         },
@@ -4951,7 +5114,7 @@
           "search_term": "OneTigris Hideout Hammock Underquilt",
           "url": "https://www.amazon.com/dp/B08936QVJD?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515777,
+          "stock_checked_at": 1797185084,
           "parent_asin": "B08936QVJD",
           "stock_source": "apify"
         }
@@ -4961,7 +5124,7 @@
       "draft": false,
       "product_links_verified": true,
       "review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": false,
@@ -4994,7 +5157,7 @@
           "search_term": "Breville BES450BSS Bambino Espresso Machine",
           "url": "https://www.amazon.com/dp/B08ZK13CJN?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515353,
+          "stock_checked_at": 1797185112,
           "parent_asin": "B08ZK13CJN",
           "stock_source": "apify"
         },
@@ -5006,9 +5169,9 @@
           "search_term": "Maestri House Pour Over Coffee Maker Magnetic Coffee Dripper",
           "url": "",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515454,
+          "stock_checked_at": 1797185560,
           "parent_asin": "B0F3TRMSSP",
-          "stock_source": "serpapi"
+          "stock_source": "apify"
         }
       ],
       "html_file": "seed-espresso-vs-pourover.html",
@@ -5016,7 +5179,7 @@
       "draft": false,
       "product_links_verified": false,
       "review_required": true,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": true,
@@ -5048,20 +5211,21 @@
           "verified_product_title": "Roborock Q7 L5 Robot Vacuum and Mop Combo, 8,000Pa Suction | Upgraded from Q5 Pro, Dual Anti-Tangle System, LiDAR Navigation, Multi-Level Mapping, Self-Charging Robotic Vacuum, Black",
           "search_term": "Roborock Q5 Pro Robot Vacuum and Mop Combo",
           "url": "",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515454,
-          "parent_asin": "B0F334DN9J"
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "parent_asin": "B0F334DN9J",
+          "stock_source": "pending_audit"
         },
         {
           "name": "Shark PowerDetect Stick Vacuum",
-          "asin": "B0GTC5R424",
+          "asin": "B0GY5FPP54",
           "asin_verified": true,
-          "verified_product_title": "Shark PowerDetect Speed Clean & Empty Cordless Stick Vacuum, IA3246IV",
+          "verified_product_title": "Shark PowerDetect Clean & Empty Cordless Stick Vacuum, HEPA Filter, IP3225",
           "search_term": "Shark PowerDetect Clean and Empty Cordless Stick Vacuum IP3251",
-          "url": "https://www.amazon.com/dp/B0GTC5R424?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B0GY5FPP54?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515489,
-          "parent_asin": "B0GTC5R424",
+          "stock_checked_at": 1797185939,
+          "parent_asin": "B0GY5FPP54",
           "stock_source": "apify"
         }
       ],
@@ -5070,7 +5234,7 @@
       "draft": false,
       "product_links_verified": false,
       "review_required": true,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": true,
@@ -5097,14 +5261,14 @@
       "items": [
         {
           "name": "Pamray L Shaped Desk",
-          "asin": "B0FVXMJC3R",
+          "asin": "B0FVXMDM4L",
           "asin_verified": true,
-          "verified_product_title": "Pamray 40 Inch L Shaped Computer Desk with Reversible Side Storage Shelves, Small Corner Desk for Small Space Home Office, Writing Study Table PC Desk for Bedroom, Marble",
+          "verified_product_title": "Pamray 40 Inch L Shaped Computer Desk with Reversible Side Storage Shelves, Small Corner Desk for Small Space Home Office, Writing Study Table PC Desk for Bedroom, Black",
           "search_term": "Pamray 40 Inch L Shaped Computer Desk with Reversible Side Storage Shelves",
-          "url": "https://www.amazon.com/dp/B0FVXMJC3R?tag=hotr0e-20",
+          "url": "https://www.amazon.com/dp/B0FVXMDM4L?tag=hotr0e-20",
           "availability_type": "IN_STOCK",
-          "stock_checked_at": 1795515461,
-          "parent_asin": "B0FVXMJC3R",
+          "stock_checked_at": 1797185957,
+          "parent_asin": "B0FVXMDM4L",
           "stock_source": "apify"
         }
       ],
@@ -5113,7 +5277,7 @@
       "draft": false,
       "product_links_verified": true,
       "review_required": false,
-      "products_audited_at": 1795515513,
+      "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "editorial_review_required": false,
       "product_review_required": false,

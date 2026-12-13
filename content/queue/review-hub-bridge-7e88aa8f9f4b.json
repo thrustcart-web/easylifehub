@@ -15,14 +15,14 @@
   "items": [
     {
       "name": "Hub Bridge",
-      "asin": "B0GYRQ5SG1",
+      "asin": "B0CM5JRY36",
       "asin_verified": true,
-      "verified_product_title": "Smart Bridge Hub compatible with Alexa, Google Home, Tuya App, Home Automation Controller for Motorized Blinds Shades",
-      "parent_asin": "B0GYRQ5SG1",
+      "verified_product_title": "DENFOON Smart Bridge — HUB",
+      "parent_asin": "B0CM5JRY36",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1795515733,
+      "stock_checked_at": 1797186353,
       "search_term": "hub bridge for multi room audio",
-      "url": "https://www.amazon.com/dp/B0GYRQ5SG1?tag=hotr0e-20",
+      "url": "https://www.amazon.com/dp/B0CM5JRY36?tag=hotr0e-20",
       "stock_source": "apify"
     }
   ],
@@ -33,7 +33,7 @@
   "editorial_review_required": false,
   "review_required": false,
   "product_review_required": false,
-  "products_audited_at": 1795515513,
+  "products_audited_at": 1797185639,
   "stock_check_max_age_seconds": 86400,
   "hero_image": {
     "rights": "Wikimedia Commons",

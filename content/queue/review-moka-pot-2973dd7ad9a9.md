@@ -43,6 +43,6 @@ If the Primula Classic meets your material preferences and you can verify its he
 
 ### Product Links
 
-- Moka Pot: https://www.amazon.com/dp/B001J1L59E?tag=hotr0e-20
+- Moka Pot: https://www.amazon.com/dp/B0HH81B8M1?tag=hotr0e-20
 
 Disclosure: This article contains affiliate links. We may earn a commission if you purchase through these links, at no additional cost to you.

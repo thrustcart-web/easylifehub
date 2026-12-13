@@ -15,14 +15,14 @@
   "items": [
     {
       "name": "Paint Brush Set",
-      "asin": "B0868QQ1X6",
+      "asin": "B095M9LKPN",
       "asin_verified": true,
-      "verified_product_title": "Professional Artist Paint Brush Set of 12 - Acrylic and Watercolor Brushes",
-      "parent_asin": "B0868QQ1X6",
+      "verified_product_title": "Paint Brushes Set of 24 Pieces with Canvas Brush Case",
+      "parent_asin": "B095M9LKPN",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1795515322,
+      "stock_checked_at": 1797186427,
       "search_term": "paint brush set for large canvases",
-      "url": "https://www.amazon.com/dp/B0868QQ1X6?tag=hotr0e-20",
+      "url": "https://www.amazon.com/dp/B095M9LKPN?tag=hotr0e-20",
       "stock_source": "apify"
     }
   ],
@@ -33,7 +33,7 @@
   "editorial_review_required": false,
   "review_required": false,
   "product_review_required": false,
-  "products_audited_at": 1795515513,
+  "products_audited_at": 1797185639,
   "stock_check_max_age_seconds": 86400,
   "hero_image": {
     "rights": "Wikimedia Commons",
