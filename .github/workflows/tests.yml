@@ -35,6 +35,7 @@ jobs:
       - name: Validate the legacy affiliate audit helper and candidate data
         run: |
           python3 -m py_compile scripts/audit_legacy_affiliate_candidates.py
+          python3 -m py_compile scripts/refresh_stale_affiliate_manifest_stock.py
           python3 - <<'PY'
           import json
           from pathlib import Path
