@@ -582,9 +582,12 @@ function productItemStockReady_(item) {
   if (!item) return false;
   var source = String(item.stock_source || '').toLowerCase();
   var status = String(item.availability_type || '').toUpperCase();
-  // manual_verified records the ASIN's origin, not perpetual stock evidence.
-  // Every product, including user-curated ASINs, needs a fresh automated check.
-  if (source !== 'serpapi' && source !== 'apify') return false;
+  // Automated checks remain preferred. A user-pasted Amazon product page is
+  // accepted only when it explicitly showed IN_STOCK and was manually marked
+  // verified in the repair manifest; the same 24-hour freshness limit applies.
+  var automatedEvidence = source === 'serpapi' || source === 'apify';
+  var verifiedUserPage = source === 'user_amazon_page' && item.manual_verified === true;
+  if (!automatedEvidence && !verifiedUserPage) return false;
   var checkedAt = Number(item.stock_checked_at || 0);
   var age = Math.floor(Date.now() / 1000) - checkedAt;
   return !!AMAZON_STOCK_ALLOWED[status] &&
@@ -3595,6 +3598,7 @@ function repairMissingAmazonAffiliateLinksFromVerifiedManifest() {
       var item = {
         asin: asin,
         asin_verified: true,
+        manual_verified: product.manual_verified === true,
         stock_source: product.stock_source,
         availability_type: product.availability_type,
         stock_checked_at: Number(product.stock_checked_at || 0),
@@ -3675,11 +3679,17 @@ function repairMissingAmazonAffiliateLinksFromVerifiedManifest() {
       }
     });
 
-    var remainingTitles = posts.filter(function(post) {
+    // Re-read Blogger after PATCH calls. Reusing the original posts array here
+    // counted successfully repaired posts as still missing.
+    var refreshedPosts = listBlogPostsByStatus_('LIVE')
+      .concat(listBlogPostsByStatus_('SCHEDULED'))
+      .concat(listBlogPostsByStatus_('DRAFT'));
+    var remainingTitles = refreshedPosts.filter(function(post) {
       return !hasHonestTroveAmazonLink_(String(post.content || ''));
     }).map(function(post) {
       return String(post._easyLifeStatus || 'UNKNOWN') + ' | ' + String(post.title || '(untitled)');
     });
+    summary.blogPostsScannedAfterRepair = refreshedPosts.length;
     summary.remainingWithoutSpecificProductLink = remainingTitles.length;
     Logger.log('POSTS STILL WITHOUT A SPECIFIC AMAZON PRODUCT LINK (' +
       remainingTitles.length + '): ' + JSON.stringify(remainingTitles));
@@ -3688,4 +3698,28 @@ function repairMissingAmazonAffiliateLinksFromVerifiedManifest() {
   } finally {
     lock.releaseLock();
   }
+}
+
+
+/**
+ * Read-only, fresh Blogger audit of posts that do not yet contain a specific
+ * tracked Amazon product page. This does not modify Blogger.
+ */
+function auditMissingAmazonProductLinksNow() {
+  var posts = listBlogPostsByStatus_('LIVE')
+    .concat(listBlogPostsByStatus_('SCHEDULED'))
+    .concat(listBlogPostsByStatus_('DRAFT'));
+  var missing = posts.filter(function(post) {
+    return !hasHonestTroveAmazonLink_(String(post.content || ''));
+  });
+  var result = {
+    scanned: posts.length,
+    linked: posts.length - missing.length,
+    missing: missing.length,
+    titles: missing.map(function(post) {
+      return String(post._easyLifeStatus || 'UNKNOWN') + ' | ' + String(post.title || '(untitled)');
+    })
+  };
+  Logger.log('FRESH AMAZON PRODUCT LINK AUDIT: ' + JSON.stringify(result));
+  return result;
 }
