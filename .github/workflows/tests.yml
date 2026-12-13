@@ -31,3 +31,19 @@ jobs:
           python3 tests/test_editorial_generator.py
           python3 tests/test_review_framework.py
           python3 tests/test_enhance_published.py
+
+      - name: Validate the legacy affiliate audit helper and candidate data
+        run: |
+          python3 -m py_compile scripts/audit_legacy_affiliate_candidates.py
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          path = Path("content/affiliate-repair/legacy-candidate-audit.json")
+          data = json.loads(path.read_text(encoding="utf-8"))
+          products = data.get("products", [])
+          asins = [str(item.get("asin", "")) for item in products]
+          assert len(products) == 22, f"Expected 22 candidates, got {len(products)}"
+          assert len(asins) == len(set(asins)), "Candidate ASINs must be unique"
+          assert all(len(asin) == 10 for asin in asins), "Each candidate must have a 10-character ASIN"
+          print(f"Legacy affiliate candidate file OK: {len(products)} unique ASINs")
+          PY
