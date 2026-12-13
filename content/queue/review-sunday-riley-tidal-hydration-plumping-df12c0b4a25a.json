@@ -1,0 +1,61 @@
+{
+  "slug": "review-sunday-riley-tidal-hydration-plumping-df12c0b4a25a",
+  "title": "Sunday Riley Tidal Hydration Plumping for Buyers Comparing Facial Serums: Five Things Listings ",
+  "meta_description": "A concise guide to Sunday Riley Tidal Hydration Plumping serum, covering format, hydration claims, plumping effect, packaging, and key checks before you buy.",
+  "template": "review",
+  "niche": "beauty & skincare",
+  "keyword": "Sunday Riley Tidal Hydration Plumping",
+  "labels": [
+    "Reviews",
+    "Beauty & Skincare",
+    "Beauty & Skincare · Sunday Riley"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 872,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "beauty-skincare-sunday-riley",
+  "cluster_name": "beauty & skincare | Beauty & Skincare · Sunday Riley",
+  "cluster_label": "Beauty & Skincare · Sunday Riley",
+  "cluster_terms": [
+    "Sunday Riley",
+    "plumping",
+    "Sunday Riley Tidal Hydration Plumping"
+  ],
+  "target_queries": [],
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [],
+  "research_note_count": 0,
+  "faq_count": 5,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "Sunday Riley Tidal Hydration Plumping",
+      "asin": "B0G1N22K4W",
+      "asin_verified": true,
+      "verified_product_title": "Sunday Riley Tidal Hydration Plumping",
+      "parent_asin": "B0G1N22K4W",
+      "availability_type": "UNKNOWN",
+      "stock_checked_at": 0,
+      "stock_source": "pending_audit",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "Sunday Riley Tidal Hydration Plumping",
+      "url": "https://www.amazon.com/dp/B0G1N22K4W?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-sunday-riley-tidal-hydration-plumping-df12c0b4a25a.html",
+  "layout_version": 4,
+  "draft": false,
+  "product_links_verified": false,
+  "editorial_review_required": false,
+  "review_required": true
+}

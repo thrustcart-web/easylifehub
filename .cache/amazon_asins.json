@@ -367,9 +367,16 @@
     "verified_at": "2026-12-12T02:33:12Z"
   },
   "spray mop": {
-    "asin": "B0FGD54HRY",
-    "title": "Spray Mop for Hardwood Tile Floor Cleaning with Microfiber Washable Pads",
-    "verified_at": "2026-11-06T04:08:57Z"
+    "asin": "B09WGDP4WC",
+    "parent_asin": "B09WGDP4WC",
+    "title": "Bona Hardwood Floor Premium Spray Mop",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797201067,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-13T22:31:07Z"
   },
   "trekking poles": {
     "asin": "B01L2HYPNW",
@@ -916,13 +923,16 @@
     "verified_at": "2026-11-23T22:19:21Z"
   },
   "personal blender": {
-    "asin": "B0CDW6J1W8",
-    "parent_asin": "B0CDW6J1W8",
-    "title": "KOIOS Smoothie Blender Kitchen, 900W Personal Blenders with 3 To-Go Cups",
+    "asin": "B01FHOWYA2",
+    "parent_asin": "B01FHOWYA2",
+    "title": "Ninja Fit Compact Personal Blender, 700W, (2) 16oz Cups, QB3001SS",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795472153,
+    "stock_checked_at": 1797200989,
     "stock_source": "apify",
-    "verified_at": "2026-11-23T22:19:21Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-13T22:29:49Z"
   },
   "wireless charger": {
     "asin": "B0HDBZ32J1",
@@ -1073,12 +1083,16 @@
     "verified_at": "2026-11-16T22:37:25Z"
   },
   "plant grow light": {
-    "asin": "B085CDPSMR",
-    "parent_asin": "B0H3F1P6ST",
-    "title": "GooingTop Grow Light,6000K Full Spectrum Indoor Plant Growing Lamp | Desk Lamp with White Red LEDs for Indoor Plants,Clamp with Flexible Gooseneck,Brightness Adjustable,Auto Timer 4 8 12Hrs",
+    "asin": "B0HFJH1MZJ",
+    "parent_asin": "B0HFJH1MZJ",
+    "title": "48W Vertical Grow Light, 63.5 in Full Spectrum Plant Light, 3442K",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1794868633,
-    "verified_at": "2026-11-16T22:37:25Z"
+    "stock_checked_at": 1797201097,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-13T22:31:37Z"
   },
   "cutting board": {
     "asin": "B0GYMS143S",
@@ -2529,16 +2543,16 @@
     "verified_at": "2026-12-09T10:28:38Z"
   },
   "toddler learning tower": {
-    "asin": "B08MTXWK9L",
-    "parent_asin": "B08MTXWK9L",
-    "title": "Kitchen Step Stool for Toddlers with Non-Slip Mat, WOOD CITY Wooden Kids Montessori Learning Stool Tower, Toddler Standing Tower Helper for Kitchen Counter and Bathroom Sink(White)",
+    "asin": "B0H6VR9VRQ",
+    "parent_asin": "B0H6VR9VRQ",
+    "title": "Toddler Kitchen Step Stool, 4-in-1 Foldable Standing Tower with Blackboard, Anti-Tip Learning Tower for Kitchen Counter & Bathroom Sink, Kitchen Helper Stool for Kids, 1-3 Year Old Boy Girl Gifts",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797042802,
+    "stock_checked_at": 1797200796,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-12T02:33:22Z"
+    "verified_at": "2026-12-13T22:26:36Z"
   },
   "box grater": {
     "asin": "B0CLB61K3H",
@@ -2965,5 +2979,101 @@
     "stock_checked_at": 1797187522,
     "stock_source": "apify",
     "verified_at": "2026-12-13T18:45:22Z"
+  },
+  "cat tree": {
+    "asin": "B0FFNC5M2D",
+    "parent_asin": "B0FFNC5M2D",
+    "title": "SYANDLVY 27IN Cat Tree for Indoor Cats Large Adult, Modern Activity Tower",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797200894,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-13T22:28:14Z"
+  },
+  "portable washing machine": {
+    "asin": "B0DVPW2TF3",
+    "parent_asin": "B0DVPW2TF3",
+    "title": "ROVSUN 17.8LBS Fully Automatic Portable Washing Machine with Drain Pump",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797200914,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-13T22:28:34Z"
+  },
+  "pet grooming vacuum": {
+    "asin": "B0FMRZCD5V",
+    "parent_asin": "B0FMRZCD5V",
+    "title": "Dog Grooming Vacuum, All-in-One Pet Grooming Kit with Hair Clipper & Shedding Brush, Low Noise 12,000Pa Dog Hair Remover Vacuum, Pet Groomer Set with Cleaning Brushes, PG01",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797200930,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-13T22:28:50Z"
+  },
+  "toaster oven": {
+    "asin": "B00GGFHH4U",
+    "parent_asin": "B00GGFHH4U",
+    "title": "BLACK+DECKER TO1313SBD Toaster Oven, 15.47 Inch, Silver",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797200969,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-13T22:29:29Z"
+  },
+  "immersion blender": {
+    "asin": "B0F6NRPXZ7",
+    "parent_asin": "B0F6NRPXZ7",
+    "title": "Ninja Immersion Blender & Whisk, 4 Speeds, 4oz Cup, Deep Navy, CI201ND",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797200981,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-13T22:29:41Z"
+  },
+  "stacking toys": {
+    "asin": "B095LXKV3P",
+    "parent_asin": "B095LXKV3P",
+    "title": "Baby Stacking Toys for Toddlers 1-3, Nesting Cup Shape Sorter for 12-18 M",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797200999,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-13T22:29:59Z"
+  },
+  "dehumidifier": {
+    "asin": "B0HGB9NKG6",
+    "parent_asin": "B0HGB9NKG6",
+    "title": "ToLife Dehumidifier, 1000 Sq Ft 95 oz Tank with Sleep Mode, Auto Shutoff",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797201059,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-13T22:30:59Z"
+  },
+  "grow light": {
+    "asin": "B0HD6PB3MP",
+    "parent_asin": "B0HD6PB3MP",
+    "title": "Wall Mounted Grow Light, 40W Full Spectrum, Dimmable",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797201087,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-13T22:31:27Z"
   }
 }

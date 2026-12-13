@@ -1547,6 +1547,33 @@
       "ts": "2026-12-13T06:25:45Z",
       "source": "ai:groq",
       "words": 824
+    },
+    {
+      "slug": "review-sunday-riley-tidal-hydration-plumping-df12c0b4a25a",
+      "title": "Sunday Riley Tidal Hydration Plumping for Buyers Comparing Facial Serums: Five Things Listings ",
+      "template": "review",
+      "keyword": "Sunday Riley Tidal Hydration Plumping",
+      "ts": "2026-12-13T22:23:41Z",
+      "source": "ai:groq",
+      "words": 872
+    },
+    {
+      "slug": "review-clinique-dramatically-moisturizer-lotion-67f1914083a7",
+      "title": "Clinique Dramatically Moisturizer Lotion Jumbo: The Questions Worth Asking First",
+      "template": "review",
+      "keyword": "Clinique Dramatically Moisturizer Lotion Jumbo",
+      "ts": "2026-12-13T22:23:48Z",
+      "source": "ai:groq",
+      "words": 822
+    },
+    {
+      "slug": "review-clinique-dramatically-different-moisturi-0be157a2fbfb",
+      "title": "Clinique Dramatically Different Moisturizing Combination Review: Who It Is For and Who Should S",
+      "template": "review",
+      "keyword": "Clinique Dramatically Different Moisturizing Combination",
+      "ts": "2026-12-13T22:26:19Z",
+      "source": "ai:gemini",
+      "words": 748
     }
   ],
   "published": [],
@@ -1722,7 +1749,10 @@
     "review-head-torch-8ca53c2407e0",
     "review-dermaflash-luxe-device-exfoliating-and-d-fddceab276b7",
     "review-dermaflash-luxe-sonic-dermaplaning-tool-fdf4a494da9c",
-    "review-dermaflash-dermapore-ultrasonic-2-in-1-p-9ee8a7ccc418"
+    "review-dermaflash-dermapore-ultrasonic-2-in-1-p-9ee8a7ccc418",
+    "review-sunday-riley-tidal-hydration-plumping-df12c0b4a25a",
+    "review-clinique-dramatically-moisturizer-lotion-67f1914083a7",
+    "review-clinique-dramatically-different-moisturi-0be157a2fbfb"
   ],
   "keywords_used": {
     "Electronics": "2026-11-04",
@@ -1898,7 +1928,7 @@
     "portable projector for gifts under 30 dollars": "2026-11-13",
     "blender|personal blender": "2026-11-13",
     "Blender": "2026-11-13",
-    "Personal Blender": "2026-11-13",
+    "Personal Blender": "2026-12-13",
     "electronics:portable ssd|webcam|wireless charger": "2026-11-13",
     "webcam for video calls": "2026-11-13",
     "Wireless Charger": "2026-11-16",
@@ -1933,7 +1963,7 @@
     "Seed Starting Tray": "2026-11-23",
     "seed starting tray": "2026-11-23",
     "compost bin for beginners": "2026-11-14",
-    "Plant Grow Light": "2026-11-14",
+    "Plant Grow Light": "2026-12-13",
     "plant grow light for low maintenance gardens": "2026-11-14",
     "cutting board": "2026-11-14",
     "Cutting Board": "2026-11-14",
@@ -2238,7 +2268,7 @@
     "Electric Kettle": "2026-12-11",
     "Food Storage Containers": "2026-12-09",
     "Building Blocks": "2026-12-09",
-    "Toddler Learning Tower": "2026-12-12",
+    "Toddler Learning Tower": "2026-12-13",
     "Box Grater": "2026-12-09",
     "Roche Posay Moisturizer Niacinamide Non Comedogenic Moisturizing": "2026-12-10",
     "Hammock": "2026-12-11",
@@ -2254,7 +2284,7 @@
     "Garden Hose": "2026-12-10",
     "Coffee Scale": "2026-12-10",
     "Travel Coffee Grinder": "2026-12-13",
-    "Pet Shampoo": "2026-12-10",
+    "Pet Shampoo": "2026-12-13",
     "Baby Bottle Sterilizer": "2026-12-10",
     "Sunday Riley High Dose Retinoid Serum": "2026-12-11",
     "Embryolisse Lait Creme Concentre Multifunction Moisturizer": "2026-12-11",
@@ -2281,7 +2311,22 @@
     "Burr Coffee Grinder": "2026-12-13",
     "Instant Hot Water Dispenser": "2026-12-13",
     "Water Filter Pitcher": "2026-12-13",
-    "French Press": "2026-12-13"
+    "French Press": "2026-12-13",
+    "Sunday Riley Tidal Hydration Plumping": "2026-12-13",
+    "Clinique Dramatically Moisturizer Lotion Jumbo": "2026-12-13",
+    "Clinique Dramatically Different Moisturizing Combination": "2026-12-13",
+    "Cat Bed": "2026-12-13",
+    "Cat Tree": "2026-12-13",
+    "Portable Washing Machine": "2026-12-13",
+    "Pet Grooming Vacuum": "2026-12-13",
+    "Pet Camera": "2026-12-13",
+    "Toaster Oven": "2026-12-13",
+    "Immersion Blender": "2026-12-13",
+    "Stacking Toys": "2026-12-13",
+    "Dehumidifier": "2026-12-13",
+    "Spray Mop": "2026-12-13",
+    "Odour Absorber": "2026-12-13",
+    "Grow Light": "2026-12-13"
   },
   "titles_used": [
     "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
@@ -2864,7 +2909,35 @@
     "{F} Buying Guide: {N} Picks Ranked by Real Criteria",
     "Does {FEAT} Matter in {A} {P}? An Honest Look",
     "Choosing Between {A} and {B}: A Practical Comparison",
-    "{P} for {AUD}: Judging {FEAT} Honestly"
+    "{P} for {AUD}: Judging {FEAT} Honestly",
+    "{P} for {AUD}: Five Things Listings Skip",
+    "{P}: The Questions Worth Asking First",
+    "{P} for {AUD}: An Honest Buying Guide",
+    "{P} Review: Who It Is For and Who Should Skip It",
+    "Before You Buy {A} {P} for {AUD}: Read This",
+    "{P} for {AUD}: Which Specs Actually Change Anything",
+    "{N} {F} Compared: Where Each One Wins and Loses",
+    "Best {F}{AUD}: {N} Options We Would Actually Buy",
+    "The {N} {F} Worth Your Money (and {N2} to Avoid)",
+    "{N} {F} Options Worth Your Money (and the Ones to Skip)",
+    "Which {F} Should You Buy? {N} Candidates Compared",
+    "Best {F}: {N} Picks Compared Honestly",
+    "{A} vs {B}: Deciding Between Two Good Options",
+    "Choosing {A} {P} for {AUD}: Trade-Offs Included",
+    "{A} vs {B}: Which One Should You Actually Buy?",
+    "{N} {F} Picks Reviewed Against the Criteria That Matter",
+    "{N} {F} Compared: Where Each One Wins and Loses",
+    "Best {F}{AUD}: {N} Picks Compared by Real Criteria",
+    "{F} Shortlist: {N} Options, Trade-Offs Included",
+    "{F} Roundup: {N} Picks With the Trade-Offs Stated",
+    "The {N} {F} Worth Your Money (and {N2} to Avoid)",
+    "{P}: Judging {FEAT} Against Real Use",
+    "{A} vs {B}: Which One Should You Actually Buy?",
+    "Choosing Between {A} and {B}: A Practical Comparison",
+    "{A} vs {B}: Deciding Between Two Good Options",
+    "{A} or {B}? The Honest Comparison",
+    "Best {F}: {N} Picks Compared Honestly",
+    "{A} vs {B}: Which One Should You Actually Buy?"
   ],
   "last_publish_ts": null,
   "failures": {
@@ -2873,7 +2946,7 @@
     "last_error": null
   },
   "counters": {
-    "total_generated": 172,
+    "total_generated": 175,
     "total_published": 0
   },
   "blogger_titles": [
