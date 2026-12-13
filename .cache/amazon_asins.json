@@ -166,9 +166,16 @@
     "verified_at": "2026-11-06T02:08:02Z"
   },
   "water filter pitcher": {
-    "asin": "B01FXN3E74",
-    "title": "Brita Large 10 Cup Water Filter Pitcher, Includes 1 Filter, Bright White",
-    "verified_at": "2026-11-06T02:08:06Z"
+    "asin": "B09W4PLVQP",
+    "parent_asin": "B09W4PLVQP",
+    "title": "Brita Small 6-Cup Water Filter Pitcher, Includes 1 Filter, White",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797143389,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-13T06:29:49Z"
   },
   "food storage containers": {
     "asin": "B08NDJNDNY",
@@ -408,16 +415,16 @@
     "verified_at": "2026-11-16T22:37:25Z"
   },
   "tote bag": {
-    "asin": "B0F66FTPVS",
-    "parent_asin": "B0F66FTPVS",
-    "title": "Foldable Shopping Bag, Reusable Grocery Bag Holder, Tote Bags",
+    "asin": "B0BGN8FHKD",
+    "parent_asin": "B0BGN8FHKD",
+    "title": "Lamyba New Mom Gifts, Mama Bag Tote with Makeup Bag, Cool Gifts for Mom to be",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796754654,
+    "stock_checked_at": 1797143314,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-08T18:30:54Z"
+    "verified_at": "2026-12-13T06:28:34Z"
   },
   "crossbody bag": {
     "asin": "B0C3LRC59F",
@@ -1670,25 +1677,28 @@
     "verified_at": "2026-11-24T10:22:05Z"
   },
   "seat gap organizer": {
-    "asin": "B0H716NZ56",
-    "parent_asin": "B0H716NZ56",
-    "title": "Car Seat Gap Filler Organizer, Dual Compartments, Black, 2 Pack",
+    "asin": "B0CBJTXH64",
+    "parent_asin": "B0CBJTXH64",
+    "title": "Car Seat Gap Filler Organizer 2Pack Soft Foam 3IN1 Multifunctional",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795385941,
-    "stock_source": "apify",
-    "verified_at": "2026-11-22T22:23:48Z"
-  },
-  "seat cushion": {
-    "asin": "B0CYSM9RM8",
-    "parent_asin": "B0CYSM9RM8",
-    "title": "kingphenix Car Seat Cushion with Back Support Pillow, Memory Foam, Black",
-    "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796538069,
+    "stock_checked_at": 1797143440,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-06T06:21:09Z"
+    "verified_at": "2026-12-13T06:30:40Z"
+  },
+  "seat cushion": {
+    "asin": "B01EBDV9BU",
+    "parent_asin": "B01EBDV9BU",
+    "title": "Everlasting Comfort Doctor Recommended Seat Cushion for Office Chairs, Car, Wheelchair - Ergonomic Memory Foam Lifting Cushion for Tailbone Pain Relief, Pillow for Sciatica - (Black)",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797143420,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-13T06:30:20Z"
   },
   "vacuum storage bags": {
     "asin": "B0GTK7H6J8",
@@ -2348,16 +2358,16 @@
     "verified_at": "2026-12-08T02:18:16Z"
   },
   "mason jars": {
-    "asin": "B0GQD6DFQN",
-    "parent_asin": "B0GQD6DFQN",
-    "title": "Ball Mason Jars, Wide Mouth, SureTight Lids, 32 oz, 4-Count",
+    "asin": "B0GQDL7SMZ",
+    "parent_asin": "B0GQDL7SMZ",
+    "title": "Ball Glass Mason Jars, Regular Mouth, SureTight Lids, 16 oz, 4-Count",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796696305,
+    "stock_checked_at": 1797143374,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-08T02:18:25Z"
+    "verified_at": "2026-12-13T06:29:34Z"
   },
   "blue light glasses": {
     "asin": "B085XGKBDT",
@@ -2688,12 +2698,12 @@
     "parent_asin": "B0HCMPNWQH",
     "title": "HAUSHOF Camping Coffee Maker, Coffee Grinder for Travel",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796927430,
+    "stock_checked_at": 1797143337,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-10T18:30:30Z"
+    "verified_at": "2026-12-13T06:28:57Z"
   },
   "window film": {
     "asin": "B0CRF6K82X",
@@ -2850,5 +2860,65 @@
     "price_checked_at": null,
     "price_source": null,
     "verified_at": "2026-12-12T02:33:43Z"
+  },
+  "leather belt": {
+    "asin": "B0BVKGTYTG",
+    "parent_asin": "B0BVKGTYTG",
+    "title": "VATAN Men's Full Grain Leather Casual Every Day Jean Belt Handmade (35mm)",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797143288,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-13T06:28:08Z"
+  },
+  "folding treadmill": {
+    "asin": "B0H4BJR1QR",
+    "parent_asin": "B0H4BJR1QR",
+    "title": "Walking Pad Treadmill for Home - Folding Treadmills with Handle Bar Portable Compact Fold up Indoor Foldable Handles Electric Walk Pads Small Spaces Quiet Running Under Bed Office",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797143327,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-13T06:28:47Z"
+  },
+  "burr coffee grinder": {
+    "asin": "B0HF34PZ7X",
+    "parent_asin": "B0HF34PZ7X",
+    "title": "SHARDOR Burr Coffee Bean Grinder, 32 Grind Settings, 40-Second Timer",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797143348,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-13T06:29:08Z"
+  },
+  "instant hot water dispenser": {
+    "asin": "B0C6WFW1RP",
+    "parent_asin": "B0C6WFW1RP",
+    "title": "INSINKERATOR HOT250 Instant Hot Water Dispenser System, H250SN-SS",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797143356,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-13T06:29:16Z"
+  },
+  "french press": {
+    "asin": "B0FDQJFRYS",
+    "parent_asin": "B0FDQJFRYS",
+    "title": "Veken 34oz French Press Coffee Maker, No Plastic Touching Cafe,1 L Cafetera",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797143406,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-13T06:30:06Z"
   }
 }
