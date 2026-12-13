@@ -1,0 +1,52 @@
+name: refresh-stale-affiliate-manifest-stock
+
+# Recheck only the ten expired products. This does not edit Blogger.
+# The Apify actor charge is capped at USD 0.015 per run (four runs max = USD 0.06).
+on:
+  workflow_dispatch:
+    inputs:
+      allow_paid_lookup:
+        description: "Authorize up to 4 capped Apify runs (maximum aggregate actor charge USD 0.06)"
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-stale-affiliate-manifest-stock
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: ${{ inputs.allow_paid_lookup == true }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+
+      - name: Compile and refresh ten expired product stock checks
+        env:
+          TEST_API: ${{ secrets.TEST_API || secrets.APIFY_API_TOKEN }}
+          ALLOW_PAID_LOOKUP: ${{ inputs.allow_paid_lookup }}
+          APIFY_SPEND_ENABLED: ${{ inputs.allow_paid_lookup == true && 'true' || 'false' }}
+        run: |
+          python3 -m py_compile scripts/refresh_stale_affiliate_manifest_stock.py
+          python3 scripts/refresh_stale_affiliate_manifest_stock.py
+
+      - name: Commit refreshed stock evidence and audit report
+        run: |
+          git config user.name "honest-trove-bot"
+          git config user.email "honest-trove-bot@users.noreply.github.com"
+          git add content/affiliate-repair/live-repair-manifest.json reports/affiliate-repair/stale-manifest-refresh.json
+          if git diff --cached --quiet; then
+            echo "No stock evidence or report changes to commit."
+          else
+            git commit -m "affiliate: refresh expired stock evidence [skip ci]"
+            git push
+          fi
