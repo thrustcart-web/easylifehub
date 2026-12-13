@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T19:17:41Z",
+  "generated_at": "2026-12-13T01:30:48.343Z",
   "stock_valid_hours": 24,
-  "source": "Apify Amazon product-detail audit run 49010767546",
-  "rule": "Only exact Amazon product-detail matches with explicit fresh IN_STOCK evidence; no search URLs; unique ASIN across posts.",
+  "source": "Apify audit run for original 11 entries plus three user-supplied Amazon product pages manually verified on 2026-12-13.",
+  "rule": "Only exact Amazon product-detail matches with explicit fresh IN_STOCK evidence plus exact-title identity; user_amazon_page entries require manual_verified=true and the same 24-hour freshness limit; no search URLs; unique ASIN across posts.",
   "products": [
     {
       "post_title": "Legal Pad for Bullet Journalers: Five Things Listings Skip",
@@ -137,6 +137,48 @@
       "availability_type": "IN_STOCK",
       "stock_source": "apify",
       "stock_checked_at": 1797100650
+    },
+    {
+      "post_title": "LEVOIT Core 300-P Air Purifier: Room Fit, Filtration, and Filter Care",
+      "required_phrase": "levoit core 300",
+      "asin": "B083TMWFSZ",
+      "product_name": "Levoit Core 300-P Air Purifier Black",
+      "verified_product_title": "Levoit Air Purifier for Home Pets Hair Allergies in Bedroom Quiet Purifiers Covers Up to 1073 ft², 3-in-1 Filter with HEPA Sleep Mode, Remove Dust Pollen Smoke Pet Odor, AHAM VERIFIDE, Core300-P, Black",
+      "observed_amazon_title": "Levoit Air Purifier for Home Pets Hair Allergies in Bedroom Quiet Purifiers Covers Up to 1073 ft², 3-in-1 Filter with HEPA Sleep Mode, Remove Dust Pollen Smoke Pet Odor, AHAM VERIFIDE, Core300-P, Black",
+      "identity_mode": "exact_title",
+      "availability_type": "IN_STOCK",
+      "stock_source": "user_amazon_page",
+      "stock_checked_at": 1797125448,
+      "manual_verified": true,
+      "stock_evidence": "User-supplied Amazon product page explicitly showed In Stock; shipper/seller Amazon.com."
+    },
+    {
+      "post_title": "Dashboard Cover for Chevy Cavalier 1995–2005: Fit and Material Checks",
+      "required_phrase": "chevy cavalier",
+      "asin": "B07WFSYBSK",
+      "product_name": "Yiz Dash Cover Mat for Chevy Chevrolet Cavalier 1995-2005 Dark Gray Y46",
+      "verified_product_title": "Yiz Dash Cover Mat for Chevy Chevrolet Cavalier 1995-2005 (Dark Gray) Y46 Custom Dashboard Cover Pad Carpet",
+      "observed_amazon_title": "Yiz Dash Cover Mat for Chevy Chevrolet Cavalier 1995-2005 (Dark Gray) Y46 Custom Dashboard Cover Pad Carpet",
+      "identity_mode": "exact_title",
+      "availability_type": "IN_STOCK",
+      "stock_source": "user_amazon_page",
+      "stock_checked_at": 1797125448,
+      "manual_verified": true,
+      "stock_evidence": "User-supplied Amazon product page showed Only 13 left in stock; shipped by Amazon and sold by yizhouauto. Editorial note: customer feedback includes weak Velcro adhesion in heat."
+    },
+    {
+      "post_title": "Car Seat for Apartment Living: Which Specs Actually Change Anything",
+      "required_phrase": "car seat",
+      "asin": "B0FJYMBV53",
+      "product_name": "Maxi-Cosi Pria All-in-One Convertible Car Seat Sea Shadow",
+      "verified_product_title": "Maxi-Cosi Pria All-in-One Convertible Car Seat - Sea Shadow | Rear-Facing 5-40 lb, Forward-Facing 30-65 lb & Belt-Positioning Seat 40-100 lb; QuikFit Headrest and Harness System",
+      "observed_amazon_title": "Maxi-Cosi Pria All-in-One Convertible Car Seat - Sea Shadow | Rear-Facing 5-40 lb, Forward-Facing 30-65 lb & Belt-Positioning Seat 40-100 lb; QuikFit Headrest and Harness System",
+      "identity_mode": "exact_title",
+      "availability_type": "IN_STOCK",
+      "stock_source": "user_amazon_page",
+      "stock_checked_at": 1797125448,
+      "manual_verified": true,
+      "stock_evidence": "User-supplied Amazon product page explicitly showed In Stock; Shipper/Seller Amazon.com. Editorial note: product is relatively large; article must discuss dimensions and fit in limited storage space."
     }
   ]
 }
