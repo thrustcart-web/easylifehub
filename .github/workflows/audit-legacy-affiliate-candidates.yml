@@ -1,0 +1,50 @@
+name: audit-legacy-affiliate-candidates
+
+# One-off, manually authorized stock and exact-product audit for legacy Blogger posts.
+# It never edits Blogger. Each Apify actor run is capped at USD 0.015.
+on:
+  workflow_dispatch:
+    inputs:
+      allow_paid_lookup:
+        description: "Authorize up to 8 capped Apify runs (maximum aggregate actor charge USD 0.12)"
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: audit-legacy-affiliate-candidates
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    if: ${{ inputs.allow_paid_lookup == true }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+
+      - name: Audit the 22 curated ASIN candidates with fresh Amazon product-detail checks
+        env:
+          TEST_API: ${{ secrets.TEST_API || secrets.APIFY_API_TOKEN }}
+          ALLOW_PAID_LOOKUP: ${{ inputs.allow_paid_lookup }}
+          APIFY_SPEND_ENABLED: ${{ inputs.allow_paid_lookup == true && 'true' || 'false' }}
+        run: python3 scripts/audit_legacy_affiliate_candidates.py
+
+      - name: Commit verified manifest additions and audit report
+        run: |
+          git config user.name "honest-trove-bot"
+          git config user.email "honest-trove-bot@users.noreply.github.com"
+          git add content/affiliate-repair/live-repair-manifest.json reports/affiliate-repair/legacy-candidate-audit.json
+          if git diff --cached --quiet; then
+            echo "Audit report or manifest did not change."
+          else
+            git commit -m "affiliate: add freshly verified legacy product candidates [skip ci]"
+            git push
+          fi
