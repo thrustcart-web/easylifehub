@@ -3562,9 +3562,17 @@ function repairMissingAmazonAffiliateLinksFromVerifiedManifest() {
       var matches = posts.filter(function(post) {
         return normalizedArticleTitleKey_(post.title || '') === targetKey;
       });
+      // Some Blogger list/log views expose long titles as a prefix. Accept a
+      // long, exact normalized title prefix only when it identifies one post.
+      if (!matches.length && targetKey.length >= 45) {
+        var prefixMatches = posts.filter(function(post) {
+          return normalizedArticleTitleKey_(post.title || '').indexOf(targetKey) === 0;
+        });
+        if (prefixMatches.length === 1) matches = prefixMatches;
+      }
       if (!matches.length) {
         summary.skippedNoExactArticle++;
-        Logger.log('AFFILIATE REPAIR TARGET NOT FOUND: ' + product.post_title);
+        Logger.log('AFFILIATE REPAIR TARGET NOT FOUND OR AMBIGUOUS: ' + product.post_title);
         return;
       }
 
