@@ -1,0 +1,149 @@
+{
+  "checked_at": 1797204326,
+  "checked_at_utc": "2026-12-13T23:25:26Z",
+  "stock_valid_hours": 24,
+  "candidate_count": 10,
+  "asin_checks_returned": 7,
+  "refreshed_existing_manifest_entries": 7,
+  "rejected_or_unresolved": 3,
+  "actor_runs_maximum": 4,
+  "max_total_actor_charge_usd": 0.06,
+  "results": [
+    {
+      "post_title": "Legal Pad for Bullet Journalers: Five Things Listings Skip",
+      "asin": "B0FR8Q9PSG",
+      "observed_title": "3 Pack Legal Pads，8.5\" x 11\"Note Pad，Wide Ruled Pad，30 Sheets Per（White）",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797204294,
+      "stock_checked_at_utc": "2026-12-13T23:24:54Z",
+      "identity_match": true,
+      "fresh_stock_evidence": true,
+      "refreshed": true,
+      "reason": ""
+    },
+    {
+      "post_title": "Video Doorbell Buying Guide: The Details Listings Leave Out",
+      "asin": "B0G2D1R15Q",
+      "status": "NOT_RETURNED",
+      "refreshed": false,
+      "reason": "Apify did not return a product-detail record."
+    },
+    {
+      "post_title": "Stud Finder for DIY Beginners: Which Specs Actually Change Anything",
+      "asin": "B0HQCDLJP9",
+      "observed_title": "Stud Finder for Beginners: How to Find Wall Studs, Fix False Readings, and Mount Items with Confidence",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797204294,
+      "stock_checked_at_utc": "2026-12-13T23:24:54Z",
+      "identity_match": true,
+      "fresh_stock_evidence": true,
+      "refreshed": true,
+      "reason": ""
+    },
+    {
+      "post_title": "Resistance Bands Explained: What You Are Really Paying For",
+      "asin": "B0DXTY57D2",
+      "observed_title": "Fit Simplify Resistance Loop Exercise Bands with Instruction Guide and Carry Bag, Set of 5",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797204306,
+      "stock_checked_at_utc": "2026-12-13T23:25:06Z",
+      "identity_match": true,
+      "fresh_stock_evidence": true,
+      "refreshed": true,
+      "reason": ""
+    },
+    {
+      "post_title": "Foldable Daypack for Wedding Trips: Five Things Listings Skip",
+      "asin": "B0DDXNWMQC",
+      "status": "NOT_RETURNED",
+      "refreshed": false,
+      "reason": "Apify did not return a product-detail record."
+    },
+    {
+      "post_title": "Is A Portable Monitor Worth It? A Buyer's Assessment",
+      "asin": "B0B9NNWXVP",
+      "observed_title": "MNN 15.6\" 1080P Portable Monitor IPS USB-C HDMI Gaming Screen for Laptop",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797204306,
+      "stock_checked_at_utc": "2026-12-13T23:25:06Z",
+      "identity_match": true,
+      "fresh_stock_evidence": true,
+      "refreshed": true,
+      "reason": ""
+    },
+    {
+      "post_title": "Plant Pots Review: What I Would Check Before Buying",
+      "asin": "B0BHSX8PYZ",
+      "observed_title": "3 Pack 10 inch Plant Pots with Drainage Holes & Saucer",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797204316,
+      "stock_checked_at_utc": "2026-12-13T23:25:16Z",
+      "identity_match": true,
+      "fresh_stock_evidence": true,
+      "refreshed": true,
+      "reason": ""
+    },
+    {
+      "post_title": "Choosing Ninja Creami NC301: Six Things That Actually Matter",
+      "asin": "B08QXB9BH5",
+      "status": "NOT_RETURNED",
+      "refreshed": false,
+      "reason": "Apify did not return a product-detail record."
+    },
+    {
+      "post_title": "Mortar and Pestle for Spice Grinding: An Honest Buying Guide",
+      "asin": "B0084O4LIG",
+      "observed_title": "HIC Kitchen Mortar and Pestle Set, Solid Carrara Marble, 3.8-Inch, Spice Herb Grinder, Pill Crusher, Nut Butter Maker",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797204316,
+      "stock_checked_at_utc": "2026-12-13T23:25:16Z",
+      "identity_match": true,
+      "fresh_stock_evidence": true,
+      "refreshed": true,
+      "reason": ""
+    },
+    {
+      "post_title": "Litter Scoop: Judging Sifting Ease Against Real Use",
+      "asin": "B0DGXS5SKL",
+      "observed_title": "Cat Litter Scoop - Stainless Steel Metal Cat Litter Scoop-Kitty Metal Scooper-Sturdy Mesh Scooper - Mesh Shovel-Easy to Clean - Suitable for Cat Litter Box - Light Black",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797204326,
+      "stock_checked_at_utc": "2026-12-13T23:25:26Z",
+      "identity_match": true,
+      "fresh_stock_evidence": true,
+      "refreshed": true,
+      "reason": ""
+    }
+  ],
+  "refreshed_entries": [
+    {
+      "post_title": "Legal Pad for Bullet Journalers: Five Things Listings Skip",
+      "asin": "B0FR8Q9PSG"
+    },
+    {
+      "post_title": "Stud Finder for DIY Beginners: Which Specs Actually Change Anything",
+      "asin": "B0HQCDLJP9"
+    },
+    {
+      "post_title": "Resistance Bands Explained: What You Are Really Paying For",
+      "asin": "B0DXTY57D2"
+    },
+    {
+      "post_title": "Is A Portable Monitor Worth It? A Buyer's Assessment",
+      "asin": "B0B9NNWXVP"
+    },
+    {
+      "post_title": "Plant Pots Review: What I Would Check Before Buying",
+      "asin": "B0BHSX8PYZ"
+    },
+    {
+      "post_title": "Mortar and Pestle for Spice Grinding: An Honest Buying Guide",
+      "asin": "B0084O4LIG"
+    },
+    {
+      "post_title": "Litter Scoop: Judging Sifting Ease Against Real Use",
+      "asin": "B0DGXS5SKL"
+    }
+  ],
+  "blogger_modified": false
+}

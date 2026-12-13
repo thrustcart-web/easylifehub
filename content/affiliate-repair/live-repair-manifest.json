@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T23:15:45Z",
+  "generated_at": "2026-12-13T23:25:26Z",
   "stock_valid_hours": 24,
-  "source": "Apify audit run for original 11 entries plus three user-supplied Amazon product pages manually verified on 2026-12-13; fresh Apify legacy candidate audit at 2026-12-13T23:15:45Z",
+  "source": "Apify audit run for original 11 entries plus three user-supplied Amazon product pages manually verified on 2026-12-13; fresh Apify legacy candidate audit at 2026-12-13T23:15:45Z; refreshed stale stock evidence for 7 existing products at 2026-12-13T23:25:26Z",
   "rule": "Exact Amazon product-title identity plus explicit fresh IN_STOCK evidence from Apify; user_amazon_page entries require manual_verified=true and the same 24-hour freshness limit; unique ASIN and parent ASIN across posts.",
   "products": [
     {
@@ -10,12 +10,14 @@
       "required_phrase": "legal pad",
       "asin": "B0FR8Q9PSG",
       "product_name": "3 Pack Legal Pads",
-      "verified_product_title": "3 Pack Legal Pads 8.5 x 11 Note Pad Wide Ruled Pad 30 Sheets Per White",
-      "observed_amazon_title": "3 Pack Legal Pads 8.5 x 11 Note Pad Wide Ruled Pad 30 Sheets Per White",
+      "verified_product_title": "3 Pack Legal Pads，8.5\" x 11\"Note Pad，Wide Ruled Pad，30 Sheets Per（White）",
+      "observed_amazon_title": "3 Pack Legal Pads，8.5\" x 11\"Note Pad，Wide Ruled Pad，30 Sheets Per（White）",
       "identity_mode": "exact_title",
       "availability_type": "IN_STOCK",
       "stock_source": "apify",
-      "stock_checked_at": 1797101228
+      "stock_checked_at": 1797204294,
+      "parent_asin": "B0FR8Q9PSG",
+      "stock_evidence": "IN_STOCK"
     },
     {
       "post_title": "Video Doorbell Buying Guide: The Details Listings Leave Out",
@@ -34,24 +36,28 @@
       "required_phrase": "stud finder",
       "asin": "B0HQCDLJP9",
       "product_name": "Stud Finder for Beginners",
-      "verified_product_title": "Stud Finder for Beginners How to Find Wall Studs Fix False Readings and Mount Items with Confidence",
-      "observed_amazon_title": "Stud Finder for Beginners How to Find Wall Studs Fix False Readings and Mount Items with Confidence",
+      "verified_product_title": "Stud Finder for Beginners: How to Find Wall Studs, Fix False Readings, and Mount Items with Confidence",
+      "observed_amazon_title": "Stud Finder for Beginners: How to Find Wall Studs, Fix False Readings, and Mount Items with Confidence",
       "identity_mode": "exact_title",
       "availability_type": "IN_STOCK",
       "stock_source": "apify",
-      "stock_checked_at": 1797101291
+      "stock_checked_at": 1797204294,
+      "parent_asin": "B0HQCDLJP9",
+      "stock_evidence": "IN_STOCK"
     },
     {
       "post_title": "Resistance Bands Explained: What You Are Really Paying For",
       "required_phrase": "resistance bands",
       "asin": "B0DXTY57D2",
       "product_name": "Fit Simplify Resistance Loop Exercise Bands",
-      "verified_product_title": "Fit Simplify Resistance Loop Exercise Bands with Instruction Guide and Carry Bag Set of 5",
-      "observed_amazon_title": "Fit Simplify Resistance Loop Exercise Bands with Instruction Guide and Carry Bag Set of 5",
+      "verified_product_title": "Fit Simplify Resistance Loop Exercise Bands with Instruction Guide and Carry Bag, Set of 5",
+      "observed_amazon_title": "Fit Simplify Resistance Loop Exercise Bands with Instruction Guide and Carry Bag, Set of 5",
       "identity_mode": "exact_title",
       "availability_type": "IN_STOCK",
       "stock_source": "apify",
-      "stock_checked_at": 1797101055
+      "stock_checked_at": 1797204306,
+      "parent_asin": "B0DXTY57D2",
+      "stock_evidence": "IN_STOCK"
     },
     {
       "post_title": "Foldable Daypack for Wedding Trips: Five Things Listings Skip",
@@ -70,12 +76,14 @@
       "required_phrase": "portable monitor",
       "asin": "B0B9NNWXVP",
       "product_name": "MNN 15.6 inch Portable Monitor",
-      "verified_product_title": "MNN 15.6 1080P Portable Monitor IPS USB C HDMI Gaming Screen for Laptop",
-      "observed_amazon_title": "MNN 15.6 1080P Portable Monitor IPS USB C HDMI Gaming Screen for Laptop",
+      "verified_product_title": "MNN 15.6\" 1080P Portable Monitor IPS USB-C HDMI Gaming Screen for Laptop",
+      "observed_amazon_title": "MNN 15.6\" 1080P Portable Monitor IPS USB-C HDMI Gaming Screen for Laptop",
       "identity_mode": "exact_title",
       "availability_type": "IN_STOCK",
       "stock_source": "apify",
-      "stock_checked_at": 1797100674
+      "stock_checked_at": 1797204306,
+      "parent_asin": "B0B9NNWXVP",
+      "stock_evidence": "IN_STOCK"
     },
     {
       "post_title": "Plant Pots Review: What I Would Check Before Buying",
@@ -87,7 +95,9 @@
       "identity_mode": "exact_title",
       "availability_type": "IN_STOCK",
       "stock_source": "apify",
-      "stock_checked_at": 1797100674
+      "stock_checked_at": 1797204316,
+      "parent_asin": "B0BHSX8PYZ",
+      "stock_evidence": "IN_STOCK"
     },
     {
       "post_title": "Choosing Ninja Creami NC301: Six Things That Actually Matter",
@@ -106,24 +116,28 @@
       "required_phrase": "mortar and pestle",
       "asin": "B0084O4LIG",
       "product_name": "HIC Kitchen Mortar and Pestle Set",
-      "verified_product_title": "HIC Kitchen Mortar and Pestle Set Solid Carrara Marble 3.8 Inch Spice Herb Grinder Pill Crusher Nut Butter Maker",
-      "observed_amazon_title": "HIC Kitchen Mortar and Pestle Set Solid Carrara Marble 3.8 Inch Spice Herb Grinder Pill Crusher Nut Butter Maker",
+      "verified_product_title": "HIC Kitchen Mortar and Pestle Set, Solid Carrara Marble, 3.8-Inch, Spice Herb Grinder, Pill Crusher, Nut Butter Maker",
+      "observed_amazon_title": "HIC Kitchen Mortar and Pestle Set, Solid Carrara Marble, 3.8-Inch, Spice Herb Grinder, Pill Crusher, Nut Butter Maker",
       "identity_mode": "exact_title",
       "availability_type": "IN_STOCK",
       "stock_source": "apify",
-      "stock_checked_at": 1797100499
+      "stock_checked_at": 1797204316,
+      "parent_asin": "B0084O4LIG",
+      "stock_evidence": "IN_STOCK"
     },
     {
       "post_title": "Litter Scoop: Judging Sifting Ease Against Real Use",
       "required_phrase": "litter scoop",
       "asin": "B0DGXS5SKL",
       "product_name": "Stainless Steel Cat Litter Scoop",
-      "verified_product_title": "Cat Litter Scoop Stainless Steel Metal Cat Litter Scoop Kitty Metal Scooper Sturdy Mesh Scooper Mesh Shovel Easy to Clean Suitable for Cat Litter Box Light Black",
-      "observed_amazon_title": "Cat Litter Scoop Stainless Steel Metal Cat Litter Scoop Kitty Metal Scooper Sturdy Mesh Scooper Mesh Shovel Easy to Clean Suitable for Cat Litter Box Light Black",
+      "verified_product_title": "Cat Litter Scoop - Stainless Steel Metal Cat Litter Scoop-Kitty Metal Scooper-Sturdy Mesh Scooper - Mesh Shovel-Easy to Clean - Suitable for Cat Litter Box - Light Black",
+      "observed_amazon_title": "Cat Litter Scoop - Stainless Steel Metal Cat Litter Scoop-Kitty Metal Scooper-Sturdy Mesh Scooper - Mesh Shovel-Easy to Clean - Suitable for Cat Litter Box - Light Black",
       "identity_mode": "exact_title",
       "availability_type": "IN_STOCK",
       "stock_source": "apify",
-      "stock_checked_at": 1797101046
+      "stock_checked_at": 1797204326,
+      "parent_asin": "B0DGXS5SKL",
+      "stock_evidence": "IN_STOCK"
     },
     {
       "post_title": "Before You Buy Anker 737 Power Bank 24K: The Honest Version",
