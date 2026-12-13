@@ -92,6 +92,7 @@ def main() -> int:
 
     results = []
     refreshed = []
+    assigned_parent_asins = set(other_parent_asins)
     for asin, expected_terms in TARGETS.items():
         row = rows_by_asin[asin]
         found = stock_by_asin.get(asin)
@@ -120,8 +121,8 @@ def main() -> int:
             reasons.append(f"Availability is {availability}, not an allowed in-stock state.")
         if not fresh:
             reasons.append("Stock evidence is missing, future-dated, or older than 24 hours.")
-        if parent_asin in other_parent_asins:
-            reasons.append("Parent ASIN is already assigned to another post.")
+        if parent_asin in assigned_parent_asins:
+            reasons.append("Parent ASIN is already assigned to another post or refreshed candidate.")
 
         eligible = not reasons
         if eligible:
@@ -137,6 +138,7 @@ def main() -> int:
                 found.get("availability") or availability
             )
             refreshed.append({"post_title": row.get("post_title", ""), "asin": asin})
+            assigned_parent_asins.add(parent_asin)
 
         results.append({
             "post_title": row.get("post_title", ""),
