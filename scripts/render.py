@@ -614,14 +614,14 @@ def _tracked_amazon_product_asins(html: str, expected_tag: str) -> set[str]:
     if not expected_tag:
         return set()
     found: set[str] = set()
-    for attrs in re.findall(r"<a\\b([^>]*)>", str(html or ""), re.I | re.S):
-        class_match = re.search(r"""\\bclass\\s*=\\s*["']([^"']*)["']""", attrs, re.I)
-        owner_match = re.search(r"""\\bdata-owner\\s*=\\s*["']renderer["']""", attrs, re.I)
+    for attrs in re.findall(r"<a\b([^>]*)>", str(html or ""), re.I | re.S):
+        class_match = re.search(r"""\bclass\s*=\s*["']([^"']*)["']""", attrs, re.I)
+        owner_match = re.search(r"""\bdata-owner\s*=\s*["']renderer["']""", attrs, re.I)
         classes = set((class_match.group(1) if class_match else "").split())
         if "amazon-cta" not in classes or not owner_match:
             continue
         href_match = re.search(
-            r"""\\bhref\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s>]+))""",
+            r"""\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""",
             attrs, re.I | re.S,
         )
         if not href_match:
