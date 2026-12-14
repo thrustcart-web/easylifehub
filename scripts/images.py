@@ -77,8 +77,6 @@ class StockCakeMCP:
     endpoint = "https://stockcake.com/api/mcp"
 
     def __init__(self) -> None:
-        import requests
-        self.session = requests.Session()
         self.session_id = ""
         self.protocol_version = "2025-03-26"
         response = self._post({
@@ -105,23 +103,35 @@ class StockCakeMCP:
             headers["Mcp-Session-Id"] = self.session_id
         if initialized:
             headers["Mcp-Protocol-Version"] = self.protocol_version
-        response = self.session.post(
-            self.endpoint, json=payload, headers=headers, timeout=45
+        request = urlrequest.Request(
+            self.endpoint,
+            data=json.dumps(payload).encode("utf-8"),
+            headers=headers,
+            method="POST",
         )
-        new_session = response.headers.get("Mcp-Session-Id")
+        try:
+            with urlrequest.urlopen(request, timeout=45) as response:
+                status = int(response.getcode())
+                content_type = str(response.headers.get("Content-Type", "")).lower()
+                new_session = str(response.headers.get("Mcp-Session-Id", "") or "")
+                body = response.read()
+        except urlerror.HTTPError as exc:
+            detail = exc.read().decode("utf-8", errors="replace")[:500]
+            raise StockCakeError(f"StockCake HTTP {exc.code}: {detail}") from exc
+        except (urlerror.URLError, TimeoutError) as exc:
+            raise StockCakeError(f"StockCake connection failed: {exc}") from exc
+
         if new_session:
             self.session_id = new_session
-        if response.status_code not in (200, 202, 204):
-            raise StockCakeError(
-                f"StockCake HTTP {response.status_code}: {response.text[:500]}"
-            )
-        if not response.content:
+        if status not in (200, 202, 204):
+            raise StockCakeError(f"StockCake HTTP {status}: {body[:500]!r}")
+        if not body:
             return {}
-        content_type = response.headers.get("Content-Type", "").lower()
-        if "text/event-stream" in content_type or response.text.startswith("data:"):
+        text = body.decode("utf-8", errors="replace")
+        if "text/event-stream" in content_type or text.startswith("data:"):
             events = [
                 line[5:].strip()
-                for line in response.text.splitlines()
+                for line in text.splitlines()
                 if line.startswith("data:")
             ]
             for raw in reversed(events):
@@ -132,11 +142,9 @@ class StockCakeMCP:
                         continue
             return {}
         try:
-            return response.json()
-        except ValueError as exc:
-            raise StockCakeError(
-                f"StockCake returned invalid JSON: {response.text[:400]}"
-            ) from exc
+            return json.loads(text)
+        except json.JSONDecodeError as exc:
+            raise StockCakeError(f"StockCake returned invalid JSON: {text[:400]}") from exc
 
     def call(self, name: str, arguments: dict) -> dict:
         response = self._post({
