@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T01:26:34.000Z",
+  "generated_at": "2026-12-14T01:34:15.000Z",
   "stock_valid_hours": 24,
-  "source": "Apify audit run for original 11 entries plus three user-supplied Amazon product pages manually verified on 2026-12-13; fresh Apify legacy candidate audit at 2026-12-13T23:15:45Z; refreshed stale stock evidence for 7 existing products at 2026-12-13T23:25:26Z; nine user-supplied Amazon product pages added/refreshed at 2026-12-13T23:47:52.000Z; VADOO crossbody product added after user's In Stock confirmation at 2026-12-14T01:26:34.000Z",
+  "source": "Apify audit run for original 11 entries plus three user-supplied Amazon product pages manually verified on 2026-12-13; fresh Apify legacy candidate audit at 2026-12-13T23:15:45Z; refreshed stale stock evidence for 7 existing products at 2026-12-13T23:25:26Z; nine user-supplied Amazon product pages added/refreshed at 2026-12-13T23:47:52.000Z; VADOO crossbody product added after user's In Stock confirmation at 2026-12-14T01:26:34.000Z; user-confirmed Bagstellar tote added as a secondary product for the existing comparison at 2026-12-14T01:34:15.000Z",
   "rule": "Exact Amazon product-title identity; Apify entries require explicit fresh IN_STOCK evidence. User-supplied Amazon page entries require manual_verified=true, IN_STOCK, unique ASIN/parent ASIN and are accepted for 24 hours; do not use product search URLs.",
   "products": [
     {
@@ -485,6 +485,25 @@
       "manual_verified": true,
       "stock_evidence": "User explicitly confirmed the direct Amazon product page currently displays In Stock.",
       "editorial_note": "Crossbody/sling option for the comparison. The comparison article still needs a distinct tote-bag product to represent the other side fairly."
+    }
+  ],
+  "secondary_products": [
+    {
+      "post_title": "Tote Bag or Crossbody Bag? The Honest Comparison",
+      "required_phrase": "tote bag",
+      "asin": "B0FKH85DPY",
+      "product_name": "Bagstellar Corduroy Tote Bag",
+      "verified_product_title": "Bagstellar Corduroy Tote Bag",
+      "observed_amazon_title": "Bagstellar Corduroy Tote Bag",
+      "identity_mode": "exact_title",
+      "availability_type": "IN_STOCK",
+      "stock_source": "user_amazon_page",
+      "stock_checked_at": 1797212055,
+      "parent_asin": "B0FKH85DPY",
+      "manual_verified": true,
+      "stock_evidence": "User confirmed that the direct Amazon product page displays In Stock.",
+      "existing_comparison_asin": "B0FB3XNQ4J",
+      "editorial_note": "Second product in the Tote vs Crossbody comparison. Add a single separate CTA for this tote while retaining the existing VADOO crossbody link."
     }
   ]
 }
