@@ -128,6 +128,10 @@ class TestTopicPlanner(unittest.TestCase):
             topic_planner._product_family_key("Test Device - Rose Gold"),
             topic_planner._product_family_key("Test Device"),
         )
+        self.assertEqual(
+            topic_planner._product_family_key("Test Device/Blush"),
+            topic_planner._product_family_key("Test Device"),
+        )
 
     def test_title_key_is_empty_for_empty_title(self):
         self.assertEqual(topic_planner._title_key(""), "")
