@@ -154,6 +154,16 @@ def quality_gate(html: str, article: dict, cfg: dict, expected_product_count: in
             f"missing product link or pending ASIN placeholder: "
             f"{len(linked_asins) + pending_product_count} of {int(expected_product_count)} products"
         )
+    minimum_direct_links = max(
+        1,
+        int(cfg.get("affiliate", {}).get("minimum_direct_product_links_per_post", 1)),
+    )
+    if len(linked_asins) < minimum_direct_links:
+        reasons.append(
+            f"each post requires at least {minimum_direct_links} direct tracked Amazon product link(s); "
+            "pending placeholders do not count"
+        )
+
     for asin, count in linked_asin_counts.items():
         if count < 2:
             reasons.append(f"Amazon CTA for {asin} must appear in the middle and at the end")
