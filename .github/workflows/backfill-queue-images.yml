@@ -1,13 +1,6 @@
 name: backfill-queue-images
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "scripts/backfill_queue_images.py"
-      - "scripts/images.py"
-      - "scripts/render.py"
-      - ".github/workflows/backfill-queue-images.yml"
   workflow_dispatch:
 
 permissions:
