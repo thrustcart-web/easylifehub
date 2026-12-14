@@ -380,6 +380,21 @@ class TestMandatoryAffiliateLinkRule(unittest.TestCase):
             "direct tracked Amazon product link" in reason for reason in reasons
         ))
 
+    def test_renderer_counts_only_direct_tagged_renderer_owned_product_ctas(self):
+        valid = (
+            '<a class="amazon-cta" data-owner="renderer" '
+            'href="https://www.amazon.com/dp/B012345678?tag=testtag-20">View</a>'
+        )
+        not_renderer_owned = (
+            '<a href="https://www.amazon.com/dp/B099999999?tag=testtag-20">View</a>'
+        )
+        short = '<a class="amazon-cta" data-owner="renderer" href="https://link.amazon/abc123">View</a>'
+        html = valid + not_renderer_owned + short
+        self.assertEqual(
+            render_mod._tracked_amazon_product_asins(html, "testtag-20"),
+            {"B012345678"},
+        )
+
     def test_one_direct_tracked_product_link_satisfies_the_minimum(self):
         cta = (
             '<div class="amazon-cta-group">'
