@@ -75,7 +75,7 @@
     "minimum_direct_product_links_per_post": 1
   },
   "images": {
-    "provider": "wikimedia_commons",
+    "provider": "stockcake",
     "access_key": "",
     "fallback_svg": true,
     "cache_file": ".cache/images.json",
