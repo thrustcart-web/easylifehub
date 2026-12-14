@@ -62,7 +62,8 @@
       "publish_next": true,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
-        "license": "Original artwork"
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:13Z"
       },
       "words": 1241,
       "affiliate_link_required": true,
@@ -130,7 +131,12 @@
       "draft": false,
       "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": true
+      "review_required": true,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:15Z"
+      }
     },
     {
       "slug": "review-dr-dennis-gross-advanced-retinol-ferulic-2aeabda56fbf",
@@ -177,9 +183,9 @@
       "editorial_review_required": false,
       "review_required": true,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:45Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:16Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -240,7 +246,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:52:23Z"
+        "added_at": "2026-12-14T16:57:18Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -291,9 +297,9 @@
       "editorial_review_required": false,
       "review_required": true,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:46Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:18Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -344,9 +350,9 @@
       "editorial_review_required": false,
       "review_required": true,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:46Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:19Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -397,9 +403,9 @@
       "editorial_review_required": false,
       "review_required": true,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:46Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:20Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -450,9 +456,9 @@
       "editorial_review_required": false,
       "review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:47Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:20Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -498,7 +504,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:52:26Z"
+        "added_at": "2026-12-14T16:57:21Z"
       }
     },
     {
@@ -564,7 +570,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:52:31Z"
+        "added_at": "2026-12-14T16:57:22Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -633,7 +639,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:52:32Z"
+        "added_at": "2026-12-14T16:57:23Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -702,7 +708,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:52:32Z"
+        "added_at": "2026-12-14T16:57:27Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -755,7 +761,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:52:33Z"
+        "added_at": "2026-12-14T16:57:28Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -808,7 +814,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:52:34Z"
+        "added_at": "2026-12-14T16:57:28Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -896,9 +902,9 @@
       "editorial_review_required": false,
       "review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:47Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:29Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -957,9 +963,9 @@
       "editorial_review_required": false,
       "review_required": true,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:47Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:30Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -1010,9 +1016,9 @@
       "editorial_review_required": false,
       "review_required": true,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:47Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:31Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -1056,9 +1062,9 @@
       "editorial_review_required": false,
       "product_review_required": true,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 4.0",
-        "added_at": "2026-12-11T17:55:48Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:31Z"
       },
       "publishable": false,
       "affiliate_link_required": true,
@@ -1105,9 +1111,9 @@
       "editorial_review_required": false,
       "product_review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 4.0",
-        "added_at": "2026-12-11T17:55:48Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:32Z"
       }
     },
     {
@@ -1165,7 +1171,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:52:37Z"
+        "added_at": "2026-12-14T16:57:33Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -1226,7 +1232,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:52:38Z"
+        "added_at": "2026-12-14T16:57:34Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -1287,7 +1293,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:52:39Z"
+        "added_at": "2026-12-14T16:57:34Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -1348,7 +1354,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:52:39Z"
+        "added_at": "2026-12-14T16:57:35Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -1414,7 +1420,12 @@
       "affiliate_link_minimum": 1,
       "affiliate_link_count": 0,
       "affiliate_link_status": "PENDING_PRODUCT_VERIFICATION",
-      "affiliate_link_block_reason": "No verified direct Amazon.com /dp/ASIN URL with the Honest Trove Associates tag is currently present. Re-verify the exact product and stock before publication."
+      "affiliate_link_block_reason": "No verified direct Amazon.com /dp/ASIN URL with the Honest Trove Associates tag is currently present. Re-verify the exact product and stock before publication.",
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:36Z"
+      }
     },
     {
       "slug": "review-hub-bridge-7e88aa8f9f4b",
@@ -1454,9 +1465,9 @@
       "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 3.0",
-        "added_at": "2026-12-11T17:55:48Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:37Z"
       }
     },
     {
@@ -1499,7 +1510,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:52:42Z"
+        "added_at": "2026-12-14T16:57:38Z"
       }
     },
     {
@@ -1540,9 +1551,9 @@
       "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "Public domain",
-        "added_at": "2026-12-11T17:55:48Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:39Z"
       }
     },
     {
@@ -1583,9 +1594,9 @@
       "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 4.0",
-        "added_at": "2026-12-11T17:55:48Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:40Z"
       }
     },
     {
@@ -1628,7 +1639,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:52:47Z"
+        "added_at": "2026-12-14T16:57:41Z"
       }
     },
     {
@@ -1671,7 +1682,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:52:48Z"
+        "added_at": "2026-12-14T16:57:42Z"
       }
     },
     {
@@ -1712,9 +1723,9 @@
       "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY 2.0",
-        "added_at": "2026-12-11T17:55:49Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:43Z"
       }
     },
     {
@@ -1757,7 +1768,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:52:51Z"
+        "added_at": "2026-12-14T16:57:44Z"
       }
     },
     {
@@ -1798,9 +1809,9 @@
       "editorial_review_required": true,
       "product_review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 4.0",
-        "added_at": "2026-12-11T17:55:49Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:45Z"
       }
     },
     {
@@ -1841,9 +1852,9 @@
       "editorial_review_required": false,
       "product_review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "Public domain",
-        "added_at": "2026-12-11T17:55:49Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:46Z"
       }
     },
     {
@@ -1901,7 +1912,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:52:53Z"
+        "added_at": "2026-12-14T16:57:46Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -1962,7 +1973,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:52:54Z"
+        "added_at": "2026-12-14T16:57:47Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -2008,7 +2019,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:52:55Z"
+        "added_at": "2026-12-14T16:57:48Z"
       }
     },
     {
@@ -2048,7 +2059,7 @@
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "CC0",
-        "added_at": "2026-12-11T17:55:49Z"
+        "added_at": "2026-12-14T16:57:50Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -2092,9 +2103,9 @@
       "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 4.0",
-        "added_at": "2026-12-11T17:55:50Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:51Z"
       }
     },
     {
@@ -2132,9 +2143,9 @@
       "editorial_review_required": false,
       "review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY 2.0",
-        "added_at": "2026-12-11T17:55:50Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:52Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -2178,9 +2189,9 @@
       "editorial_review_required": false,
       "product_review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC0",
-        "added_at": "2026-12-11T17:55:51Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:53Z"
       }
     },
     {
@@ -2236,9 +2247,9 @@
       "editorial_review_required": false,
       "review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:51Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:57:53Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -2284,7 +2295,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:52:59Z"
+        "added_at": "2026-12-14T16:57:55Z"
       }
     },
     {
@@ -2327,7 +2338,7 @@
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "Public domain",
-        "added_at": "2026-12-11T17:55:51Z"
+        "added_at": "2026-12-14T16:57:59Z"
       }
     },
     {
@@ -2377,7 +2388,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:00Z"
+        "added_at": "2026-12-14T16:58:00Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -2428,9 +2439,9 @@
       "editorial_review_required": false,
       "review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:51Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:01Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -2481,9 +2492,9 @@
       "editorial_review_required": false,
       "review_required": true,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:51Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:01Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -2536,7 +2547,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:02Z"
+        "added_at": "2026-12-14T16:58:02Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -2595,9 +2606,9 @@
       "editorial_review_required": false,
       "review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:52Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:03Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -2685,9 +2696,9 @@
       "editorial_review_required": false,
       "review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:52Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:03Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -2746,9 +2757,9 @@
       "editorial_review_required": false,
       "review_required": true,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:52Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:04Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -2792,9 +2803,9 @@
       "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:52Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:05Z"
       }
     },
     {
@@ -2835,9 +2846,9 @@
       "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY 2.0",
-        "added_at": "2026-12-11T17:55:53Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:06Z"
       }
     },
     {
@@ -2877,7 +2888,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:07Z"
+        "added_at": "2026-12-14T16:58:07Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -2923,7 +2934,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:08Z"
+        "added_at": "2026-12-14T16:58:08Z"
       }
     },
     {
@@ -2981,7 +2992,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:08Z"
+        "added_at": "2026-12-14T16:58:09Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -3042,7 +3053,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:09Z"
+        "added_at": "2026-12-14T16:58:10Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -3086,9 +3097,9 @@
       "editorial_review_required": false,
       "product_review_required": true,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC0",
-        "added_at": "2026-12-11T17:55:53Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:10Z"
       },
       "publishable": false,
       "affiliate_link_required": true,
@@ -3137,7 +3148,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:11Z"
+        "added_at": "2026-12-14T16:58:11Z"
       }
     },
     {
@@ -3180,7 +3191,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:13Z"
+        "added_at": "2026-12-14T16:58:12Z"
       }
     },
     {
@@ -3223,7 +3234,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:15Z"
+        "added_at": "2026-12-14T16:58:14Z"
       }
     },
     {
@@ -3266,7 +3277,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:15Z"
+        "added_at": "2026-12-14T16:58:14Z"
       }
     },
     {
@@ -3322,9 +3333,9 @@
       "editorial_review_required": false,
       "review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:53Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:15Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -3383,9 +3394,9 @@
       "editorial_review_required": false,
       "review_required": true,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:53Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:16Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -3444,9 +3455,9 @@
       "editorial_review_required": false,
       "review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:54Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:16Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -3492,7 +3503,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:18Z"
+        "added_at": "2026-12-14T16:58:17Z"
       }
     },
     {
@@ -3543,9 +3554,9 @@
       "manual_title_resolution_required": true,
       "review_note": "The ASIN was supplied, but the exact product title has not yet been resolved. Do not publish until the product identity and article wording are corrected.",
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:54Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:18Z"
       },
       "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400
@@ -3598,9 +3609,9 @@
       "manual_title_resolution_required": true,
       "review_note": "The ASIN was supplied, but the exact product title has not yet been resolved. Do not publish until the product identity and article wording are corrected.",
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:54Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:19Z"
       },
       "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400
@@ -3653,9 +3664,9 @@
       "manual_title_resolution_required": true,
       "review_note": "The ASIN was supplied, but the exact product title has not yet been resolved. Do not publish until the product identity and article wording are corrected.",
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:54Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:19Z"
       },
       "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400
@@ -3700,7 +3711,7 @@
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "Public domain",
-        "added_at": "2026-12-11T17:55:55Z"
+        "added_at": "2026-12-14T16:58:20Z"
       }
     },
     {
@@ -3741,9 +3752,9 @@
       "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 3.0",
-        "added_at": "2026-12-11T17:55:55Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:21Z"
       }
     },
     {
@@ -3784,9 +3795,9 @@
       "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:55Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:23Z"
       }
     },
     {
@@ -3827,9 +3838,9 @@
       "products_audited_at": 1797185639,
       "stock_check_max_age_seconds": 86400,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC0",
-        "added_at": "2026-12-11T17:55:56Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:23Z"
       }
     },
     {
@@ -3872,7 +3883,7 @@
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "Public domain",
-        "added_at": "2026-12-11T17:55:56Z"
+        "added_at": "2026-12-14T16:58:24Z"
       }
     },
     {
@@ -3915,7 +3926,7 @@
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "Public domain",
-        "added_at": "2026-12-11T17:55:56Z"
+        "added_at": "2026-12-14T16:58:25Z"
       }
     },
     {
@@ -3958,7 +3969,7 @@
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "CC0",
-        "added_at": "2026-12-11T17:55:56Z"
+        "added_at": "2026-12-14T16:58:26Z"
       }
     },
     {
@@ -4001,7 +4012,7 @@
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "CC0",
-        "added_at": "2026-12-11T17:55:57Z"
+        "added_at": "2026-12-14T16:58:26Z"
       }
     },
     {
@@ -4057,9 +4068,9 @@
       "editorial_review_required": false,
       "review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:57Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:27Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -4115,9 +4126,9 @@
       "editorial_review_required": false,
       "review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:57Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:28Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -4176,9 +4187,9 @@
       "editorial_review_required": false,
       "review_required": true,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:57Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:29Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -4237,9 +4248,9 @@
       "editorial_review_required": false,
       "review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:57Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:29Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -4298,9 +4309,9 @@
       "editorial_review_required": false,
       "review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 2.0",
-        "added_at": "2026-12-11T17:55:58Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:30Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -4365,7 +4376,12 @@
       "draft": false,
       "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": true
+      "review_required": true,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:31Z"
+      }
     },
     {
       "slug": "review-t3-aire-360-ceramic-air-styler-blowout-s-8f8080f9a796",
@@ -4422,7 +4438,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:26Z"
+        "added_at": "2026-12-14T16:58:32Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -4491,7 +4507,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:27Z"
+        "added_at": "2026-12-14T16:58:33Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -4552,7 +4568,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:27Z"
+        "added_at": "2026-12-14T16:58:33Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -4605,7 +4621,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:28Z"
+        "added_at": "2026-12-14T16:58:34Z"
       },
       "product_review_required": false,
       "products_audited_at": 1797185639,
@@ -4666,7 +4682,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:29Z"
+        "added_at": "2026-12-14T16:58:35Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -4735,7 +4751,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:29Z"
+        "added_at": "2026-12-14T16:58:36Z"
       },
       "product_review_required": true,
       "products_audited_at": 1797185639,
@@ -4803,7 +4819,12 @@
       "draft": false,
       "product_links_verified": false,
       "editorial_review_required": false,
-      "review_required": true
+      "review_required": true,
+      "hero_image": {
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:37Z"
+      }
     },
     {
       "slug": "review-tv-be4c016034ee",
@@ -4875,7 +4896,8 @@
       "publishable": false,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
-        "license": "Original artwork"
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:38Z"
       },
       "affiliate_link_required": true,
       "affiliate_link_minimum": 1,
@@ -4922,9 +4944,9 @@
       "editorial_review_required": false,
       "product_review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 3.0",
-        "added_at": "2026-12-11T17:55:58Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:38Z"
       }
     },
     {
@@ -4965,9 +4987,9 @@
       "editorial_review_required": false,
       "product_review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 4.0",
-        "added_at": "2026-12-11T17:55:58Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:39Z"
       }
     },
     {
@@ -5010,7 +5032,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:32Z"
+        "added_at": "2026-12-14T16:58:40Z"
       },
       "publishable": false,
       "affiliate_link_required": true,
@@ -5107,7 +5129,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:33Z"
+        "added_at": "2026-12-14T16:58:41Z"
       }
     },
     {
@@ -5162,7 +5184,7 @@
       "hero_image": {
         "rights": "Wikimedia Commons",
         "license": "CC0",
-        "added_at": "2026-12-11T17:55:59Z"
+        "added_at": "2026-12-14T16:58:42Z"
       }
     },
     {
@@ -5217,7 +5239,7 @@
       "hero_image": {
         "rights": "Original Honest Trove artwork",
         "license": "Original artwork",
-        "added_at": "2026-12-11T17:53:35Z"
+        "added_at": "2026-12-14T16:58:43Z"
       }
     },
     {
@@ -5258,9 +5280,9 @@
       "editorial_review_required": false,
       "product_review_required": false,
       "hero_image": {
-        "rights": "Wikimedia Commons",
-        "license": "CC BY-SA 3.0",
-        "added_at": "2026-12-11T17:55:59Z"
+        "rights": "Original Honest Trove artwork",
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:44Z"
       }
     },
     {
@@ -5323,7 +5345,8 @@
       "publish_next": true,
       "hero_image": {
         "rights": "Original Honest Trove artwork",
-        "license": "Original artwork"
+        "license": "Original artwork",
+        "added_at": "2026-12-14T16:58:44Z"
       },
       "words": 1201,
       "affiliate_link_required": true,

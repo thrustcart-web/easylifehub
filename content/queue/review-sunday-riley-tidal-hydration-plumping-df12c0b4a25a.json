@@ -57,5 +57,10 @@
   "draft": false,
   "product_links_verified": false,
   "editorial_review_required": false,
-  "review_required": true
+  "review_required": true,
+  "hero_image": {
+    "rights": "Original Honest Trove artwork",
+    "license": "Original artwork",
+    "added_at": "2026-12-14T16:58:31Z"
+  }
 }

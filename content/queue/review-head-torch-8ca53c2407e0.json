@@ -58,5 +58,10 @@
   "affiliate_link_minimum": 1,
   "affiliate_link_count": 0,
   "affiliate_link_status": "PENDING_PRODUCT_VERIFICATION",
-  "affiliate_link_block_reason": "No verified direct Amazon.com /dp/ASIN URL with the Honest Trove Associates tag is currently present. Re-verify the exact product and stock before publication."
+  "affiliate_link_block_reason": "No verified direct Amazon.com /dp/ASIN URL with the Honest Trove Associates tag is currently present. Re-verify the exact product and stock before publication.",
+  "hero_image": {
+    "rights": "Original Honest Trove artwork",
+    "license": "Original artwork",
+    "added_at": "2026-12-14T16:57:36Z"
+  }
 }
