@@ -37,27 +37,21 @@ def _has_permitted_hero(fragment: str) -> bool:
         license_match = re.search(r'data-image-license=["\']([^"\']+)["\']', attrs, re.I)
         rights_value = rights.group(1).strip() if rights else ""
         license_value = license_match.group(1).strip() if license_match else ""
-        has_links_or_credit = bool(re.search(r"<a\b|data-image-attribution|img-credit", inner, re.I))
-        if rights_value == "Wikimedia Commons" and re.fullmatch(
-            r"(?:CC0(?:\s+.*)?|Public\s+domain(?:\s+.*)?|Public\s+domain\s+mark(?:\s+.*)?|PDM(?:\s+.*)?|PD-[A-Z0-9-]+(?:\s+.*)?)",
-            license_value, re.I,
+        if rights_value != "StockCake CC0" or license_value != "CC0-1.0":
+            continue
+        if re.search(r"<a\b|data-image-attribution|img-credit", inner, re.I):
+            continue
+        images = re.findall(r"<img\b[^>]*>", inner, re.I)
+        if images and all(
+            re.search(r'src=["\']https://images\.stockcake\.com/', tag, re.I)
+            for tag in images
         ):
-            images = re.findall(r"<img\b[^>]*>", inner, re.I)
-            if images and not has_links_or_credit and all(
-                re.search(r'src=["\']https://upload\.wikimedia\.org/', tag, re.I)
-                for tag in images
-            ):
-                return True
-        if (rights_value == "Original Honest Trove artwork"
-                and license_value == "Original artwork"
-                and "<svg" in inner.lower()
-                and not has_links_or_credit):
             return True
     return False
 
 
 def _remove_legacy_hero_figures(fragment: str) -> str:
-    """Remove old hero figures (including CC BY/attributed/Unsplash) before replacement."""
+    """Remove old Wikimedia, Unsplash and SVG hero figures before inserting StockCake."""
     def remove(match: re.Match[str]) -> str:
         attrs = match.group(1) or ""
         class_match = re.search(r"""\bclass\s*=\s*["']([^"']*)["']""", attrs, re.I)
