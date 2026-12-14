@@ -33,13 +33,16 @@
     "verified_at": "2026-12-08T18:31:44Z"
   },
   "sleeping bag": {
-    "asin": "B0756TV6XG",
-    "parent_asin": "B0756TV6XG",
-    "title": "Warm Weather Sleeping Bag - Portable, Waterproof, Compact Lightweight, Comfort with Compression Sack - Great for Outdoor Camping, Backpacking & Hiking-83 L x 30\" W Fits Adults",
+    "asin": "B077XQDZW4",
+    "parent_asin": "B077XQDZW4",
+    "title": "MalloMe Sleeping Bags for Adults Cold Weather & Warm - Backpacking Camping Sleeping Bag for Kids 10-12, Girls, Boys - Lightweight Compact Camping Essentials Gear Accessories Hiking Sleep Must Haves",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797185747,
+    "stock_checked_at": 1797244474,
     "stock_source": "apify",
-    "verified_at": "2026-12-13T18:15:47Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-14T10:34:34Z"
   },
   "compass": {
     "asin": "B097NKDLZY",
@@ -914,13 +917,16 @@
     "verified_at": "2026-12-06T06:23:05Z"
   },
   "blender": {
-    "asin": "B00OW16ZR0",
-    "parent_asin": "B00OW16ZR0",
-    "title": "BLACK+DECKER Countertop Blender with 6-Cup Glass Jar, 10-Speed Settings, Black, BL2010BG",
+    "asin": "B0DDC6DNFF",
+    "parent_asin": "B0DDC6DNFF",
+    "title": "Consciot 11-Piece Blender for Kitchen and Personal Size, 900 Peak Watts",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795472026,
+    "stock_checked_at": 1797244591,
     "stock_source": "apify",
-    "verified_at": "2026-11-23T22:19:21Z"
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-14T10:36:31Z"
   },
   "personal blender": {
     "asin": "B01FHOWYA2",
@@ -2099,16 +2105,16 @@
     "verified_at": "2026-12-06T06:22:44Z"
   },
   "headlamp": {
-    "asin": "B0B4KJ3MWK",
-    "parent_asin": "B0B4KJ3MWK",
-    "title": "Headlamp Rechargeable, 230° Wide Beam Head Lamp LED with Motion Sensor for Adults - Camping Accessories Gear, Waterproof Head Light Flashlight for Hiking, Running, Repairing, Fishing, Cycling",
+    "asin": "B08D66HCXW",
+    "parent_asin": "B08D66HCXW",
+    "title": "LHKNL Headlamp Flashlight, Lumen Bright Head Lamps LED Rechargeable Camping",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796581310,
+    "stock_checked_at": 1797244642,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-06T18:21:50Z"
+    "verified_at": "2026-12-14T10:37:22Z"
   },
   "steering wheel cover": {
     "asin": "B0DHRNXCX4",
@@ -2291,16 +2297,16 @@
     "verified_at": "2026-12-07T10:21:19Z"
   },
   "camping pillow": {
-    "asin": "B0CRDQRGJ5",
-    "parent_asin": "B0CRDQRGJ5",
-    "title": "Camping Pillow Travel Pillow Small Shredded Memory Foam Pillow - Compressible Medium Firm, Breathable Cover, Ideal Backpacking Hiking, Airplane and Car",
+    "asin": "B0HK35JFS9",
+    "parent_asin": "B0HK35JFS9",
+    "title": "Camping Memory Foam Pillow - Travel Pillow, Ergonomic Backpacking Pillow with Removable Cover, Neck Lumbar Support for Hiking, Outdoor Camp Sleep",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796696213,
+    "stock_checked_at": 1797244496,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-08T02:16:53Z"
+    "verified_at": "2026-12-14T10:34:56Z"
   },
   "under desk walking pad": {
     "asin": "B0H2PZSM3D",
@@ -2411,16 +2417,16 @@
     "verified_at": "2026-12-08T18:29:48Z"
   },
   "dry bag": {
-    "asin": "B07BSWDTBK",
-    "parent_asin": "B07BSWDTBK",
-    "title": "HEETA Dry Bag Waterproof Backpack with Phone Case 5L/10L/20L/30L/40L",
+    "asin": "B0BWP9CXG8",
+    "parent_asin": "B0BWP9CXG8",
+    "title": "Earth Pak Waterproof Dry Bag - Roll Top Waterproof Backpack Sack Keeps Gear Dry for Kayak with Waterproof Phone Case",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796754599,
+    "stock_checked_at": 1797244538,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-08T18:29:59Z"
+    "verified_at": "2026-12-14T10:35:38Z"
   },
   "kids utensil set": {
     "asin": "B0GX7BNQ6H",
@@ -2435,16 +2441,16 @@
     "verified_at": "2026-12-08T18:30:24Z"
   },
   "kids water bottle": {
-    "asin": "B0C76CC69J",
-    "parent_asin": "B0C76CC69J",
-    "title": "Owala Tumbler Kids Stainless Steel Water Bottle 12 oz Lilac Rocket",
+    "asin": "B0DZFTLN51",
+    "parent_asin": "B0DZFTLN51",
+    "title": "Contigo Aubrey Kids Water Bottle, Paw Patrol Design, Leak-Proof, 14oz",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797042811,
+    "stock_checked_at": 1797244631,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-12T02:33:31Z"
+    "verified_at": "2026-12-14T10:37:11Z"
   },
   "stick vacuum": {
     "asin": "B0HGXLZ3L6",
@@ -2519,16 +2525,16 @@
     "verified_at": "2026-12-11T10:29:37Z"
   },
   "electric kettle": {
-    "asin": "B08PP48979",
-    "parent_asin": "B08PP48979",
-    "title": "Cosori Electric Kettle, No Plastic Contact with Water, 1.7L, Black",
+    "asin": "B0C5Z8VCHX",
+    "parent_asin": "B0C5Z8VCHX",
+    "title": "Chefman Electric Kettle, 1.8L 1500W, Hot Water Boiler, Removable Lid for Easy Cleaning, Auto Shut Off, Boil-Dry Protection, Stainless Steel Filter, BPA Free, Borosilicate Glass Electric Tea Kettle",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796984991,
+    "stock_checked_at": 1797244559,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-11T10:29:51Z"
+    "verified_at": "2026-12-14T10:35:59Z"
   },
   "building blocks": {
     "asin": "B0GLNF9Q2J",
@@ -2663,16 +2669,16 @@
     "verified_at": "2026-12-10T18:29:44Z"
   },
   "string trimmer": {
-    "asin": "B077Z78YQX",
-    "parent_asin": "B077Z78YQX",
-    "title": "BLACK+DECKER Weed Wacker with Auto Feed, 14-Inch 2 in 1 String Trimmer Lawn Edger, Powerful 6.5-Amp Lightweight Electric Weed Eater (BESTA510)",
+    "asin": "B01GEW1AJC",
+    "parent_asin": "B01GEW1AJC",
+    "title": "Greenworks Cordless String Trimmer Kit, 40V, 12-Inch, 2Ah Battery & Charger",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1796927393,
+    "stock_checked_at": 1797244528,
     "stock_source": "apify",
     "price_usd": null,
     "price_checked_at": null,
     "price_source": null,
-    "verified_at": "2026-12-10T18:29:53Z"
+    "verified_at": "2026-12-14T10:35:28Z"
   },
   "garden hose": {
     "asin": "B0GWFN7Y8T",
@@ -3075,5 +3081,53 @@
     "price_checked_at": null,
     "price_source": null,
     "verified_at": "2026-12-13T22:31:27Z"
+  },
+  "car wash mitt": {
+    "asin": "B0886944MR",
+    "parent_asin": "B0886944MR",
+    "title": "AIDEA Car Wash Mitt Microfiber-2PK, Car Wash Brush, Green, 7.12''X10.14''",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797244466,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-14T10:34:26Z"
+  },
+  "cast iron skillet": {
+    "asin": "B00006JSUB",
+    "parent_asin": "B00006JSUB",
+    "title": "Lodge Pre-Seasoned Cast Iron Skillet, PFAS-Free, 12 Inches",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797244570,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-14T10:36:10Z"
+  },
+  "cat bed": {
+    "asin": "B0F8B4TSG2",
+    "parent_asin": "B0F8B4TSG2",
+    "title": "26'' Cardboard Cat Scratcher Bed for Indoor Cats, 1PC, Brown",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797244607,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-14T10:36:47Z"
+  },
+  "kids backpack": {
+    "asin": "B0DTV1RV7B",
+    "parent_asin": "B0DTV1RV7B",
+    "title": "Nike Unisex Kids' Classics Elemental Backpack (20L) | Boys and Girls",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797244618,
+    "stock_source": "apify",
+    "price_usd": null,
+    "price_checked_at": null,
+    "price_source": null,
+    "verified_at": "2026-12-14T10:36:58Z"
   }
 }
