@@ -31,18 +31,41 @@ def _published_slugs() -> set[str]:
 
 def _has_permitted_hero(fragment: str) -> bool:
     value = str(fragment or "")
-    if re.search(
-        r'data-image-rights=["\'](?:Wikimedia Commons|Original Honest Trove artwork)["\']',
-        value, re.I,
-    ):
-        return True
-    if re.search(r'<figure\b[^>]*class=["\'][^"\']*\bhero-svg\b', value, re.I):
-        return True
-    return (
-        bool(re.search(r'<figure\b[^>]*class=["\'][^"\']*\bhero\b', value, re.I))
-        and "images.unsplash.com/" in value.lower()
-        and bool(re.search(r"Photo by[\s\S]{0,500}Unsplash", value, re.I))
-    )
+    for match in re.finditer(r"<figure\b([^>]*)>([\s\S]*?)</figure\s*>", value, re.I):
+        attrs, inner = match.group(1) or "", match.group(2) or ""
+        rights = re.search(r'data-image-rights=["\']([^"\']+)["\']', attrs, re.I)
+        license_match = re.search(r'data-image-license=["\']([^"\']+)["\']', attrs, re.I)
+        rights_value = rights.group(1).strip() if rights else ""
+        license_value = license_match.group(1).strip() if license_match else ""
+        has_links_or_credit = bool(re.search(r"<a\b|data-image-attribution|img-credit", inner, re.I))
+        if rights_value == "Wikimedia Commons" and re.fullmatch(
+            r"(?:CC0(?:\s+.*)?|Public\s+domain(?:\s+.*)?|Public\s+domain\s+mark(?:\s+.*)?|PDM(?:\s+.*)?|PD-[A-Z0-9-]+(?:\s+.*)?)",
+            license_value, re.I,
+        ):
+            images = re.findall(r"<img\b[^>]*>", inner, re.I)
+            if images and not has_links_or_credit and all(
+                re.search(r'src=["\']https://upload\.wikimedia\.org/', tag, re.I)
+                for tag in images
+            ):
+                return True
+        if (rights_value == "Original Honest Trove artwork"
+                and license_value == "Original artwork"
+                and "<svg" in inner.lower()
+                and not has_links_or_credit):
+            return True
+    return False
+
+
+def _remove_legacy_hero_figures(fragment: str) -> str:
+    """Remove old hero figures (including CC BY/attributed/Unsplash) before replacement."""
+    def remove(match: re.Match[str]) -> str:
+        attrs = match.group(1) or ""
+        class_match = re.search(r"""\bclass\s*=\s*["']([^"']*)["']""", attrs, re.I)
+        classes = set((class_match.group(1) if class_match else "").split())
+        if "hero" in classes or re.search(r"\bdata-image-rights\s*=|\bdata-image-license\s*=", attrs, re.I):
+            return ""
+        return match.group(0)
+    return re.sub(r"<figure\b([^>]*)>[\s\S]*?</figure\s*>", remove, str(fragment or ""), flags=re.I)
 
 
 def _anchor_records(fragment: str, exclude_image_credits: bool = False) -> list[str]:
@@ -119,8 +142,9 @@ def run() -> dict:
             title = str(meta.get("title") or slug.replace("-", " "))
             keyword = str(meta.get("keyword") or title)
             niche = str(meta.get("niche") or "")
+            cleaned = _remove_legacy_hero_figures(original)
             hero = hero_html(keyword, title, cfg.get("images", {}), niche)
-            updated = _insert_after_intro(original, hero)
+            updated = _insert_after_intro(cleaned, hero)
 
             original_links = _anchor_records(original, exclude_image_credits=True)
             updated_links = _anchor_records(updated, exclude_image_credits=True)
