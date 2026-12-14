@@ -4250,3 +4250,65 @@ function testStockCakeImageSearch() {
     contentType: contentType
   };
 }
+
+/**
+ * Read-only audit for DERMAFLASH DERMAPORE+ variants.
+ * Reports actual Blogger status, URL, dates, product ASINs, and pairwise
+ * content similarity. Does not edit, delete, publish, or redirect any post.
+ */
+function auditDermaflashDermaporePosts() {
+  var posts = listBlogPostsByStatus_('LIVE')
+    .concat(listBlogPostsByStatus_('SCHEDULED'))
+    .concat(listBlogPostsByStatus_('DRAFT'));
+  var targets = posts.filter(function (post) {
+    var title = String(post && post.title || '');
+    var body = String(post && (post.content || post.summary) || '');
+    return /DERMAPORE/i.test(title) || /DERMAFLASH[\\s\\S]{0,100}DERMAPORE/i.test(body);
+  });
+  var rank = { LIVE: 0, SCHEDULED: 1, DRAFT: 2 };
+  targets.sort(function (a, b) {
+    var ar = rank[String(a._easyLifeStatus || '').toUpperCase()];
+    var br = rank[String(b._easyLifeStatus || '').toUpperCase()];
+    if (ar !== br) return ar - br;
+    return String(a.published || a.updated || '').localeCompare(String(b.published || b.updated || ''));
+  });
+  var rows = targets.map(function (post) {
+    var body = String(post.content || post.summary || '');
+    return {
+      id: String(post.id || ''),
+      status: String(post._easyLifeStatus || post.status || '').toUpperCase(),
+      title: String(post.title || ''),
+      url: String(post.url || ''),
+      published: String(post.published || ''),
+      updated: String(post.updated || ''),
+      asins: extractAmazonAsins_(body),
+      words: (body.replace(/<[^>]+>/g, ' ').match(/[A-Za-z0-9]+/g) || []).length
+    };
+  });
+  Logger.log('DERMAPORE AUDIT: matching Blogger posts=' + rows.length);
+  rows.forEach(function (row, i) {
+    Logger.log('DERMAPORE POST ' + (i + 1) + ': ' + JSON.stringify(row));
+  });
+  var pairs = [];
+  for (var i = 0; i < targets.length; i++) {
+    for (var j = i + 1; j < targets.length; j++) {
+      var score = duplicateArticleSimilarity_(
+        targets[i].content || targets[i].summary || '',
+        targets[j].content || targets[j].summary || ''
+      );
+      if (!score) continue;
+      pairs.push({
+        postA: String(targets[i].id || ''),
+        titleA: String(targets[i].title || ''),
+        postB: String(targets[j].id || ''),
+        titleB: String(targets[j].title || ''),
+        jaccard: Number(score.jaccard.toFixed(3)),
+        containment: Number(score.containment.toFixed(3))
+      });
+    }
+  }
+  pairs.sort(function (a, b) { return b.containment - a.containment; });
+  Logger.log('DERMAPORE PAIRWISE CONTENT SIMILARITY: ' + JSON.stringify(pairs));
+  Logger.log('DERMAPORE AUDIT COMPLETE. READ ONLY; no Blogger posts were modified.');
+  return { postCount: rows.length, posts: rows, pairwiseSimilarity: pairs };
+}
