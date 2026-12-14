@@ -260,11 +260,11 @@ class TestTopicPlanner(unittest.TestCase):
         }
         with tempfile.TemporaryDirectory(prefix="manual-product-family-test-") as tmp:
             (Path(tmp) / "content" / "queue").mkdir(parents=True)
-            with patch.object(topic_planner, "ROOT", Path(tmp)), \\
-                 patch.object(topic_planner, "load_products", return_value=products), \\
+            with patch.object(topic_planner, "ROOT", Path(tmp)), \
+                 patch.object(topic_planner, "load_products", return_value=products), \
                  patch("util.load_config", return_value={
                      "product_selection": {"max_catalogue_products_per_run": 6}
-                 }), \\
+                 }), \
                  patch.object(product_resolver, "_load_product_registry", return_value=(set(), set())):
                 topics = topic_planner.manual_product_topics(state=state, count=6)
 
