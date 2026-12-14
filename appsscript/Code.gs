@@ -4007,7 +4007,7 @@ function stockCakeMcpHttp_(payload, sessionId, initialized) {
   };
 }
 
-function stockCakeMcpTool_(toolName, args) {
+function stockCakeMcpInitialize_() {
   var init = stockCakeMcpHttp_({
     jsonrpc: '2.0',
     id: 1,
@@ -4019,24 +4019,25 @@ function stockCakeMcpTool_(toolName, args) {
     }
   }, '', false);
 
-  var sessionId = init.sessionId;
   if (init.data && init.data.error) {
     throw new Error('StockCake MCP initialize error: ' + JSON.stringify(init.data.error));
   }
 
   // Streamable HTTP servers may be stateless and return no session id.
-  var notification = {
+  stockCakeMcpHttp_({
     jsonrpc: '2.0',
     method: 'notifications/initialized'
-  };
-  stockCakeMcpHttp_(notification, sessionId, true);
+  }, init.sessionId, true);
+  return init.sessionId || '';
+}
 
+function stockCakeMcpTool_(toolName, args, sessionId) {
   var called = stockCakeMcpHttp_({
     jsonrpc: '2.0',
     id: 2,
     method: 'tools/call',
     params: { name: toolName, arguments: args }
-  }, sessionId, true);
+  }, sessionId || '', true);
 
   if (called.data && called.data.error) {
     throw new Error('StockCake tool ' + toolName + ' error: ' + JSON.stringify(called.data.error));
@@ -4050,7 +4051,7 @@ function stockCakeMcpTool_(toolName, args) {
     throw new Error('StockCake tool ' + toolName + ' failed: ' +
       JSON.stringify(result.structuredContent || result.content || result).slice(0, 800));
   }
-  return result;
+  return { result: result, sessionId: called.sessionId || sessionId || '' };
 }
 
 function stockCakePayload_(toolResult) {
@@ -4070,13 +4071,16 @@ function stockCakePayload_(toolResult) {
 }
 
 function testStockCakeImageSearch() {
-  var searchResult = stockCakeMcpTool_('search_images', {
+  var sessionId = stockCakeMcpInitialize_();
+  var searchCall = stockCakeMcpTool_('search_images', {
     query: 'modern home office desk',
     context: 'Find a relevant landscape hero image for an Honest Trove home-office buying guide. Only use CC0 public-domain imagery.',
     llm_model: 'GPT-6',
     locale: 'en',
     limit: 6
-  });
+  }, sessionId);
+  sessionId = searchCall.sessionId;
+  var searchResult = searchCall.result;
   var searchData = stockCakePayload_(searchResult);
   var results = Array.isArray(searchData.results) ? searchData.results : [];
   if (!results.length) {
@@ -4088,14 +4092,21 @@ function testStockCakeImageSearch() {
   var imageId = first.id;
   if (imageId == null) throw new Error('StockCake search result did not include an image id.');
 
-  var imageResult = stockCakeMcpTool_('get_image', {
+  var detailArgs = {
     id: imageId,
     context: 'Verify a CC0 public-domain image for an Honest Trove article hero.',
     llm_model: 'GPT-6',
     locale: 'en',
     include_preview: false
-  });
-  var image = stockCakePayload_(imageResult);
+  };
+  var conversationId = String(
+    searchData.conversation_id ||
+    (searchResult._meta && searchResult._meta.conversation_id) ||
+    ''
+  ).trim();
+  if (conversationId) detailArgs.conversation_id = conversationId;
+  var imageCall = stockCakeMcpTool_('get_image', detailArgs, sessionId);
+  var image = stockCakePayload_(imageCall.result);
   var licenseText = JSON.stringify(image.license || image.license_info || '');
   if (!/(?:CC0|public[\s-]?domain)/i.test(licenseText)) {
     throw new Error('Selected StockCake image did not return a clear CC0/Public Domain license: ' +
@@ -4107,14 +4118,19 @@ function testStockCakeImageSearch() {
     throw new Error('StockCake did not return a direct preview URL on its own domain.');
   }
 
-  var head = UrlFetchApp.fetch(previewUrl, {
-    method: 'head',
+  // Ask for one byte only; this verifies direct image delivery without saving or uploading a file.
+  var probe = UrlFetchApp.fetch(previewUrl, {
+    method: 'get',
     followRedirects: true,
     muteHttpExceptions: true,
-    headers: { 'User-Agent': 'HonestTrove/1.0 (https://www.honesttrove.com)' }
+    headers: {
+      'User-Agent': 'HonestTrove/1.0 (https://www.honesttrove.com)',
+      'Range': 'bytes=0-0'
+    }
   });
-  var imageStatus = head.getResponseCode();
-  var contentType = stockCakeHeader_(head, 'Content-Type');
+  var imageStatus = probe.getResponseCode();
+  var contentType = stockCakeHeader_(probe, 'Content-Type');
+  var rangeProbeBytes = probe.getContent().length;
   if (imageStatus < 200 || imageStatus >= 300 || contentType.toLowerCase().indexOf('image/') !== 0) {
     throw new Error('StockCake preview is not directly embeddable yet: HTTP ' +
       imageStatus + ', Content-Type=' + contentType + ', URL host=' +
@@ -4132,7 +4148,8 @@ function testStockCakeImageSearch() {
     contentType: contentType,
     dimensions: dimensions,
     attributionRendered: false,
-    imageBytesDownloadedOrUploaded: false,
+    rangeProbeBytes: rangeProbeBytes,
+    imageFileSavedOrUploaded: false,
     bloggerPostsModified: false
   }));
   return {
