@@ -1225,58 +1225,50 @@ class TestProductResolution(unittest.TestCase):
 
 
 class TestLicensedImages(unittest.TestCase):
-    def test_only_no_attribution_commercial_licenses_are_accepted(self):
-        for license_name in (
-            "CC0 1.0",
-            "Public domain",
-            "Public domain mark 1.0",
-            "PDM 1.0",
-            "PD-US-expired",
-        ):
-            with self.subTest(license=license_name):
-                self.assertTrue(images_mod.is_commercial_license_allowed(license_name))
-        for license_name in (
-            "CC BY 4.0",
-            "CC BY-SA 4.0",
-            "CC BY-NC 4.0",
-            "CC BY-NC-SA 4.0",
-            "CC BY-ND 4.0",
-            "All rights reserved",
-            "",
-        ):
-            with self.subTest(license=license_name):
-                self.assertFalse(images_mod.is_commercial_license_allowed(license_name))
+    def test_only_cc0_no_attribution_license_is_accepted(self):
+        self.assertTrue(images_mod.is_commercial_license_allowed("CC0-1.0"))
+        self.assertFalse(images_mod.is_commercial_license_allowed("CC BY 4.0"))
+        self.assertFalse(images_mod.is_commercial_license_allowed("CC BY-SA 4.0"))
+        self.assertFalse(images_mod.is_commercial_license_allowed("CC BY-NC 4.0"))
+        self.assertFalse(images_mod.is_commercial_license_allowed("Public domain"))
+        self.assertFalse(images_mod.is_commercial_license_allowed(""))
 
-    def test_commons_hero_has_no_attribution_caption_or_clickable_image_link(self):
-        hero = images_mod._hero_from_commons({
-            "url": "https://upload.wikimedia.org/wikipedia/commons/example.jpg",
-            "alt": "A desk lamp",
-            "artist": "Jane Photographer",
-            "license": "CC0 1.0",
-            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "source_url": "https://commons.wikimedia.org/wiki/File:Desk_lamp.jpg",
-        }, "Desk lamp review")
-        self.assertIn('data-image-rights="Wikimedia Commons"', hero)
-        self.assertIn('data-image-license="CC0 1.0"', hero)
-        self.assertIn('src="https://upload.wikimedia.org/', hero)
+    def test_stockcake_hero_is_direct_and_has_no_attribution_or_clickable_image(self):
+        hero = images_mod._hero_from_stockcake({
+            "url": "https://images.stockcake.com/public/test-preview.jpg",
+            "alt": "A modern desk setup",
+            "license": "CC0-1.0",
+            "stockcake_id": "298812",
+            "width": 1024,
+            "height": 1024,
+        }, "Home office guide")
+        self.assertIn('data-image-rights="StockCake CC0"', hero)
+        self.assertIn('data-image-license="CC0-1.0"', hero)
+        self.assertIn('src="https://images.stockcake.com/', hero)
+        self.assertIn('width="1024" height="1024"', hero)
         self.assertNotIn("<a ", hero)
         self.assertNotIn("figcaption", hero)
-        self.assertNotIn("Jane Photographer", hero)
-        self.assertNotIn("commons.wikimedia.org/wiki/", hero)
-        self.assertNotIn("creativecommons.org", hero)
+        self.assertNotIn("img-credit", hero)
+        self.assertNotIn("Attribution", hero)
 
-    def test_unverified_source_uses_original_svg_artwork_fallback(self):
+    def test_unverified_or_non_stockcake_image_is_rejected(self):
+        with self.assertRaises(images_mod.StockCakeError):
+            images_mod._hero_from_stockcake({
+                "url": "https://upload.wikimedia.org/example.jpg",
+                "license": "CC0-1.0",
+            }, "A guide")
+        with self.assertRaises(images_mod.StockCakeError):
+            images_mod._hero_from_stockcake({
+                "url": "https://images.stockcake.com/example.jpg",
+                "license": "CC BY 4.0",
+            }, "A guide")
+
+    def test_no_results_does_not_fallback_to_svg(self):
         cfg = fresh_cfg()["images"]
         with patch.object(images_mod, "_load_cache", return_value={}), \
-             patch.object(images_mod, "_search_commons", return_value=None), \
-             patch.object(images_mod, "_save_cache"):
-            hero = images_mod.hero_html("unusual product topic", "Unusual Product Guide", cfg)
-        self.assertIn('data-image-rights="Original Honest Trove artwork"', hero)
-        self.assertIn('data-image-license="Original artwork"', hero)
-        self.assertIn("<svg", hero)
-        self.assertNotIn("img-credit", hero)
-        self.assertNotIn("figcaption", hero)
-        self.assertNotIn("Original artwork created for Honest Trove", hero)
+             patch.object(images_mod, "_search_stockcake", side_effect=images_mod.StockCakeError("no results")):
+            with self.assertRaises(images_mod.StockCakeError):
+                images_mod.hero_html("unusual product topic", "Unusual Product Guide", cfg)
 
 
 class TestAffiliateLinks(unittest.TestCase):
@@ -1403,16 +1395,16 @@ class TestAIPath(unittest.TestCase):
             }],
         }
         aff = affiliate_mod.Affiliate(cfg)
-        licensed_hero = images_mod._hero_from_commons({
-            "url": "https://upload.wikimedia.org/wikipedia/commons/example.jpg",
+        licensed_hero = images_mod._hero_from_stockcake({
+            "url": "https://images.stockcake.com/public/example.jpg",
             "alt": "A home air purifier",
-            "artist": "Test Photographer",
-            "license": "CC0 1.0",
-            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "source_url": "https://commons.wikimedia.org/wiki/File:Example.jpg",
+            "stockcake_id": "12345",
+            "license": "CC0-1.0",
+            "width": 1024,
+            "height": 1024,
         }, article["title"])
         html = render_mod.render_html(article, topic, cfg, aff, hero=licensed_hero)
-        self.assertIn('data-image-license="CC0 1.0"', html)
+        self.assertIn('data-image-license="CC0-1.0"', html)
         self.assertNotIn("Test Photographer", html)
         self.assertNotIn("data-image-attribution", html)
         quality_ok, quality_problems = safety.quality_gate(
