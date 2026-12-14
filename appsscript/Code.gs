@@ -684,7 +684,7 @@ function removePermittedHeroFigures_(html) {
   var valid = true;
   var count = 0;
   var value = String(html || '').replace(/<figure\b([^>]*)>([\s\S]*?)<\/figure\s*>/gi,
-    function (full, attrs, inner) {
+    function(full, attrs, inner) {
       var rightsMatch = /\bdata-image-rights\s*=\s*(?:"([^"]*)"|'([^']*)')/i.exec(attrs || '');
       var licenseMatch = /\bdata-image-license\s*=\s*(?:"([^"]*)"|'([^']*)')/i.exec(attrs || '');
       var rights = String(rightsMatch && (rightsMatch[1] || rightsMatch[2]) || '').trim();
@@ -692,28 +692,15 @@ function removePermittedHeroFigures_(html) {
       var images = inner.match(/<img\b[^>]*>/gi) || [];
       var svgs = inner.match(/<svg\b[^>]*>[\s\S]*?<\/svg\s*>/gi) || [];
       var permitted = false;
-
       if (rights === 'Original Honest Trove artwork' && license === 'Original artwork') {
         permitted = images.length === 0 && svgs.length > 0;
-      } else if (rights === 'Wikimedia Commons' &&
-          /^(?:CC0(?:\s|$)|Public domain(?:\s|$)|Public Domain Mark(?:\s|$)|PDM(?:\s|$)|PD-[A-Z0-9-]+$)/i.test(license) &&
-          !/\b(?:NC|ND)\b/i.test(license) && images.length > 0) {
-        permitted = images.every(function (tag) {
+      } else if (rights === 'StockCake CC0' && license === 'CC0-1.0' &&
+          images.length > 0 && !/<a\b|data-image-attribution|img-credit/i.test(inner)) {
+        permitted = images.every(function(tag) {
           var srcMatch = /\bsrc\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(tag);
           var src = String(srcMatch && (srcMatch[1] || srcMatch[2] || srcMatch[3]) || '').replace(/&amp;/gi, '&');
-          return /^https:\/\/upload\.wikimedia\.org\//i.test(src);
+          return /^https:\/\/images\.stockcake\.com\//i.test(src);
         });
-        var badAttribution = false;
-        inner.replace(/<a\b([^>]*)>/gi, function (tag, linkAttrs) {
-          var hrefMatch = /\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(linkAttrs || '');
-          var href = String(hrefMatch && (hrefMatch[1] || hrefMatch[2] || hrefMatch[3]) || '').replace(/&amp;/gi, '&');
-          var marked = /\bdata-image-attribution\s*=\s*["']1["']/i.test(linkAttrs || '');
-          var hostMatch = /^https?:\/\/([^\/?#]+)/i.exec(href);
-          var host = hostMatch ? hostMatch[1].toLowerCase().replace(/:\d+$/, '') : '';
-          if (!marked || (host !== 'commons.wikimedia.org' && host !== 'creativecommons.org')) badAttribution = true;
-          return tag;
-        });
-        permitted = permitted && !badAttribution;
       }
       if (!permitted) {
         valid = false;
@@ -2988,11 +2975,10 @@ function verifyAndSaveGitHubPAT(input) {
 
 
 /* -------------------------------------------------------------------------
- * Licensed article images — Wikimedia Commons open-license audit.
+ * CC0 article images — StockCake verified direct-image integration.
  *
- * New posts receive a rights-labelled hero from scripts/images.py.
- * This one-time LIVE-post updater adds a verified Commons hero (or an
- * original SVG fallback) to older published posts in small resumable batches.
+ * New and existing posts use direct StockCake preview URLs from its CC0 catalog.
+ * No image is downloaded, re-uploaded, linked, or attributed.
  * ------------------------------------------------------------------------- */
 
 function imageHtmlEscape_(value) {
@@ -3033,7 +3019,7 @@ function imageQueryFromTitle_(title) {
   var words = value.split(' ').filter(function (word) {
     return word && !stop[word.toLowerCase()] && word.length > 2;
   });
-  return words.slice(0, 6).join(' ') || 'home lifestyle product';
+  return words.slice(0, 5).join(' ') || 'home lifestyle product';
 }
 
 function findLicensedCommonsImage_(title) {
@@ -3144,11 +3130,8 @@ function hasLicensedHeroImage_(content) {
     var license = String(licenseMatch ? licenseMatch[1] : '').trim();
     var rights = String(rightsMatch ? rightsMatch[1] : '').trim();
     if (/<a\b|data-image-attribution|img-credit/i.test(figure)) continue;
-    if (rights === 'Wikimedia Commons' &&
-        /^(?:CC0(?:\s|$)|Public\s+domain(?:\s|$)|Public\s+domain\s+mark(?:\s|$)|PDM(?:\s|$)|PD-[A-Z0-9-]+$)/i.test(license) &&
-        /<img\b[^>]*src=["']https:\/\/upload\.wikimedia\.org\//i.test(figure)) return true;
-    if (rights === 'Original Honest Trove artwork' &&
-        license === 'Original artwork' && /<svg\b/i.test(figure)) return true;
+    if (rights === 'StockCake CC0' && license === 'CC0-1.0' &&
+        /<img\b[^>]*src=["']https:\/\/images\.stockcake\.com\//i.test(figure)) return true;
   }
   return false;
 }
@@ -3275,7 +3258,7 @@ function applyPublishedArticleImageUpdate() {
       }
       try {
         var cleaned = removeLegacyHeroFigures_(original);
-        var hero = licensedCommonsHeroForTitle_(post.title);
+        var hero = stockCakeHeroForTitle_(post.title);
         var revised = insertLicensedHeroAfterIntro_(cleaned, hero);
         if (revised === original || !imageUpdatePreservesOriginalLinks_(original, revised)) {
           throw new Error('Image insertion changed existing links or produced no content change.');
@@ -3284,8 +3267,8 @@ function applyPublishedArticleImageUpdate() {
           content: revised
         });
         applied++;
-        Logger.log('LICENSED HERO ADDED: ' + post.title +
-          ' | source=' + (hero.indexOf('data-image-rights="Wikimedia Commons"') >= 0 ? 'Wikimedia Commons' : 'Original SVG'));
+        Logger.log('STOCKCAKE CC0 HERO ADDED: ' + post.title +
+          ' | image=' + ((hero.match(/data-stockcake-id="([^"]+)"/i) || [,''])[1]));
         Utilities.sleep(350);
       } catch (err) {
         errors++;
@@ -3322,6 +3305,46 @@ function applyPublishedArticleImageUpdate() {
   } finally {
     lock.releaseLock();
   }
+}
+
+/**
+ * Reset the paused image pass to index 0 and restart it with StockCake CC0.
+ * Existing post IDs are retained so the four earlier SVG replacements are retried.
+ */
+function restartPublishedArticleImageUpdateWithStockCake() {
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(5000)) throw new Error('StockCake image restart skipped: another execution is running.');
+  try {
+    var rawIds = String(P.getProperty('PUBLISHED_IMAGE_UPDATE_IDS') || '');
+    var ids = [];
+    if (rawIds) {
+      ids = JSON.parse(rawIds);
+    } else {
+      var posts = listBlogPostsByStatus_('LIVE')
+        .concat(listBlogPostsByStatus_('SCHEDULED'))
+        .concat(listBlogPostsByStatus_('DRAFT'));
+      ids = posts.filter(function(post) {
+        return post && post.id && post.content;
+      }).map(function(post) { return String(post.id); });
+      P.setProperty('PUBLISHED_IMAGE_UPDATE_IDS', JSON.stringify(ids));
+    }
+    if (!ids.length) throw new Error('No Blogger posts found for the StockCake image update.');
+
+    P.setProperty('PUBLISHED_IMAGE_UPDATE_INDEX', '0');
+    P.setProperty('PUBLISHED_IMAGE_UPDATE_APPLIED', '0');
+    P.setProperty('PUBLISHED_IMAGE_UPDATE_SKIPPED', '0');
+    P.setProperty('PUBLISHED_IMAGE_UPDATE_ERRORS', '0');
+    P.setProperty('PUBLISHED_IMAGE_UPDATE_STARTED', new Date().toISOString());
+    ScriptApp.getProjectTriggers().forEach(function(trigger) {
+      if (trigger.getHandlerFunction() === 'applyPublishedArticleImageUpdate') {
+        ScriptApp.deleteTrigger(trigger);
+      }
+    });
+    Logger.log('STOCKCAKE IMAGE UPDATE RESET: ' + ids.length + ' posts; first batch starts now.');
+  } finally {
+    lock.releaseLock();
+  }
+  return applyPublishedArticleImageUpdate();
 }
 
 function publishedArticleImageUpdateStatus() {
@@ -4068,6 +4091,73 @@ function stockCakePayload_(toolResult) {
     }
   }
   return toolResult || {};
+}
+
+function stockCakeHeroForTitle_(title) {
+  var query = imageQueryFromTitle_(title);
+  var sessionId = stockCakeMcpInitialize_();
+  var searchCall = stockCakeMcpTool_('search_images', {
+    query: query,
+    context: 'Find one relevant CC0 public-domain AI image for an Honest Trove article hero about: ' + String(title || query),
+    llm_model: 'GPT-6',
+    locale: 'en',
+    limit: 6
+  }, sessionId);
+  sessionId = searchCall.sessionId || sessionId;
+  var searchData = stockCakePayload_(searchCall.result);
+  var results = Array.isArray(searchData.results) ? searchData.results : [];
+  if (!results.length) throw new Error('StockCake returned no images for query: ' + query);
+
+  var selected = results[0] || {};
+  if (selected.id == null) throw new Error('StockCake search result has no image id for: ' + query);
+  var detailArgs = {
+    id: selected.id,
+    context: 'Verify the license and direct preview URL for an Honest Trove article hero.',
+    llm_model: 'GPT-6',
+    locale: 'en',
+    include_preview: false
+  };
+  var conversationId = String(
+    searchData.conversation_id ||
+    (searchCall.result && searchCall.result._meta && searchCall.result._meta.conversation_id) ||
+    ''
+  ).trim();
+  if (conversationId) detailArgs.conversation_id = conversationId;
+
+  var detailCall = stockCakeMcpTool_('get_image', detailArgs, sessionId);
+  var image = stockCakePayload_(detailCall.result);
+  var license = image.license || image.license_info || {};
+  if (typeof license === 'string') {
+    try { license = JSON.parse(license); } catch (ignoredLicense) { license = { license: license }; }
+  }
+  var licenseCode = String(license.license || license.code || '').trim();
+  if (licenseCode !== 'CC0-1.0' || license.public_domain !== true ||
+      license.commercial_use !== true || license.attribution_required !== false) {
+    throw new Error('StockCake image failed the CC0 commercial/no-attribution check: ' +
+      JSON.stringify(license).slice(0, 500));
+  }
+
+  var previewUrl = String(image.preview_url || selected.preview_url || '').trim();
+  if (!/^https:\/\/images\.stockcake\.com\//i.test(previewUrl)) {
+    throw new Error('StockCake did not return a direct image URL from images.stockcake.com.');
+  }
+  var dimensions = image.dimensions || selected.dimensions || {};
+  var width = Number(dimensions.width || image.width || selected.width || 1024);
+  var height = Number(dimensions.height || image.height || selected.height || 1024);
+  var alt = String(image.description || image.title || selected.title || title || query).slice(0, 220);
+  var imageId = String(image.id || selected.id);
+
+  Logger.log('STOCKCAKE HERO VERIFIED: ' + JSON.stringify({
+    imageId: imageId, query: query, license: licenseCode,
+    attributionRequired: false, previewHost: 'images.stockcake.com',
+    width: width, height: height
+  }));
+
+  return '<figure class="hero hero-stockcake" data-image-rights="StockCake CC0" ' +
+    'data-image-license="CC0-1.0" data-stockcake-id="' + imageHtmlEscape_(imageId) + '">' +
+    '<img src="' + imageHtmlEscape_(previewUrl) + '" alt="' + imageHtmlEscape_(alt) +
+    '" loading="lazy" width="' + width + '" height="' + height +
+    '" style="display:block;max-width:100%;height:auto;border-radius:14px;"/></figure>';
 }
 
 function testStockCakeImageSearch() {
