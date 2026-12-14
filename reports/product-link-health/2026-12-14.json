@@ -1,0 +1,1185 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2026-12-14",
+  "created_at": "2026-12-14T19:40:12.025092+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 102,
+  "unique_products_found": 106,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 0,
+  "external_out_of_stock_signals": 1,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B09VPHVT2Z",
+      "product_name": "Before You Buy Anker 737 Power Bank 24K: The Honest Version",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Before You Buy Anker 737 Power Bank 24K: The Honest Version",
+          "url": "https://www.honesttrove.com/2026/11/before-you-buy-anker-737-power-bank-24k.html",
+          "published": "2026-11-09T03:45:04.000-08:00"
+        }
+      ],
+      "external_summary": "SINGLE_EXTERNAL_OUT_OF_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [
+        "worthitmarket.com"
+      ],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "frontdeskreview.com",
+          "title": "Anker 737 Power Bank PowerCore 24K: is it worth $109.99?",
+          "url": "https://frontdeskreview.com/product/power-banks/anker-737-powercore-24k",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Anker · Updated December 2026 # Anker 737 Power Bank PowerCore 24K: price, specs & release date Anker 737 Power Bank PowerCore 24K, released 2023. Every price and spec below is linked to its source and dated — no guesses. Source: anker.com · verified ·✓ corroborated · verify in ledger SilverDeskmark [...] ## Specifications Source: anker.com (read 2026-12-05) · corroborated by amazon.com (checked 2026-12-04 by an API "
+        },
+        {
+          "domain": "yaohehe.github.io",
+          "title": "2026 Programmer Travel Power Bank Buyer's Guide - TechPassive",
+          "url": "https://yaohehe.github.io/2026-06-30-2026-programmer-travel-power-bank-buyers-guide-4-1-en.html",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 2026 Programmer Travel Power Bank Buyer's Guide: 4 100W-250W PD Banks Tested ## Top 4 PD power banks deep-tested ### 2️⃣ Anker 737 PowerCore 24K (B09VPHVT2Z) ⭐ Editor's pick Positioning: 24000mAh / 140W PD 3.1, the real laptop-primary power bank | Spec | Detail | |---|---| | Capacity | 24,000mAh (86.4Wh) | | Max output | USB-C PD 3.1 140W (single port) | | Ports | 2×USB-C (140W + 100W) + 1×USB-A (18W) | | Weight | "
+        },
+        {
+          "domain": "www.bestpricescanner.com",
+          "title": "Anker 737 Power Bank - Compare Prices",
+          "url": "https://www.bestpricescanner.com/product/B09VPHVT2Z",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "BestPriceScannerCompare prices. Save money. Anker 737 Power Bank, 140W Max 3-Port Laptop Portable Charger, 24,000mAh, Smart Display, Compatible with iPhone 16 / 15 / 14 Series, Vision Pro, Samsung, MacBook, and More Portable Power Stations # Anker 737 Power Bank byAnker Lowest Price Found $105.00 at eBay Buy at eBayCheck price on Amazon ASIN: B09VPHVT2Z•UPC: 194644098728•Category: Portable Power Stations•Manufacturer"
+        },
+        {
+          "domain": "www.androidinfotech.com",
+          "title": "Anker 737 Power Bank Now Available for $74: Cyber Monday Deal - Android Infotech (December 2026)",
+          "url": "https://www.androidinfotech.com/anker-737-power-bank-usd-74-cyber-monday-deal",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Anker 737 Power Bank Now Available for $74: Cyber Monday Deal– Do you want to carry multiple chargers or need help to keep your devices powered on the go? Look no further! The Anker 737 Power Bank is here to revolutionize your charging experience. Currently available at a jaw-dropping price of $73.99, this premium power bank is an absolute steal. Its robust 24,000mAh capacity and cutting-edge features are designed to"
+        },
+        {
+          "domain": "worthitmarket.com",
+          "title": "Anker 737 Power Bank 24,000mAh 140W Portable Charger - Worth It - Deals & Finds",
+          "url": "https://worthitmarket.com/product/anker-737-power-bank-24000mah-140w-portable-charger",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "EXTERNAL_OUT_OF_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Anker 737 Power Bank 24,000mAh 140W Portable Charger ## Specification: Anker 737 Power Bank 24,000mAh 140W Portable Charger | Product Dimensions | 6.14 x 2.15 x 1.95 inches | |---|---| | Item Weight (pounds) | 1.4 | | ASIN | B09VPHVT2Z | | Item model number | A1289 | | Batteries | 1 Lithium Polymer batteries required. (included) | | Is Discontinued By Manufacturer | No | | Date First Available | 2022, March 17 | | "
+        },
+        {
+          "domain": "note.com",
+          "title": "Anker 737 Power Bank (PowerCore 24000)レビュー：買う前にわかった140Wモバイルバッテリーの使いどころと注意点｜侍",
+          "url": "https://note.com/2choozumou/n/n5219b3972ba2?hl=en",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Anker 737 Power Bank (PowerCore 24000)レビュー：買う前にわかった140Wモバイルバッテリーの使いどころと注意点 ## Anker 737 Power Bank (PowerCore 24000)とは 主な仕様は次の通りです。数値は公式ページとAnkerサポート情報をもとにしています。 | 項目 | 内容 | |---|---| | 製品名 | Anker 737 Power Bank (PowerCore 24000) | | 別名 | Anker 737 Power Bank (PowerCore 24K) | | 製品型番 | A1289011 / A1289 | | カテゴリ | 大容量モバイルバッテリー | | 発売月 | 2022年8月 | | バッテリー容量 | 24,000mAh | | ポート | USB-C x2、USB-A x1 | | USB-C入出力 | 最大14"
+        }
+      ]
+    },
+    {
+      "asin": "B09W9HV6MN",
+      "product_name": "View Ab Roller on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Home Fitness Gear: 3 Picks Compared Honestly",
+          "url": "https://www.honesttrove.com/2026/11/best-home-fitness-gear-3-picks-compared.html",
+          "published": "2026-11-15T07:45:57.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Ab Trainer: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/ab-trainer",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Selling Ab Trainer: See Top Product Rankings by Sales Volume & Market Trends Based on monthly sales analytics, our Shoppers' Top Picks highlights that ASIN B099JZT1WR currently leads the ab trainer market with 8K monthly sales, followed closely by B07RKW5H68 with 7K monthly sales and B0B73XM8ZB with 6K monthly sales. Meanwhile, ASIN B09W9HV6MN stands out as the fastest-growing product, achieving an impressive "
+        }
+      ]
+    },
+    {
+      "asin": "B09WZ748K1",
+      "product_name": "View Tweezers on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Personal Care Shortlist: 3 Options, Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/personal-care-shortlist-3-options-trade.html",
+          "published": "2026-11-21T23:23:33.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.trustedparts.com",
+          "title": "Pliers & Tweezers",
+          "url": "https://www.trustedparts.com/en/part-category/tools-and-supplies/tools/pliers-and-tweezers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Pliers & Tweezers"
+        },
+        {
+          "domain": "javela.eu",
+          "title": "Rubis Switzerland Classic Slant Tweezer | Official Distributor",
+          "url": "https://javela.eu/shop/rubis-switzerland/classic-slant-tweezers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Rubis Switzerland Classic Slant Tweezer | Official Distributor I’ve never used a tweezer as precise as the Rubis Classic Tweezers. It grabs even the finest hairs with ease, and the quality is unmatched. Tweezers Classic Elegance € 33,04 – € 40,66Price range: € 33,04 through € 40,66. # Slant Tweezers. € 32,02 – € 40,66Price range: € 32,02 through € 40,66. **Free delivery in Europe over 125€**. - All prices incl"
+        },
+        {
+          "domain": "www.europages.co.uk",
+          "title": "hair tweezers Manufacturer/Producer | B2B companies and suppliers | europages",
+          "url": "https://www.europages.co.uk/companies/manufacturer%20producer/hair-tweezers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: hair tweezers Manufacturer/Producer | B2B companies and suppliers | europages Recently searched Edit Clear all Done Get quotes Request Hub Become a supplier Sign in Companies - Suppliers - Services hair tweezers Filters Supplier country Germany (9) United Kingdom (7) France (5) Turkey (5) Spain (3) Near me Reset Enter your location Use my location Radius(km): 10 25 50 75 100 125 250 Map filter Reset Open map v"
+        },
+        {
+          "domain": "tweezerworld.com",
+          "title": "Watchmaking & Jewelry Tweezers Manufacturer | TWEEZER WORLD® - TWEEZER WORLD",
+          "url": "https://tweezerworld.com/pages/precision-watch-service-tweezers-professional-workshops",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# TWEEZER WORLD +92-321-6194723 Wish Lists Sign In Cart 00 items TWEEZER WORLD Cart 00 items TWEEZER WORLD Log in Cart 00 items Professional workshop, distributor and OEM supply # Precision Watch-Service Tweezers for Professional Workshops A workshop-specific procurement page for service centres, restoration studios, repair networks and training benches that need repeatable tool selection, technician-standardised set"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon www.amazon.com Legal name: Amazon.com, Inc. Also known as: amazon drive Industry: Software Development Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,756,388 followers Description: Amazon is a company that provides news, stores and shopping, aws, devices, entertainment, artificial intelligence, workplace, sustainability, community, and international news. [..."
+        },
+        {
+          "domain": "teslamotorsclub.com",
+          "title": "Vendor - System Motorsports - Authorized Master Distributor + Retailer for Rays Engineering / Volk Racing / Advan / BBS / Work / SSR - Official Product Thread | Tesla Motors Club",
+          "url": "https://teslamotorsclub.com/tmc/threads/system-motorsports-authorized-master-distributor-retailer-for-rays-engineering-volk-racing-advan-bbs-work-ssr-official-product-thread.267888",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Below is a list of all of our in-stock sets catered for the Model 3, Model Y, Model S. For fitment consultation, product inquiries, and general questions regarding order status/availability, please reach out via PM or email/call directly. www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com www.systemmotorsports.com Contact us for the full l"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics www.amazon.jobs Legal name: Amazon Robotics LLC. Also known as: amazon robotics (formerly kiva), quidsi, amazon Industry: Software Development Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 184,326 followers [...] ## M&A - Acquired by: Amazon (2012-03-19): 775.00M USD - Acquisitions: - Cloosterma"
+        }
+      ]
+    },
+    {
+      "asin": "B09YW1BN1X",
+      "product_name": "DERMAFLASH LUXE+ Device, Exfoliating and Dermaplaning Tool for Buyers Comparing At-home Dermapl",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "DERMAFLASH LUXE+ Device, Exfoliating and Dermaplaning Tool for Buyers Comparing At-home Dermapl",
+          "url": "https://www.honesttrove.com/2026/12/dermaflash-luxe-device-exfoliating-and.html",
+          "published": "2026-12-08T14:23:16.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "patchology.org",
+          "title": "14 Best At-Home Dermaplaning Devices in 2026",
+          "url": "https://patchology.org/vetted/best-at-home-dermaplaning-device-professional",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Choosing an at home dermaplaning device professional can transform your skincare routine by providing salon-quality exfoliation without visits to the spa. The DERMAFLASH LUXE+ stands out as the best overall pick thanks to its advanced features and proven performance. For those on a budget, the Tweezerman Facial Razor offers reliable results at a lower cost, while the Michael Todd Sonicsmooth Pro+ delivers a versatile"
+        },
+        {
+          "domain": "annakatherinepage.com",
+          "title": "Best At-Home Dermaplaning Tools of 2026, Compared",
+          "url": "https://annakatherinepage.com/best-at-home-dermaplaning-tools-in-2026-tested-picks-for-every-budget",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "This post contains affiliate links (including Amazon); I may earn a commission at no cost to you. The Michael Todd Sonicsmooth Pro+ is the best at-home dermaplaning tool for most people in 2026: a 2-in-1 sonic device that exfoliates and preps skin for serums. The Dermaflash LUXE+ is the premium pick for its sonic edge and skin-friendly guard, and the StackedSkincare Dermaplaning Tool is the precision pick for anyone "
+        },
+        {
+          "domain": "illwishes.com",
+          "title": "7 Best Dermaplaning Devices for Professionals in 2026 - Ill Wishes",
+          "url": "https://illwishes.com/vetted/7-best-dermaplaning-devices-for-professionals-in-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "When searching for the best dermaplaning device professional, the key factors are performance, ease of use, and safety. The DERMAFLASH LUXE+ stands out as the overall top choice for its advanced sonic technology and versatility for professional use. For those prioritizing affordability, the Sonic Dermaplane Razor for Women offers effective results without a hefty price tag, though it may lack some high-end features. "
+        },
+        {
+          "domain": "www.womenshealthmag.com",
+          "title": "The 5 Best Dermaplaning Tools of 2026, Tested By Dermatologists And Editors",
+          "url": "https://www.womenshealthmag.com/g44963801/best-dermaplaning-tools",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The 5 Best Dermaplaning Tools to Use at Home, Tested by Editors and Dermatologists ## Best Dermaplaning Tools * Best Overall Dermaplaning Tool: Dermaflash Luxe Plus Device​ * Best Value: Kitsch Dermaplaning Tool​ * Most Customizable Dermaplaning Tool: Stackedskincare Dermaplaning Face Exfoliating Tool​ * Fastest Acting Electric Dermaplane Tool: Spa Sciences Sima Dermaplaning Tool​ * Get It Before It's Gone: Versed "
+        },
+        {
+          "domain": "annakatherinepage.com",
+          "title": "Dermaflash vs Dermaplaning: Device, Razor, or Pro?",
+          "url": "https://annakatherinepage.com/dermaflash-vs-dermaplaning",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dermaflash vs Dermaplaning: Sonic Device, Manual Razor, or a Pro Appointment? So the real choice is between three ways to dermaplane: a guarded sonic device like the Dermaflash Luxe+, a manual blade or razor, or a professional appointment. For a weekly at-home routine with the smallest learning curve, the sonic device is the pick. A manual tool is the pick for a tight budget or a steady hand. A professional is the "
+        },
+        {
+          "domain": "knockoutbeauty.com",
+          "title": "Dermaflash Luxe – Knockout Beauty",
+          "url": "https://knockoutbeauty.com/products/dermaflash-luxe",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dermaflash Luxe ## Dermaflash DERMAFLASH LUXE is the original at-home dermaplaning device, clinically proven to instantly reveal smoother, radiant, younger skin. Created by a woman for all women, this award-winning facial exfoliation and anti-aging device is designed specifically for the delicate skin on a woman's face. Powered by patented Sonic Edge Technology, DERMAFLASH LUXE removes dead skin cells, built-up deb"
+        }
+      ]
+    },
+    {
+      "asin": "B09ZRT5QPG",
+      "product_name": "Key Holder",
+      "verified_product_title": "Lwenki Key Holder for Wall, Decorative Key and Mail Holder with Shelf Has Large Hooks for Bags, Coats, Umbrella – Paulownia Wood Key Hanger with Mounting Hardware (9.8”W x 6.7”H x 4.2”D)",
+      "posts": [
+        {
+          "title": "Is A Key Holder Worth It for Small Entryways? The Honest Answer",
+          "url": "https://www.honesttrove.com/2026/11/is-key-holder-worth-it-for-small.html",
+          "published": "2026-11-17T01:46:03.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": []
+    },
+    {
+      "asin": "B0B7KFT89F",
+      "product_name": "Sunday Riley Genes Lactic Treatment",
+      "verified_product_title": "Sunday Riley Good Genes All-in-One Lactic Acid Treatment Face Serum",
+      "posts": [
+        {
+          "title": "Sunday Riley Genes Lactic Treatment for Buyers Comparing Facial Serums: Which Specs Actually Ch",
+          "url": "https://www.honesttrove.com/2026/12/sunday-riley-genes-lactic-treatment-for.html",
+          "published": "2026-12-14T10:19:50.169-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "shopping.yahoo.com",
+          "title": "Amazon.com: Sunday Riley Sunday GGL-15-US-FG Riley Good Genes All-In-One Lactic Acid Treatment Face Serum 0.5oz : Sunday Riley: Beauty & Personal Care",
+          "url": "https://shopping.yahoo.com/rdlw?merchantId=66ea567a-c987-4c2e-a2ff-02904efde6ea&itemId=amazon_B0B7KFT89F&siteId=us-lifestyle&pageId=pnr-product-module&contentUuid=f63e616b-2207-4481-932a-e6d06c488748&featureId=product-url&merchantName=Amazon&custData=eyJzb3VyY2VOYW1lIjoiV2ViLURlc2t0b3AtVmVyaXpvbiIsInN0b3JlSWQiOiI2NmVhNTY3YS1jOTg3LTRjMmUtYTJmZi0wMjkwNGVmZGU2ZWEiLCJsYW5kaW5nVXJsIjoiaHR0cHM6Ly93d3cuYW1hem9uLmNvbS9TdW5kYXktUmlsZXktR2VuZXMtTGFjdGljLVRyZWF0bWVudC9kcC9CMEI3S0ZUODlGL3JlZj1zcl8xXzM_dGFnPXlsZTAxLTIwIiwiY29udGVudFV1aWQiOiJmNjNlNjE2Yi0yMjA3LTQ0ODEtOTMyYS1lNmQwNmM0ODg3NDgiLCJvcmlnaW5hbFVybCI6Imh0dHBzOi8vd3d3LmFtYXpvbi5jb20vU3VuZGF5LVJpbGV5LUdlbmVzLUxhY3RpYy1UcmVhdG1lbnQvZHAvQjBCN0tGVDg5Ri9yZWY9c3JfMV8zIiwiZHluYW1pY0NlbnRyYWxUcmFja2luZ0lkIjp0cnVlLCJzaXRlSWQiOiJ1cy1saWZlc3R5bGUiLCJwYWdlSWQiOiJwbnItcHJvZHVjdC1tb2R1bGUiLCJmZWF0dXJlSWQiOiJwcm9kdWN0LXVybCJ9&signature=AQAAAc9Xt-FFzu_LPjXgNMXP6hzEuqoA-q2fJqO0QOc_esCk&gcReferrer=https%3A%2F%2Fwww.amazon.com%2FSunday-Riley-Genes-Lactic-Treatment%2Fdp%2FB0B7KFT89F%2Fref%3Dsr_1_3&yMarket=us&yLocale=en-us&itemName=Sunday+Riley+Good+Genes+All-In-One+Lactic+Acid+Treatment+&itemSourceId=B0B7KFT89F&salePrice=50&price=50",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Added to cart For the 2026 holiday season, eligible items purchased between November 1 and December 31, 2026 can be returned until January 31, 2027. Quick refund Usually issued within 24 hours. See exceptions FREE return At least one free return option available. Convenient dropoff At any of our 50,000 US locations. See return policy Subscription No fees. Skip or cancel anytime. See more * 7+ * #### Image Unavailab"
+        },
+        {
+          "domain": "sundayriley.com",
+          "title": "Good Genes Lactic Acid Treatment | Allure Best of Beauty, Glamour Best Lactic Acid – Sunday Riley",
+          "url": "https://sundayriley.com/products/good-genes-lactic-acid-treatment",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Good Genes Lactic Acid Treatment Good Genes Lactic Acid Treatment by Sunday Riley is an Allure Best of Beauty winner (2023), and was named Glamour's Best Overall Lactic Acid Product (2026) and Harper's Bazaar's Best Overall Lactic Acid Serum (2025). Good Genes deeply exfoliates the dull surface of the skin for instant glow and radiance. As dull, dead surface cells are removed, clarity and smoothness are restored. L"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Sunday Riley Good Genes All-in-One Lactic Acid Treatment Face Serum 817494011401| eBay",
+          "url": "https://www.ebay.com/itm/116988208155",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Sunday Riley Good Genes All-in-One Lactic Acid Treatment Face Serum ## Item specifics Item Form : Serum Recommended Uses For Product : Facial Serum Part Number : 1887298 Target Gender : Female Safety Warning : For External Use Only. Model Number : 1887298 Active Ingredients : Lactic Acid, Arnica, Lemongrass Model Name : Good Genes All-In-One Lactic Acid Treatment Face Seru Material Type Free : Paraben Free, Phthala"
+        }
+      ]
+    },
+    {
+      "asin": "B0BKGHSD3R",
+      "product_name": "Nail Drill",
+      "verified_product_title": "COSLUS C20 Cordless Nail Drill Electric File, All-in-One Kit, Purple",
+      "posts": [
+        {
+          "title": "Nail Drill for Travellers: Five Things Listings Skip",
+          "url": "https://www.honesttrove.com/2026/11/nail-drill-for-travellers-five-things.html",
+          "published": "2026-11-14T09:44:41.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "bestrevie.ws",
+          "title": "Amazon.com: COSLUS C20 Cordless Nail Drill Electric File, All-in-One Kit, Purple | Portable Professional for Acrylic Gel Dip Powder Nails, Rechargeable Manicure & Pedicure Machine, Salon Home, Lightweight : Beauty & Personal Care",
+          "url": "https://bestrevie.ws/B0BKGHSD3R/4615508140f9f9852a791f899bd24acf6f37b336-MDkyMDI2?lid=195210",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# COSLUS C20 Cordless Nail Drill Electric File, All-in-One Kit, Purple ## Global Recycled Standard ### Purchase options and add-ons | | | | --- | --- | | Brand | COSLUS | | Material | Metal | | Model Name | C20 | | Product Dimensions | 3.27\"L x 1.57\"W x 6.22\"H | | Item Weight | 3.2 ounces | [...] ## About this item | | | | --- | --- | | Number of Packs | 1 | | Manufacturer | COSLUS | | Model Number | C20 | | Manufact"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Coslus Nail Drill: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/coslus-nail-drill",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Best Selling Coslus Nail Drill: See Top Product Rankings by Sales Volume & Market Trends ## Top Selling Coslus Nail Drill 3 COSLUS C20 Cordless Nail Drill Electric File: Professional for Acrylic Gel Dip Powder Nails, Portable All-in-One Nail Drill Machine Kit for Manicure & Pedicure, Rechargeable Lightweight, Purple B0BKGHSD3R $19.99 ★4.5 (15.7K) COSLUS C20 Cordless Nail Drill Electric File: Professional for Acryli"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Electric Nail File: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/electric-nail-file",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Selling Electric Nail File: See Top Product Rankings by Sales Volume & Market Trends ## Top Selling Electric Nail File ★4.4 (101.2K) Casfuy Dog Nail Grinder Upgraded - Professional 2-Speed Whisper-Quiet Electric Pet Nail Trimmer Painless Paws Grooming & Smoothing for Small Medium Large Dogs & Cats (Dark Blue) 10,000 Units Sold/mo Analyze ASINShop on Amazon 5 COSLUS C20 Cordless Nail Drill Electric File: Portab"
+        },
+        {
+          "domain": "traceseditions.info",
+          "title": "Top 10 Best Cordless Nail Drill in 2026 – Traceseditions",
+          "url": "https://traceseditions.info/best-cordless-nail-drill",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "19 June, 2026 0 Comments 1 category Best Choice COSLUS C20 Cordless Nail Drill Electric File: Professional for Acrylic Gel Dip Powder Nails, Portable All-in-One Nail Drill Machine Kit for Manicure & Pedicure, Rechargeable Lightweight, Purple [...] #### COSLUS C20 Cordless Nail Drill Electric File: Professional for Acrylic Gel Dip Powder Nails, Portable All-in-One Nail Drill Machine Kit for Manicure & Pedicure, Rechar"
+        },
+        {
+          "domain": "madtasting.com",
+          "title": "12 Best Electric Nail Files for 2026 That Salons Rely On - Mad Tasting",
+          "url": "https://madtasting.com/vetted/best-electric-nail-file",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Key Takeaways - Price varies widely; investing in a slightly more expensive model often yields better durability and performance. | Our Top Electric Nail File Picks | | | | | | | | |---|---|---|---|---|---|---|---| | COSLUS C20 Cordless Nail Drill Electric File, All-in-One Kit, Purple | COSLUS C20 Cordless Nail Drill Electric File, All-in-One Kit, Purple | Best for Professionals and Heavy Use | Weight: 0.2 lbs | Ba"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Nail Grinder Sales Analysis: Trends, Market Share & Top Brand Rankings 2026",
+          "url": "https://www.asinsight.com/market-analysis/US/nail-grinder",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Nail Grinder Market Share & Sales Concentration on Amazon US — July 2026 ## Sales Volume of Top ASINs for 'Nail Grinder' on Amazon Portable All-in-One Kit | Professional for Acrylic Gel Dip Powder Nails, Rechargeable Manicure & Pedicure Machine, Salon Home, Lightweight, Purple (ASIN B0BKGHSD3R), rank #6 by monthly sales volume for 'Nail Grinder' on AmazonMomcozy Baby Nail File Electric, Gentle Night Light Baby Nail"
+        },
+        {
+          "domain": "verityvault.blog",
+          "title": "5 Best Electric Nail Drills for DIY Acrylic Manicures in 2026 -",
+          "url": "https://verityvault.blog/best-electric-nail-drills-for-diy-acrylic-manicures",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 5 Best Electric Nail Drills for DIY Acrylic Manicures in 2026 ## Coslus C20 Cordless Nail Drill Kit for Manicure Pedicure COSLUS C20 Cordless Nail Drill Electric File: Professional for Acrylic Gel Dip Powder Nails, Portable All-in-One Nail Drill Machine Kit for Manicure & Pedicure, Rechargeable Lightweight, Purple [...] It is lightweight and shaped like a pen, making it easy to handle. The drill offers adjustable s"
+        },
+        {
+          "domain": "woodtoolsadvisor.com",
+          "title": "Best Cordless Nail Drill: Top Picks & Buyer’s Guide 2026",
+          "url": "https://woodtoolsadvisor.com/best-cordless-nail-drill",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Cordless Nail Drill: Top Picks & Buyer’s Guide 2026 ## COSLUS C52 Electric Cordless Nail… 3 RECOMMENDED ## COSLUS C20 Cordless Nail Drill… Multifunctional for Manicure & Pedicure: With adjustable speeds and forward/reverse direction options, COSLUS C20 nail drill machine comes with various professional grinder bits, you can customize your various manicure and… ElectricFile: Check Price on Amazon → ## TUOBEO Co"
+        }
+      ]
+    },
+    {
+      "asin": "B0BQCWH5KF",
+      "product_name": "View Impact Driver on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Power Tools for Curved Cuts: 3 Picks, Ranked by What Matters",
+          "url": "https://www.honesttrove.com/2026/11/best-power-tools-for-curved-cuts-3.html",
+          "published": "2026-11-23T05:26:04.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "DEWALT 20V MAX XR Impact Driver, 1/4 Inch High Torque Brushless 3 Speed Premium Cordless with LED Light, Extended Runtime, Tool Only (DCF845B)",
+          "url": "https://camelcamelcamel.com/product/B0BQCWH5KF?tp=3m&cpf=amazon-new",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "ID: 205743244 UPC: 885911893145 EAN: 088591189314 PRODUCT GROUP: Tools CATEGORY: Tools & Home Improvement MANUFACTURER: DEWALT MODEL: DCF845B View all sizes / colors ### Amazon Price History This is our record of Amazon price changes for DEWALT 20V MAX XR Impact Driver, 1/4 Inch High Torque Brushless 3 Speed Premium Cordless with LED Light, Extended Runtime, Tool Only (DCF845B) (B0BQCWH5KF) since we began monitoring "
+        },
+        {
+          "domain": "jd-woodworks.com",
+          "title": "Best Impact Drivers for Black Friday: A Buying Guide (December 2026) - JD's Woodworks",
+          "url": "https://jd-woodworks.com/black-friday-2026-best-impact-drivers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Impact Drivers for Black Friday: A Buying Guide ## Our Top Picks 1. DEWALT 20V MAX XR Impact DriverOne Size5.1 x 3.4 x 8.1 inches2.2 pounds Check on Amazon 2. Milwaukee Electric2.2 Pounds Check on Amazon 3. Milwaukee M18 FUEL Impact Driver 2953-20 Check on Amazon 4. Metabo HPT 18V MultiVolt Triple Hammer Impact Driver Check on Amazon [...] ### What's inside Show all 11 sections As an Amazon Associate I earn fr"
+        },
+        {
+          "domain": "knowledgelib.io",
+          "title": "Best Impact Drivers 2026: 8 Compared (10 Sources) | knowledgelib.io",
+          "url": "https://knowledgelib.io/home/tools/impact-drivers/2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Impact Drivers 2026: 8 Compared (10 Sources) ## Best Impact Drivers in the US — December 2026 We earn a commission if you buy through links on this page. It never changes our picks. | Pick | Role | Price | US availability | Channel | Status | |---|---|---|---|---|---| | Kobalt XTR Max 24V KXID 1424A-03 | Best overall | Check price | Unknown · not yet checked | lowes.com | Check stock | | Black+Decker BDCI20C |"
+        },
+        {
+          "domain": "www.accio.com",
+          "title": "elecmaps impact driver 2026: Top Picks & Trends",
+          "url": "https://www.accio.com/business/elecmaps-impact-driver",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Market Scope and Assumptions | Image | Product Name | Price | Last Month Sales | Rating | Link | Remarks | |---|---|---|---|---|---|---| | | CRAFTSMAN Hand Impact Driver, 3/8-Inch Set | $27.89 | 805 | 4.7 | Amazon | Durable, manual high-torque solution. | | | YOIbuy PRO Impact Driver 18V (Makita Compatible) | $55.93 | 160 | 4.2 | Co | 4-speed, 230Nm torque, brushless. | [...] | | SKIL 12V Brushless Compact Impact D"
+        },
+        {
+          "domain": "www.toolshedtested.com",
+          "title": "Best Impact Driver Under $75 (2026): 5 Compared and Ranked",
+          "url": "https://www.toolshedtested.com/best-impact-driver-under-75-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Best Impact Driver Under $75 (2026): 5 Compared and Ranked Jump toShort answerTop picksCompareReviewsOur Top 5 Impact Drivers...How to Choose the Right...FAQ Short answer For most buyers, our top pick among impact driver under $75 is the DeWalt DCF809B ATOMIC 20V MAX Brushless Impact Driver (best for overall under $75). Best for battery ecosystem: the Ryobi PSBID01B ONE+ HP 18V Brushless Impact Driver. Best for kit"
+        }
+      ]
+    },
+    {
+      "asin": "B0BQLLB61B",
+      "product_name": "View USB C Hub on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "USB C Hub or USB Charger? The Honest Comparison",
+          "url": "https://www.honesttrove.com/2026/11/usb-c-hub-or-usb-charger-honest.html",
+          "published": "2026-11-24T05:23:10.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts | camelcamelcamel.com",
+          "url": "https://camelcamelcamel.com/product/B0BQLLB61B",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display ## Amazon Price History This is our record of Amazon price changes for Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display (B0BQLLB61B) since we began monitoring it on on Mar 12, 2023. [...] | Price Type | Lowest Ever | Highest Ever | Current + | Average | |---|---|---|---|---| | Amazon | $17.99 (Dec 01, 2026) | $34.99 (Jan 27, 2024) | $24.97 ("
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon www.amazon.com Legal name: Amazon.com, Inc. Also known as: amazon drive Industry: Software Development Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,756,388 followers Description: Amazon is a company that provides news, stores and shopping, aws, devices, entertainment, artificial intelligence, workplace, sustainability, community, and international news. [..."
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics www.amazon.jobs Legal name: Amazon Robotics LLC. Also known as: amazon robotics (formerly kiva), quidsi, amazon Industry: Software Development Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 184,326 followers [...] ## M&A - Acquired by: Amazon (2012-03-19): 775.00M USD - Acquisitions: - Cloosterma"
+        }
+      ]
+    },
+    {
+      "asin": "B0BRLFBZCK",
+      "product_name": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB) : What I Would Check",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB) Review: What I Would Check",
+          "url": "https://www.honesttrove.com/2026/12/babylisspro-barberology-fx3.html",
+          "published": "2026-12-05T14:03:43.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "manuals.plus",
+          "title": "BaBylissPRO Barberology FX3 Double Foil Shaver FXX3SB Instruction Manual",
+          "url": "https://manuals.plus/asin/B0BRLFBZCK",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 1. Introduction The BaBylissPRO Barberology FX3 Double Foil Shaver FXX3SB is a professional-grade electric shaver designed for precise and close shaving. It features an advanced high-torque engine, ergonomic housing, and a unique carbon-texture grip surface. This manual provides essential information for the safe and effective use, maintenance, and troubleshooting of your FX3 shaver. [...] # 4. Product Features The"
+        },
+        {
+          "domain": "www.babylisspro.com",
+          "title": "BaBylissPRO FX3 Professional High Speed Foil Shaver",
+          "url": "https://www.babylisspro.com/fx3-professional-high-speed-foil-shaver/FXX3SB.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "BARBER TOOLS # BaBylissPRO® FX3 Professional High Speed Foil Shaver FXX3SB $124.99 30% Off w/code GIFT30 Order Today, Arrives before Christmas The FX3 Collection is the 3rd generation of European design, High Torque Brushless motor products from BaBylissPRO. Every item features advanced high-torque brushless engines, ultra-sleek ergonomic European housings, and a unique embedded carbon texture grip surface. Buy now, "
+        },
+        {
+          "domain": "joesbeauty.com",
+          "title": "FX3 Professional High Speed Foil Shaver by BabylissPRO FXX3SB | Joes Beauty",
+          "url": "https://joesbeauty.com/fx3-professional-high-speed-foil-shaver-by-babylisspro-fxx3sb-134845.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# BabylissPro Barberology FX3 High Speed Foil Shaver FXX3SB Special Price $71.99 Regular Price $119.99 In stock SKU 134845 The FX3 Collection is the 3rd Generation of European Design, High Torque Brushless Motor Products from BaBylissPRO.. Every Item Features Advanced High-Torque Brushless Engines, Ultra-Sleek Ergonomic European Housings, and a Unique Embedded Carbon Texture Grip Surface, Universal USB-C Charging (Co"
+        },
+        {
+          "domain": "idealbarbersupply.com",
+          "title": "BaByliss PRO Black FX3 Cordless Double Foil Shaver FXX3SB - IdealBarberSupply",
+          "url": "https://idealbarbersupply.com/product/babyliss-pro-black-fx3-cordless-double-foil-shaver-fxx3sb",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Description BaByliss PRO Black FX3 Cordless Double Foil Shaver FXX3SB The FX3 Collection is the 3rd generation of European design, High Torque Brushless motor products from BaBylissPRO. Every item features advanced high-torque brushless engines, ultra-sleek ergonomic European housings, and a unique embedded carbon texture grip surface. [...] - High speed rotary motor – 10,000 RPM - Lithium-ion battery with 3 hour r"
+        },
+        {
+          "domain": "www.facebook.com",
+          "title": "Bravo Barber Supply on Facebook: \"BabylissPro FX3 Foil Shaver The FX3 Collection is the 3rd generation of European design, High Torque…\"",
+          "url": "https://www.facebook.com/bravobarbersupply2.0/videos/babylisspro-fx3-foil-shaver-the-fx3-collection-is-the-3rd-generation-of-european/2947381495633728",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Bravo Barber Supply on Facebook: \"BabylissPro FX3 Foil Shaver The FX3 Collection is the 3rd generation of European design, High Torque…\" BabylissPro FX3 Foil Shaver The FX3 Collection is the 3rd generation of European design, High Torque Brushless motor products from BaBylissPRO. Every item features advanced high-torque brushless engines, ultra-sleek ergonomic European housings, and a unique embedded carbon texture"
+        },
+        {
+          "domain": "www.babylisspro.com",
+          "title": "BaBylissPRO FX3 Professional High Speed Foil Shaver Replacement Foil & Cutter",
+          "url": "https://www.babylisspro.com/babylisspro-fx3-professional-high-speed-foil-shaver-replacement-foil-cutter/FXX3RFB.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "BARBER TOOLS # BaBylissPRO® FX3 Professional High Speed Foil Shaver Replacement Foil & Cutter FXX3RFB $34.99 30% Off w/code GIFT30 Order Today, Arrives before Christmas Replacement Foil For BaBylissPRO FX3 High speed Foil shaver 30-Day Returns [...] ## Detail - Replacement Foil Shaver - & - Cutter for FX3 Shaver - Gold Plating - Includes 2 Cutters - Fits FXX3SB & FXX3S"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "BaByliss",
+          "url": "https://tavily.com/knowledge/company/FyuDdo5tEoaT",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# BaByliss www.babyliss.com Also known as: babylisspro, babyliss paris Industry: Appliances, Electrical, and Electronics Manufacturing Headquarters: Boulogne-Billancourt, Île-de-France LinkedIn: www.linkedin.com/company/babyliss · 22,666 followers Description: For more than 50 years the pioneering brand BaByliss Paris is by your side in everyday life to strengthen your style by offering you beauty tips of professiona"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Babyliss FX3 Trimmer and Shaver Review",
+          "url": "https://www.youtube.com/watch?v=kTrtk4ImyvY",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Babyliss FX3 Trimmer and Shaver Review ## Transcript it's fine it's light it's comfortable design gosh 10 out of 10. 10 out of 10 for design this is great so let's get into the blade [Music] now the blade on on these now I'm not going to talk about the blade on these the foil is fine it's great nothing to really but I will say it does have you know Gold Titanium hypoallergenic foils so there's that and also I forgo"
+        }
+      ]
+    },
+    {
+      "asin": "B0BVV8MTX9",
+      "product_name": "View Yarn on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Crafts & Hobbies: 3 Candidates Judged on the Same Criteria",
+          "url": "https://www.honesttrove.com/2026/11/crafts-hobbies-3-candidates-judged-on.html",
+          "published": "2026-11-24T03:24:13.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "charmkeygroup.manufacturer.globalsources.com",
+          "title": "China Cotton Yarn Offered by China Manufacturer - Shanghai Charmkey Group",
+          "url": "https://charmkeygroup.manufacturer.globalsources.com/showroom_6008840343191/cotton-yarn_263331-1.htm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: China Cotton Yarn Offered by China Manufacturer - Shanghai Charmkey Group Agent, Buying Office, Consultant, Distributor, Exporter, Manufacturer, Online Seller, Retailer, Trading Company, Wholesaler. Asia, Australasia, Central/South America, Eastern Europe, Mid East/Africa, North America, Western Europe. Selected Products (0/20) Clear All. Copyright © 2026 Publishers Representatives Limited."
+        },
+        {
+          "domain": "charmkeygroup.m.manufacturer.globalsources.com",
+          "title": "China Cotton Yarn Offered by China Manufacturer - Shanghai Charmkey Group",
+          "url": "https://charmkeygroup.m.manufacturer.globalsources.com/showroom_6008840343191/cotton-yarn_263331-1.htm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "View: - 1/0 No Data Items per page: 24 - English - English - Español - Deutsch - Français - Português - Bahasa indonesia - العربية - Get the App - Favorites - Sell on Globalsources [...] Shanghai Charmkey Group Response time: ≤24 h Response Rate: High Business Type: Agent, Buying Office, Consultant, Distributor, Exporter, Manufacturer, Online Seller, Retailer, Trading Company, Wholesaler Years with Global Sources: Ex"
+        },
+        {
+          "domain": "www.gearplant.com",
+          "title": "\"Helium 10 Keyword Research 2026 Heated Apparel Amazon (Wholesale Buyer-Retailer View)\" - heated Clothing Manufacturer",
+          "url": "https://www.gearplant.com/helium-10-keyword-research-2026-heated-apparel-amazon-wholesale-buyer-retailer-view-2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "\"Helium 10 Keyword Research 2026 Heated Apparel Amazon (Wholesale Buyer-Retailer View)\" - heated Clothing Manufacturer Skip to content Your One-Stop Solution for Heated Apparel Products — Designed and Manufactured in Vietnam & China heated apparel factory heated apparel factory Heated Gloves/Mittens | Heated Jackets | Industry News # “Helium 10 Keyword Research 2026 Heated Apparel Amazon (Wholesale Buyer-Retailer Vie"
+        },
+        {
+          "domain": "www.einpresswire.com",
+          "title": "B Futurist appointed as official distributor for Lador Rotterdam, Netherlands",
+          "url": "https://www.einpresswire.com/article/891703544/b-futurist-appointed-as-official-distributor-for-lador-rotterdam-netherlands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# B Futurist appointed as official distributor for Lador Rotterdam, Netherlands We will integrate La'dor into our logistics and sales systems to facilitate market entry and regional availability.” [...] ROTTERDAM, SOUTH HOLLAND, NETHERLANDS, February 12, 2026 /EINPresswire.com/ -- B Futurist, a global brand partner based in Rotterdam, has signed an official distribution agreement with La'dor, a Korean haircare manufa"
+        },
+        {
+          "domain": "www.einpresswire.com",
+          "title": "B Futurist appointed as official distributor for Lador Rotterdam, Netherlands",
+          "url": "https://www.einpresswire.com/article-print/891703544/b-futurist-appointed-as-official-distributor-for-lador-rotterdam-netherlands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# B Futurist appointed as official distributor for Lador Rotterdam, Netherlands We will integrate La'dor into our logistics and sales systems to facilitate market entry and regional availability.” [...] ROTTERDAM, SOUTH HOLLAND, NETHERLANDS, February 12, 2026 /EINPresswire.com/ -- B Futurist, a global brand partner based in Rotterdam, has signed an official distribution agreement with La'dor, a Korean haircare manufa"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon www.amazon.com Legal name: Amazon.com, Inc. Also known as: amazon drive Industry: Software Development Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,756,388 followers Description: Amazon is a company that provides news, stores and shopping, aws, devices, entertainment, artificial intelligence, workplace, sustainability, community, and international news. [..."
+        },
+        {
+          "domain": "teslamotorsclub.com",
+          "title": "Vendor - System Motorsports - Authorized Master Distributor + Retailer for Rays Engineering / Volk Racing / Advan / BBS / Work / SSR - Official Product Thread | Tesla Motors Club",
+          "url": "https://teslamotorsclub.com/tmc/threads/system-motorsports-authorized-master-distributor-retailer-for-rays-engineering-volk-racing-advan-bbs-work-ssr-official-product-thread.267888",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "We are authorized in-house stockists of the very products we work with, and work directly with the manufacturer and US distributor to provide availability and stellar service to both our retailer and wholesale clients. We offer fulfillment and will-call services and are headquarted in the San Francisco Bay Area, and serve all 50 states + international territories as well. [...] To view all Tesla Model 3 + Model Y app"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics www.amazon.jobs Legal name: Amazon Robotics LLC. Also known as: amazon robotics (formerly kiva), quidsi, amazon Industry: Software Development Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 184,326 followers [...] ## M&A - Acquired by: Amazon (2012-03-19): 775.00M USD - Acquisitions: - Cloosterma"
+        }
+      ]
+    },
+    {
+      "asin": "B0BZ4B5GNM",
+      "product_name": "Hydration Bladder",
+      "verified_product_title": "Hydration Bladder, 1.5-2-3L Water Bladder for Hiking Backpack, BPA-Free Leak Proof Water Reservoir Storage Bag, Water Pouch Hydration Pack for Camping Cycling Running",
+      "posts": [
+        {
+          "title": "Choosing A Hydration Bladder for Backpacking: Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/choosing-hydration-bladder-for.html",
+          "published": "2026-11-24T07:23:53.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.walmart.com",
+          "title": "Hydration Bladder, 1.5-2-3L Water Bladder for Hiking Backpack, BPA-Free Leak Proof Water Reservoir Storage Bag, Water Pouch Hydration Pack for Camping Cycling Running - Walmart.com",
+          "url": "https://www.walmart.com/ip/Hydration-Bladder-1-5-2-3L-Water-Bladder-Hiking-Backpack-BPA-Free-Leak-Proof-Water-Reservoir-Storage-Bag-Water-Pouch-Hydration-Pack-Camping-Cycling-R/20063814479",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Hydration Bladder, 1.5-2-3L Water Bladder for Hiking Backpack, BPA-Free Leak Proof Water Reservoir Storage Bag, Water Pouch Hydration Pack for Camping Cycling Running - Walmart.com Hydration Bladder, 1.5-2-3L Water Bladder for Hiking Backpack, BPA-Free Leak Proof Water Reservoir Storage Bag, Water Pouch Hydration Pack for Camping Cycling Running. Hero image 0 of Hydration Bladder, 1.5-2-3L Water Bladder for Hi"
+        }
+      ]
+    },
+    {
+      "asin": "B0C1GC6NDZ",
+      "product_name": "Lens Pen",
+      "verified_product_title": "K&F CONCEPT Professional Lens Cleaning Pen with Cleaning Soft Brush",
+      "posts": [
+        {
+          "title": "Lens Pen: Judging Lint Free Wipes Against Real Use",
+          "url": "https://www.honesttrove.com/2026/11/lens-pen-judging-lint-free-wipes.html",
+          "published": "2026-11-18T01:45:33.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.kfconcept.com",
+          "title": "Double-Sided Lens Cleaning Pen - K&F CONCEPT",
+          "url": "https://www.kfconcept.com/SKU.1691_double-sided-lens-cleaning-pen-soft-brush-carbon-cleaning-tip",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Clean camera lenses with a retractable soft brush and two replaceable cleaning heads. Its compact pen-style design fits easily in a pocket or camera bag."
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "K&F CONCEPT Professional Lens Cleaning Pen X3,Carbon Head ...",
+          "url": "https://www.ebay.com/itm/377704105316",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "【3-in-1 Cleaning Effect】 This Camera Screen Cleaning Pen has 3 cleaning parts, a cleaning brush, a large cleaning head and a small cleaning head; The 3-in-1"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "K&F CONCEPT",
+          "url": "https://tavily.com/knowledge/company/AdPEgBEN9xvn",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# K&F CONCEPT www.kfconcept.com Industry: Photography Headquarters: Shenzhen, Guangdong, China LinkedIn: www.linkedin.com/company/kfconcept · 823 followers [...] Description: K&F CONCEPT is a global photography accessories brand dedicated to helping photographers and filmmakers explore new creative possibilities. Our product portfolio includes camera lens filters, tripods, lens adapters, camera backpacks, batteries, "
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "The ONE Tool You Need for Perfect Lens Care: K&F Concept Pen",
+          "url": "https://www.youtube.com/watch?v=JWFsIo9Ral8&vl=en",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "In this video, I'll review the K&F Concept Professional Lens Cleaning Pen Check it out here: https://geni.us/cameralenscleaningpen (If you"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "4 in 1 Camera Cleaning Kit with Brush Pen, Air Blower, Microfiber Cloth",
+          "url": "https://www.youtube.com/watch?v=4mXANp8qyNw",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 4 in 1 Camera Cleaning Kit with Brush Pen, Air Blower, Microfiber Cloth ⭐️ K&F cleaning kit - ⭐️ ⭐️ 💙【Camera Accessories Kit】K&F Concept Lens Dust Blower1, Lens Cleaning Pen1, Microfiber Lens Cleaning Cloths2. Safe for all electronics, coated lenses and sensors. 💙【Air Blower Blaster】This camera lens blower is made of rubber, making it soft, odorless, and durable. A powerful air stream quickly blows off the lens, se"
+        },
+        {
+          "domain": "www.kentfaith.com",
+          "title": "Lens Cleaning Pen-Camera Lens Pen Cleaner-Double-Sided Head",
+          "url": "https://www.kentfaith.com/SKU.1691_lens-cleaning-pen-double-sided-carbon-head-kamp-f-concept-with-kamp-f-color-box",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "the Lens cleaning pen is made of plastic material, durable, not easy to break, with good handle for your comfortable grip, easy to clean."
+        }
+      ]
+    },
+    {
+      "asin": "B0C5HSCS8J",
+      "product_name": "Slow Feeder Bowl",
+      "verified_product_title": "MateeyLife 2-Pack Slow Feeder Dog Bowls, 2 Cups, Dog Puzzle Feeder Bowl",
+      "posts": [
+        {
+          "title": "Slow Feeder Bowl for Apartments: Judging Noise Level Honestly",
+          "url": "https://www.honesttrove.com/2026/11/slow-feeder-bowl-for-apartments-judging.html",
+          "published": "2026-11-24T23:22:33.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Slow Feeder Dog Bowls Small Breed: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/slow-feeder-dog-bowls-small-breed",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Top Selling Slow Feeder Dog Bowls Small Breed ## DR CATCH Dog Puzzle,Dogs Food Toys for IQ Training & Mental Enrichment,Dog Treat Puzzle(Blue) Analyze ASINShop on Amazon 3 MateeyLife 2-Pack Slow Feeder Dog Bowls, 2 Cups, Dog Puzzle Feeder Bowl | Food-contact safe, dishwasher safe, non-slip base, maze design, for fast eaters, for dogs and cats, daily mealtimes B0C5HSCS8J $8.59 ★4.6 (9.5K) MateeyLife 2-Pack Slow Feed"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Dog Slow Feeder Insert: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/dog-slow-feeder-insert",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Best Selling Dog Slow Feeder Insert: See Top Product Rankings by Sales Volume & Market Trends ## Top Selling Dog Slow Feeder Insert 4 MateeyLife 2-Pack Slow Feeder Dog Bowls, 2 Cups, Dog Puzzle Feeder Bowl | Food-contact safe, dishwasher safe, non-slip base, maze design, for fast eaters, for dogs and cats, daily mealtimes B0C5HSCS8J $8.99 ★4.6 (9.6K) MateeyLife 2-Pack Slow Feeder Dog Bowls, 2 Cups, Dog Puzzle Feede"
+        },
+        {
+          "domain": "www.comstock-interactivedata.com",
+          "title": "12 Best Slow Feeder Dog Bowls for Fast Eaters (December 2026) Complete Reviews",
+          "url": "https://www.comstock-interactivedata.com/best-slow-feeder-dog-bowls-for-fast-eaters",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 2. MateeyLife 2-Pack Slow Feeder Bowls, 2 Cups Two 2-cup bowls per pack Maze and ridge pattern 7.87 x 7.87 x 1.57 inches Food-safe polypropylene Check Price on Amazon #### Pros - Two bowls per pack - so one can be washed while the other is in use - Widened non-slip base holds on tile - wood and hardwood floors - Effective at roughly doubling mealtime for beagles and other gulpers - Handles dry - wet and raw food - "
+        },
+        {
+          "domain": "petorixmarket.myshopify.com",
+          "title": "Top 6 Best Dog Slow Feeder Bowl For 2026 – Petorix Market",
+          "url": "https://petorixmarket.myshopify.com/blogs/pet/best-dog-slow-feeder-bowl",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Quick Summary The LE TAUCI Ceramic Slow Feeder Dog Bowl is my best overall recommendation for everyday feeding. MateeyLife offers a practical two-bowl package, while the stainless steel slow feeder is an appealing option for owners who prioritize material quality. Dogs needing additional mental stimulation may benefit from an interactive puzzle feeder. [...] # Top Product List - LE TAUCI Ceramic Slow Feeder Dog Bow"
+        },
+        {
+          "domain": "superbpetfeeder.webflow.io",
+          "title": "Top 4 best dog slow feeder bowl for 2026 | Blog",
+          "url": "https://superbpetfeeder.webflow.io/posts/best-dog-slow-feeder-bowl",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 4 best dog slow feeder bowl for 2026 ## MateeyLife 2-Pack Slow Feeder Dog Bowls #### Short Description The MateeyLife set includes two maze-style slow feeder bowls. It is an exact category match and stands out for households with two dogs, owners who want a spare bowl, or anyone who prefers rotating bowls between meals and dishwasher cycles. Each bowl holds approximately two cups, making the set better suited t"
+        },
+        {
+          "domain": "petorixmarket.myshopify.com",
+          "title": "Top 6 Best Dog Food Slow Feeder For 2026 – Petorix Market",
+          "url": "https://petorixmarket.myshopify.com/blogs/pet/best-dog-food-slow-feeder",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Quick Summary The MateeyLife 2-Pack Slow Feeder Dog Bowls 2-Cup Maze is my best overall choice for everyday feeding. LE TAUCI offers an attractive ceramic alternative, while the stainless steel slow feeder is worth considering for owners who prioritize material durability. Dogs that need additional mental stimulation may benefit from an interactive puzzle feeder. [...] # TOP 6 BEST DOG FOOD SLOW FEEDER FOR 2026 ## "
+        },
+        {
+          "domain": "weewag.com",
+          "title": "MateeyLife Slow Feeder Dog Bowls 2PCS, Anti-Choking Puzzle Dog Food Bo – Weewag",
+          "url": "https://weewag.com/products/mateeylife-slow-feeder-dog-bowls-2pcs-anti-choking-puzzle-dog-food-bowls-anti-slip-interactive-feeding-slow-down-eating-bloat-stop-maze-dishes-for-medium-breeds",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Skip to product information 1 / of 8 MateeyLife # MateeyLife Slow Feeder Dog Bowls 2PCS, Anti-Choking Puzzle Dog Food Bowls, Anti-Slip Interactive Feeding Slow Down Eating, Bloat Stop Maze Dishes for Medium Breeds ## MateeyLife Slow Feeder Dog Bowls 2PCS, Anti-Choking Puzzle Dog Food Bowls, Anti-Slip Interactive Feeding Slow Down Eating, Bloat Stop Maze Dishes for Medium Breeds No reviews SKU:B0C5HSCS8J Regular price"
+        }
+      ]
+    },
+    {
+      "asin": "B0CC85MCC6",
+      "product_name": "6 Everyday Electronics for Home Offices: Honest Comparisons, No Sponsored Picks",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "6 Everyday Electronics for Home Offices: Honest Comparisons, No Sponsored Picks",
+          "url": "https://www.honesttrove.com/2026/11/6-everyday-electronics-for-home-offices.html",
+          "published": "2026-11-06T03:47:14.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "redessvida.org",
+          "title": "Honest comparisons, side-by-side picks. - Redessvida",
+          "url": "https://redessvida.org/page/54",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Honest comparisons, side-by-side picks. - Redessvida Canon EOS 5D Mark III. ## Redessvida: Honest comparisons, side-by-side picks. We publish plain-language insights that help readers compare products and services without hype. This home section is the starting point for readers who want straightforward, decision-ready guidance across tech, privacy, and everyday gear. Our mission is to present reliable evaluat"
+        },
+        {
+          "domain": "techshelfguide.com",
+          "title": "Smart Home Electronics · TechShelf Guide | Electronics and everyday tech product comparisons",
+          "url": "https://techshelfguide.com/en/reviews/category/smart-home-electronics",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Smart Home Electronics · TechShelf Guide | Electronics and everyday tech product comparisons"
+        },
+        {
+          "domain": "vzalcoinconline.com",
+          "title": "V. Zalco, Inc. — Consumer Electronics Retailer & Distributor | Brooklyn, NY",
+          "url": "https://vzalcoinconline.com",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Quality consumer electronics, backed by real support. What We Carry ## Eight categories of consumer electronics. From living-room televisions to professional stage equipment. Browse the categories below, then reach out with the brand, model or specification you're looking for. Flat-screen television in a modern living room ### TVs & Video Televisions, displays and video equipment for home and commercial use. Compac"
+        },
+        {
+          "domain": "www.hostingranker.com",
+          "title": "Best VPN 2026: 6 Picks, Prices & Honest Comparisons | HostingRanker",
+          "url": "https://www.hostingranker.com/best-vpn",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best VPN in 2026: 6 Picks for Different Needs ## NordVPN: our everyday paid starting point NordVPN is the first paid service we would investigate for a conventional phone-and-laptop setup within this shortlist. The reason is the combination of mainstream app coverage, a ten-connection allowance and the ability to examine our own dated Windows observations. That is a practical recommendation, not a declaration that "
+        },
+        {
+          "domain": "www.electronicsweekly.com",
+          "title": "Sponsored Content: Farnell element14 is the Development Distributor | Electronics Weekly",
+          "url": "https://www.electronicsweekly.com/sponsored-content-farnell-element14-development-distributor",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# What benefits does this create for your customers? We are the largest manufacturer and supplier of the Raspberry Pi, an official manufacturer for Beagleboard.org and exclusive manufacturer of the BBC Micro:bit – and in addition we develop and manufacture our own range of tools and accessories that help makers turn their dreams into reality, and support them through our element14 community. [...] Research & Design: "
+        },
+        {
+          "domain": "addressschool.com",
+          "title": "Rangs Electronic Shop, Dhaka - Electronics Manufacturer",
+          "url": "https://addressschool.com/company/1351195/rangs-electronic-shop",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Rangs Electronic Shop, Dhaka - Electronics Manufacturer"
+        },
+        {
+          "domain": "www.addressschool.com",
+          "title": "Rangs Electronic Shop, Dhaka - Electronics Manufacturer",
+          "url": "https://www.addressschool.com/company/1351195/rangs-electronic-shop",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Rangs Electronic Shop, Dhaka - Electronics Manufacturer 1/2 GP-Cha, TB Gate, Mohakhali, Dhaka - 1212, BD. Welcome to AddressSchool.com, your ultimate online platform for connecting businesses from around the globe. Our mission is to empower businesses by fostering connectivity, collaboration, and seamless exchanges, enabling them to thrive in today’s dynamic market.At AddressSchool.com, we’ve crafted a compreh"
+        },
+        {
+          "domain": "www.facebook.com",
+          "title": "The Cornea Impression on Facebook: \"INEOS Grenadier gets an official UAE home – with BMW AGMC . British 4×4 manufacturer INEOS Automotiv…\"",
+          "url": "https://www.facebook.com/thecorneaimpression/posts/ineos-grenadier-gets-an-official-uae-home-with-bmw-agmc-british-4-4-manufacturer/1430861591939639",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: The Cornea Impression on Facebook: \"INEOS Grenadier gets an official UAE home – with BMW AGMC . British 4×4 manufacturer INEOS Automotiv…\""
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
