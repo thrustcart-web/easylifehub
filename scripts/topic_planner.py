@@ -296,11 +296,11 @@ _COLOR_VARIANT_NAMES = (
     "pop pink", "charcoal", "frost",
 )
 _COLOR_VARIANT_RE = re.compile(
-    r"\\s*\\((?:" + "|".join(re.escape(x) for x in sorted(_COLOR_VARIANT_NAMES, key=len, reverse=True)) + r")\\)\\s*",
+    r"\s*\((?:" + "|".join(re.escape(x) for x in sorted(_COLOR_VARIANT_NAMES, key=len, reverse=True)) + r")\)\s*",
     re.I,
 )
 _COLOR_SUFFIX_RE = re.compile(
-    r"\\s*[-,/|]\\s*(?:" + "|".join(re.escape(x) for x in sorted(_COLOR_VARIANT_NAMES, key=len, reverse=True)) + r")\\s*$",
+    r"\s*[-,/|]\s*(?:" + "|".join(re.escape(x) for x in sorted(_COLOR_VARIANT_NAMES, key=len, reverse=True)) + r")\s*$",
     re.I,
 )
 
