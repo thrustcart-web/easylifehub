@@ -3710,6 +3710,198 @@ function repairMissingAmazonAffiliateLinksFromVerifiedManifest() {
 
 
 /**
+ * Add a second, distinct Amazon product link to a comparison article that
+ * already contains its first product link. This is deliberately separate
+ * from the primary repair routine, which skips any article that is already
+ * linked. The secondary manifest must reference an existing comparison ASIN.
+ */
+function addSecondaryAmazonProductLinksFromVerifiedManifest() {
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(5000)) {
+    throw new Error('Secondary affiliate repair skipped: another execution is running.');
+  }
+
+  var summary = {
+    blogPostsScanned: 0,
+    secondaryManifestEntries: 0,
+    updated: 0,
+    alreadyLinked: 0,
+    skippedNoExactArticle: 0,
+    skippedIdentityOrStock: 0,
+    skippedMissingComparisonLink: 0,
+    skippedDuplicateAsin: 0,
+    errors: 0
+  };
+
+  try {
+    var repo = String(cfg('GITHUB_REPO', 'thrustcart-web/easylifehub')).trim();
+    var manifestUrl = 'https://raw.githubusercontent.com/' + repo +
+      '/main/content/affiliate-repair/live-repair-manifest.json';
+    var response = UrlFetchApp.fetch(manifestUrl, { muteHttpExceptions: true });
+    var httpCode = response.getResponseCode();
+    if (httpCode < 200 || httpCode >= 300) {
+      throw new Error('Could not read secondary repair manifest. HTTP ' + httpCode);
+    }
+
+    var manifest = JSON.parse(response.getContentText());
+    var products = manifest && manifest.secondary_products;
+    if (!manifest || manifest.version !== 1 || !Array.isArray(products)) {
+      throw new Error('Secondary affiliate repair manifest has an invalid structure.');
+    }
+
+    var posts = listBlogPostsByStatus_('LIVE')
+      .concat(listBlogPostsByStatus_('SCHEDULED'))
+      .concat(listBlogPostsByStatus_('DRAFT'));
+    summary.blogPostsScanned = posts.length;
+    summary.secondaryManifestEntries = products.length;
+
+    // Map every ASIN currently linked anywhere on the blog to its post ID.
+    var linkedAsinPost = {};
+    posts.forEach(function(post) {
+      String(post.content || '').replace(/<a\\b([^>]*)>/gi, function(tag, attrs) {
+        var linkedAsin = amazonLinkAsin_(attrs);
+        if (linkedAsin) linkedAsinPost[linkedAsin] = String(post.id || '');
+        return tag;
+      });
+    });
+
+    products.forEach(function(product) {
+      var asin = String(product && product.asin || '').trim().toUpperCase();
+      var targetKey = normalizedArticleTitleKey_(product && product.post_title || '');
+      if (!targetKey || !/^[A-Z0-9]{10}$/.test(asin)) {
+        summary.skippedIdentityOrStock++;
+        Logger.log('SECONDARY AFFILIATE REPAIR SKIPPED: invalid manifest row for ASIN ' + asin);
+        return;
+      }
+
+      var matches = posts.filter(function(post) {
+        return normalizedArticleTitleKey_(post.title || '') === targetKey;
+      });
+      if (!matches.length && targetKey.length >= 45) {
+        var prefixMatches = posts.filter(function(post) {
+          return normalizedArticleTitleKey_(post.title || '').indexOf(targetKey) === 0;
+        });
+        if (prefixMatches.length === 1) matches = prefixMatches;
+      }
+      if (matches.length !== 1) {
+        summary.skippedNoExactArticle++;
+        Logger.log('SECONDARY AFFILIATE TARGET NOT FOUND OR AMBIGUOUS: ' + product.post_title);
+        return;
+      }
+
+      var post = matches[0];
+      var before = String(post.content || '');
+      var existingAsin = String(product.existing_comparison_asin || '').trim().toUpperCase();
+      var hasComparisonLink = false;
+      before.replace(/<a\\b([^>]*)>/gi, function(tag, attrs) {
+        if (amazonLinkAsin_(attrs) === existingAsin && existingAsin) hasComparisonLink = true;
+        return tag;
+      });
+      if (!hasComparisonLink) {
+        summary.skippedMissingComparisonLink++;
+        Logger.log('SECONDARY AFFILIATE REPAIR SKIPPED: primary comparison product link missing | ' + post.title);
+        return;
+      }
+
+      if (linkedAsinPost[asin]) {
+        if (linkedAsinPost[asin] === String(post.id || '')) {
+          summary.alreadyLinked++;
+          Logger.log('SECONDARY AFFILIATE PRODUCT ALREADY LINKED: ' + post.title + ' | ASIN=' + asin);
+        } else {
+          summary.skippedDuplicateAsin++;
+          Logger.log('SECONDARY AFFILIATE REPAIR SKIPPED: ASIN already used in another post | ' + asin);
+        }
+        return;
+      }
+
+      if (/https?:\\/\\/(?:www\\.)?amazon\\.com\\/s(?:\\/|\\?)/i.test(before)) {
+        summary.errors++;
+        Logger.log('SECONDARY AFFILIATE REPAIR BLOCKED: Amazon search URL still exists in ' + post.title);
+        return;
+      }
+
+      var verifiedTitle = normalizedArticleTitleKey_(product.verified_product_title || '');
+      var observedTitle = normalizedArticleTitleKey_(product.observed_amazon_title || '');
+      var item = {
+        asin: asin,
+        asin_verified: true,
+        manual_verified: product.manual_verified === true,
+        stock_source: product.stock_source,
+        availability_type: product.availability_type,
+        stock_checked_at: Number(product.stock_checked_at || 0),
+        url: 'https://www.amazon.com/dp/' + asin + '?tag=hotr0e-20'
+      };
+      var requiredPhrase = normalizedArticleTitleKey_(product.required_phrase || '');
+      var searchablePost = normalizedArticleTitleKey_(String(post.title || '') + ' ' + before);
+      var articleMatchesProduct = !!requiredPhrase && searchablePost.indexOf(requiredPhrase) !== -1;
+      var identityOk = String(product.identity_mode || '') === 'exact_title' &&
+        !!verifiedTitle && verifiedTitle === observedTitle;
+
+      if (!identityOk || !articleMatchesProduct ||
+          !productItemStockReady_(item) ||
+          !amazonAffiliateUrlReady_(item.url, item)) {
+        summary.skippedIdentityOrStock++;
+        Logger.log('SECONDARY AFFILIATE REPAIR SKIPPED: identity/article/stock check failed | ' +
+          post.title + ' | ASIN=' + asin);
+        return;
+      }
+
+      var anchor = '<a class="amazon-cta" data-owner="renderer" href="' + item.url +
+        '" rel="nofollow sponsored noopener" target="_blank">View Tote Bag on Amazon</a>';
+      var ctaGroup = '<div class="amazon-cta-group">' +
+        '<div class="amazon-cta-wrap" style="text-align:center;margin:28px 0;">' +
+        anchor + '</div></div>';
+
+      var finalHeading = /<h2\\b[^>]*>\\s*(?:Final Thoughts|Final Verdict|Conclusion|The Verdict|Bottom Line)\\s*<\\/h2\\s*>/i;
+      var after;
+      if (finalHeading.test(before)) {
+        after = before.replace(finalHeading, ctaGroup + '$&');
+      } else {
+        after = before + ctaGroup;
+      }
+      after = ensureAffiliateDisclosures_(after);
+
+      if (amazonLinkAsin_(after.match(/<a\\b([^>]*)>/i) ? after.match(/<a\\b([^>]*)>/i)[1] : '') === asin) {
+        // The first article link is expected to be the existing comparison item;
+        // validate the new ASIN separately below instead of relying on anchor order.
+      }
+      var added = false;
+      after.replace(/<a\\b([^>]*)>/gi, function(tag, attrs) {
+        if (amazonLinkAsin_(attrs) === asin) added = true;
+        return tag;
+      });
+      if (!added || /https?:\\/\\/(?:www\\.)?amazon\\.com\\/s(?:\\/|\\?)/i.test(after)) {
+        summary.errors++;
+        Logger.log('SECONDARY AFFILIATE VALIDATION FAILED: ' + post.title);
+        return;
+      }
+
+      try {
+        bloggerCall_('PATCH', '/blogs/' + cfg('BLOG_ID') + '/posts/' + post.id, {
+          content: after
+        });
+        post.content = after;
+        linkedAsinPost[asin] = String(post.id || '');
+        summary.updated++;
+        Logger.log('SECONDARY AFFILIATE PRODUCT LINK RESTORED: ' + post.title +
+          ' | ASIN=' + asin + ' | existing comparison ASIN=' + existingAsin);
+        Utilities.sleep(250);
+      } catch (err) {
+        summary.errors++;
+        Logger.log('SECONDARY AFFILIATE REPAIR ERROR: ' + post.title + ' | ' + err);
+      }
+    });
+
+    Logger.log('SECONDARY VERIFIED AFFILIATE REPAIR FINISHED: ' + JSON.stringify(summary));
+    return summary;
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+
+
+/**
  * Read-only, fresh Blogger audit of posts that do not yet contain a specific
  * tracked Amazon product page. This does not modify Blogger.
  */
