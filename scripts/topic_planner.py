@@ -286,6 +286,37 @@ def _title_key(value: str) -> str:
     return " ".join(re.findall(r"[a-z0-9]+", str(value or "").lower()))
 
 
+
+
+_COLOR_VARIANT_NAMES = (
+    "black", "white", "gray", "grey", "silver", "gold", "rose gold",
+    "blush", "stone", "pink", "blue", "navy", "red", "green", "sage",
+    "purple", "lavender", "lilac", "beige", "cream", "ivory", "tan",
+    "brown", "clear", "transparent", "starlight", "sea foam", "seafoam",
+    "pop pink", "charcoal", "frost",
+)
+_COLOR_VARIANT_RE = re.compile(
+    r"\\s*\\((?:" + "|".join(re.escape(x) for x in sorted(_COLOR_VARIANT_NAMES, key=len, reverse=True)) + r")\\)\\s*",
+    re.I,
+)
+_COLOR_SUFFIX_RE = re.compile(
+    r"\\s*[-,/|]\\s*(?:" + "|".join(re.escape(x) for x in sorted(_COLOR_VARIANT_NAMES, key=len, reverse=True)) + r")\\s*$",
+    re.I,
+)
+
+
+def _product_family_key(value: str) -> str:
+    """Normalize color-only variants to one product-family key.
+
+    Only explicit color descriptors in parentheses or terminal color suffixes
+    are removed. Model, size, generation, and other identifying text is kept.
+    """
+    text = str(value or "").strip()
+    text = _COLOR_VARIANT_RE.sub(" ", text)
+    text = _COLOR_SUFFIX_RE.sub("", text)
+    return _title_key(text)
+
+
 def _make_slug(template: str, identity: str, head: str) -> str:
     return f"{slugify(template + '-' + head, 58)}-{stable_id(identity.lower())}"
 
@@ -825,10 +856,15 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
     # regenerated through a different headline pattern.
     seen_asins: set[str] = set()
     seen_keyword_keys: set[str] = set()
+    seen_product_family_keys: set[str] = set()
     for generated in state.get("generated", []):
-        keyword_key = _title_key(generated.get("keyword") or "")
+        keyword = generated.get("keyword") or ""
+        keyword_key = _title_key(keyword)
+        family_key = _product_family_key(keyword)
         if keyword_key:
             seen_keyword_keys.add(keyword_key)
+        if family_key:
+            seen_product_family_keys.add(family_key)
     for queued_meta in queue_dir.glob("*.json"):
         if queued_meta.name in {"index.json", "product-audit.json"}:
             continue
@@ -836,13 +872,22 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
             queued = json.loads(queued_meta.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             continue
-        keyword_key = _title_key(queued.get("keyword") or "")
+        keyword = queued.get("keyword") or ""
+        keyword_key = _title_key(keyword)
+        family_key = _product_family_key(keyword)
         if keyword_key:
             seen_keyword_keys.add(keyword_key)
+        if family_key:
+            seen_product_family_keys.add(family_key)
         for item in queued.get("items") or []:
-            asin = str(item.get("asin") or "").strip().upper() if isinstance(item, dict) else ""
+            if not isinstance(item, dict):
+                continue
+            asin = str(item.get("asin") or "").strip().upper()
+            item_family_key = _product_family_key(item.get("name") or item.get("display_name") or "")
             if re.fullmatch(r"[A-Z0-9]{10}", asin):
                 seen_asins.add(asin)
+            if item_family_key:
+                seen_product_family_keys.add(item_family_key)
     recent_families = [g.get("family") for g in state.get("generated", [])[-3:]]
 
     products = load_products()
@@ -870,6 +915,7 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
         if _cooled(p["name"], used, cooldown)
         and str(p.get("asin") or "").strip().upper() not in seen_asins
         and _title_key(p.get("name") or "") not in seen_keyword_keys
+        and _product_family_key(p.get("name") or "") not in seen_product_family_keys
     ]
     if require_explicit_rate and eligible_products and not fresh_products:
         log.info("No unused non-manual catalogue products currently meet the price and commission rules; continuing with eligible keyword topics.")
@@ -926,6 +972,9 @@ def next_topics(state: dict | None = None, count: int = 3) -> list[dict]:
             if product_asin:
                 seen_asins.add(product_asin)
             seen_keyword_keys.add(_title_key(topic.get("keyword") or ""))
+            family_key = _product_family_key(topic.get("keyword") or "")
+            if family_key:
+                seen_product_family_keys.add(family_key)
             topic = decorate_topic(topic)
             topics.append(topic)
             seen_titles.add(topic["title"].strip().lower())
@@ -1112,6 +1161,17 @@ def manual_product_topics(state: dict | None = None, count: int = 6) -> list[dic
         if str(title).strip()
     )
 
+    seen_product_family_keys = {
+        _product_family_key(row.get("keyword") or "")
+        for row in state.get("generated", [])
+        if isinstance(row, dict) and _product_family_key(row.get("keyword") or "")
+    }
+    seen_product_family_keys.update(
+        _product_family_key(title)
+        for title in state.get("blogger_titles", [])
+        if _product_family_key(title)
+    )
+
     reserved_asins, reserved_parents = _load_product_registry()
     queue_dir = ROOT / "content" / "queue"
     for meta_path in queue_dir.glob("*.json"):
@@ -1123,6 +1183,15 @@ def manual_product_topics(state: dict | None = None, count: int = 6) -> list[dic
             continue
         if meta.get("title"):
             seen_titles.add(str(meta["title"]).strip().lower())
+        keyword = meta.get("keyword") or ""
+        family_key = _product_family_key(keyword)
+        if family_key:
+            seen_product_family_keys.add(family_key)
+        for item in meta.get("items") or []:
+            if isinstance(item, dict):
+                item_family_key = _product_family_key(item.get("name") or item.get("display_name") or "")
+                if item_family_key:
+                    seen_product_family_keys.add(item_family_key)
 
     seen_title_keys = {_title_key(title) for title in seen_titles if _title_key(title)}
     for title in used_titles:
@@ -1144,6 +1213,10 @@ def manual_product_topics(state: dict | None = None, count: int = 6) -> list[dic
     for product in products:
         asin = str(product["asin"]).upper()
         parent_asin = str(product.get("parent_asin") or asin).upper()
+        product_family_key = _product_family_key(product.get("name") or "")
+        if product_family_key and product_family_key in seen_product_family_keys:
+            log.info("Manual catalogue color/model variant already covered; skipping %s", product["name"])
+            continue
         if asin in reserved_asins or parent_asin in reserved_parents:
             log.info("Manual catalogue item already reserved; skipping %s | ASIN=%s",
                      product["name"], asin)
@@ -1179,6 +1252,8 @@ def manual_product_topics(state: dict | None = None, count: int = 6) -> list[dic
         })
         seen_titles.add(title.strip().lower())
         seen_title_keys.add(title_key)
+        if product_family_key:
+            seen_product_family_keys.add(product_family_key)
         topics[-1] = decorate_topic(topics[-1])
         reserved_asins.add(asin)
         reserved_parents.add(parent_asin)
