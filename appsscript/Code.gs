@@ -4312,3 +4312,177 @@ function auditDermaflashDermaporePosts() {
   Logger.log('DERMAPORE AUDIT COMPLETE. READ ONLY; no Blogger posts were modified.');
   return { postCount: rows.length, posts: rows, pairwiseSimilarity: pairs };
 }
+
+/**
+ * Phase 1: consolidate the four published DERMAPORE+ color-variant reviews
+ * into the earliest published URL. Preserves the existing StockCake CC0 hero
+ * image and both exact Amazon ASIN links. No other post is deleted in this phase.
+ */
+function prepareDermaporeConsolidation() {
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(5000)) throw new Error('DERMAPORE consolidation skipped: another execution is running.');
+  try {
+    var keeperId = '8403843030257225291';
+    var duplicateIds = [
+      '2105952655857105063',
+      '784481220484448922',
+      '4650038144031329812'
+    ];
+    var expectedIds = [keeperId].concat(duplicateIds);
+    var posts = listBlogPostsByStatus_('LIVE')
+      .concat(listBlogPostsByStatus_('SCHEDULED'))
+      .concat(listBlogPostsByStatus_('DRAFT'));
+    var byId = {};
+    posts.forEach(function(post) { byId[String(post.id)] = post; });
+
+    expectedIds.forEach(function(id) {
+      if (!byId[id]) {
+        throw new Error('Expected DERMAPORE Blogger post not found or no longer available: ' + id +
+          '. No post was changed.');
+      }
+    });
+    duplicateIds.forEach(function(id) {
+      if (String(byId[id]._easyLifeStatus || '').toUpperCase() !== 'LIVE') {
+        throw new Error('Expected source article is not LIVE: ' + id + '. No post was changed.');
+      }
+    });
+    if (String(byId[keeperId]._easyLifeStatus || '').toUpperCase() !== 'LIVE') {
+      throw new Error('Keeper article is not LIVE. No post was changed.');
+    }
+
+    var keeper = byId[keeperId];
+    var original = String(keeper.content || '');
+    var heroMatch = original.match(/<figure\b[^>]*>[\s\S]*?<\/figure\s*>/i);
+    if (!heroMatch ||
+        !/data-image-rights=["']StockCake CC0["']/i.test(heroMatch[0]) ||
+        !/src=["']https:\/\/images\.stockcake\.com\//i.test(heroMatch[0]) ||
+        /<a\b/i.test(heroMatch[0])) {
+      throw new Error('The keeper article does not contain the expected direct, unlinked StockCake CC0 hero image. No post was changed.');
+    }
+
+    var title = 'DERMAFLASH DERMAPORE+ Review: Features, Limits & Stone vs. Blush';
+    var body = [
+      '<p>DERMAFLASH DERMAPORE+ is a rechargeable skincare device designed to combine ultrasonic pore extraction with a separate mode for applying skincare products. The Stone and Blush listings represent color choices within the same DERMAPORE+ product line, so the practical buying decision is about the device and its use rather than expecting a different treatment from each finish.</p>',
+      '<p>This is a specification-led buying review, not a claim of hands-on testing. It focuses on what the device is designed to do, what is included, where its limits matter, and what to check before choosing Stone or Blush.</p>',
+      '<p><em>As an Amazon Associate I earn from qualifying purchases.</em></p>',
+      '<h2>What DERMAPORE+ is designed to do</h2>',
+      '<p>DERMAPORE+ combines ultrasonic vibration with the manufacturer’s ionic technology. Its curved stainless-steel spatula is intended to glide over wet skin and help loosen surface buildup such as oil, dirt, and debris around congested pores. A separate Infuse mode is designed for use with skincare products after cleansing.</p>',
+      '<p>The manufacturer describes the device as operating at 35 kHz and positions it as a home-care tool for pore cleansing and skincare infusion. Those are manufacturer specifications and claims; they should not be read as a guarantee that every user will see the same cosmetic result.</p>',
+      '<h2>How the two modes differ</h2>',
+      '<h3>Extract mode</h3>',
+      '<p>Extract mode is intended for areas where pores become congested, such as the nose, chin, and forehead. The brand instructs users to prepare the skin with PREP MIST and keep the skin wet throughout the treatment. The curved spatula is then glided gently over the skin rather than pressed or scraped aggressively. The device is not a substitute for professional extraction or medical treatment for acne.</p>',
+      '<h3>Infuse mode</h3>',
+      '<p>Infuse mode is intended to be used with a serum, moisturizer, or mask. The flat side of the spatula is placed against the skin while the user maintains contact with the device contact strip, following the current manufacturer instructions. This is a skincare-application feature, not proof that a product will penetrate to a particular depth or produce a medical benefit.</p>',
+      '<h2>Stone vs. Blush: what actually changes?</h2>',
+      '<p>Stone and Blush are two color variants of DERMAPORE+. The manufacturer presents multiple colors under the same product family, and the device purpose and two-mode design are shared. There is no substantiated reason to expect the Stone finish to extract pores more effectively than Blush, or vice versa. Choose the color you prefer, then confirm that the Amazon listing matches the finish and kit you intend to buy.</p>',
+      '<p>The two tracked product links below are kept separate because the color variants have different Amazon product identifiers. Check the listing title and selected finish before placing an order.</p>',
+      '<div class="amazon-cta-group"><div class="amazon-cta-wrap" style="text-align:center;margin:24px 0;"><a class="amazon-cta" data-owner="renderer" href="https://www.amazon.com/dp/B0CDF3MQKG?tag=hotr0e-20" target="_blank" rel="nofollow sponsored noopener" style="display:inline-block;background-color:#2e8b27;color:#ffffff;padding:14px 32px;font-size:16px;font-weight:bold;text-decoration:none;border-radius:6px;">View Stone on Amazon</a></div><div class="amazon-cta-wrap" style="text-align:center;margin:24px 0;"><a class="amazon-cta" data-owner="renderer" href="https://www.amazon.com/dp/B0CDF3T3JS?tag=hotr0e-20" target="_blank" rel="nofollow sponsored noopener" style="display:inline-block;background-color:#2e8b27;color:#ffffff;padding:14px 32px;font-size:16px;font-weight:bold;text-decoration:none;border-radius:6px;">View Blush on Amazon</a></div></div>',
+      '<h2>What to check in the box</h2>',
+      '<p>The manufacturer lists the DERMAPORE+ device, a 0.5 fl oz PREP MIST, and a USB charging cable as the standard set contents. Confirm the exact contents of the seller listing before buying, especially if the offer is a bundle, a replacement device, or a marketplace listing that may not match the standard kit.</p>',
+      '<p>Also check the charging instructions and included accessories. The brand gives a charging time of at least 90 minutes and describes a pulsing white light while charging and a steady white light when fully charged. Follow the instructions supplied with the specific unit rather than relying on a third-party listing alone.</p>',
+      '<h2>Important use limits and safety checks</h2>',
+      '<p>The manufacturer advises keeping the skin wet during Extract mode and using gentle gliding movements. Do not use the device on active or inflamed acne, open blemishes, or skin that is irritated or healing. Avoid pressing the spatula into the skin; more pressure is not a shortcut to better results.</p>',
+      '<p>The manufacturer also gives additional cautions for people who are pregnant or nursing, have a heart condition or serious allergies, or use a pacemaker or another electrical medical device. Review the current instructions and ask a qualified healthcare professional before use when any of these cautions may apply. Stop using the device if it causes persistent discomfort or irritation.</p>',
+      '<h2>Who may find it useful?</h2>',
+      '<p>DERMAPORE+ may suit someone who wants a rechargeable at-home tool with both a pore-cleansing mode and a separate mode for using skincare products. It may be less suitable for someone expecting it to treat acne, replace a professional facial, remove deep or stubborn congestion in one session, or deliver guaranteed changes in pore appearance.</p>',
+      '<h2>Limitations to keep in mind</h2>',
+      '<p>The device requires a wet-skin routine and careful technique. PREP MIST is part of the manufacturer’s recommended extraction process, so consider whether you are comfortable keeping the skin wet and replenishing the mist during use. Results are cosmetic and can vary with skin condition, technique, and routine.</p>',
+      '<p>It is also worth separating the device’s two functions from broader marketing language. The Extract mode is for loosening and removing surface debris; the Infuse mode is for working with skincare products. Neither function should be treated as a treatment for acne, a medical condition, or a replacement for advice from a dermatologist.</p>',
+      '<h2>Is DERMAPORE+ worth considering?</h2>',
+      '<p>DERMAPORE+ is worth considering when the two-mode design fits a routine you will actually follow and you understand the wet-skin requirement and use restrictions. The color choice between Stone and Blush is mainly a finish preference, not a performance decision. Compare the exact kit contents and seller listing, then choose the tracked color-specific product link that matches your preference.</p>',
+      '<p>For anyone with active skin irritation, inflamed acne, an implanted electrical medical device, or another condition covered by the manufacturer cautions, it is better to resolve the safety question with a qualified professional before buying.</p>',
+      '<p class="disclosure affiliate-link-disclosure" role="note" style="font-size:13px;line-height:1.5;color:#4a525e;background-color:#f6f8fa;border-left:3px solid #2e8b27;padding:8px 11px;margin:18px 0 8px;">Disclosure: This article contains affiliate links. We may earn a commission if you purchase through these links, at no additional cost to you.</p>',
+      '<div class="amazon-cta-group"><div class="amazon-cta-wrap" style="text-align:center;margin:24px 0;"><a class="amazon-cta" data-owner="renderer" href="https://www.amazon.com/dp/B0CDF3MQKG?tag=hotr0e-20" target="_blank" rel="nofollow sponsored noopener" style="display:inline-block;background-color:#2e8b27;color:#ffffff;padding:14px 32px;font-size:16px;font-weight:bold;text-decoration:none;border-radius:6px;">View Stone on Amazon</a></div><div class="amazon-cta-wrap" style="text-align:center;margin:24px 0;"><a class="amazon-cta" data-owner="renderer" href="https://www.amazon.com/dp/B0CDF3T3JS?tag=hotr0e-20" target="_blank" rel="nofollow sponsored noopener" style="display:inline-block;background-color:#2e8b27;color:#ffffff;padding:14px 32px;font-size:16px;font-weight:bold;text-decoration:none;border-radius:6px;">View Blush on Amazon</a></div></div>'
+    ].join('\n');
+
+    var labels = (keeper.labels || []).filter(Boolean);
+    ['Reviews', 'Beauty & Skincare', 'Beauty Devices'].forEach(function(label) {
+      if (labels.indexOf(label) === -1) labels.push(label);
+    });
+    var canonicalHtml = heroMatch[0] + '\n' + body;
+    updatePost_(keeperId, title, canonicalHtml, labels);
+
+    var state = {
+      stage: 'PRIMARY_UPDATED_REDIRECTS_PENDING',
+      keeperPostId: keeperId,
+      keeperTitle: title,
+      keeperPath: '/2026/12/best-dermaflash-dermapore-ultrasonic-2.html',
+      duplicatePosts: [
+        { id: '2105952655857105063', title: String(byId['2105952655857105063'].title || ''),
+          path: '/2026/12/dermaflash-dermapore-ultrasonic-2-in-1.html' },
+        { id: '784481220484448922', title: String(byId['784481220484448922'].title || ''),
+          path: '/2026/12/is-dermaflash-dermapore-ultrasonic-2-in.html' },
+        { id: '4650038144031329812', title: String(byId['4650038144031329812'].title || ''),
+          path: '/2026/12/dermaflash-dermapore-ultrasonic-2-in-1_01860344314.html' }
+      ],
+      preparedAt: new Date().toISOString()
+    };
+    P.setProperty('DERMAPORE_CONSOLIDATION_STATE', JSON.stringify(state));
+
+    Logger.log('DERMAPORE CANONICAL ARTICLE UPDATED: ' + title);
+    Logger.log('KEEPER URL: https://www.honesttrove.com' + state.keeperPath);
+    state.duplicatePosts.forEach(function(row) {
+      Logger.log('301 REDIRECT TO ADD BEFORE DELETION: FROM ' + row.path +
+        ' TO ' + state.keeperPath + ' | source postId=' + row.id);
+    });
+    Logger.log('No source article was deleted. Add all three permanent Blogger custom redirects, then run deleteDermaporeDuplicatePostsAfterRedirects().');
+    return state;
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+/**
+ * Phase 2: run only AFTER all three permanent custom redirects have been
+ * saved in Blogger Settings. Deletes only the three audited source post IDs.
+ */
+function deleteDermaporeDuplicatePostsAfterRedirects() {
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(5000)) throw new Error('DERMAPORE deletion skipped: another execution is running.');
+  try {
+    var raw = P.getProperty('DERMAPORE_CONSOLIDATION_STATE') || '';
+    if (!raw) throw new Error('No prepared DERMAPORE consolidation found. Run prepareDermaporeConsolidation() first.');
+    var state = JSON.parse(raw);
+    if (state.stage !== 'PRIMARY_UPDATED_REDIRECTS_PENDING') {
+      throw new Error('Unexpected DERMAPORE consolidation stage: ' + state.stage);
+    }
+    if (!state.keeperPostId || !state.duplicatePosts || state.duplicatePosts.length !== 3) {
+      throw new Error('DERMAPORE consolidation state is incomplete. No source article was deleted.');
+    }
+    var live = listBlogPostsByStatus_('LIVE');
+    var byId = {};
+    live.forEach(function(post) { byId[String(post.id)] = post; });
+    if (!byId[String(state.keeperPostId)]) {
+      throw new Error('The canonical DERMAPORE article is not LIVE. No source article was deleted.');
+    }
+
+    var toDelete = [];
+    state.duplicatePosts.forEach(function(row) {
+      var post = byId[String(row.id)];
+      if (!post) {
+        Logger.log('Source article already absent; skipping postId=' + row.id);
+        return;
+      }
+      if (String(post.title || '') !== String(row.title || '')) {
+        throw new Error('Source article title changed since preparation: ' + row.id +
+          '. No source article was deleted.');
+      }
+      toDelete.push(post);
+    });
+
+    toDelete.forEach(function(post) {
+      bloggerCall_('DELETE', '/blogs/' + cfg('BLOG_ID') + '/posts/' + post.id);
+      Logger.log('DELETED AFTER REDIRECT PREPARATION: ' + post.id + ' | ' + post.title);
+      Utilities.sleep(350);
+    });
+    state.stage = 'COMPLETE';
+    state.completedAt = new Date().toISOString();
+    P.setProperty('DERMAPORE_CONSOLIDATION_STATE', JSON.stringify(state));
+    Logger.log('DERMAPORE CONSOLIDATION COMPLETE. Canonical post retained: ' + state.keeperPostId +
+      '; source posts deleted in this phase=' + toDelete.length +
+      '. Verify all three old URLs return permanent redirects to the canonical URL.');
+    return { keeperPostId: state.keeperPostId, deleted: toDelete.length, stage: state.stage };
+  } finally {
+    lock.releaseLock();
+  }
+}
