@@ -3847,8 +3847,9 @@ function addSecondaryAmazonProductLinksFromVerifiedManifest() {
         return;
       }
 
+      var ctaLabel = String(product.cta_label || 'View on Amazon').replace(/[<>]/g, '');
       var anchor = '<a class="amazon-cta" data-owner="renderer" href="' + item.url +
-        '" rel="nofollow sponsored noopener" target="_blank">View Tote Bag on Amazon</a>';
+        '" rel="nofollow sponsored noopener" target="_blank">' + ctaLabel + '</a>';
       var ctaGroup = '<div class="amazon-cta-group">' +
         '<div class="amazon-cta-wrap" style="text-align:center;margin:28px 0;">' +
         anchor + '</div></div>';
