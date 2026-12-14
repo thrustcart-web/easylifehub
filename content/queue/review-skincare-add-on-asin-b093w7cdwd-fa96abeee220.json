@@ -46,9 +46,9 @@
   "manual_title_resolution_required": true,
   "review_note": "The ASIN was supplied, but the exact product title has not yet been resolved. Do not publish until the product identity and article wording are corrected.",
   "hero_image": {
-    "rights": "Original Honest Trove artwork",
-    "license": "Original artwork",
-    "added_at": "2026-12-14T16:58:19Z"
+    "rights": "StockCake CC0",
+    "license": "CC0-1.0",
+    "added_at": "2026-12-14T17:36:18Z"
   },
   "products_audited_at": 1797185639,
   "stock_check_max_age_seconds": 86400
