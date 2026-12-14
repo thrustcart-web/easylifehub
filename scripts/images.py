@@ -1,9 +1,7 @@
-"""Rights-checked, no-attribution article hero images.
+"""CC0 no-attribution hero images from StockCake.
 
-Only CC0 and Public Domain files are accepted from Wikimedia Commons. Images
-are embedded from their original Wikimedia URLs (hotlinked); nothing is
-downloaded, re-uploaded, or linked to from the article. If no suitable file is
-found, use original locally generated SVG artwork.
+The original StockCake preview URL is embedded directly in article HTML.
+No image bytes are downloaded, stored or uploaded by the pipeline.
 """
 from __future__ import annotations
 
@@ -29,9 +27,7 @@ PALETTES = [
     ("#134e5e", "#71b280"),
 ]
 ACCEPTED_LICENSE_RE = re.compile(
-    r"^(?:CC0(?:\s+.*)?|Public\s+domain(?:\s+.*)?|"
-    r"Public\s+domain\s+mark(?:\s+.*)?|PDM(?:\s+.*)?|"
-    r"PD-[A-Z0-9-]+(?:\s+.*)?)$",
+    r"^(?:CC0(?:\s+.*)?|CC0-1\.0)$",
     re.IGNORECASE,
 )
 
@@ -66,88 +62,195 @@ def _meta_value(metadata: dict, key: str) -> str:
 
 
 def is_commercial_license_allowed(license_name: str) -> bool:
-    """Allow only CC0 and Public Domain files that require no attribution."""
+    """Accept only StockCake CC0-1.0, which permits commercial use without attribution."""
     value = re.sub(r"\s+", " ", html.unescape(str(license_name or ""))).strip()
-    if not value or re.search(r"\b(?:NC|NON.?COMMERCIAL|ND|NO.?DERIVATIVES)\b", value, re.I):
-        return False
     return bool(ACCEPTED_LICENSE_RE.fullmatch(value))
 
 
-def _search_commons(keyword: str) -> dict | None:
-    query = re.sub(r"\s+", " ", str(keyword or "")).strip()
-    if not query:
-        return None
-    params = {
-        "action": "query",
-        "generator": "search",
-        "gsrsearch": query,
-        "gsrnamespace": "6",
-        "gsrlimit": "12",
-        "prop": "imageinfo",
-        "iiprop": "url|size|mime|extmetadata",
-        "iiurlwidth": "1200",
-        "format": "json",
-    }
-    req = urlrequest.Request(
-        f"{COMMONS_API}?{urlparse.urlencode(params)}",
-        headers={
-            "Accept": "application/json",
-            "User-Agent": "HonestTrove/1.0 (https://www.honesttrove.com; editorial images)",
-        },
-    )
-    try:
-        with urlrequest.urlopen(req, timeout=30) as response:
-            data = json.loads(response.read().decode("utf-8"))
-    except (urlerror.HTTPError, urlerror.URLError, TimeoutError, json.JSONDecodeError) as exc:
-        log.warning("Wikimedia Commons lookup failed for '%s': %s", query, str(exc)[:160])
-        return None
+class StockCakeError(RuntimeError):
+    pass
 
-    pages = (data.get("query") or {}).get("pages") or {}
-    if isinstance(pages, list):
-        candidates = pages
-    elif isinstance(pages, dict):
-        candidates = list(pages.values())
-    else:
-        candidates = []
 
-    for page in candidates:
-        infos = page.get("imageinfo") or []
-        if not infos:
-            continue
-        info = infos[0]
-        mime = str(info.get("mime") or "").lower()
-        width = int(info.get("width") or 0)
-        height = int(info.get("height") or 0)
-        if mime not in {"image/jpeg", "image/png", "image/webp"} or min(width, height) < 400:
-            continue
-        metadata = info.get("extmetadata") or {}
-        license_name = _meta_value(metadata, "LicenseShortName")
-        license_url = _meta_value(metadata, "LicenseUrl")
-        if not is_commercial_license_allowed(license_name):
-            continue
-        image_url = str(info.get("thumburl") or info.get("url") or "").strip()
-        page_url = str(info.get("descriptionurl") or "").strip()
-        if not image_url.startswith("https://upload.wikimedia.org/") or not page_url.startswith(
-            "https://commons.wikimedia.org/wiki/"
-        ):
-            continue
-        artist = _meta_value(metadata, "Artist") or _meta_value(metadata, "Credit") or "Unknown author"
-        description = _meta_value(metadata, "ImageDescription") or str(page.get("title") or query)
-        description = re.sub(r"\s+", " ", description).strip()[:220]
-        return {
-            "provider": "wikimedia_commons",
-            "url": image_url,
-            "alt": description or query,
-            "artist": artist[:180],
-            "license": license_name,
-            "license_url": license_url,
-            "source_url": page_url,
-            "file_title": str(page.get("title") or ""),
-            "mime": mime,
-            "width": width,
-            "height": height,
+class StockCakeMCP:
+    """Small read-only Streamable HTTP MCP client for StockCake browse tools."""
+
+    endpoint = "https://stockcake.com/api/mcp"
+
+    def __init__(self) -> None:
+        import requests
+        self.session = requests.Session()
+        self.session_id = ""
+        self.protocol_version = "2025-03-26"
+        response = self._post({
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "initialize",
+            "params": {
+                "protocolVersion": self.protocol_version,
+                "capabilities": {},
+                "clientInfo": {"name": "honest-trove-image-pipeline", "version": "1.0.0"},
+            },
+        }, initialized=False)
+        if response.get("error"):
+            raise StockCakeError(f"StockCake initialize failed: {response['error']}")
+        self._post({"jsonrpc": "2.0", "method": "notifications/initialized"}, initialized=True)
+
+    def _post(self, payload: dict, *, initialized: bool = True) -> dict:
+        headers = {
+            "Accept": "application/json, text/event-stream",
+            "Content-Type": "application/json",
+            "User-Agent": "HonestTrove/1.0 (https://www.honesttrove.com; CC0 editorial images)",
         }
-    return None
+        if self.session_id:
+            headers["Mcp-Session-Id"] = self.session_id
+        if initialized:
+            headers["Mcp-Protocol-Version"] = self.protocol_version
+        response = self.session.post(
+            self.endpoint, json=payload, headers=headers, timeout=45
+        )
+        new_session = response.headers.get("Mcp-Session-Id")
+        if new_session:
+            self.session_id = new_session
+        if response.status_code not in (200, 202, 204):
+            raise StockCakeError(
+                f"StockCake HTTP {response.status_code}: {response.text[:500]}"
+            )
+        if not response.content:
+            return {}
+        content_type = response.headers.get("Content-Type", "").lower()
+        if "text/event-stream" in content_type or response.text.startswith("data:"):
+            events = [
+                line[5:].strip()
+                for line in response.text.splitlines()
+                if line.startswith("data:")
+            ]
+            for raw in reversed(events):
+                if raw and raw != "[DONE]":
+                    try:
+                        return json.loads(raw)
+                    except json.JSONDecodeError:
+                        continue
+            return {}
+        try:
+            return response.json()
+        except ValueError as exc:
+            raise StockCakeError(
+                f"StockCake returned invalid JSON: {response.text[:400]}"
+            ) from exc
+
+    def call(self, name: str, arguments: dict) -> dict:
+        response = self._post({
+            "jsonrpc": "2.0",
+            "id": 2,
+            "method": "tools/call",
+            "params": {"name": name, "arguments": arguments},
+        })
+        if response.get("error"):
+            raise StockCakeError(f"StockCake tool {name} failed: {response['error']}")
+        result = response.get("result") or {}
+        if result.get("isError"):
+            raise StockCakeError(
+                f"StockCake tool {name} failed: {json.dumps(result)[:600]}"
+            )
+        return result
+
+
+def _tool_payload(result: dict) -> dict:
+    structured = result.get("structuredContent")
+    if isinstance(structured, dict):
+        return structured
+    for block in result.get("content", []):
+        raw = str(block.get("text") or "").strip()
+        if not raw:
+            continue
+        try:
+            return json.loads(raw)
+        except json.JSONDecodeError:
+            first, last = raw.find("{"), raw.rfind("}")
+            if first >= 0 and last > first:
+                try:
+                    return json.loads(raw[first:last + 1])
+                except json.JSONDecodeError:
+                    pass
+    return result
+
+
+def _short_image_query(keyword: str) -> str:
+    words = re.findall(r"[A-Za-z0-9]+", str(keyword or "").lower())
+    stop = {
+        "the", "for", "with", "and", "from", "this", "that", "what", "which",
+        "your", "its", "how", "review", "reviews", "guide", "buying", "buyer",
+        "best", "vs", "comparison", "worth", "honest", "trove", "product",
+    }
+    clean = [word for word in words if word not in stop and len(word) > 2]
+    return " ".join(clean[:5]) or "home lifestyle"
+
+
+def _search_stockcake(keyword: str) -> dict | None:
+    query = _short_image_query(keyword)
+    client = StockCakeMCP()
+    search_result = client.call("search_images", {
+        "query": query,
+        "context": f"Find one relevant CC0 public-domain AI hero image for an Honest Trove article about {keyword}.",
+        "llm_model": "GPT-6",
+        "locale": "en",
+        "limit": 6,
+    })
+    search_data = _tool_payload(search_result)
+    results = search_data.get("results") or []
+    if not results:
+        raise StockCakeError(f"No StockCake search results for '{query}'")
+    selected = results[0] or {}
+    if selected.get("id") is None:
+        raise StockCakeError(f"StockCake search result has no image id for '{query}'")
+
+    details_args = {
+        "id": selected["id"],
+        "context": "Verify one CC0 public-domain, commercial-use, no-attribution image for an Honest Trove article.",
+        "llm_model": "GPT-6",
+        "locale": "en",
+        "include_preview": False,
+    }
+    conversation_id = str(search_data.get("conversation_id") or "").strip()
+    if conversation_id:
+        details_args["conversation_id"] = conversation_id
+    detail_result = client.call("get_image", details_args)
+    detail = _tool_payload(detail_result)
+    license_info = detail.get("license") or detail.get("license_info") or {}
+    if isinstance(license_info, str):
+        try:
+            license_info = json.loads(license_info)
+        except json.JSONDecodeError:
+            license_info = {"license": license_info}
+    if not (
+        str(license_info.get("license") or license_info.get("code") or "") == "CC0-1.0"
+        and license_info.get("public_domain") is True
+        and license_info.get("commercial_use") is True
+        and license_info.get("attribution_required") is False
+    ):
+        raise StockCakeError(
+            "Selected image failed CC0/no-attribution checks: "
+            + json.dumps(license_info, ensure_ascii=False)[:400]
+        )
+    image_url = str(detail.get("preview_url") or selected.get("preview_url") or "").strip()
+    if not image_url.startswith("https://images.stockcake.com/"):
+        raise StockCakeError(
+            "StockCake did not return a direct images.stockcake.com preview URL"
+        )
+    dimensions = detail.get("dimensions") or selected.get("dimensions") or {}
+    title = str(
+        detail.get("description") or detail.get("title") or selected.get("title") or keyword
+    )
+    return {
+        "provider": "stockcake",
+        "url": image_url,
+        "alt": title[:220],
+        "license": "CC0-1.0",
+        "stockcake_id": str(detail.get("id") or selected.get("id")),
+        "width": int(dimensions.get("width") or detail.get("width") or selected.get("width") or 1024),
+        "height": int(dimensions.get("height") or detail.get("height") or selected.get("height") or 1024),
+        "title": title[:220],
+    }
 
 
 # ------------------------------------------------------------------- svg ----
@@ -193,40 +296,48 @@ def _esc(value: str) -> str:
     return html.escape(str(value or ""), quote=True)
 
 
-def _hero_from_commons(record: dict, title: str, attribution: bool = False) -> str:
-    """Embed a CC0/Public Domain image directly; never render a credit or image link."""
+def _hero_from_stockcake(record: dict, title: str) -> str:
+    """Render a direct StockCake CC0 image, without a link or attribution."""
+    image_url = str(record.get("url") or "").strip()
+    if not image_url.startswith("https://images.stockcake.com/"):
+        raise StockCakeError("Refusing a non-StockCake direct image URL")
+    if str(record.get("license") or "") != "CC0-1.0":
+        raise StockCakeError("Refusing an image without CC0-1.0 metadata")
+    image_id = _esc(record.get("stockcake_id") or "")
+    width = int(record.get("width") or 1024)
+    height = int(record.get("height") or 1024)
     return (
-        '<figure class="hero hero-licensed" data-image-rights="Wikimedia Commons" '
-        f'data-image-license="{_esc(record.get("license") or "")}">'
-        f'<img src="{_esc(record["url"])}" alt="{_esc(record.get("alt") or title)}" '
-        'loading="lazy" width="1200" height="800" style="max-width:100%;height:auto;border-radius:14px;"/>'
+        '<figure class="hero hero-stockcake" data-image-rights="StockCake CC0" '
+        f'data-image-license="CC0-1.0" data-stockcake-id="{image_id}">'
+        f'<img src="{_esc(image_url)}" alt="{_esc(record.get("alt") or title)}" '
+        f'loading="lazy" width="{width}" height="{height}" '
+        'style="display:block;max-width:100%;height:auto;border-radius:14px;"/>'
         '</figure>'
     )
 
 
 # ---------------------------------------------------------------- public ----
 def hero_html(keyword: str, title: str, cfg: dict, niche: str = "") -> str:
-    """Return a no-attribution CC0/Public Domain hero or original SVG fallback."""
+    """Return one StockCake CC0 hero; fail rather than insert an SVG or unverified image."""
     cache = _load_cache(cfg)
     key = re.sub(r"\s+", " ", str(keyword or "").lower()).strip()
     record = cache.get(key) or {}
-
-    # Revalidate old Unsplash/unknown cache entries instead of trusting their origin.
-    if record.get("provider") != "wikimedia_commons" or not record.get("license") or not is_commercial_license_allowed(record.get("license", "")):
-        record = _search_commons(keyword) or (_search_commons(niche) if niche else None) or {}
-
-    if record.get("provider") == "wikimedia_commons" and record.get("url"):
+    if (
+        record.get("provider") != "stockcake"
+        or record.get("license") != "CC0-1.0"
+        or not str(record.get("url") or "").startswith("https://images.stockcake.com/")
+    ):
+        try:
+            record = _search_stockcake(keyword or title)
+        except StockCakeError:
+            if not niche or str(niche).strip().lower() == str(keyword or title).strip().lower():
+                raise
+            record = _search_stockcake(niche)
+        if not record:
+            raise StockCakeError(f"No verified StockCake CC0 hero found for: {title}")
         cache[key] = record
         _save_cache(cfg, cache)
-        return _hero_from_commons(record, title, attribution=False)
-
-    # Original artwork is a rights-safe fallback if Commons has no verifiable match.
-    svg = svg_card(title)
-    return (
-        '<figure class="hero hero-svg" data-image-rights="Original Honest Trove artwork" '
-        'data-image-license="Original artwork">'
-        f'{svg}</figure>'
-    )
+    return _hero_from_stockcake(record, title)
 
 
 def social_preview_url(keyword: str, title: str, cfg: dict) -> str:
@@ -234,4 +345,4 @@ def social_preview_url(keyword: str, title: str, cfg: dict) -> str:
     cache = _load_cache(cfg)
     key = re.sub(r"\s+", " ", str(keyword or "").lower()).strip()
     rec = cache.get(key, {})
-    return rec.get("url", "") if rec.get("provider") == "wikimedia_commons" else ""
+    return rec.get("url", "") if rec.get("provider") == "stockcake" and rec.get("license") == "CC0-1.0" else ""
