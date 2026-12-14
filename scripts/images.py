@@ -9,6 +9,7 @@ import hashlib
 import html
 import json
 import re
+import time
 from urllib import error as urlerror
 from urllib import parse as urlparse
 from urllib import request as urlrequest
@@ -79,6 +80,7 @@ class StockCakeMCP:
     def __init__(self) -> None:
         self.session_id = ""
         self.protocol_version = "2025-03-26"
+        self._last_request_at = 0.0
         response = self._post({
             "jsonrpc": "2.0",
             "id": 1,
@@ -103,6 +105,15 @@ class StockCakeMCP:
             headers["Mcp-Session-Id"] = self.session_id
         if initialized:
             headers["Mcp-Protocol-Version"] = self.protocol_version
+        # Stay below the observed 60 requests/minute server-side cap.
+        # Each article uses initialize + notification + search + get_image.
+        now = time.monotonic()
+        if self._last_request_at:
+            delay = 1.3 - (now - self._last_request_at)
+            if delay > 0:
+                time.sleep(delay)
+        self._last_request_at = time.monotonic()
+
         request = urlrequest.Request(
             self.endpoint,
             data=json.dumps(payload).encode("utf-8"),
