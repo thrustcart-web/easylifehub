@@ -1,9 +1,9 @@
-"""Rights-checked article hero images.
+"""Rights-checked, no-attribution article hero images.
 
-Primary source: Wikimedia Commons files with an explicit commercial-use license
-(Public Domain, CC0, CC BY, or CC BY-SA). The original file page and exact
-license are credited in the article. If no suitable, machine-verifiable file is
-found, use an original locally generated SVG card rather than an unlicensed image.
+Only CC0 and Public Domain files are accepted from Wikimedia Commons. Images
+are embedded from their original Wikimedia URLs (hotlinked); nothing is
+downloaded, re-uploaded, or linked to from the article. If no suitable file is
+found, use original locally generated SVG artwork.
 """
 from __future__ import annotations
 
@@ -29,8 +29,9 @@ PALETTES = [
     ("#134e5e", "#71b280"),
 ]
 ACCEPTED_LICENSE_RE = re.compile(
-    r"^(?:CC0(?:\s+.*)?|Public\s+domain(?:\s+.*)?|PDM(?:\s+.*)?|"
-    r"PD-[A-Z0-9-]+(?:\s+.*)?|CC\s+BY(?:-SA)?\s+[1-4](?:\.\d+)?)$",
+    r"^(?:CC0(?:\s+.*)?|Public\s+domain(?:\s+.*)?|"
+    r"Public\s+domain\s+mark(?:\s+.*)?|PDM(?:\s+.*)?|"
+    r"PD-[A-Z0-9-]+(?:\s+.*)?)$",
     re.IGNORECASE,
 )
 
@@ -65,7 +66,7 @@ def _meta_value(metadata: dict, key: str) -> str:
 
 
 def is_commercial_license_allowed(license_name: str) -> bool:
-    """Allow only explicit public-domain/CC0 or commercial CC BY/CC BY-SA files."""
+    """Allow only CC0 and Public Domain files that require no attribution."""
     value = re.sub(r"\s+", " ", html.unescape(str(license_name or ""))).strip()
     if not value or re.search(r"\b(?:NC|NON.?COMMERCIAL|ND|NO.?DERIVATIVES)\b", value, re.I):
         return False
@@ -192,34 +193,20 @@ def _esc(value: str) -> str:
     return html.escape(str(value or ""), quote=True)
 
 
-def _hero_from_commons(record: dict, title: str, attribution: bool = True) -> str:
-    credit = ""
-    if attribution:
-        artist = _esc(record.get("artist") or "Unknown author")
-        source_url = _esc(record.get("source_url") or "https://commons.wikimedia.org/")
-        license_name = _esc(record.get("license") or "Open license")
-        license_url = _esc(record.get("license_url") or record.get("source_url") or "")
-        license_link = (
-            f'<a data-image-attribution="1" href="{license_url}" rel="noopener" target="_blank">{license_name}</a>'
-            if license_url else license_name
-        )
-        credit = (
-            '<figcaption class="img-credit">'
-            f'Image by {artist} · <a data-image-attribution="1" href="{source_url}" rel="noopener" target="_blank">Wikimedia Commons</a>'
-            f' · {license_link}</figcaption>'
-        )
+def _hero_from_commons(record: dict, title: str, attribution: bool = False) -> str:
+    """Embed a CC0/Public Domain image directly; never render a credit or image link."""
     return (
         '<figure class="hero hero-licensed" data-image-rights="Wikimedia Commons" '
         f'data-image-license="{_esc(record.get("license") or "")}">'
         f'<img src="{_esc(record["url"])}" alt="{_esc(record.get("alt") or title)}" '
         'loading="lazy" width="1200" height="800" style="max-width:100%;height:auto;border-radius:14px;"/>'
-        f'{credit}</figure>'
+        '</figure>'
     )
 
 
 # ---------------------------------------------------------------- public ----
 def hero_html(keyword: str, title: str, cfg: dict, niche: str = "") -> str:
-    """Return a visible, license-labelled hero; never fall back to unknown stock."""
+    """Return a no-attribution CC0/Public Domain hero or original SVG fallback."""
     cache = _load_cache(cfg)
     key = re.sub(r"\s+", " ", str(keyword or "").lower()).strip()
     record = cache.get(key) or {}
@@ -231,15 +218,14 @@ def hero_html(keyword: str, title: str, cfg: dict, niche: str = "") -> str:
     if record.get("provider") == "wikimedia_commons" and record.get("url"):
         cache[key] = record
         _save_cache(cfg, cache)
-        return _hero_from_commons(record, title, bool(cfg.get("attribution", True)))
+        return _hero_from_commons(record, title, attribution=False)
 
     # Original artwork is a rights-safe fallback if Commons has no verifiable match.
     svg = svg_card(title)
     return (
         '<figure class="hero hero-svg" data-image-rights="Original Honest Trove artwork" '
         'data-image-license="Original artwork">'
-        f'{svg}<figcaption class="img-credit">{_esc(title)} · Original artwork created for Honest Trove.</figcaption>'
-        '</figure>'
+        f'{svg}</figure>'
     )
 
 
