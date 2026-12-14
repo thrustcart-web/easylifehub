@@ -1581,7 +1581,16 @@ class TestAIPath(unittest.TestCase):
 
         original = ai_writer.generate_json
         original_resolver = gen.resolve_topic_items
+        original_hero = images_mod.hero_html
         ai_writer.generate_json = explode
+        images_mod.hero_html = lambda keyword, title, cfg, niche="": images_mod._hero_from_stockcake({
+            "url": "https://images.stockcake.com/public/test-hero.jpg",
+            "alt": "Test product hero",
+            "license": "CC0-1.0",
+            "stockcake_id": "test-hero",
+            "width": 1024,
+            "height": 1024,
+        }, title)
 
         def attach_verified_test_asins(topic, allow_unresolved=False):
             for index, item in enumerate(topic.get("items", []), start=1):
@@ -1612,6 +1621,7 @@ class TestAIPath(unittest.TestCase):
         finally:
             ai_writer.generate_json = original
             gen.resolve_topic_items = original_resolver
+            images_mod.hero_html = original_hero
 
     def test_normalise_locks_the_planned_title(self):
         raw = dict(self.GOOD, title="CLICKBAIT: You Will Not Believe This")
