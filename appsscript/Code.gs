@@ -3758,7 +3758,7 @@ function addSecondaryAmazonProductLinksFromVerifiedManifest() {
     // Map every ASIN currently linked anywhere on the blog to its post ID.
     var linkedAsinPost = {};
     posts.forEach(function(post) {
-      String(post.content || '').replace(/<a\\b([^>]*)>/gi, function(tag, attrs) {
+      String(post.content || '').replace(/<a\b([^>]*)>/gi, function(tag, attrs) {
         var linkedAsin = amazonLinkAsin_(attrs);
         if (linkedAsin) linkedAsinPost[linkedAsin] = String(post.id || '');
         return tag;
@@ -3793,7 +3793,7 @@ function addSecondaryAmazonProductLinksFromVerifiedManifest() {
       var before = String(post.content || '');
       var existingAsin = String(product.existing_comparison_asin || '').trim().toUpperCase();
       var hasComparisonLink = false;
-      before.replace(/<a\\b([^>]*)>/gi, function(tag, attrs) {
+      before.replace(/<a\b([^>]*)>/gi, function(tag, attrs) {
         if (amazonLinkAsin_(attrs) === existingAsin && existingAsin) hasComparisonLink = true;
         return tag;
       });
@@ -3814,7 +3814,8 @@ function addSecondaryAmazonProductLinksFromVerifiedManifest() {
         return;
       }
 
-      if (/https?:\\/\\/(?:www\\.)?amazon\\.com\\/s(?:\\/|\\?)/i.test(before)) {
+      // Do not permit Amazon search-result links anywhere in this article.
+      if (before.indexOf('amazon.com/s?') !== -1 || before.indexOf('amazon.com/s/') !== -1) {
         summary.errors++;
         Logger.log('SECONDARY AFFILIATE REPAIR BLOCKED: Amazon search URL still exists in ' + post.title);
         return;
@@ -3852,25 +3853,18 @@ function addSecondaryAmazonProductLinksFromVerifiedManifest() {
         '<div class="amazon-cta-wrap" style="text-align:center;margin:28px 0;">' +
         anchor + '</div></div>';
 
-      var finalHeading = /<h2\\b[^>]*>\\s*(?:Final Thoughts|Final Verdict|Conclusion|The Verdict|Bottom Line)\\s*<\\/h2\\s*>/i;
-      var after;
-      if (finalHeading.test(before)) {
-        after = before.replace(finalHeading, ctaGroup + '$&');
-      } else {
-        after = before + ctaGroup;
-      }
+      var finalHeading = /<h2\b[^>]*>\s*(?:Final Thoughts|Final Verdict|Conclusion|The Verdict|Bottom Line)\s*<\/h2\s*>/i;
+      var after = finalHeading.test(before)
+        ? before.replace(finalHeading, ctaGroup + '$&')
+        : before + ctaGroup;
       after = ensureAffiliateDisclosures_(after);
 
-      if (amazonLinkAsin_(after.match(/<a\\b([^>]*)>/i) ? after.match(/<a\\b([^>]*)>/i)[1] : '') === asin) {
-        // The first article link is expected to be the existing comparison item;
-        // validate the new ASIN separately below instead of relying on anchor order.
-      }
       var added = false;
-      after.replace(/<a\\b([^>]*)>/gi, function(tag, attrs) {
+      after.replace(/<a\b([^>]*)>/gi, function(tag, attrs) {
         if (amazonLinkAsin_(attrs) === asin) added = true;
         return tag;
       });
-      if (!added || /https?:\\/\\/(?:www\\.)?amazon\\.com\\/s(?:\\/|\\?)/i.test(after)) {
+      if (!added || after.indexOf('amazon.com/s?') !== -1 || after.indexOf('amazon.com/s/') !== -1) {
         summary.errors++;
         Logger.log('SECONDARY AFFILIATE VALIDATION FAILED: ' + post.title);
         return;
@@ -3898,7 +3892,6 @@ function addSecondaryAmazonProductLinksFromVerifiedManifest() {
     lock.releaseLock();
   }
 }
-
 
 
 /**
