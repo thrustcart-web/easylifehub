@@ -340,6 +340,60 @@ class TestProductSelectionRules(unittest.TestCase):
         self.assertIn("strictly above", generate_mod._product_selection_problem(topic, self.cfg, True))
 
 
+
+class TestMandatoryAffiliateLinkRule(unittest.TestCase):
+    def _case(self, cta_block: str):
+        cfg = fresh_cfg()
+        cfg["affiliate"]["minimum_direct_product_links_per_post"] = 1
+        words = " ".join(f"guideword{i}" for i in range(520))
+        faq = (
+            '<section class="faq"><h2>Frequently Asked Questions</h2>'
+            '<h3>What should I check first?</h3><p>Start by checking the product details against your actual use case.</p>'
+            '<h3>When should I compare alternatives?</h3><p>Compare alternatives when a key feature or limitation changes your decision.</p>'
+            '<h3>Do I need a premium option?</h3><p>Choose a more advanced option only when its capabilities solve a real need.</p>'
+            '</section>'
+        )
+        disclosure = (
+            '<p>Affiliate disclosure: As an Amazon Associate I earn from qualifying purchases.</p>'
+        )
+        html = (
+            '<h2>Practical guide</h2><p>' + words + '</p>' +
+            disclosure + cta_block + faq + cta_block
+        )
+        article = {"faq": [
+            {"q": "What should I check first?"},
+            {"q": "When should I compare alternatives?"},
+            {"q": "Do I need a premium option?"},
+        ]}
+        return html, article, cfg
+
+    def test_pending_placeholders_do_not_satisfy_the_affiliate_link_rule(self):
+        pending = (
+            '<div data-pending-product-index="0">Amazon product link pending</div>'
+        )
+        html, article, cfg = self._case(pending)
+        ok, reasons = safety.quality_gate(
+            html, article, cfg, expected_product_count=1
+        )
+        self.assertFalse(ok)
+        self.assertTrue(any(
+            "direct tracked Amazon product link" in reason for reason in reasons
+        ))
+
+    def test_one_direct_tracked_product_link_satisfies_the_minimum(self):
+        cta = (
+            '<div class="amazon-cta-group">'
+            '<a class="amazon-cta" data-owner="renderer" '
+            'href="https://www.amazon.com/dp/B012345678?tag=testtag-20">'
+            'View on Amazon</a></div>'
+        )
+        html, article, cfg = self._case(cta)
+        ok, reasons = safety.quality_gate(
+            html, article, cfg, expected_product_count=1
+        )
+        self.assertTrue(ok, reasons)
+
+
 class TestMonitorArmFocus(unittest.TestCase):
     def test_curated_focus_returns_four_relevant_long_form_topics(self):
         from focused_topics import monitor_arm_topics
