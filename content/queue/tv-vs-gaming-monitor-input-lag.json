@@ -50,15 +50,21 @@
   "editorial_only": true,
   "product_links_verified": false,
   "stock_verification_required": false,
-  "review_required": false,
+  "review_required": true,
   "editorial_review_required": false,
-  "draft": false,
-  "publishable": true,
+  "draft": true,
+  "publishable": false,
   "selection_priority": 9999,
   "publish_next": true,
   "hero_image": {
     "rights": "Original Honest Trove artwork",
     "license": "Original artwork"
   },
-  "words": 1201
+  "words": 1201,
+  "affiliate_link_required": true,
+  "affiliate_link_minimum": 1,
+  "affiliate_link_count": 0,
+  "affiliate_link_status": "PENDING_PRODUCT_ASSIGNMENT",
+  "affiliate_link_block_reason": "No product is assigned. Select a relevant, verified in-stock Amazon product and add its direct tracked product URL before publication.",
+  "product_assignment_required": true
 }
