@@ -118,6 +118,17 @@ class TestTopicPlanner(unittest.TestCase):
             topic_planner._title_key("the best desk organizer"),
         )
 
+    def test_product_family_key_deduplicates_explicit_color_variants_only(self):
+        stone = topic_planner._product_family_key("DERMAFLASH DERMAPORE+ (Stone)")
+        blush = topic_planner._product_family_key("DERMAFLASH DERMAPORE+ (Blush)")
+        luxe = topic_planner._product_family_key("DERMAFLASH LUXE+ (Stone)")
+        self.assertEqual(stone, blush)
+        self.assertNotEqual(stone, luxe)
+        self.assertEqual(
+            topic_planner._product_family_key("Test Device - Rose Gold"),
+            topic_planner._product_family_key("Test Device"),
+        )
+
     def test_title_key_is_empty_for_empty_title(self):
         self.assertEqual(topic_planner._title_key(""), "")
 
@@ -210,6 +221,56 @@ class TestTopicPlanner(unittest.TestCase):
             [topic["items"][0]["name"] for topic in topics],
         )
         self.assertEqual(len({topic["items"][0]["asin"] for topic in topics}), 6)
+
+    def test_manual_product_topics_skip_color_variant_when_same_product_was_already_generated(self):
+        products = [
+            {
+                "name": "DERMAFLASH DERMAPORE+ (Blush)",
+                "display_name": "DERMAFLASH DERMAPORE+ (Blush)",
+                "search_term": "DERMAFLASH DERMAPORE+ (Blush)",
+                "asin": "B0CDF3T3JS",
+                "niche": "personal care",
+                "commission_rate_percent": 10,
+                "selection_priority": 100,
+                "selection_override": True,
+                "strict_asin": True,
+                "manual_verified": True,
+            },
+            {
+                "name": "Separate Skincare Device",
+                "display_name": "Separate Skincare Device",
+                "search_term": "Separate Skincare Device",
+                "asin": "B0SEP00001",
+                "niche": "personal care",
+                "commission_rate_percent": 10,
+                "selection_priority": 90,
+                "selection_override": True,
+                "strict_asin": True,
+                "manual_verified": True,
+            },
+        ]
+        state = {
+            "generated": [{
+                "slug": "dermapore-stone",
+                "title": "DERMAPORE Stone review",
+                "keyword": "DERMAFLASH DERMAPORE+ (Stone)",
+            }],
+            "titles_used": [],
+            "blogger_titles": [],
+        }
+        with tempfile.TemporaryDirectory(prefix="manual-product-family-test-") as tmp:
+            (Path(tmp) / "content" / "queue").mkdir(parents=True)
+            with patch.object(topic_planner, "ROOT", Path(tmp)), \\
+                 patch.object(topic_planner, "load_products", return_value=products), \\
+                 patch("util.load_config", return_value={
+                     "product_selection": {"max_catalogue_products_per_run": 6}
+                 }), \\
+                 patch.object(product_resolver, "_load_product_registry", return_value=(set(), set())):
+                topics = topic_planner.manual_product_topics(state=state, count=6)
+
+        topic_names = [topic["items"][0]["name"] for topic in topics]
+        self.assertNotIn("DERMAFLASH DERMAPORE+ (Blush)", topic_names)
+        self.assertIn("Separate Skincare Device", topic_names)
 
     def test_manual_product_topics_do_not_fall_back_to_keyword_products(self):
         automatic = [{
