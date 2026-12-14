@@ -30,7 +30,7 @@
       "verified_product_title": "PMD Beauty Personal Microderm Classic - At-Home Use, Facial Exfoliator Tool, Microdermabrasion Machine Kit for Face and Body Skincare",
       "parent_asin": "B005NQRPFO",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797184968,
+      "stock_checked_at": 1797277306,
       "stock_source": "apify",
       "price_usd": null,
       "price_checked_at": 0,
@@ -56,6 +56,6 @@
     "added_at": "2026-12-14T17:35:31Z"
   },
   "product_review_required": false,
-  "products_audited_at": 1797185639,
+  "products_audited_at": 1797278038,
   "stock_check_max_age_seconds": 86400
 }

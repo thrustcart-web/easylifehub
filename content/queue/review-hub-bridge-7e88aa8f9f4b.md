@@ -49,6 +49,6 @@ Focus on verifying supported device lists, privacy control mechanisms, dimension
 
 ### Product Links
 
-- Hub Bridge: https://www.amazon.com/dp/B0CM5JRY36?tag=hotr0e-20
+- Hub Bridge: https://www.amazon.com/dp/B0GYRQ5SG1?tag=hotr0e-20
 
 Disclosure: This article contains affiliate links. We may earn a commission if you purchase through these links, at no additional cost to you.

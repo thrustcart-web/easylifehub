@@ -19,21 +19,21 @@
       "asin_verified": true,
       "verified_product_title": "3 Pack Legal Pads，8.5\" x 11\"Note Pad，Wide Ruled Pad，30 Sheets Per（White）",
       "parent_asin": "B0FR8Q9PSG",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185574,
+      "availability_type": "UNKNOWN",
+      "stock_checked_at": 0,
       "search_term": "legal pad for bullet journalers",
       "url": "https://www.amazon.com/dp/B0FR8Q9PSG?tag=hotr0e-20",
-      "stock_source": "apify"
+      "stock_source": "pending_audit"
     }
   ],
   "html_file": "review-legal-pad-5d14e73c2bc2.html",
   "layout_version": 4,
   "draft": false,
-  "product_links_verified": true,
+  "product_links_verified": false,
   "editorial_review_required": false,
-  "review_required": false,
-  "product_review_required": false,
-  "products_audited_at": 1797185639,
+  "review_required": true,
+  "product_review_required": true,
+  "products_audited_at": 1797278038,
   "stock_check_max_age_seconds": 86400,
   "hero_image": {
     "rights": "StockCake CC0",

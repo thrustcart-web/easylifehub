@@ -15,14 +15,14 @@
   "items": [
     {
       "name": "Soldering Iron",
-      "asin": "B08R3515SF",
+      "asin": "B087767KNW",
       "asin_verified": true,
-      "verified_product_title": "Soldering Iron Kit, 80W 110V LCD Digital Solder Iron Pen with Ceramic Heater, Portable Welding Tools with 5pcs Tips, Stand, Solders Wire, Sponge, Paste, for Metal,Electric Repairs, DIY",
-      "parent_asin": "B08R3515SF",
+      "verified_product_title": "Soldering Iron Kit, 60W Soldering Iron with 5pc Interchangeable Tips, 10-in-1 Adjustable Temperature Solder Welding Tools, Fast Heating, Electronic Repair, 110V",
+      "parent_asin": "B087767KNW",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797186393,
+      "stock_checked_at": 1797278534,
       "search_term": "soldering iron for t shirt makers",
-      "url": "https://www.amazon.com/dp/B08R3515SF?tag=hotr0e-20",
+      "url": "https://www.amazon.com/dp/B087767KNW?tag=hotr0e-20",
       "stock_source": "apify"
     }
   ],
@@ -33,7 +33,7 @@
   "editorial_review_required": false,
   "review_required": false,
   "product_review_required": false,
-  "products_audited_at": 1797185639,
+  "products_audited_at": 1797278038,
   "stock_check_max_age_seconds": 86400,
   "hero_image": {
     "rights": "StockCake CC0",

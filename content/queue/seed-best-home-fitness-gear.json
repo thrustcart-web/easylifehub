@@ -15,14 +15,14 @@
   "items": [
     {
       "name": "Trekking Poles",
-      "asin": "B01L2HYPNW",
+      "asin": "B088P9Z562",
       "asin_verified": true,
       "verified_product_title": "Cascade Mountain Tech Lightweight Aircraft-Grade Aluminum Trekking Poles with Extended Down Grip Plus Tip Kit",
       "search_term": "Cascade Mountain Tech Lightweight Aircraft Grade Aluminum Trekking Poles",
-      "url": "https://www.amazon.com/dp/B01L2HYPNW?tag=hotr0e-20",
+      "url": "https://www.amazon.com/dp/B088P9Z562?tag=hotr0e-20",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185020,
-      "parent_asin": "B01L2HYPNW",
+      "stock_checked_at": 1797278114,
+      "parent_asin": "B088P9Z562",
       "stock_source": "apify"
     },
     {
@@ -33,7 +33,7 @@
       "search_term": "Ultralight Warm Weather Sleeping Bag",
       "url": "https://www.amazon.com/dp/B0756TV6XG?tag=hotr0e-20",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185747,
+      "stock_checked_at": 1797277365,
       "parent_asin": "B0756TV6XG",
       "stock_source": "apify"
     },
@@ -45,7 +45,7 @@
       "search_term": "Orienteering Compass Advanced Scout Compass for Hiking Camping Backpacking",
       "url": "https://www.amazon.com/dp/B097NKDLZY?tag=hotr0e-20",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185887,
+      "stock_checked_at": 1797277478,
       "parent_asin": "B097NKDLZY",
       "stock_source": "apify"
     },
@@ -57,20 +57,20 @@
       "search_term": "Sports Drawstring Backpack Swim Gym Bag",
       "url": "https://www.amazon.com/dp/B09QKXMNRR?tag=hotr0e-20",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185130,
+      "stock_checked_at": 1797277514,
       "parent_asin": "B09QKXMNRR",
       "stock_source": "apify"
     },
     {
       "name": "Hammock Underquilt",
-      "asin": "B08936QVJD",
+      "asin": "B08938G2DS",
       "asin_verified": true,
       "verified_product_title": "OneTigris Hideout Hammock Underquilt, Lightweight 4 Season Hammock Gear for Camping, Hiking, Backpacking, Travel, Beach, Backyard, Patio, Portable",
       "search_term": "OneTigris Hideout Hammock Underquilt",
-      "url": "https://www.amazon.com/dp/B08936QVJD?tag=hotr0e-20",
+      "url": "https://www.amazon.com/dp/B08938G2DS?tag=hotr0e-20",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185084,
-      "parent_asin": "B08936QVJD",
+      "stock_checked_at": 1797278125,
+      "parent_asin": "B08938G2DS",
       "stock_source": "apify"
     }
   ],
@@ -79,7 +79,7 @@
   "draft": false,
   "product_links_verified": true,
   "review_required": false,
-  "products_audited_at": 1797185639,
+  "products_audited_at": 1797278038,
   "stock_check_max_age_seconds": 86400,
   "editorial_review_required": false,
   "product_review_required": false,

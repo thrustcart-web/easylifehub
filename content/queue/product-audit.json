@@ -1,18 +1,18 @@
 {
-  "checked_at": 1797185639,
+  "checked_at": 1797278038,
   "stock_check_max_age_seconds": 86400,
-  "articles_checked": 97,
-  "unique_queue_asins_requested": 102,
-  "asin_checks_returned": 66,
+  "articles_checked": 96,
+  "unique_queue_asins_requested": 101,
+  "asin_checks_returned": 68,
   "stock_sources_used": [
     "apify"
   ],
   "queue_duplicate_articles_removed": 0,
   "removed_duplicate_slugs": [],
-  "blogger_titles_reserved": 98,
+  "blogger_titles_reserved": 102,
   "external_products": {
-    "B001HN5H4S": {
-      "parent_asin": "B001HN5H4S",
+    "B0037AMY6S": {
+      "parent_asin": "B0037AMY6S",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
@@ -23,8 +23,8 @@
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B0084O4LIG": {
-      "parent_asin": "B0084O4LIG",
+    "B004YAVF8I": {
+      "parent_asin": "B004YAVF8I",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
@@ -47,6 +47,12 @@
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
+    "B00FLYWNYQ": {
+      "parent_asin": "B00FLYWNYQ",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
     "B00GSFSFF8": {
       "parent_asin": "B00GSFSFF8",
       "availability_type": "RESERVED_EXTERNAL",
@@ -65,14 +71,20 @@
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B00WBMQ89C": {
-      "parent_asin": "B00WBMQ89C",
+    "B01H2NVSG2": {
+      "parent_asin": "B01H2NVSG2",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B01H2NVSG2": {
-      "parent_asin": "B01H2NVSG2",
+    "B01MFBK7QN": {
+      "parent_asin": "B01MFBK7QN",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B01MYXBH5T": {
+      "parent_asin": "B01MYXBH5T",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
@@ -83,14 +95,20 @@
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B071DQSZB8": {
-      "parent_asin": "B071DQSZB8",
+    "B073BFF65P": {
+      "parent_asin": "B073BFF65P",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B073BFF65P": {
-      "parent_asin": "B073BFF65P",
+    "B0758BQPY8": {
+      "parent_asin": "B0758BQPY8",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B07BH28VBB": {
+      "parent_asin": "B07BH28VBB",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
@@ -125,14 +143,20 @@
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
+    "B07WFSYBSK": {
+      "parent_asin": "B07WFSYBSK",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
     "B07Z93LQDB": {
       "parent_asin": "B07Z93LQDB",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B0868QQ1X6": {
-      "parent_asin": "B0868QQ1X6",
+    "B082TMBYR6": {
+      "parent_asin": "B082TMBYR6",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
@@ -143,32 +167,20 @@
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B087767KNW": {
-      "parent_asin": "B087767KNW",
-      "availability_type": "RESERVED_EXTERNAL",
-      "stock_checked_at": 0,
-      "stock_source": "published_blog"
-    },
-    "B08DG3GT9F": {
-      "parent_asin": "B08DG3GT9F",
-      "availability_type": "RESERVED_EXTERNAL",
-      "stock_checked_at": 0,
-      "stock_source": "published_blog"
-    },
     "B08GP6B5RL": {
       "parent_asin": "B08GP6B5RL",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B08QXB9BH5": {
-      "parent_asin": "B08QXB9BH5",
+    "B08R3515SF": {
+      "parent_asin": "B08R3515SF",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B08R6KMBQT": {
-      "parent_asin": "B08R6KMBQT",
+    "B095M9LKPN": {
+      "parent_asin": "B095M9LKPN",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
@@ -179,14 +191,38 @@
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
+    "B09DF9NWC7": {
+      "parent_asin": "B09DF9NWC7",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
     "B09DY7CCW5": {
       "parent_asin": "B09DY7CCW5",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
+    "B09FT58QQP": {
+      "parent_asin": "B09FT58QQP",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
     "B09GTRVJQM": {
       "parent_asin": "B09GTRVJQM",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B09N991KVT": {
+      "parent_asin": "B09N991KVT",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B09V366BDY": {
+      "parent_asin": "B09V366BDY",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
@@ -215,20 +251,20 @@
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B09ZRQKGQ3": {
-      "parent_asin": "B09ZRQKGQ3",
+    "B09ZRT5QPG": {
+      "parent_asin": "B09ZRT5QPG",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B0B9NNWXVP": {
-      "parent_asin": "B0B9NNWXVP",
+    "B0B7KFT89F": {
+      "parent_asin": "B0B7KFT89F",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B0BHSX8PYZ": {
-      "parent_asin": "B0BHSX8PYZ",
+    "B0BKGHSD3R": {
+      "parent_asin": "B0BKGHSD3R",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
@@ -257,14 +293,26 @@
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B0BWPJDQB1": {
-      "parent_asin": "B0BWPJDQB1",
+    "B0BZ4B5GNM": {
+      "parent_asin": "B0BZ4B5GNM",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B0C4HKXGQJ": {
-      "parent_asin": "B0C4HKXGQJ",
+    "B0C1GC6NDZ": {
+      "parent_asin": "B0C1GC6NDZ",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B0C5HSCS8J": {
+      "parent_asin": "B0C5HSCS8J",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B0CC85MCC6": {
+      "parent_asin": "B0CC85MCC6",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
@@ -311,14 +359,32 @@
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
+    "B0CM5JRY36": {
+      "parent_asin": "B0CM5JRY36",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
     "B0CP2XN8N3": {
       "parent_asin": "B0CP2XN8N3",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
+    "B0CRR811N5": {
+      "parent_asin": "B0CRR811N5",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
     "B0CSZ7WBYW": {
       "parent_asin": "B0CSZ7WBYW",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B0CWPLJ5X7": {
+      "parent_asin": "B0CWPLJ5X7",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
@@ -335,14 +401,14 @@
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B0D3D5LKG9": {
-      "parent_asin": "B0D3D5LKG9",
+    "B0D299XNWB": {
+      "parent_asin": "B0D299XNWB",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B0D9QLMQB4": {
-      "parent_asin": "B0D9QLMQB4",
+    "B0D3D5LKG9": {
+      "parent_asin": "B0D3D5LKG9",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
@@ -353,8 +419,8 @@
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B0DDXNWMQC": {
-      "parent_asin": "B0DDXNWMQC",
+    "B0DB8F7GDN": {
+      "parent_asin": "B0DB8F7GDN",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
@@ -365,20 +431,50 @@
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B0DGXS5SKL": {
-      "parent_asin": "B0DGXS5SKL",
-      "availability_type": "RESERVED_EXTERNAL",
-      "stock_checked_at": 0,
-      "stock_source": "published_blog"
-    },
     "B0DHRW819R": {
       "parent_asin": "B0DHRW819R",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B0DXTY57D2": {
-      "parent_asin": "B0DXTY57D2",
+    "B0DK13ZHNJ": {
+      "parent_asin": "B0DK13ZHNJ",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B0DPHLWNBG": {
+      "parent_asin": "B0DPHLWNBG",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B0DQWC47JN": {
+      "parent_asin": "B0DQWC47JN",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B0DVC6M36R": {
+      "parent_asin": "B0DVC6M36R",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B0DYCBT63D": {
+      "parent_asin": "B0DYCBT63D",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B0DZ1SQZYB": {
+      "parent_asin": "B0DZ1SQZYB",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B0F1Y2QZSR": {
+      "parent_asin": "B0F1Y2QZSR",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
@@ -389,8 +485,20 @@
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B0F9Z3H6YG": {
-      "parent_asin": "B0F9Z3H6YG",
+    "B0FB3XNQ4J": {
+      "parent_asin": "B0FB3XNQ4J",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B0FJYMBV53": {
+      "parent_asin": "B0FJYMBV53",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B0FKH85DPY": {
+      "parent_asin": "B0FKH85DPY",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
@@ -407,38 +515,32 @@
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B0FR8Q9PSG": {
-      "parent_asin": "B0FR8Q9PSG",
-      "availability_type": "RESERVED_EXTERNAL",
-      "stock_checked_at": 0,
-      "stock_source": "published_blog"
-    },
     "B0FS1JXJZJ": {
       "parent_asin": "B0FS1JXJZJ",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B0FW493N2S": {
-      "parent_asin": "B0FW493N2S",
+    "B0FVXMDM4L": {
+      "parent_asin": "B0FVXMDM4L",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B0G2D1R15Q": {
-      "parent_asin": "B0G2D1R15Q",
+    "B0FXM34ZJ9": {
+      "parent_asin": "B0FXM34ZJ9",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B0G2L59MYP": {
+      "parent_asin": "B0G2L59MYP",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
     "B0G4Q5285V": {
       "parent_asin": "B0G4Q5285V",
-      "availability_type": "RESERVED_EXTERNAL",
-      "stock_checked_at": 0,
-      "stock_source": "published_blog"
-    },
-    "B0GKYHVDNQ": {
-      "parent_asin": "B0GKYHVDNQ",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
@@ -461,6 +563,12 @@
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
+    "B0GW4YB5Q1": {
+      "parent_asin": "B0GW4YB5Q1",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
     "B0GWCXW55N": {
       "parent_asin": "B0GWCXW55N",
       "availability_type": "RESERVED_EXTERNAL",
@@ -473,32 +581,8 @@
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B0GYRQ5SG1": {
-      "parent_asin": "B0GYRQ5SG1",
-      "availability_type": "RESERVED_EXTERNAL",
-      "stock_checked_at": 0,
-      "stock_source": "published_blog"
-    },
-    "B0GZNM5WBW": {
-      "parent_asin": "B0GZNM5WBW",
-      "availability_type": "RESERVED_EXTERNAL",
-      "stock_checked_at": 0,
-      "stock_source": "published_blog"
-    },
     "B0H3KSXC25": {
       "parent_asin": "B0H3KSXC25",
-      "availability_type": "RESERVED_EXTERNAL",
-      "stock_checked_at": 0,
-      "stock_source": "published_blog"
-    },
-    "B0H3XHRCXT": {
-      "parent_asin": "B0H3XHRCXT",
-      "availability_type": "RESERVED_EXTERNAL",
-      "stock_checked_at": 0,
-      "stock_source": "published_blog"
-    },
-    "B0H3XNGXQ4": {
-      "parent_asin": "B0H3XNGXQ4",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
@@ -521,20 +605,38 @@
       "stock_checked_at": 0,
       "stock_source": "published_blog"
     },
-    "B0H74TG1JX": {
-      "parent_asin": "B0H74TG1JX",
-      "availability_type": "RESERVED_EXTERNAL",
-      "stock_checked_at": 0,
-      "stock_source": "published_blog"
-    },
-    "B0H7HFCZJW": {
-      "parent_asin": "B0H7HFCZJW",
-      "availability_type": "RESERVED_EXTERNAL",
-      "stock_checked_at": 0,
-      "stock_source": "published_blog"
-    },
     "B0HDJ496DX": {
       "parent_asin": "B0HDJ496DX",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B0HFBFTXBS": {
+      "parent_asin": "B0HFBFTXBS",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B0HFN3GNBJ": {
+      "parent_asin": "B0HFN3GNBJ",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B0HGPRSSGT": {
+      "parent_asin": "B0HGPRSSGT",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B0HH81B8M1": {
+      "parent_asin": "B0HH81B8M1",
+      "availability_type": "RESERVED_EXTERNAL",
+      "stock_checked_at": 0,
+      "stock_source": "published_blog"
+    },
+    "B0HMW2GMZ3": {
+      "parent_asin": "B0HMW2GMZ3",
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
@@ -544,58 +646,60 @@
       "availability_type": "RESERVED_EXTERNAL",
       "stock_checked_at": 0,
       "stock_source": "published_blog"
-    },
-    "B0HQCDLJP9": {
-      "parent_asin": "B0HQCDLJP9",
-      "availability_type": "RESERVED_EXTERNAL",
-      "stock_checked_at": 0,
-      "stock_source": "published_blog"
     }
   },
   "external_asins": [
-    "B001HN5H4S",
+    "B0037AMY6S",
     "B004L1W56G",
-    "B0084O4LIG",
+    "B004YAVF8I",
     "B0092L64M6",
     "B00BAGTNAQ",
     "B00CPKH9Y8",
+    "B00FLYWNYQ",
     "B00GSFSFF8",
     "B00JDI2ER2",
     "B00OW16ZR0",
-    "B00WBMQ89C",
     "B01H2NVSG2",
+    "B01MFBK7QN",
+    "B01MYXBH5T",
     "B01N4TZOHE",
-    "B071DQSZB8",
     "B073BFF65P",
+    "B0758BQPY8",
+    "B07BH28VBB",
     "B07CT6C6CR",
     "B07KQP1X5T",
     "B07Q72HJ65",
     "B07T5SY43L",
     "B07VST9VYH",
+    "B07WFSYBSK",
     "B07Z93LQDB",
-    "B0868QQ1X6",
+    "B082TMBYR6",
     "B086WH19WH",
-    "B087767KNW",
-    "B08DG3GT9F",
     "B08GP6B5RL",
-    "B08QXB9BH5",
-    "B08R6KMBQT",
+    "B08R3515SF",
+    "B095M9LKPN",
     "B09BG54WLW",
+    "B09DF9NWC7",
     "B09DY7CCW5",
+    "B09FT58QQP",
     "B09GTRVJQM",
+    "B09N991KVT",
+    "B09V366BDY",
     "B09VPHVT2Z",
     "B09W9HV6MN",
     "B09WZ748K1",
     "B09YW1BN1X",
-    "B09ZRQKGQ3",
-    "B0B9NNWXVP",
-    "B0BHSX8PYZ",
+    "B09ZRT5QPG",
+    "B0B7KFT89F",
+    "B0BKGHSD3R",
     "B0BQCWH5KF",
     "B0BQLLB61B",
     "B0BRLFBZCK",
     "B0BVV8MTX9",
-    "B0BWPJDQB1",
-    "B0C4HKXGQJ",
+    "B0BZ4B5GNM",
+    "B0C1GC6NDZ",
+    "B0C5HSCS8J",
+    "B0CC85MCC6",
     "B0CDF3MQKG",
     "B0CDF3T3JS",
     "B0CDW6J1W8",
@@ -603,514 +707,536 @@
     "B0CHXY8WQW",
     "B0CJRM936N",
     "B0CK2MTXXK",
+    "B0CM5JRY36",
     "B0CP2XN8N3",
+    "B0CRR811N5",
     "B0CSZ7WBYW",
+    "B0CWPLJ5X7",
     "B0CXPWMSX6",
     "B0CYSY6MDR",
+    "B0D299XNWB",
     "B0D3D5LKG9",
-    "B0D9QLMQB4",
     "B0D9ZXCNFV",
-    "B0DDXNWMQC",
+    "B0DB8F7GDN",
     "B0DFRYM7FP",
-    "B0DGXS5SKL",
     "B0DHRW819R",
-    "B0DXTY57D2",
+    "B0DK13ZHNJ",
+    "B0DPHLWNBG",
+    "B0DQWC47JN",
+    "B0DVC6M36R",
+    "B0DYCBT63D",
+    "B0DZ1SQZYB",
+    "B0F1Y2QZSR",
     "B0F6LM95F2",
-    "B0F9Z3H6YG",
+    "B0FB3XNQ4J",
+    "B0FJYMBV53",
+    "B0FKH85DPY",
     "B0FNBV7NG7",
     "B0FQM6QB48",
-    "B0FR8Q9PSG",
     "B0FS1JXJZJ",
-    "B0FW493N2S",
-    "B0G2D1R15Q",
+    "B0FVXMDM4L",
+    "B0FXM34ZJ9",
+    "B0G2L59MYP",
     "B0G4Q5285V",
-    "B0GKYHVDNQ",
     "B0GQLNKVYN",
     "B0GR9NLSQZ",
     "B0GSZLLR39",
+    "B0GW4YB5Q1",
     "B0GWCXW55N",
     "B0GYMS143S",
-    "B0GYRQ5SG1",
-    "B0GZNM5WBW",
     "B0H3KSXC25",
-    "B0H3XHRCXT",
-    "B0H3XNGXQ4",
     "B0H425MTND",
     "B0H4H9TRD7",
     "B0H5V6KWF5",
-    "B0H74TG1JX",
-    "B0H7HFCZJW",
     "B0HDJ496DX",
-    "B0HN2BBK86",
-    "B0HQCDLJP9"
+    "B0HFBFTXBS",
+    "B0HFN3GNBJ",
+    "B0HGPRSSGT",
+    "B0HH81B8M1",
+    "B0HMW2GMZ3",
+    "B0HN2BBK86"
   ],
   "stock_by_asin": {
-    "B0037LRZHA": {
-      "title": "Sunday Riley Good Genes All-in-One Lactic Acid Treatment Face Serum",
-      "parent_asin": "B0037LRZHA",
-      "availability_type": "OUT_OF_STOCK",
-      "stock_checked_at": 1797184952,
-      "stock_source": "apify"
-    },
-    "B001HN5H4S": {
-      "title": "Leupold Lens Pen, Matte",
-      "parent_asin": "B001HN5H4S",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797184952,
-      "stock_source": "apify"
-    },
-    "B005NQRPFO": {
-      "title": "PMD Beauty Personal Microderm Classic - At-Home Use, Facial Exfoliator Tool, Microdermabrasion Machine Kit for Face and Body Skincare",
-      "parent_asin": "B005NQRPFO",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797184968,
-      "stock_source": "apify"
-    },
     "B004JKNYL4": {
       "title": "La Roche-Posay Toleriane Dermallergo Face Moisturizer, 1.35oz",
       "parent_asin": "B004JKNYL4",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797184968,
+      "stock_checked_at": 1797277295,
+      "stock_source": "apify"
+    },
+    "B0002DHA4O": {
+      "title": "Petmate Scoop N' Hide Cat Litter Scoop with Discreet Holder, Brushed Nickel",
+      "parent_asin": "B0002DHA4O",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797277295,
       "stock_source": "apify"
     },
     "B00BIGARH6": {
       "title": "Drybar Buttercup Hair Dryer Collection for Fast Smooth Blowouts",
       "parent_asin": "B00BIGARH6",
       "availability_type": "OUT_OF_STOCK",
-      "stock_checked_at": 1797184992,
+      "stock_checked_at": 1797277306,
       "stock_source": "apify"
     },
-    "B0084O4LIG": {
-      "title": "HIC Kitchen Mortar and Pestle Set, Solid Carrara Marble, 3.8-Inch, Spice Herb Grinder, Pill Crusher, Nut Butter Maker",
-      "parent_asin": "B0084O4LIG",
+    "B005NQRPFO": {
+      "title": "PMD Beauty Personal Microderm Classic - At-Home Use, Facial Exfoliator Tool, Microdermabrasion Machine Kit for Face and Body Skincare",
+      "parent_asin": "B005NQRPFO",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797184992,
+      "stock_checked_at": 1797277306,
+      "stock_source": "apify"
+    },
+    "B00JGLEQAO": {
+      "title": "Clinique Dramatically Different Moisturizing Lotion+ | Hydrating Face Moisturizer With Glycerin and Urea | Strengthens Skin Barrier | Step 3 in 3-Step Skin Care Routine",
+      "parent_asin": "B00JGLEQAO",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797277318,
+      "stock_source": "apify"
+    },
+    "B00FLYWNYQ": {
+      "title": "Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker, Stainless Steel",
+      "parent_asin": "B00FLYWNYQ",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797277318,
       "stock_source": "apify"
     },
     "B00YP3X5UU": {
       "title": "Peter Thomas Roth | Peptide Skinjection™ Amplified Wrinkle-Fix Serum Refill",
       "parent_asin": "B00YP3X5UU",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185001,
+      "stock_checked_at": 1797277330,
       "stock_source": "apify"
     },
-    "B00WBMQ89C": {
-      "title": "VENTURE 4TH Travel Money Belt, RFID Blocking Passport Holder - Black",
-      "parent_asin": "B00WBMQ89C",
+    "B018NBXEK0": {
+      "title": "Drybar The Tress Press Straightening Iron - Ionic Technology for Smooth, Shiny Hair - Straighten or Wrap Around Barrel to Create Curls, Waves, or Sleek Styles",
+      "parent_asin": "B018NBXEK0",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185001,
+      "stock_checked_at": 1797277330,
+      "stock_source": "apify"
+    },
+    "B01MFBK7QN": {
+      "title": "Hidden Money Belt for Travel for Men, Genuine Leather Belt with Hidden Zipper Pocket & Secret Storage",
+      "parent_asin": "B01MFBK7QN",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797277356,
       "stock_source": "apify"
     },
     "B01N4TZOHE": {
       "title": "Vornado 683DC Energy Smart Medium Pedestal Air Circulator Fan with Variable Speed Control,White",
       "parent_asin": "B01N4TZOHE",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185020,
+      "stock_checked_at": 1797277356,
       "stock_source": "apify"
     },
-    "B01L2HYPNW": {
-      "title": "Cascade Mountain Tech Lightweight Aircraft-Grade Aluminum Trekking Poles with Extended Down Grip Plus Tip Kit",
-      "parent_asin": "B01L2HYPNW",
+    "B0756TV6XG": {
+      "title": "Warm Weather Sleeping Bag - Portable, Waterproof, Compact Lightweight, Comfort with Compression Sack - Great for Outdoor Camping, Backpacking & Hiking-83 L x 30\" W Fits Adults",
+      "parent_asin": "B0756TV6XG",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185020,
+      "stock_checked_at": 1797277365,
       "stock_source": "apify"
     },
-    "B071DQSZB8": {
-      "title": "Hydration Bladder, 1.5-2-3L Water Bladder for Hiking Backpack, BPA-Free Leak Proof Water Reservoir Storage Bag, Water Pouch Hydration Pack for Camping Cycling Running",
-      "parent_asin": "B071DQSZB8",
+    "B01NCWV3KM": {
+      "title": "La Roche-Posay Toleriane Double Repair Face Moisturizer",
+      "parent_asin": "B01NCWV3KM",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185037,
+      "stock_checked_at": 1797277365,
       "stock_source": "apify"
     },
     "B078MPKN8B": {
       "title": "Sunday Riley Good Genes All-in-One Lactic Acid Treatment Face Serum",
       "parent_asin": "B078MPKN8B",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185037,
+      "stock_checked_at": 1797277374,
       "stock_source": "apify"
     },
-    "B07BH28VBB": {
-      "title": "ELEMIS Dynamic Resurfacing Facial Pads, Gentle Textured Treatment",
-      "parent_asin": "B07BH28VBB",
+    "B0758BQPY8": {
+      "title": "Hamilton Beach 4 Qt Electric Stand Mixer With 7 Speeds, Easy-Carry Handle",
+      "parent_asin": "B0758BQPY8",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185054,
-      "stock_source": "apify"
-    },
-    "B07B8DZN6B": {
-      "title": "Sunday Riley Auto Correct Eye Cream",
-      "parent_asin": "B07B8DZN6B",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185054,
+      "stock_checked_at": 1797277374,
       "stock_source": "apify"
     },
     "B07H6S3YB6": {
       "title": "Drybar The Brush Crush Collection, Heated Straightening Brush",
       "parent_asin": "B07H6S3YB6",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185060,
+      "stock_checked_at": 1797277383,
+      "stock_source": "apify"
+    },
+    "B07BH28VBB": {
+      "title": "ELEMIS Dynamic Resurfacing Facial Pads, Gentle Textured Treatment",
+      "parent_asin": "B07BH28VBB",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797277383,
+      "stock_source": "apify"
+    },
+    "B07QJD6VLL": {
+      "title": "CRAFTSMAN Stud Finder, 3/4-Inch Depth (CMHT77633)",
+      "parent_asin": "B07QJD6VLL",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797277390,
+      "stock_source": "apify"
+    },
+    "B07HC2WHS1": {
+      "title": "PlushDeluxe Bamboo Waterproof Mattress Protector, Queen Size, Ultra Soft",
+      "parent_asin": "B07HC2WHS1",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797277390,
       "stock_source": "apify"
     },
     "B07QV16HKB": {
       "title": "G4Free 20L Lightweight Packable Backpack Travel Hiking Daypack Foldable Backpack for Men Women",
       "parent_asin": "B07QV16HKB",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185060,
+      "stock_checked_at": 1797277407,
       "stock_source": "apify"
     },
     "B07RSZSYNC": {
       "title": "Levoit Core 300-P Air Purifier Replacement Filter, Genuine Air Filters",
       "parent_asin": "B07RSZSYNC",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185069,
-      "stock_source": "apify"
-    },
-    "B07T53TFGM": {
-      "title": "Sunday Riley A+ High-Dose Anti Aging Retinol Serum",
-      "parent_asin": "B07T53TFGM",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185069,
+      "stock_checked_at": 1797277407,
       "stock_source": "apify"
     },
     "B07Z8JZ6JY": {
       "title": "Drybar The Tress Press Straightening Iron - Ionic Technology for Smooth, Shiny Hair - Straighten or Wrap Around Barrel to Create Curls, Waves, or Sleek Styles",
       "parent_asin": "B07Z8JZ6JY",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185077,
+      "stock_checked_at": 1797277415,
       "stock_source": "apify"
     },
-    "B0868QQ1X6": {
-      "title": "Professional Artist Paint Brush Set of 12 - Acrylic and Watercolor Brushes",
-      "parent_asin": "B0868QQ1X6",
+    "B083XFM9B7": {
+      "title": "Drybar Blow-Dryer Brush Shot Collection",
+      "parent_asin": "B083XFM9B7",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185077,
+      "stock_checked_at": 1797277415,
       "stock_source": "apify"
     },
-    "B08936QVJD": {
-      "title": "OneTigris Hideout Hammock Underquilt, Lightweight 4 Season Hammock Gear for Camping, Hiking, Backpacking, Travel, Beach, Backyard, Patio, Portable",
-      "parent_asin": "B08936QVJD",
+    "B089NCPHJX": {
+      "title": "Fit Simplify Resistance Loop Exercise Bands with Instruction Guide and Carry Bag, Set of 5",
+      "parent_asin": "B089NCPHJX",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185084,
-      "stock_source": "apify"
-    },
-    "B087767KNW": {
-      "title": "Soldering Iron Kit, 60W Soldering Iron with 5pc Interchangeable Tips, 10-in-1 Adjustable Temperature Solder Welding Tools, Fast Heating, Electronic Repair, 110V",
-      "parent_asin": "B087767KNW",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185084,
-      "stock_source": "apify"
-    },
-    "B08DG3GT9F": {
-      "title": "EVEO Vinyl Record Cleaning Kit - 4-in-1 Premium Vinyl Record Cleaner & Vinyl Cleaning Kit with Velvet Brush, Vinyl Cleaner Liquid, Duster & Turntable Stylus Gel",
-      "parent_asin": "B08DG3GT9F",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185095,
+      "stock_checked_at": 1797277422,
       "stock_source": "apify"
     },
     "B08GP6B5RL": {
       "title": "Gardzen 30 Pack 6-Cell Seed Starting Tray for Seedlings, Plant Starter Trays with Drainage Holes for Seed Germination, 5.4x3.7 inches, Black",
       "parent_asin": "B08GP6B5RL",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185095,
+      "stock_checked_at": 1797277422,
+      "stock_source": "apify"
+    },
+    "B08NCRHNW9": {
+      "title": "Dr Dennis Gross FaceWare Pro LED Face Mask, Red Light Mask",
+      "parent_asin": "B08NCRHNW9",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797277430,
       "stock_source": "apify"
     },
     "B08QXB9BH5": {
       "title": "Ninja® CREAMi® 7-in-1 Ice Cream Maker,  Ice Cream, Gelato and more, NC301",
       "parent_asin": "B08QXB9BH5",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185104,
+      "stock_checked_at": 1797277430,
       "stock_source": "apify"
     },
-    "B08R6KMBQT": {
-      "title": "Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer, Stainless Steel",
-      "parent_asin": "B08R6KMBQT",
+    "B08XZ1YLJQ": {
+      "title": "Drybar Prep Rally Prime & Prep Detangler",
+      "parent_asin": "B08XZ1YLJQ",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185104,
+      "stock_checked_at": 1797277454,
       "stock_source": "apify"
     },
-    "B08ZK13CJN": {
-      "title": "Breville BES500BTR Bambino Plus Espresso Machine, Black Truffle",
-      "parent_asin": "B08ZK13CJN",
+    "B08R3515SF": {
+      "title": "Soldering Iron Kit, 80W 110V LCD Digital Solder Iron Pen with Ceramic Heater, Portable Welding Tools with 5pcs Tips, Stand, Solders Wire, Sponge, Paste, for Metal,Electric Repairs, DIY",
+      "parent_asin": "B08R3515SF",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185112,
+      "stock_checked_at": 1797277454,
       "stock_source": "apify"
     },
-    "B08XV5MF92": {
-      "title": "Drybar Blow-Dryer Brush Shot Collection",
-      "parent_asin": "B08XV5MF92",
+    "B095M9LKPN": {
+      "title": "Paint Brushes Set of 24 Pieces with Canvas Brush Case",
+      "parent_asin": "B095M9LKPN",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185112,
+      "stock_checked_at": 1797277470,
       "stock_source": "apify"
     },
     "B093W7CDWD": {
       "title": "Colorescience Sunforgettable Total Protection Face Shield Flex SPF 50",
       "parent_asin": "B093W7CDWD",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185124,
+      "stock_checked_at": 1797277470,
+      "stock_source": "apify"
+    },
+    "B09DF9NWC7": {
+      "title": "Jump Rope, Tangle-Free Rapid Speed Jumping Rope Cable with Ball Bearings for Women, Men, and Kids, Adjustable Steel Jump Rope with Foam Handles for Home Gym Exercise Fitness Workout Equipment & Slim Body",
+      "parent_asin": "B09DF9NWC7",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797277478,
+      "stock_source": "apify"
+    },
+    "B097NKDLZY": {
+      "title": "Orienteering Compass - Hiking Backpacking Compass - Advanced Scout Compass Camping and Navigation - Boy Scout Compass Kids - Childrens Compasses for Map Reading - Baseplate Compass Survival",
+      "parent_asin": "B097NKDLZY",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797277478,
+      "stock_source": "apify"
+    },
+    "B09QBB8ZL4": {
+      "title": "TATCHA The Dewy Skin Cream, Rich Plumping Moisturizer with Hyaluronic Acid",
+      "parent_asin": "B09QBB8ZL4",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797277500,
       "stock_source": "apify"
     },
     "B09N13T8TL": {
       "title": "La Roche-Posay Toleriane Double Repair Matte Face Moisturizer",
       "parent_asin": "B09N13T8TL",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185124,
-      "stock_source": "apify"
-    },
-    "B09VPHVT2Z": {
-      "title": "Anker 737 Power Bank, 140W 24,000mAh 3-Port Laptop Charger, Smart Display",
-      "parent_asin": "B09VPHVT2Z",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185130,
+      "stock_checked_at": 1797277500,
       "stock_source": "apify"
     },
     "B09QKXMNRR": {
       "title": "HOLYLUCK Drawstring Backpack Sports Gym Bag Water Resistant String Bag Cinch Sackpack with Side Zipper Pocket for Shopping Sport Yoga -black",
       "parent_asin": "B09QKXMNRR",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185130,
+      "stock_checked_at": 1797277514,
       "stock_source": "apify"
     },
-    "B09ZRQKGQ3": {
-      "title": "Lwenki Key Holder for Wall, Decorative Key and Mail Holder with Shelf Has Large Key Hooks for Bags, Coats – Paulownia Wood Key Hanger with Mounting Hardware (9.8”W x 6.7”H x 4.2”D) (Brown)",
-      "parent_asin": "B09ZRQKGQ3",
+    "B09V366BDY": {
+      "title": "KSIPZE 100ft Led Strip Lights RGB Music Sync Color Changing Led Lights with Smart App Control Remote Led Lights for Bedroom Room Lighting Flexible Home Décor",
+      "parent_asin": "B09V366BDY",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185139,
+      "stock_checked_at": 1797277514,
+      "stock_source": "apify"
+    },
+    "B0B7KFT89F": {
+      "title": "Sunday Riley Good Genes All-in-One Lactic Acid Treatment Face Serum",
+      "parent_asin": "B0B7KFT89F",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797277523,
       "stock_source": "apify"
     },
     "B0B5FQ3VYK": {
       "title": "Dr Dennis Gross Vitamin C Lactic Dewy Deep Cream",
       "parent_asin": "B0B5FQ3VYK",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185139,
-      "stock_source": "apify"
-    },
-    "B0BG3GJBMR": {
-      "title": "Drybar Blow-Dryer Brush Shot Collection",
-      "parent_asin": "B0BG3GJBMR",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185145,
+      "stock_checked_at": 1797277523,
       "stock_source": "apify"
     },
     "B0B9NNWXVP": {
       "title": "MNN 15.6\" 1080P Portable Monitor IPS USB-C HDMI Gaming Screen for Laptop",
       "parent_asin": "B0B9NNWXVP",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185145,
+      "stock_checked_at": 1797277535,
       "stock_source": "apify"
     },
-    "B0BS9ZR6H6": {
-      "title": "Peter Thomas Roth | Water Drench® Hyaluronic Rich Barrier Moisturizer",
-      "parent_asin": "B0BS9ZR6H6",
+    "B0BG3GJBMR": {
+      "title": "Drybar Blow-Dryer Brush Shot Collection",
+      "parent_asin": "B0BG3GJBMR",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185159,
+      "stock_checked_at": 1797277535,
+      "stock_source": "apify"
+    },
+    "B0BWPJDQB1": {
+      "title": "Dr Dennis Gross DRx SpectraLite EyeCare Max Pro LED Device",
+      "parent_asin": "B0BWPJDQB1",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797277552,
       "stock_source": "apify"
     },
     "B0BS4HST6J": {
       "title": "oneskin PREP Facial Cleanser, Gentle Exfoliating Gel Face Wash, 6.76 Fl Oz",
       "parent_asin": "B0BS4HST6J",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185159,
+      "stock_checked_at": 1797277552,
       "stock_source": "apify"
     },
-    "B0CDF3MQKG": {
-      "title": "DERMAFLASH DERMAPORE+ Skin Care Device, Ultrasonic 2-in-1 Pore Extractor and Skincare Infuser, Stone",
-      "parent_asin": "B0CDF3MQKG",
+    "B0C5HSCS8J": {
+      "title": "MateeyLife 2-Pack Slow Feeder Dog Bowls, 2 Cups, Dog Puzzle Feeder Bowl",
+      "parent_asin": "B0C5HSCS8J",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185166,
+      "stock_checked_at": 1797277558,
       "stock_source": "apify"
     },
-    "B0C4HKXGQJ": {
-      "title": "Jump Rope, Tangle-Free Rapid Speed Jumping Rope Cable with Ball Bearings for Women, Men, and Kids, Adjustable Steel Jump Rope with Foam Handles for Home Gym Exercise Fitness Workout Equipment & Slim Body",
-      "parent_asin": "B0C4HKXGQJ",
+    "B0C1GC6NDZ": {
+      "title": "K&F CONCEPT Professional Lens Cleaning Pen with Cleaning Soft Brush",
+      "parent_asin": "B0C1GC6NDZ",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185166,
-      "stock_source": "apify"
-    },
-    "B0CRXC2V1Q": {
-      "title": "Drybar The Roller Club Curling Hot Rollers",
-      "parent_asin": "B0CRXC2V1Q",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185192,
+      "stock_checked_at": 1797277558,
       "stock_source": "apify"
     },
     "B0CMJHP62X": {
       "title": "Drybar Detox Dry Shampoo Spray",
       "parent_asin": "B0CMJHP62X",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185192,
+      "stock_checked_at": 1797277565,
       "stock_source": "apify"
     },
-    "B0D9QLMQB4": {
-      "title": "Portable Electric Nail Drill, 35000 RPM Professional Electric Nail File, Cordless Nail Drill with Bits & Base (White & Pink)",
-      "parent_asin": "B0D9QLMQB4",
+    "B0CRXC2V1Q": {
+      "title": "Drybar The Roller Club Curling Hot Rollers",
+      "parent_asin": "B0CRXC2V1Q",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185205,
+      "stock_checked_at": 1797277565,
       "stock_source": "apify"
     },
     "B0CTJF48C1": {
       "title": "Core 300 Replacement Filter for LEVOIT Core 300-P Core 300S-P Air Purifier",
       "parent_asin": "B0CTJF48C1",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185205,
+      "stock_checked_at": 1797277686,
       "stock_source": "apify"
     },
-    "B0D9ZXCNFV": {
-      "title": "Dr Dennis Gross DermInfusions Blur + Repair Cream, Instantly Blurs Fine Lines, Smooths Skin with Satin-Matte Finish, Visibly Plumps & Firms, Reduces Redness, and Improves Skin Elasticity, 1.7 Fl Oz",
-      "parent_asin": "B0D9ZXCNFV",
+    "B0CWPLJ5X7": {
+      "title": "Stock Your Home Vinyl Record Cleaning Kit – 6-Piece Set with Vinyl Cleaner Spray, Anti-Static Velvet Brush, Needle Cleaning Gel & Brush, Drawstring Duster Bag",
+      "parent_asin": "B0CWPLJ5X7",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185360,
+      "stock_checked_at": 1797277686,
+      "stock_source": "apify"
+    },
+    "B0DB8F7GDN": {
+      "title": "Desk Organizer and Accessories, 2-Tier Computer Monitor Stand Riser with Drawer and 2 Pen Holders, Laptop Stand, Office Desk Accessories for Office Supplies, Black",
+      "parent_asin": "B0DB8F7GDN",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797277808,
       "stock_source": "apify"
     },
     "B0DD5V22JV": {
       "title": "Drybar Blow-Dryer Brush Shot Collection",
       "parent_asin": "B0DD5V22JV",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185383,
+      "stock_checked_at": 1797277808,
       "stock_source": "apify"
     },
-    "B0DDMY1T5N": {
-      "title": "Obagi ELASTIderm Lift Up & Sculpt Facial Moisturizer – Clinically Proven Anti-Aging Face Cream that Visibly Firms & Sculpts Facial Contours, & Reduces Fine Lines & Wrinkles with Peptides",
-      "parent_asin": "B0DDMY1T5N",
+    "B0DGXF9B8S": {
+      "title": "Bamworld Plant Stand with Grow Light Plant Shelf for Mutiple Pots Large Plant Holder for Living Room Patio Boho Home Decor for Gardening Warm Light",
+      "parent_asin": "B0DGXF9B8S",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185383,
+      "stock_checked_at": 1797277818,
       "stock_source": "apify"
     },
-    "B0DGXS5SKL": {
-      "title": "Cat Litter Scoop - Stainless Steel Metal Cat Litter Scoop-Kitty Metal Scooper-Sturdy Mesh Scooper - Mesh Shovel-Easy to Clean - Suitable for Cat Litter Box - Light Black",
-      "parent_asin": "B0DGXS5SKL",
+    "B0DDXNWMQC": {
+      "title": "G4Free 20L Lightweight Packable Backpack Travel Hiking Daypack Foldable Backpack for Men Women",
+      "parent_asin": "B0DDXNWMQC",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185394,
-      "stock_source": "apify"
-    },
-    "B0DXTY57D2": {
-      "title": "Fit Simplify Resistance Loop Exercise Bands with Instruction Guide and Carry Bag, Set of 5",
-      "parent_asin": "B0DXTY57D2",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185394,
-      "stock_source": "apify"
-    },
-    "B0F1SZ8Z1G": {
-      "title": "VEVOR Spice Rack Organizer for Cabinet 23x16 in Spice Seasoning Organizer",
-      "parent_asin": "B0F1SZ8Z1G",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185412,
+      "stock_checked_at": 1797277818,
       "stock_source": "apify"
     },
     "B0DYWQ7ZG8": {
       "title": "Drybar All-Inclusive Air + Active Heat 8-in-1 Multi-Styler, for Fast Drying, Long-Lasting Curls, Blowouts, Sleek Styles - Wet or Dry Styling Made Easy, 120V",
       "parent_asin": "B0DYWQ7ZG8",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185412,
+      "stock_checked_at": 1797277830,
       "stock_source": "apify"
     },
-    "B0FPT69WY2": {
-      "title": "PMD Beauty SMAS Lifting Massage Band - Premium Compression Band with Hands-Free Facial Toning and Contouring Technology - with Lifting Collagen Ampoule Mist",
-      "parent_asin": "B0FPT69WY2",
+    "B0DX1L1SNL": {
+      "title": "Land Guard 12×4×1ft Galvanized Raised Garden Bed Kit for Vegetables 2 Pack, Galvanized Super Large Metal Planter Raised Garden Boxes Outdoor (Gray)",
+      "parent_asin": "B0DX1L1SNL",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185560,
+      "stock_checked_at": 1797277830,
+      "stock_source": "apify"
+    },
+    "B0F334DN9J": {
+      "title": "roborock Q7 L5 Robot Vacuum and Mop Combo, 8,000Pa Suction",
+      "parent_asin": "B0F334DN9J",
+      "availability_type": "OUT_OF_STOCK",
+      "stock_checked_at": 1797277976,
       "stock_source": "apify"
     },
     "B0F3TRMSSP": {
       "title": "ZERO JAPAN - Bee House Pour Over Coffee Dripper - Ceramic Coffee Maker with Elegant Peek Hole, Drip Cone Brewer Coffee Gifts, Brewing Accessories - Jeans Blue, Standard Size",
       "parent_asin": "B0F3TRMSSP",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185560,
+      "stock_checked_at": 1797277976,
       "stock_source": "apify"
     },
-    "B0FR8Q9PSG": {
-      "title": "3 Pack Legal Pads，8.5\" x 11\"Note Pad，Wide Ruled Pad，30 Sheets Per（White）",
-      "parent_asin": "B0FR8Q9PSG",
+    "B0FPT69WY2": {
+      "title": "PMD Beauty SMAS Lifting Massage Band - Premium Compression Band with Hands-Free Facial Toning and Contouring Technology - with Lifting Collagen Ampoule Mist",
+      "parent_asin": "B0FPT69WY2",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185574,
+      "stock_checked_at": 1797277985,
       "stock_source": "apify"
     },
-    "B0FVW82JFG": {
-      "title": "VocVoi Stainless Steel Pan, 12 Inch with Lid Stainless Steel Frying Pan",
-      "parent_asin": "B0FVW82JFG",
+    "B0FHJ7TKZM": {
+      "title": "Ring Battery Doorbell 2K (newest model), Speckled Gray",
+      "parent_asin": "B0FHJ7TKZM",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185574,
+      "stock_checked_at": 1797277985,
       "stock_source": "apify"
     },
-    "B0G2D1R15Q": {
-      "title": "Ring Battery Doorbell 2K (newest model), Matte Mocha",
-      "parent_asin": "B0G2D1R15Q",
+    "B0FVXMDM4L": {
+      "title": "Pamray 40 Inch L Shaped Computer Desk with Reversible Side Storage Shelves, Small Corner Desk for Small Space Home Office, Writing Study Table PC Desk for Bedroom, Black",
+      "parent_asin": "B0FVXMDM4L",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185587,
+      "stock_checked_at": 1797277993,
       "stock_source": "apify"
     },
-    "B0GKYHVDNQ": {
-      "title": "RAINPOINT Easy-Setup Solar Drip Irrigation System Outdoor & Indoor, Automatic Plant Waterer Device Kit Beginner-Friendly Garden Raised Bed Grow Tent Water 10-15 Plants",
-      "parent_asin": "B0GKYHVDNQ",
+    "B0G1N22K4W": {
+      "title": "Sunday Riley Tidal Deep Hydration and Plumping Serum",
+      "parent_asin": "B0G1N22K4W",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185587,
-      "stock_source": "apify"
-    },
-    "B0GQK4GMJ8": {
-      "title": "Drybar Detox Reset Revive & Restore Soothing Scalp Serum, 1.7 oz",
-      "parent_asin": "B0GQK4GMJ8",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185596,
+      "stock_checked_at": 1797277993,
       "stock_source": "apify"
     },
     "B0GW4YB5Q1": {
       "title": "2PCS Raised Garden Bed Cover, Pop Up Plant Protector Crop Cage",
       "parent_asin": "B0GW4YB5Q1",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185596,
+      "stock_checked_at": 1797278006,
       "stock_source": "apify"
     },
-    "B0GYRQ5SG1": {
-      "title": "Smart Bridge Hub compatible with Alexa, Google Home, Tuya App, Home Automation Controller for Motorized Blinds Shades",
-      "parent_asin": "B0GYRQ5SG1",
+    "B0GQK4GMJ8": {
+      "title": "Drybar Detox Reset Revive & Restore Soothing Scalp Serum, 1.7 oz",
+      "parent_asin": "B0GQK4GMJ8",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185604,
+      "stock_checked_at": 1797278006,
       "stock_source": "apify"
     },
-    "B0GZNM5WBW": {
-      "title": "Smart Plug-in Dual Motion Sensor COB LED Strip Light for Under Bed, Under Cabinet, Hallway, Closet, 19.6ft APP Control, 3000K Warm White",
-      "parent_asin": "B0GZNM5WBW",
+    "B0H3XNGXQ4": {
+      "title": "Dr Dennis Gross Alpha Beta Extra Strength Exfoliating Daily Peel",
+      "parent_asin": "B0H3XNGXQ4",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185604,
+      "stock_checked_at": 1797278013,
       "stock_source": "apify"
     },
-    "B0H5FZ1G48": {
-      "title": "Dyson Airwrap Co-anda2x™ Multi-Styler and Dryer (2026 Model)",
-      "parent_asin": "B0H5FZ1G48",
+    "B0H3XHRCXT": {
+      "title": "Dr Dennis Gross FaceWare Pro LED Face Mask, Red Light Mask",
+      "parent_asin": "B0H3XHRCXT",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185610,
+      "stock_checked_at": 1797278013,
       "stock_source": "apify"
     },
-    "B0H74TG1JX": {
-      "title": "Elevated Slow Feeder Dog Bowl, 6.1” Dog Food and Water Bowl Set with Stand",
-      "parent_asin": "B0H74TG1JX",
+    "B0H8RNLJWJ": {
+      "title": "Stud Finder Wall Scanner for Wood Metal Electric Wire Beam Joist",
+      "parent_asin": "B0H8RNLJWJ",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185621,
+      "stock_checked_at": 1797278030,
       "stock_source": "apify"
     },
     "B0HDVVDGZW": {
       "title": "Dyson Airwrap i.d. Multi-Styler, 6-in-1, Dryer, Curler, No Heat Damage",
       "parent_asin": "B0HDVVDGZW",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185621,
+      "stock_checked_at": 1797278030,
       "stock_source": "apify"
     },
-    "B0HQCDLJP9": {
-      "title": "Stud Finder for Beginners: How to Find Wall Studs, Fix False Readings, and Mount Items with Confidence",
-      "parent_asin": "B0HQCDLJP9",
+    "B0HH81B8M1": {
+      "title": "The Moka Method: The Art of the Perfect Stovetop Pour: A Complete Guide to Brewing and Troubleshooting Your Moka Pot",
+      "parent_asin": "B0HH81B8M1",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185634,
+      "stock_checked_at": 1797278037,
       "stock_source": "apify"
     },
     "B0HFBFTXBS": {
       "title": "Murad Retinal Resculpt Neck & Decollete Lifting Serum - Retinal - 1Fl Oz",
       "parent_asin": "B0HFBFTXBS",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797185634,
+      "stock_checked_at": 1797278037,
       "stock_source": "apify"
     }
   },
-  "unique_queue_asins": 89,
-  "unresolved_items": 54,
-  "replacements": 33,
-  "kept_existing_in_stock": 16,
-  "duplicate_or_out_of_stock_encountered": 86
+  "unique_queue_asins": 93,
+  "unresolved_items": 52,
+  "replacements": 26,
+  "kept_existing_in_stock": 24,
+  "duplicate_or_out_of_stock_encountered": 77
 }

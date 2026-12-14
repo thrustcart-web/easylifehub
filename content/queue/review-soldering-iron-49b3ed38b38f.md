@@ -49,6 +49,6 @@ Doing so ensures the tool will perform reliably across the variety of craft and 
 
 ### Product Links
 
-- Soldering Iron: https://www.amazon.com/dp/B08R3515SF?tag=hotr0e-20
+- Soldering Iron: https://www.amazon.com/dp/B087767KNW?tag=hotr0e-20
 
 Disclosure: This article contains affiliate links. We may earn a commission if you purchase through these links, at no additional cost to you.

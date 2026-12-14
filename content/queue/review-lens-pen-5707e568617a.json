@@ -15,14 +15,14 @@
   "items": [
     {
       "name": "Lens Pen",
-      "asin": "B0C1GC6NDZ",
+      "asin": "B00006JN3G",
       "asin_verified": true,
-      "verified_product_title": "K&F CONCEPT Professional Lens Cleaning Pen with Cleaning Soft Brush",
-      "parent_asin": "B0C1GC6NDZ",
+      "verified_product_title": "Nikon 7072 Lens Pen Cleaning System, Black",
+      "parent_asin": "B00006JN3G",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797186208,
+      "stock_checked_at": 1797278309,
       "search_term": "lens pen for dusty locations",
-      "url": "https://www.amazon.com/dp/B0C1GC6NDZ?tag=hotr0e-20",
+      "url": "https://www.amazon.com/dp/B00006JN3G?tag=hotr0e-20",
       "stock_source": "apify"
     }
   ],
@@ -33,7 +33,7 @@
   "editorial_review_required": false,
   "review_required": false,
   "product_review_required": false,
-  "products_audited_at": 1797185639,
+  "products_audited_at": 1797278038,
   "stock_check_max_age_seconds": 86400,
   "hero_image": {
     "rights": "StockCake CC0",

@@ -43,6 +43,6 @@ To achieve the quietest setup in your apartment, confirm the base stability and 
 
 ### Product Links
 
-- Slow Feeder Bowl: https://www.amazon.com/dp/B0C5HSCS8J?tag=hotr0e-20
+- Slow Feeder Bowl: https://www.amazon.com/dp/B00L3O4JI6?tag=hotr0e-20
 
 Disclosure: This article contains affiliate links. We may earn a commission if you purchase through these links, at no additional cost to you.
