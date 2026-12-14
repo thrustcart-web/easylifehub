@@ -75,11 +75,11 @@
     "minimum_direct_product_links_per_post": 1
   },
   "images": {
-    "provider": "unsplash",
-    "access_key": "PUT_YOUR_UNSPLASH_ACCESS_KEY_HERE_OPTIONAL",
+    "provider": "wikimedia_commons",
+    "access_key": "",
     "fallback_svg": true,
     "cache_file": ".cache/images.json",
-    "attribution": true
+    "attribution": false
   },
   "ai": {
     "primary": "groq",
