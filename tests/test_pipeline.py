@@ -1225,17 +1225,19 @@ class TestProductResolution(unittest.TestCase):
 
 
 class TestLicensedImages(unittest.TestCase):
-    def test_only_commercial_open_licenses_are_accepted(self):
+    def test_only_no_attribution_commercial_licenses_are_accepted(self):
         for license_name in (
             "CC0 1.0",
             "Public domain",
             "Public domain mark 1.0",
-            "CC BY 4.0",
-            "CC BY-SA 3.0",
+            "PDM 1.0",
+            "PD-US-expired",
         ):
             with self.subTest(license=license_name):
                 self.assertTrue(images_mod.is_commercial_license_allowed(license_name))
         for license_name in (
+            "CC BY 4.0",
+            "CC BY-SA 4.0",
             "CC BY-NC 4.0",
             "CC BY-NC-SA 4.0",
             "CC BY-ND 4.0",
@@ -1245,20 +1247,23 @@ class TestLicensedImages(unittest.TestCase):
             with self.subTest(license=license_name):
                 self.assertFalse(images_mod.is_commercial_license_allowed(license_name))
 
-    def test_commons_hero_shows_image_source_author_and_license(self):
+    def test_commons_hero_has_no_attribution_caption_or_clickable_image_link(self):
         hero = images_mod._hero_from_commons({
             "url": "https://upload.wikimedia.org/wikipedia/commons/example.jpg",
             "alt": "A desk lamp",
             "artist": "Jane Photographer",
-            "license": "CC BY 4.0",
-            "license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "license": "CC0 1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
             "source_url": "https://commons.wikimedia.org/wiki/File:Desk_lamp.jpg",
         }, "Desk lamp review")
         self.assertIn('data-image-rights="Wikimedia Commons"', hero)
-        self.assertIn('data-image-license="CC BY 4.0"', hero)
-        self.assertIn("Jane Photographer", hero)
-        self.assertIn("Wikimedia Commons", hero)
-        self.assertIn("creativecommons.org/licenses/by/4.0", hero)
+        self.assertIn('data-image-license="CC0 1.0"', hero)
+        self.assertIn('src="https://upload.wikimedia.org/', hero)
+        self.assertNotIn("<a ", hero)
+        self.assertNotIn("figcaption", hero)
+        self.assertNotIn("Jane Photographer", hero)
+        self.assertNotIn("commons.wikimedia.org/wiki/", hero)
+        self.assertNotIn("creativecommons.org", hero)
 
     def test_unverified_source_uses_original_svg_artwork_fallback(self):
         cfg = fresh_cfg()["images"]
@@ -1269,7 +1274,9 @@ class TestLicensedImages(unittest.TestCase):
         self.assertIn('data-image-rights="Original Honest Trove artwork"', hero)
         self.assertIn('data-image-license="Original artwork"', hero)
         self.assertIn("<svg", hero)
-        self.assertIn("Original artwork created for Honest Trove", hero)
+        self.assertNotIn("img-credit", hero)
+        self.assertNotIn("figcaption", hero)
+        self.assertNotIn("Original artwork created for Honest Trove", hero)
 
 
 class TestAffiliateLinks(unittest.TestCase):
@@ -1400,13 +1407,14 @@ class TestAIPath(unittest.TestCase):
             "url": "https://upload.wikimedia.org/wikipedia/commons/example.jpg",
             "alt": "A home air purifier",
             "artist": "Test Photographer",
-            "license": "CC BY 4.0",
-            "license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "license": "CC0 1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
             "source_url": "https://commons.wikimedia.org/wiki/File:Example.jpg",
         }, article["title"])
         html = render_mod.render_html(article, topic, cfg, aff, hero=licensed_hero)
-        self.assertIn('data-image-license="CC BY 4.0"', html)
-        self.assertIn("Test Photographer", html)
+        self.assertIn('data-image-license="CC0 1.0"', html)
+        self.assertNotIn("Test Photographer", html)
+        self.assertNotIn("data-image-attribution", html)
         quality_ok, quality_problems = safety.quality_gate(
             html, article, cfg, expected_product_count=1
         )
