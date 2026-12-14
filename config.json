@@ -71,7 +71,8 @@
     "use_search_links_when_no_asin": false,
     "link_rel": "nofollow sponsored noopener",
     "disclosure": "Disclosure: This article contains affiliate links. We may earn a commission if you purchase through these links, at no additional cost to you.",
-    "require_verified_product_pages": true
+    "require_verified_product_pages": true,
+    "minimum_direct_product_links_per_post": 1
   },
   "images": {
     "provider": "unsplash",
