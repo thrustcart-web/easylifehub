@@ -35,7 +35,7 @@
       "price_usd": null,
       "price_checked_at": 0,
       "price_source": "",
-      "commission_rate_percent": 3.0,
+      "commission_rate_percent": 3,
       "selection_override": false,
       "strict_asin": false,
       "manual_verified": false,
@@ -46,11 +46,17 @@
   ],
   "html_file": "review-head-torch-8ca53c2407e0.html",
   "layout_version": 4,
-  "draft": false,
+  "draft": true,
   "product_links_verified": false,
   "editorial_review_required": false,
   "review_required": true,
   "product_review_required": true,
   "products_audited_at": 1797185639,
-  "stock_check_max_age_seconds": 86400
+  "stock_check_max_age_seconds": 86400,
+  "publishable": false,
+  "affiliate_link_required": true,
+  "affiliate_link_minimum": 1,
+  "affiliate_link_count": 0,
+  "affiliate_link_status": "PENDING_PRODUCT_VERIFICATION",
+  "affiliate_link_block_reason": "No verified direct Amazon.com /dp/ASIN URL with the Honest Trove Associates tag is currently present. Re-verify the exact product and stock before publication."
 }
