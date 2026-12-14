@@ -3929,3 +3929,217 @@ function auditMissingAmazonProductLinksNow() {
   Logger.log('FRESH AMAZON PRODUCT LINK AUDIT: ' + JSON.stringify(result));
   return result;
 }
+
+
+/* -------------------------------------------------------------------------
+ * StockCake CC0 image source — READ-ONLY connection and hotlink test.
+ *
+ * This helper only searches StockCake, verifies the selected image metadata,
+ * and checks whether its preview URL responds as an image. It does not modify
+ * Blogger posts, download image bytes, upload files, or create triggers.
+ * ------------------------------------------------------------------------- */
+
+function stockCakeResponseJson_(response, label) {
+  var code = response.getResponseCode();
+  if (code < 200 || code >= 300) {
+    throw new Error('StockCake ' + label + ' HTTP ' + code + ': ' +
+      String(response.getContentText() || '').slice(0, 500));
+  }
+  var body = String(response.getContentText() || '').trim();
+  if (!body) return {};
+  var contentType = '';
+  try {
+    var headers = response.getHeaders();
+    Object.keys(headers || {}).forEach(function(key) {
+      if (String(key).toLowerCase() === 'content-type') contentType = String(headers[key] || '');
+    });
+  } catch (ignored) {}
+
+  if (contentType.toLowerCase().indexOf('text/event-stream') !== -1 ||
+      body.indexOf('data: ') !== -1) {
+    var dataLines = body.split(/\r?\n/).filter(function(line) {
+      return line.indexOf('data:') === 0;
+    });
+    for (var i = dataLines.length - 1; i >= 0; i--) {
+      var value = dataLines[i].replace(/^data:\s*/, '').trim();
+      if (!value || value === '[DONE]') continue;
+      try { return JSON.parse(value); } catch (ignoredJson) {}
+    }
+    throw new Error('StockCake ' + label + ' returned an unreadable event stream.');
+  }
+  try {
+    return JSON.parse(body);
+  } catch (err) {
+    throw new Error('StockCake ' + label + ' returned invalid JSON: ' + body.slice(0, 400));
+  }
+}
+
+function stockCakeHeader_(response, wanted) {
+  var headers = {};
+  try { headers = response.getHeaders() || {}; } catch (ignored) {}
+  var found = '';
+  Object.keys(headers).forEach(function(key) {
+    if (String(key).toLowerCase() === String(wanted).toLowerCase()) found = String(headers[key] || '');
+  });
+  return found;
+}
+
+function stockCakeMcpHttp_(payload, sessionId, initialized) {
+  var headers = {
+    'Accept': 'application/json, text/event-stream',
+    'Content-Type': 'application/json',
+    'User-Agent': 'HonestTrove/1.0 (https://www.honesttrove.com; CC0 editorial images)'
+  };
+  if (sessionId) headers['Mcp-Session-Id'] = sessionId;
+  if (initialized) headers['Mcp-Protocol-Version'] = '2025-03-26';
+
+  var response = UrlFetchApp.fetch('https://stockcake.com/api/mcp', {
+    method: 'post',
+    contentType: 'application/json',
+    headers: headers,
+    payload: JSON.stringify(payload),
+    muteHttpExceptions: true
+  });
+  return {
+    response: response,
+    data: stockCakeResponseJson_(response, payload.method || 'notification'),
+    sessionId: stockCakeHeader_(response, 'Mcp-Session-Id') || sessionId || ''
+  };
+}
+
+function stockCakeMcpTool_(toolName, args) {
+  var init = stockCakeMcpHttp_({
+    jsonrpc: '2.0',
+    id: 1,
+    method: 'initialize',
+    params: {
+      protocolVersion: '2025-03-26',
+      capabilities: {},
+      clientInfo: { name: 'honest-trove-image-check', version: '1.0.0' }
+    }
+  }, '', false);
+
+  var sessionId = init.sessionId;
+  if (init.data && init.data.error) {
+    throw new Error('StockCake MCP initialize error: ' + JSON.stringify(init.data.error));
+  }
+
+  // Streamable HTTP servers may be stateless and return no session id.
+  var notification = {
+    jsonrpc: '2.0',
+    method: 'notifications/initialized'
+  };
+  stockCakeMcpHttp_(notification, sessionId, true);
+
+  var called = stockCakeMcpHttp_({
+    jsonrpc: '2.0',
+    id: 2,
+    method: 'tools/call',
+    params: { name: toolName, arguments: args }
+  }, sessionId, true);
+
+  if (called.data && called.data.error) {
+    throw new Error('StockCake tool ' + toolName + ' error: ' + JSON.stringify(called.data.error));
+  }
+  if (!called.data || !called.data.result) {
+    throw new Error('StockCake tool ' + toolName + ' returned no result: ' +
+      JSON.stringify(called.data).slice(0, 800));
+  }
+  var result = called.data.result;
+  if (result.isError) {
+    throw new Error('StockCake tool ' + toolName + ' failed: ' +
+      JSON.stringify(result.structuredContent || result.content || result).slice(0, 800));
+  }
+  return result;
+}
+
+function stockCakePayload_(toolResult) {
+  if (toolResult && toolResult.structuredContent) return toolResult.structuredContent;
+  var blocks = toolResult && Array.isArray(toolResult.content) ? toolResult.content : [];
+  for (var i = 0; i < blocks.length; i++) {
+    if (!blocks[i] || typeof blocks[i].text !== 'string') continue;
+    var raw = blocks[i].text.trim();
+    try { return JSON.parse(raw); } catch (ignored) {}
+    var first = raw.indexOf('{');
+    var last = raw.lastIndexOf('}');
+    if (first >= 0 && last > first) {
+      try { return JSON.parse(raw.slice(first, last + 1)); } catch (ignoredJson) {}
+    }
+  }
+  return toolResult || {};
+}
+
+function testStockCakeImageSearch() {
+  var searchResult = stockCakeMcpTool_('search_images', {
+    query: 'modern home office desk',
+    context: 'Find a relevant landscape hero image for an Honest Trove home-office buying guide. Only use CC0 public-domain imagery.',
+    llm_model: 'GPT-6',
+    locale: 'en',
+    limit: 6
+  });
+  var searchData = stockCakePayload_(searchResult);
+  var results = Array.isArray(searchData.results) ? searchData.results : [];
+  if (!results.length) {
+    Logger.log('STOCKCAKE SEARCH RESULT: ' + JSON.stringify(searchData).slice(0, 3000));
+    throw new Error('StockCake returned no parseable image results.');
+  }
+
+  var first = results[0] || {};
+  var imageId = first.id;
+  if (imageId == null) throw new Error('StockCake search result did not include an image id.');
+
+  var imageResult = stockCakeMcpTool_('get_image', {
+    id: imageId,
+    context: 'Verify a CC0 public-domain image for an Honest Trove article hero.',
+    llm_model: 'GPT-6',
+    locale: 'en',
+    include_preview: false
+  });
+  var image = stockCakePayload_(imageResult);
+  var licenseText = JSON.stringify(image.license || image.license_info || '');
+  if (!/(?:CC0|public[\s-]?domain)/i.test(licenseText)) {
+    throw new Error('Selected StockCake image did not return a clear CC0/Public Domain license: ' +
+      licenseText.slice(0, 500));
+  }
+
+  var previewUrl = String(image.preview_url || first.preview_url || '').trim();
+  if (!/^https:\/\/[a-z0-9.-]*stockcake\.com\//i.test(previewUrl)) {
+    throw new Error('StockCake did not return a direct preview URL on its own domain.');
+  }
+
+  var head = UrlFetchApp.fetch(previewUrl, {
+    method: 'head',
+    followRedirects: true,
+    muteHttpExceptions: true,
+    headers: { 'User-Agent': 'HonestTrove/1.0 (https://www.honesttrove.com)' }
+  });
+  var imageStatus = head.getResponseCode();
+  var contentType = stockCakeHeader_(head, 'Content-Type');
+  if (imageStatus < 200 || imageStatus >= 300 || contentType.toLowerCase().indexOf('image/') !== 0) {
+    throw new Error('StockCake preview is not directly embeddable yet: HTTP ' +
+      imageStatus + ', Content-Type=' + contentType + ', URL host=' +
+      (previewUrl.match(/^https:\/\/([^/]+)/i) || [,'unknown'])[1]);
+  }
+
+  var dimensions = image.dimensions || first.dimensions || {};
+  Logger.log('STOCKCAKE DIRECT IMAGE TEST PASSED: ' + JSON.stringify({
+    searchResults: results.length,
+    imageId: image.id || imageId,
+    title: image.title || first.title || '',
+    license: licenseText,
+    previewHost: (previewUrl.match(/^https:\/\/([^/]+)/i) || [,'unknown'])[1],
+    previewHttp: imageStatus,
+    contentType: contentType,
+    dimensions: dimensions,
+    attributionRendered: false,
+    imageBytesDownloadedOrUploaded: false,
+    bloggerPostsModified: false
+  }));
+  return {
+    ok: true,
+    imageId: image.id || imageId,
+    license: licenseText,
+    previewHttp: imageStatus,
+    contentType: contentType
+  };
+}
