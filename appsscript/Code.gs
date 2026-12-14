@@ -214,16 +214,15 @@ function affiliateLinkDisclosureHtml_() {
 
 var AMAZON_ASSOCIATE_TAG_ = 'hotr0e-20';
 
-/** Returns true only for a specific Amazon product detail page or Amazon-owned short product URL. */
+/** Returns true only for a specifically tagged Amazon.com /dp/ASIN product detail page. */
 function hasHonestTroveAmazonLink_(html) {
   var value = String(html || '').replace(/&amp;|&#0*38;/gi, '&');
   var anchors = value.match(/<a\b[^>]*>/gi) || [];
   for (var i = 0; i < anchors.length; i++) {
     var match = /\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(anchors[i]);
     var href = String(match && (match[1] || match[2] || match[3]) || '').trim();
-    var directProduct = /^https?:\/\/(?:www\.)?amazon\.com\/(?:dp|gp\/product)\/[A-Z0-9]{10}(?:[/?&#]|$)/i.test(href);
-    var amazonShortProduct = /^https:\/\/link\.amazon\/[A-Za-z0-9]{6,16}(?:[/?#]|$)/i.test(href);
-    if ((directProduct && /[?&]tag=hotr0e-20(?:[&#]|$)/i.test(href)) || amazonShortProduct) return true;
+    var directProduct = /^https?:\/\/(?:www\.)?amazon\.com\/dp\/[A-Z0-9]{10}(?:[/?&#]|$)/i.test(href);
+    if (directProduct && /[?&]tag=hotr0e-20(?:[&#]|$)/i.test(href)) return true;
   }
   return false;
 }
