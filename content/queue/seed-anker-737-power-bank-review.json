@@ -28,7 +28,7 @@
   ],
   "html_file": "seed-anker-737-power-bank-review.html",
   "layout_version": 4,
-  "draft": false,
+  "draft": true,
   "product_links_verified": false,
   "review_required": true,
   "products_audited_at": 1797185639,
@@ -39,5 +39,11 @@
     "rights": "Original Honest Trove artwork",
     "license": "Original artwork",
     "added_at": "2026-12-11T17:53:32Z"
-  }
+  },
+  "publishable": false,
+  "affiliate_link_required": true,
+  "affiliate_link_minimum": 1,
+  "affiliate_link_count": 0,
+  "affiliate_link_status": "PENDING_PRODUCT_VERIFICATION",
+  "affiliate_link_block_reason": "No verified direct Amazon.com /dp/ASIN URL with the Honest Trove Associates tag is currently present. Re-verify the exact product and stock before publication."
 }
