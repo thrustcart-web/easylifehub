@@ -608,10 +608,51 @@ def render_markdown(article: dict, topic: dict, aff: Affiliate) -> str:
     return "\n".join(lines)
 
 
+
+def _tracked_amazon_product_asins(html: str, expected_tag: str) -> set[str]:
+    """Return unique ASINs linked by renderer-owned, tagged Amazon product CTAs."""
+    if not expected_tag:
+        return set()
+    found: set[str] = set()
+    for attrs in re.findall(r"<a\\b([^>]*)>", str(html or ""), re.I | re.S):
+        class_match = re.search(r"""\\bclass\\s*=\\s*["']([^"']*)["']""", attrs, re.I)
+        owner_match = re.search(r"""\\bdata-owner\\s*=\\s*["']renderer["']""", attrs, re.I)
+        classes = set((class_match.group(1) if class_match else "").split())
+        if "amazon-cta" not in classes or not owner_match:
+            continue
+        href_match = re.search(
+            r"""\\bhref\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s>]+))""",
+            attrs, re.I | re.S,
+        )
+        if not href_match:
+            continue
+        href = unescape(next((part for part in href_match.groups() if part is not None), "")).strip()
+        try:
+            parsed = urlsplit(href)
+            host = (parsed.hostname or "").lower()
+        except ValueError:
+            continue
+        path_match = re.fullmatch(r"/dp/([A-Z0-9]{10})/?", parsed.path, re.I)
+        tags = parse_qs(parsed.query).get("tag", [])
+        if host in {"amazon.com", "www.amazon.com"} and path_match and expected_tag in tags:
+            found.add(path_match.group(1).upper())
+    return found
+
+
 def save_article(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: str) -> Path:
     slug = topic["slug"]
-    QUEUE_DIR.mkdir(parents=True, exist_ok=True)
     html = render_html(article, topic, cfg, aff, hero)
+    minimum_affiliate_links = max(
+        1,
+        int(cfg.get("affiliate", {}).get("minimum_direct_product_links_per_post", 1)),
+    )
+    linked_asins = _tracked_amazon_product_asins(html, aff.tag)
+    if len(linked_asins) < minimum_affiliate_links:
+        raise ValueError(
+            f"Refusing to queue {slug}: every post requires at least "
+            f"{minimum_affiliate_links} direct tracked Amazon product link(s)."
+        )
+    QUEUE_DIR.mkdir(parents=True, exist_ok=True)
     (QUEUE_DIR / f"{slug}.html").write_text(html, encoding="utf-8")
     (QUEUE_DIR / f"{slug}.md").write_text(render_markdown(article, topic, aff), encoding="utf-8")
 
@@ -670,6 +711,10 @@ def save_article(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: st
         ],
         "html_file": f"{slug}.html",
         "layout_version": 4,
+        "affiliate_link_required": True,
+        "affiliate_link_minimum": minimum_affiliate_links,
+        "affiliate_link_count": len(linked_asins),
+        "affiliate_link_status": "LINK_PRESENT",
         "draft": False,
         # Offline fallback copy is useful as a starting point, but it has not
         # been independently fact-checked; keep it out of automatic publishing.
