@@ -156,13 +156,15 @@
     "search_pages": 1,
     "scrape_product_details": true,
     "available_providers": [
+      "creators_api",
       "serpapi",
       "apify",
       "serper"
     ],
     "provider_selection_variable": "PRODUCT_DISCOVERY_PROVIDER",
-    "fallback_note": "SerpApi is the primary Amazon search source and only accepts explicit in-stock text. Serper is an optional Google-search discovery helper capped at six searches per workflow run; it only supplies direct Amazon product-page candidates and never proves availability. Apify must verify every Serper-discovered ASIN from the Amazon product page and remains the guarded stock-verification and bulk-audit source. Amazon Creators API is not used by the active pipeline.",
+    "fallback_note": "Creators API is the official Amazon catalog source and can be enabled after the manual smoke test. SerpApi, Serper and Apify remain separate guarded fallbacks. Manual user-supplied ASINs still bypass discovery and remain subject to stock review before publishing.",
     "fallback_providers": [
+      "serpapi",
       "serper",
       "apify"
     ],
