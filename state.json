@@ -1583,6 +1583,33 @@
       "ts": "2026-12-14T10:33:34Z",
       "source": "ai:gemini",
       "words": 885
+    },
+    {
+      "slug": "review-sunday-riley-rapid-flash-brightening-8730f35795aa",
+      "title": "Sunday Riley Rapid Flash Brightening Explained: What You Are Really Paying For",
+      "template": "review",
+      "keyword": "Sunday Riley Rapid Flash Brightening",
+      "ts": "2026-12-15T02:23:43Z",
+      "source": "ai:groq",
+      "words": 852
+    },
+    {
+      "slug": "review-elemis-antioxidant-antioxidant-rich-radi-02adeb428be6",
+      "title": "Is ELEMIS Antioxidant Antioxidant Rich Radiance Enhancing Lightweight Worth It? A Buyer's Asses",
+      "template": "review",
+      "keyword": "ELEMIS Antioxidant Antioxidant Rich Radiance Enhancing Lightweight",
+      "ts": "2026-12-15T02:26:07Z",
+      "source": "ai:gemini",
+      "words": 687
+    },
+    {
+      "slug": "review-youth-people-superfood-hyaluronic-air-wh-5638a6248945",
+      "title": "Best Youth People Superfood Hyaluronic Air Whip for Buyers Comparing Facial Moisturizers: What ",
+      "template": "review",
+      "keyword": "Youth People Superfood Hyaluronic Air Whip",
+      "ts": "2026-12-15T02:26:21Z",
+      "source": "ai:groq",
+      "words": 799
     }
   ],
   "published": [],
@@ -1762,7 +1789,10 @@
     "review-sunday-riley-tidal-hydration-plumping-df12c0b4a25a",
     "review-clinique-dramatically-moisturizer-lotion-67f1914083a7",
     "review-clinique-dramatically-different-moisturi-0be157a2fbfb",
-    "review-tatcha-moisturizer-hyaluronic-hyaluronic-dca3e33deaff"
+    "review-tatcha-moisturizer-hyaluronic-hyaluronic-dca3e33deaff",
+    "review-sunday-riley-rapid-flash-brightening-8730f35795aa",
+    "review-elemis-antioxidant-antioxidant-rich-radi-02adeb428be6",
+    "review-youth-people-superfood-hyaluronic-air-wh-5638a6248945"
   ],
   "keywords_used": {
     "Electronics": "2026-11-04",
@@ -2342,7 +2372,10 @@
     "Dry Bag": "2026-12-14",
     "Grass Trimmer": "2026-12-14",
     "Cast Iron Skillet": "2026-12-14",
-    "Kids Backpack": "2026-12-14"
+    "Kids Backpack": "2026-12-14",
+    "Sunday Riley Rapid Flash Brightening": "2026-12-15",
+    "ELEMIS Antioxidant Antioxidant Rich Radiance Enhancing Lightweight": "2026-12-15",
+    "Youth People Superfood Hyaluronic Air Whip": "2026-12-15"
   },
   "titles_used": [
     "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
@@ -2981,7 +3014,32 @@
     "{A} {P} Review: What I Would Check Before Buying",
     "{P} with {FEAT}: Does It Matter or Is It Marketing?",
     "{A} or {B}? The Honest Comparison",
-    "Choosing {A} {P}: Six Things That Actually Matter"
+    "Choosing {A} {P}: Six Things That Actually Matter",
+    "{P} Explained: What You Are Really Paying For",
+    "{P} for {AUD}: An Honest Buying Guide",
+    "Is {A} {P} Worth It? A Buyer's Assessment",
+    "Best {P} for {AUD}: What Actually Matters",
+    "{P}: An Honest Look at the Trade-Offs",
+    "Which {F} Should You Buy? {N} Candidates Compared",
+    "{N} {F} Compared: Where Each One Wins and Loses",
+    "The {N} {F} Worth Your Money (and {N2} to Avoid)",
+    "{P}: Judging {FEAT} Against Real Use",
+    "{P}: The Questions Worth Asking First",
+    "Best {F}: {N} Picks Compared Honestly",
+    "{A} vs {B}: Deciding Between Two Good Options",
+    "{N} {F} Picks Reviewed Against the Criteria That Matter",
+    "{N} {F} Options Worth Your Money (and the Ones to Skip)",
+    "{F} Roundup: {N} Picks With the Trade-Offs Stated",
+    "Best {F}{AUD}: {N} Picks, Ranked by What Matters",
+    "{F} Shortlist: {N} Options, Trade-Offs Included",
+    "Best {F}{AUD}: {N} Options We Would Actually Buy",
+    "Best {F}{AUD}: {N} Picks Compared by Real Criteria",
+    "The {N} {F} Worth Your Money (and {N2} to Avoid)",
+    "Choosing {A} {P}: Six Things That Actually Matter",
+    "Which {F} Should You Buy? {N} Candidates Compared",
+    "Is {A} {P} Worth It? A Buyer's Assessment",
+    "{A} vs {B}: Deciding Between Two Good Options",
+    "Choosing Between {A} and {B}: A Practical Comparison"
   ],
   "last_publish_ts": null,
   "failures": {
@@ -2990,7 +3048,7 @@
     "last_error": null
   },
   "counters": {
-    "total_generated": 176,
+    "total_generated": 179,
     "total_published": 0
   },
   "blogger_titles": [

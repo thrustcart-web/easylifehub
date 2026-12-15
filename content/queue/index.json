@@ -1,6 +1,6 @@
 {
   "repo_raw_base": "https://raw.githubusercontent.com/thrustcart-web/easylifehub/main",
-  "count": 99,
+  "count": 100,
   "posts": [
     {
       "slug": "reduce-input-lag-tv-gaming",
@@ -362,59 +362,6 @@
       "stock_check_max_age_seconds": 86400
     },
     {
-      "slug": "review-dr-dennis-gross-hyaluronic-marine-oil-fr-e92996df0d61",
-      "title": "Dr. Dennis Gross Hyaluronic Marine Oil-Free Moisture Cushion (1.7 fl oz) for Buyers Comparing L",
-      "meta_description": "Key facts about Dr. Dennis Gross Hyaluronic Marine Oil-Free Moisture Cushion, a 1.7 fl oz oil‑free moisturizer, plus tips for buyers comparing facial moisturizers.",
-      "template": "review",
-      "niche": "beauty & skincare",
-      "keyword": "Dr. Dennis Gross Hyaluronic Marine Oil-Free Moisture Cushion (1.7 fl oz)",
-      "labels": [
-        "Reviews",
-        "Beauty & Skincare"
-      ],
-      "source": "ai:groq",
-      "provider": "groq",
-      "words": 620,
-      "selection_policy_version": 1,
-      "selection_priority": 100,
-      "items": [
-        {
-          "name": "Dr. Dennis Gross Hyaluronic Marine Oil-Free Moisture Cushion (1.7 fl oz)",
-          "asin": "B074JCCQC6",
-          "asin_verified": true,
-          "verified_product_title": "Dr. Dennis Gross Hyaluronic Marine Oil-Free Moisture Cushion (1.7 fl oz)",
-          "parent_asin": "B074JCCQC6",
-          "availability_type": "UNKNOWN",
-          "stock_checked_at": 0,
-          "stock_source": "pending_audit",
-          "price_usd": null,
-          "price_checked_at": 0,
-          "price_source": "",
-          "commission_rate_percent": 10.0,
-          "selection_override": true,
-          "strict_asin": true,
-          "manual_verified": true,
-          "selection_priority": 100,
-          "search_term": "Dr. Dennis Gross Hyaluronic Marine Oil-Free Moisture Cushion (1.7 fl oz)",
-          "url": "https://www.amazon.com/dp/B074JCCQC6?tag=hotr0e-20"
-        }
-      ],
-      "html_file": "review-dr-dennis-gross-hyaluronic-marine-oil-fr-e92996df0d61.html",
-      "layout_version": 4,
-      "draft": false,
-      "product_links_verified": false,
-      "editorial_review_required": false,
-      "review_required": true,
-      "hero_image": {
-        "rights": "StockCake CC0",
-        "license": "CC0-1.0",
-        "added_at": "2026-12-14T17:31:21Z"
-      },
-      "product_review_required": true,
-      "products_audited_at": 1797278038,
-      "stock_check_max_age_seconds": 86400
-    },
-    {
       "slug": "review-dr-dennis-gross-vitamin-c-lactic-dewy-de-3cda69f0836a",
       "title": "Does Moisturizer Format and Skincare-routine Compatibility Matter in Dr. Dennis Gross Vitamin C",
       "meta_description": "Explore the Dr. Dennis Gross Vitamin C Lactic Dewy Deep Cream (2 oz) format and skincare routine compatibility to make an informed buying decision.",
@@ -509,75 +456,6 @@
         "license": "CC0-1.0",
         "added_at": "2026-12-14T17:31:23Z"
       }
-    },
-    {
-      "slug": "review-drybar-buttercup-blow-dryer-8b9b1bf92611",
-      "title": "Before You Buy Drybar Buttercup Blow Dryer: The Honest Version",
-      "meta_description": "Find out if the Drybar Buttercup Blow Dryer fits your styling needs, its key claims, what to verify, and who should consider it before you purchase.",
-      "template": "review",
-      "niche": "hair styling",
-      "keyword": "Drybar Buttercup Blow Dryer",
-      "labels": [
-        "Reviews",
-        "Hair Styling"
-      ],
-      "source": "ai:groq",
-      "provider": "groq",
-      "words": 794,
-      "selection_policy_version": 2,
-      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
-      "cluster_id": "hair-styling-dryer",
-      "cluster_name": "hair styling | dryer",
-      "cluster_role": "individual-product-review",
-      "search_intent": "commercial-investigation",
-      "research_sources": [
-        {
-          "matched_product": "Drybar Buttercup Blow Dryer",
-          "source_title": "Drybar Buttercup Blow Dryer | bluemercury",
-          "source_domain": "www.youtube.com",
-          "source_url": "https://www.youtube.com/watch?v=MJjgiHohKMo",
-          "source_type": "independent-reference"
-        }
-      ],
-      "research_note_count": 1,
-      "faq_count": 4,
-      "selection_priority": 100,
-      "items": [
-        {
-          "name": "Drybar Buttercup Blow Dryer",
-          "asin": "B00N94TC44",
-          "asin_verified": true,
-          "verified_product_title": "Drybar Buttercup Blow Dryer",
-          "parent_asin": "B00N94TC44",
-          "availability_type": "UNKNOWN",
-          "stock_checked_at": 0,
-          "stock_source": "pending_audit",
-          "price_usd": null,
-          "price_checked_at": 0,
-          "price_source": "",
-          "commission_rate_percent": 10.0,
-          "selection_override": true,
-          "strict_asin": true,
-          "manual_verified": true,
-          "selection_priority": 100,
-          "search_term": "Drybar Buttercup Blow Dryer",
-          "url": "https://www.amazon.com/dp/B00N94TC44?tag=hotr0e-20"
-        }
-      ],
-      "html_file": "review-drybar-buttercup-blow-dryer-8b9b1bf92611.html",
-      "layout_version": 4,
-      "draft": false,
-      "product_links_verified": false,
-      "editorial_review_required": false,
-      "review_required": true,
-      "hero_image": {
-        "rights": "StockCake CC0",
-        "license": "CC0-1.0",
-        "added_at": "2026-12-14T17:31:24Z"
-      },
-      "product_review_required": true,
-      "products_audited_at": 1797278038,
-      "stock_check_max_age_seconds": 86400
     },
     {
       "slug": "review-drybar-the-double-shot-blow-dryer-brush-97dac496b53c",
@@ -822,6 +700,71 @@
       "product_review_required": true,
       "products_audited_at": 1797278038,
       "stock_check_max_age_seconds": 86400
+    },
+    {
+      "slug": "review-elemis-antioxidant-antioxidant-rich-radi-02adeb428be6",
+      "title": "Is ELEMIS Antioxidant Antioxidant Rich Radiance Enhancing Lightweight Worth It? A Buyer's Asses",
+      "meta_description": "Evaluate the ELEMIS Antioxidant Antioxidant Rich Radiance Enhancing Lightweight serum format, routine compatibility, key features, and buyer checks.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "ELEMIS Antioxidant Antioxidant Rich Radiance Enhancing Lightweight",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare",
+        "Beauty & Skincare · ELEMIS"
+      ],
+      "source": "ai:gemini",
+      "provider": "gemini",
+      "words": 687,
+      "selection_policy_version": 2,
+      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+      "cluster_id": "beauty-skincare-elemis",
+      "cluster_name": "beauty & skincare | Beauty & Skincare · ELEMIS",
+      "cluster_label": "Beauty & Skincare · ELEMIS",
+      "cluster_terms": [
+        "ELEMIS",
+        "lightweight",
+        "ELEMIS Antioxidant Antioxidant Rich Radiance Enhancing Lightweight"
+      ],
+      "target_queries": [],
+      "cluster_role": "individual-product-review",
+      "search_intent": "commercial-investigation",
+      "research_sources": [],
+      "research_note_count": 0,
+      "faq_count": 3,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "ELEMIS Antioxidant Antioxidant Rich Radiance Enhancing Lightweight",
+          "asin": "B01HGSJPMW",
+          "asin_verified": true,
+          "verified_product_title": "ELEMIS Antioxidant Antioxidant Rich Radiance Enhancing Lightweight",
+          "parent_asin": "B01HGSJPMW",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 0.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "ELEMIS Antioxidant Antioxidant Rich Radiance Enhancing Lightweight",
+          "url": "https://www.amazon.com/dp/B01HGSJPMW?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-elemis-antioxidant-antioxidant-rich-radi-02adeb428be6.html",
+      "layout_version": 4,
+      "affiliate_link_required": true,
+      "affiliate_link_minimum": 1,
+      "affiliate_link_count": 1,
+      "affiliate_link_status": "LINK_PRESENT",
+      "draft": false,
+      "product_links_verified": false,
+      "editorial_review_required": false,
+      "review_required": true
     },
     {
       "slug": "review-elemis-dynamic-resurfacing-facial-pads-395d9b6c8d82",
@@ -4321,6 +4264,71 @@
       "stock_check_max_age_seconds": 86400
     },
     {
+      "slug": "review-sunday-riley-rapid-flash-brightening-8730f35795aa",
+      "title": "Sunday Riley Rapid Flash Brightening Explained: What You Are Really Paying For",
+      "meta_description": "Learn what Sunday Riley Rapid Flash Brightening serum does, its routine compatibility, key verification points, and which skin types may benefit you.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "Sunday Riley Rapid Flash Brightening",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare",
+        "Beauty & Skincare · Sunday Riley"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 852,
+      "selection_policy_version": 2,
+      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+      "cluster_id": "beauty-skincare-sunday-riley",
+      "cluster_name": "beauty & skincare | Beauty & Skincare · Sunday Riley",
+      "cluster_label": "Beauty & Skincare · Sunday Riley",
+      "cluster_terms": [
+        "Sunday Riley",
+        "brightening",
+        "Sunday Riley Rapid Flash Brightening"
+      ],
+      "target_queries": [],
+      "cluster_role": "individual-product-review",
+      "search_intent": "commercial-investigation",
+      "research_sources": [],
+      "research_note_count": 0,
+      "faq_count": 4,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Sunday Riley Rapid Flash Brightening",
+          "asin": "B074JXVVW3",
+          "asin_verified": true,
+          "verified_product_title": "Sunday Riley Rapid Flash Brightening",
+          "parent_asin": "B074JXVVW3",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 0.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Sunday Riley Rapid Flash Brightening",
+          "url": "https://www.amazon.com/dp/B074JXVVW3?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-sunday-riley-rapid-flash-brightening-8730f35795aa.html",
+      "layout_version": 4,
+      "affiliate_link_required": true,
+      "affiliate_link_minimum": 1,
+      "affiliate_link_count": 1,
+      "affiliate_link_status": "LINK_PRESENT",
+      "draft": false,
+      "product_links_verified": false,
+      "editorial_review_required": false,
+      "review_required": true
+    },
+    {
       "slug": "review-sunday-riley-tidal-hydration-plumping-df12c0b4a25a",
       "title": "Sunday Riley Tidal Hydration Plumping for Buyers Comparing Facial Serums: Five Things Listings ",
       "meta_description": "A concise guide to Sunday Riley Tidal Hydration Plumping serum, covering format, hydration claims, plumping effect, packaging, and key checks before you buy.",
@@ -4957,6 +4965,70 @@
         "license": "CC0-1.0",
         "added_at": "2026-12-14T17:37:48Z"
       }
+    },
+    {
+      "slug": "review-youth-people-superfood-hyaluronic-air-wh-5638a6248945",
+      "title": "Best Youth People Superfood Hyaluronic Air Whip for Buyers Comparing Facial Moisturizers: What ",
+      "meta_description": "Explore the Youth People Superfood Hyaluronic Air Whip’s moisturizer format, routine compatibility, and checks to decide if it fits your facial skincare needs.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "Youth People Superfood Hyaluronic Air Whip",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare",
+        "Beauty & Skincare · Whip"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 799,
+      "selection_policy_version": 2,
+      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+      "cluster_id": "beauty-skincare-whip",
+      "cluster_name": "beauty & skincare | Beauty & Skincare · Whip",
+      "cluster_label": "Beauty & Skincare · Whip",
+      "cluster_terms": [
+        "whip",
+        "Youth People Superfood Hyaluronic Air Whip"
+      ],
+      "target_queries": [],
+      "cluster_role": "individual-product-review",
+      "search_intent": "commercial-investigation",
+      "research_sources": [],
+      "research_note_count": 0,
+      "faq_count": 4,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Youth People Superfood Hyaluronic Air Whip",
+          "asin": "B018A0MGH6",
+          "asin_verified": true,
+          "verified_product_title": "Youth People Superfood Hyaluronic Air Whip",
+          "parent_asin": "B018A0MGH6",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 0.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Youth People Superfood Hyaluronic Air Whip",
+          "url": "https://www.amazon.com/dp/B018A0MGH6?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-youth-people-superfood-hyaluronic-air-wh-5638a6248945.html",
+      "layout_version": 4,
+      "affiliate_link_required": true,
+      "affiliate_link_minimum": 1,
+      "affiliate_link_count": 1,
+      "affiliate_link_status": "LINK_PRESENT",
+      "draft": false,
+      "product_links_verified": false,
+      "editorial_review_required": false,
+      "review_required": true
     },
     {
       "slug": "seed-air-purifier-buying-guide",
