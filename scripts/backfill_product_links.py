@@ -48,10 +48,11 @@ def load_blogger_reservations() -> None:
 
 
 if __name__ == "__main__":
+    creators_ready = bool(_provider_api_key("creators_api")) and _provider_spending_enabled("creators_api")
     apify_ready = bool(_provider_api_key("apify")) and _provider_spending_enabled("apify")
     serpapi_ready = bool(_serpapi_api_keys()) and _provider_spending_enabled("serpapi")
-    if not apify_ready and not serpapi_ready:
-        print("SKIPPED: neither Apify nor SerpApi is available for today's stock audit.")
+    if not creators_ready and not apify_ready and not serpapi_ready:
+        print("SKIPPED: Creators API, Apify, and SerpApi are not enabled for today's stock audit.")
         print("The queue is unchanged. Article generation remains independent of these subscriptions.")
         raise SystemExit(0)
 
