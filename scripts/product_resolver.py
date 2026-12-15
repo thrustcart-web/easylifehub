@@ -1277,7 +1277,11 @@ def resolve_items(
                 "CREATORS_API_ENABLED" if provider == "creators_api"
                 else ("SERPAPI_SPEND_ENABLED" if provider == "serpapi" else "APIFY_SPEND_ENABLED")
             )
-            reason = f"{provider} is disabled; set {spend_variable}=true after reviewing the provider settings"
+            reason = (
+                f"{provider} is disabled; set CREATORS_API_ENABLED=true after reviewing the provider settings"
+                if provider == "creators_api"
+                else f"{provider} spending is disabled; set {spend_variable}=true after reviewing the allowance"
+            )
         raise ProductResolutionError(reason + "; refusing to publish an unverified product URL")
 
     def apply_rows(rows: list[dict], source: str, indexes: list[int]) -> list[int]:
