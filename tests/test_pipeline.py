@@ -1012,15 +1012,21 @@ class TestProductResolution(unittest.TestCase):
     def test_apify_has_no_automatic_paid_provider_fallback(self):
         self.assertEqual(product_resolver._fallback_provider_names("apify"), [])
         old = os.environ.get("PRODUCT_DISCOVERY_PROVIDER")
+        old_enabled = os.environ.get("CREATORS_API_ENABLED")
         os.environ["PRODUCT_DISCOVERY_PROVIDER"] = "creators_api"
+        os.environ["CREATORS_API_ENABLED"] = "false"
         try:
-            with self.assertRaisesRegex(product_resolver.ProductResolutionError, "disabled"):
-                product_resolver._selected_provider()
+            self.assertEqual(product_resolver._selected_provider(), "creators_api")
+            self.assertFalse(product_resolver._provider_spending_enabled("creators_api"))
         finally:
             if old is None:
                 os.environ.pop("PRODUCT_DISCOVERY_PROVIDER", None)
             else:
                 os.environ["PRODUCT_DISCOVERY_PROVIDER"] = old
+            if old_enabled is None:
+                os.environ.pop("CREATORS_API_ENABLED", None)
+            else:
+                os.environ["CREATORS_API_ENABLED"] = old_enabled
 
     def test_serpapi_is_primary_and_apify_is_configured_fallback(self):
         old = os.environ.get("PRODUCT_DISCOVERY_PROVIDER")
@@ -1243,17 +1249,31 @@ class TestProductResolution(unittest.TestCase):
             ["B0BYDGF8DT"],
         )
 
-    def test_creators_api_is_not_accepted_as_a_provider_override(self):
-        old = os.environ.get("PRODUCT_DISCOVERY_PROVIDER")
+    def test_creators_api_provider_requires_explicit_enablement_and_credentials(self):
+        names = [
+            "PRODUCT_DISCOVERY_PROVIDER", "CREATORS_API_ENABLED",
+            "AMAZON_CREATORS_CLIENT_ID", "AMAZON_CREATORS_CLIENT_SECRET",
+        ]
+        old = {name: os.environ.get(name) for name in names}
         os.environ["PRODUCT_DISCOVERY_PROVIDER"] = "creators_api"
+        os.environ["CREATORS_API_ENABLED"] = "false"
+        os.environ.pop("AMAZON_CREATORS_CLIENT_ID", None)
+        os.environ.pop("AMAZON_CREATORS_CLIENT_SECRET", None)
         try:
-            with self.assertRaisesRegex(product_resolver.ProductResolutionError, "disabled"):
-                product_resolver._search_amazon("desk organizer", "unused")
+            self.assertEqual(product_resolver._selected_provider(), "creators_api")
+            self.assertFalse(product_resolver._provider_spending_enabled("creators_api"))
+            with self.assertRaisesRegex(product_resolver.ProductResolutionError, "AMAZON_CREATORS_CLIENT_ID"):
+                product_resolver.resolve_items([{
+                    "display_name": "Example Desk Organizer",
+                    "name": "Example Desk Organizer",
+                    "search_term": "example desk organizer",
+                }], cache={})
         finally:
-            if old is None:
-                os.environ.pop("PRODUCT_DISCOVERY_PROVIDER", None)
-            else:
-                os.environ["PRODUCT_DISCOVERY_PROVIDER"] = old
+            for name, value in old.items():
+                if value is None:
+                    os.environ.pop(name, None)
+                else:
+                    os.environ[name] = value
 
     def test_apify_account_limit_error_allows_articles_to_queue_unresolved(self):
         original_search = product_resolver._search_amazon
