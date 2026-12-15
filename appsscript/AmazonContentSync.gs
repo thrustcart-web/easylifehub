@@ -51,7 +51,7 @@ function htAmazonContentFetchManifest_() {
   var repo = String(cfg('GITHUB_REPO', 'thrustcart-web/easylifehub')).trim();
   var runsResponse = enhancementGitHubRequest_(
     'get',
-    'actions/workflows/refresh-amazon-product-content.yml/runs?branch=main&status=success&per_page=10',
+    'actions/workflows/refresh-amazon-product-content.yml/runs?branch=main&status=completed&per_page=10',
     null,
     false
   );
