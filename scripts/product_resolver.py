@@ -1706,7 +1706,17 @@ def audit_queue_products() -> dict:
     if unresolved_asins and apify_enabled:
         try:
             apify_rows = _apify_get_items_by_asin(sorted(unresolved_asins), audit_api_token)
-            stock_by_asin.update(apify_rows)
+            # Do not let an inconclusive Apify result erase an explicit negative
+            # status already returned by Amazon Creators API.
+            for asin, row in apify_rows.items():
+                availability = str(row.get("availability_type") or "UNKNOWN").upper()
+                previous = stock_by_asin.get(asin) or {}
+                previous_status = str(previous.get("availability_type") or "").upper()
+                if availability != "UNKNOWN" or previous_status not in {
+                    "OUT_OF_STOCK", "OUTOFSTOCK", "UNAVAILABLE", "AVAILABLEDATE",
+                    "AVAILABLE_DATE", "LEADTIME", "PREORDER", "ITEM_NOT_FOUND",
+                }:
+                    stock_by_asin[asin] = row
             log.info(
                 "Apify fallback stock check returned %d of %d unresolved ASINs.",
                 len(apify_rows), len(unresolved_asins),
@@ -1799,7 +1809,7 @@ def audit_queue_products() -> dict:
                 "title": str(candidate.get("verified_product_title") or ""),
                 "parent_asin": replacement_parent,
                 "availability_type": str(candidate.get("availability_type") or "UNKNOWN").upper(),
-                "stock_checked_at": int(candidate.get("stock_checked_at") or now if "now" in locals() else candidate.get("stock_checked_at") or time.time()),
+                "stock_checked_at": int(candidate.get("stock_checked_at") or time.time()),
                 "stock_source": str(candidate.get("stock_source") or "creators_api").lower(),
             }
             used_for_replacements.add(replacement_asin)
