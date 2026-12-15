@@ -7,12 +7,11 @@
  * that requirement is satisfied for Honest Trove.
  *
  * Product images and other Product Advertising Content are refreshed from a
- * short-lived GitHub manifest. The image URL is never copied to a local image
- * store; it is refreshed before Amazon's 24-hour limit and removed when stale.
+ * GitHub Actions artifact retained for one day. The artifact is never committed
+ * to Git history; Blogger content is refreshed before the 24-hour limit.
  */
 
 var HT_AMAZON_CONTENT_MAX_AGE_SECONDS_ = 18 * 60 * 60;
-var HT_AMAZON_CONTENT_MANIFEST_PATH_ = 'data/amazon-product-content.json';
 var HT_AMAZON_CONTENT_START_ = '<!-- honest-trove-amazon-content:start -->';
 var HT_AMAZON_CONTENT_END_ = '<!-- honest-trove-amazon-content:end -->';
 var HT_AMAZON_CONTENT_DISCLAIMER_ =
@@ -49,42 +48,84 @@ function installAmazonProductContentTrigger() {
 }
 
 function htAmazonContentFetchManifest_() {
-  var url = String(cfg('RAW_BASE')) + '/' + HT_AMAZON_CONTENT_MANIFEST_PATH_;
-  var response = UrlFetchApp.fetch(url, { muteHttpExceptions: true });
-  var code = response.getResponseCode();
-  if (code === 404) return { missing: true, manifest: null };
-  if (code < 200 || code >= 300) {
-    throw new Error('Amazon content manifest HTTP ' + code);
-  }
-  var manifest = JSON.parse(response.getContentText() || '{}');
-  return { missing: false, manifest: manifest };
-}
+  var repo = String(cfg('GITHUB_REPO', 'thrustcart-web/easylifehub')).trim();
+  var runsResponse = enhancementGitHubRequest_(
+    'get',
+    'actions/workflows/refresh-amazon-product-content.yml/runs?branch=main&status=success&per_page=10',
+    null,
+    false
+  );
+  var runs = runsResponse.workflow_runs || [];
+  var artifactId = 0;
 
-function htAmazonContentDeleteManifest_() {
-  try {
-    var file = enhancementGitHubRequest_(
+  // Find the newest successful refresh that still has its one-day artifact.
+  for (var i = 0; i < runs.length && !artifactId; i++) {
+    var runId = Number(runs[i] && runs[i].id || 0);
+    if (!runId || String(runs[i].conclusion || '') !== 'success') continue;
+    var artifactResponse = enhancementGitHubRequest_(
       'get',
-      'contents/' + HT_AMAZON_CONTENT_MANIFEST_PATH_ + '?ref=main',
+      'actions/runs/' + runId + '/artifacts?per_page=100',
       null,
-      true
-    );
-    if (!file || !file.sha) return false;
-    enhancementGitHubRequest_(
-      'delete',
-      'contents/' + HT_AMAZON_CONTENT_MANIFEST_PATH_,
-      {
-        message: 'chore: expire Amazon product-content manifest',
-        sha: file.sha,
-        branch: 'main'
-      },
       false
     );
-    Logger.log('Expired Amazon product-content manifest deleted from GitHub.');
-    return true;
-  } catch (err) {
-    Logger.log('Could not delete expired Amazon content manifest: ' + String(err).slice(0, 250));
-    return false;
+    var artifacts = artifactResponse.artifacts || [];
+    for (var j = 0; j < artifacts.length; j++) {
+      var artifact = artifacts[j] || {};
+      if (artifact.name === 'amazon-product-content' &&
+          artifact.expired !== true && Number(artifact.id || 0) > 0) {
+        artifactId = Number(artifact.id);
+        break;
+      }
+    }
   }
+
+  if (!artifactId) return { missing: true, manifest: null };
+
+  // First request only obtains GitHub's short-lived signed download redirect.
+  // Do not forward the GitHub PAT to the external artifact-storage host.
+  var token = enhancementGitHubToken_();
+  var zipUrl = 'https://api.github.com/repos/' + repo +
+    '/actions/artifacts/' + artifactId + '/zip';
+  var redirect = UrlFetchApp.fetch(zipUrl, {
+    method: 'get',
+    headers: {
+      Authorization: 'Bearer ' + token,
+      Accept: 'application/vnd.github+json',
+      'X-GitHub-Api-Version': '2022-11-28'
+    },
+    followRedirects: false,
+    muteHttpExceptions: true
+  });
+  var redirectCode = redirect.getResponseCode();
+  if (redirectCode !== 302 && redirectCode !== 301) {
+    throw new Error('Amazon product-content artifact download redirect HTTP ' + redirectCode);
+  }
+
+  var headers = redirect.getAllHeaders();
+  var signedUrl = String(headers.Location || headers.location || '').trim();
+  if (!/^https:\/\//i.test(signedUrl)) {
+    throw new Error('GitHub artifact download did not provide a valid HTTPS signed URL.');
+  }
+
+  // The signed URL is short-lived and already scoped to this artifact. No PAT is sent.
+  var download = UrlFetchApp.fetch(signedUrl, {
+    method: 'get',
+    followRedirects: true,
+    muteHttpExceptions: true
+  });
+  if (download.getResponseCode() !== 200) {
+    throw new Error('Amazon product-content artifact ZIP HTTP ' + download.getResponseCode());
+  }
+
+  var files = Utilities.unzip(download.getBlob());
+  for (var k = 0; k < files.length; k++) {
+    var name = String(files[k].getName() || '').split('/').pop();
+    if (name === 'amazon-product-content.json') {
+      var manifest = JSON.parse(files[k].getDataAsString('UTF-8') || '{}');
+      return { missing: false, manifest: manifest, artifactId: artifactId };
+    }
+  }
+  throw new Error('Amazon product-content JSON was not found inside the workflow artifact.');
 }
 
 function htAmazonContentEscape_(value) {
@@ -272,8 +313,11 @@ function syncAmazonProductContent() {
     try {
       manifestState = htAmazonContentFetchManifest_();
     } catch (fetchError) {
-      Logger.log('Amazon product-content manifest fetch failed: ' + String(fetchError).slice(0, 250));
-      return { updated: 0, manifestError: true };
+      // Fail closed: remove old Amazon image URLs from Blogger instead of leaving
+      // potentially expired Product Advertising Content in published HTML.
+      Logger.log('Amazon product-content artifact fetch failed; old product block will be cleared: ' +
+        String(fetchError).slice(0, 250));
+      manifestState = { missing: true, manifest: null };
     }
 
     var manifest = manifestState.manifest || {};
@@ -315,7 +359,6 @@ function syncAmazonProductContent() {
       }
     });
 
-    if (!fresh && !manifestState.missing) htAmazonContentDeleteManifest_();
 
     Logger.log(
       'Amazon product-content sync complete. Manifest=' + (fresh ? 'FRESH' : 'MISSING/EXPIRED') +
