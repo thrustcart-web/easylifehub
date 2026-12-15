@@ -43,7 +43,7 @@ class PublishedBloggerASINExportTests(unittest.TestCase):
             )
             self.assertEqual(
                 json.loads(os.environ["PUBLISHED_SLUGS_JSON"]),
-                ["2026/12/example-device-review"],
+                ["example-device-review"],
             )
 
 
