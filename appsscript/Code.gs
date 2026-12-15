@@ -2182,7 +2182,9 @@ function syncPublishedProductLinks() {
             parent_asin: String(item.parent_asin || asin).toUpperCase(),
             availability_type: String(item.availability_type || 'UNKNOWN').toUpperCase(),
             stock_checked_at: checkedAt,
-            stock_source: stockSource
+            stock_source: stockSource,
+            replacement_asin: String(existing && existing.replacement_asin || ''),
+            replacement_title: String(existing && existing.replacement_title || '')
           };
         }
       });
