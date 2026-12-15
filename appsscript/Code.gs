@@ -1931,7 +1931,8 @@ function replaceAmazonAnchorAsin_(anchorAttrs, newAsin) {
 function amazonStockEvidenceFresh_(stock, now) {
   if (!stock) return false;
   var source = String(stock.stock_source || '').toLowerCase();
-  if (['creators_api', 'serpapi', 'apify'].indexOf(source) === -1) return false;
+  if (['creators_api', 'serpapi', 'apify'].indexOf(source) === -1 &&
+      !(source === 'manual' && stock.manual_verified === true)) return false;
   var checkedAt = Number(stock.stock_checked_at || 0);
   return checkedAt > 0 && checkedAt <= now &&
     (now - checkedAt) <= AMAZON_STOCK_MAX_AGE_SECONDS;
@@ -2164,12 +2165,17 @@ function syncPublishedProductLinks() {
         var existing = stockByAsin[asin];
         if (/^[A-Z0-9]{10}$/.test(asin) && item.manual_verified === true && stockSource === 'manual') {
           manualVerifiedAsins[asin] = true;
-          stockByAsin[asin] = {
-            parent_asin: String(item.parent_asin || asin).toUpperCase(),
-            availability_type: String(item.availability_type || 'IN_STOCK').toUpperCase(),
-            stock_checked_at: checkedAt,
-            stock_source: 'manual'
-          };
+          // Preserve a newer official Amazon audit over old manual evidence.
+          if (!existing || checkedAt > Number(existing.stock_checked_at || 0) ||
+              String(existing.stock_source || '').toLowerCase() === 'manual') {
+            stockByAsin[asin] = {
+              parent_asin: String(item.parent_asin || asin).toUpperCase(),
+              availability_type: String(item.availability_type || 'IN_STOCK').toUpperCase(),
+              stock_checked_at: checkedAt,
+              stock_source: 'manual',
+              manual_verified: true
+            };
+          }
         } else if (/^[A-Z0-9]{10}$/.test(asin) && (stockSource === 'apify' || stockSource === 'serpapi' || stockSource === 'creators_api') &&
             checkedAt > Number(existing && existing.stock_checked_at || 0)) {
           stockByAsin[asin] = {
