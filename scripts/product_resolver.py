@@ -896,8 +896,6 @@ def _creators_get_items_by_asin(asins: list[str]) -> dict[str, dict]:
             except json.JSONDecodeError:
                 raise
             error_type = str(error_data.get("__type") or "")
-            resource_type = str(error_data.get("resourceType") or "").lower()
-            resource_id = str(error_data.get("resourceId") or "").upper()
             # This request targets GetItems with ASIN identifiers; Amazon's
             # documented all-invalid response is ResourceNotFoundException.
             is_item_not_found = "ResourceNotFoundException" in error_type
@@ -1817,6 +1815,12 @@ def audit_queue_products() -> dict:
             blogger_replacements += 1
             log.info("Verified replacement found for live Blogger ASIN %s -> %s", old_asin, replacement_asin)
 
+    blogger_unavailable_unreplaced = sum(
+        1 for asin in blogger_asins
+        if str((stock_by_asin.get(asin) or {}).get("availability_type") or "").upper() in explicit_unavailable
+        and not str((stock_by_asin.get(asin) or {}).get("replacement_asin") or "").strip()
+    )
+
     used_asins = set(external_asins)
     used_parents = set()
     external_products = {
@@ -2011,6 +2015,7 @@ def audit_queue_products() -> dict:
         "blogger_titles_reserved": len(blogger_titles),
         "blogger_links_audited": len(blogger_asins),
         "blogger_replacements_found": blogger_replacements,
+        "blogger_unavailable_without_replacement": blogger_unavailable_unreplaced,
         "external_products": external_products,
         "external_asins": sorted(external_asins),
         "stock_by_asin": {
