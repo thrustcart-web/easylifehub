@@ -1909,7 +1909,7 @@ function amazonLinkAsin_(anchorAttrs) {
   var href = String(anchorAttrs || '').match(/\bhref\s*=\s*(?:"([^"]*)"|'([^']*)')/i);
   if (!href) return '';
   var url = String(href[1] || href[2] || '').replace(/&amp;/gi, '&');
-  var match = url.match(/https?:\/\/(?:www\.)?amazon\.com\/dp\/([A-Z0-9]{10})(?:[/?&#]|$)/i);
+  var match = url.match(/https?:\/\/(?:www\.)?amazon\.com\/(?:dp|gp\/product)\/([A-Z0-9]{10})(?:[/?&#]|$)/i);
   return match ? match[1].toUpperCase() : '';
 }
 
@@ -2273,7 +2273,7 @@ function syncPublishedProductLinks() {
         );
       }
       if (blockedLinksForPost || replacedLinksForPost) {
-        html = '<!-- honest-trove-product-health:v1 -->\\n' + html;
+        html = '<!-- honest-trove-product-health:v1 -->\n' + html;
       }
 
       html = ensureAffiliateDisclosures_(html);
