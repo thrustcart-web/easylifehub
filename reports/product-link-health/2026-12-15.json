@@ -1,0 +1,964 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2026-12-15",
+  "created_at": "2026-12-15T23:27:50.650072+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 103,
+  "unique_products_found": 110,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 0,
+  "external_out_of_stock_signals": 0,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B0CDF3MQKG",
+      "product_name": "View Stone on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "DERMAFLASH DERMAPORE+ Review: Features, Limits & Stone vs. Blush",
+          "url": "https://www.honesttrove.com/2026/12/best-dermaflash-dermapore-ultrasonic-2.html",
+          "published": "2026-12-06T14:04:14.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.instagram.com",
+          "title": "Amazon Stone (@amazonstone_ga) • Instagram photos and videos",
+          "url": "https://www.instagram.com/amazonstone_ga",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# amazonstone\\_ga * 174 followers * 349 following Amazon Stone amazonstone\\_ga Amazon Stone has built the largest collection of remodel products under one roof to make designing your next kitchen or ... more www.amazonstone.com Photo by Amazon Stone on October 19, 2026. Video by Amazon Stone on October 17, 2026. May be an image of air conditioner and text. Video by Amazon Stone on October 14, 2026. May be an image of"
+        },
+        {
+          "domain": "www.gearplant.com",
+          "title": "\"Helium 10 Keyword Research 2026 Heated Apparel Amazon (Wholesale Buyer-Retailer View)\" - heated Clothing Manufacturer",
+          "url": "https://www.gearplant.com/helium-10-keyword-research-2026-heated-apparel-amazon-wholesale-buyer-retailer-view-2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "\"Helium 10 Keyword Research 2026 Heated Apparel Amazon (Wholesale Buyer-Retailer View)\" - heated Clothing Manufacturer Skip to content Your One-Stop Solution for Heated Apparel Products — Designed and Manufactured in Vietnam & China heated apparel factory heated apparel factory Heated Gloves/Mittens | Heated Jackets | Industry News # “Helium 10 Keyword Research 2026 Heated Apparel Amazon (Wholesale Buyer-Retailer Vie"
+        },
+        {
+          "domain": "blog.fs-monalisa.com",
+          "title": "Monalisa - News blog - Sintered Stone Slab Sourcing: Manufacturer vs Trading Company vs Distributor",
+          "url": "https://blog.fs-monalisa.com/blog/Sintered-Stone-Slab-Sourcing-Manufacturer-vs-Trading-Company-vs-Distributor.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Sintered Stone Slab Sourcing: Manufacturer vs Trading Company vs Distributor Short answer: manufacturer-direct sourcing gives the buyer the highest degree of production control, traceability and customization, but demands in-house technical capability and accepts a higher minimum order quantity. A trading company adds flexibility in order aggregation and export administration while removing the buyer from the produ"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon www.amazon.com Legal name: Amazon.com, Inc. Also known as: amazon drive Industry: Software Development Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,756,388 followers Description: Amazon is a company that provides news, stores and shopping, aws, devices, entertainment, artificial intelligence, workplace, sustainability, community, and international news. [..."
+        },
+        {
+          "domain": "www.einpresswire.com",
+          "title": "B Futurist appointed as official distributor for Lador Rotterdam, Netherlands",
+          "url": "https://www.einpresswire.com/article/891703544/b-futurist-appointed-as-official-distributor-for-lador-rotterdam-netherlands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# B Futurist appointed as official distributor for Lador Rotterdam, Netherlands ROTTERDAM, SOUTH HOLLAND, NETHERLANDS, February 12, 2026 /EINPresswire.com/ -- B Futurist, a global brand partner based in Rotterdam, has signed an official distribution agreement with La'dor, a Korean haircare manufacturer established in 2008. The partnership supports B Futurist’s continued expansion into Korean personal care categories "
+        }
+      ]
+    },
+    {
+      "asin": "B0CDF3T3JS",
+      "product_name": "View Blush on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "DERMAFLASH DERMAPORE+ Review: Features, Limits & Stone vs. Blush",
+          "url": "https://www.honesttrove.com/2026/12/best-dermaflash-dermapore-ultrasonic-2.html",
+          "published": "2026-12-06T14:04:14.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Blush Products to Try in 2026",
+          "url": "https://www.youtube.com/watch?v=faUsgnq-e7I",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Blush Products to Try in 2026 ## Channel: Tunaaforlu ### Description 1 view Posted: 2026-08-23 Looking for the best Blush in 2026? In this video, we compare top-rated Blush picks available on Amazon so you can quickly check the features, value, customer reviews, and current deals before buying. We selected these options based on practical everyday use, value for money, ease of use, customer feedback, and over"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Blush",
+          "url": "https://tavily.com/knowledge/company/E3DCrjCgH3OT",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Blush www.blush.design Legal name: Blush Design Inc Industry: Design Services Headquarters: Walnut, California, United States LinkedIn: www.linkedin.com/company/blush-design · 15,017 followers Description: Blush makes it easy for anyone to add stunning illustrations to their work. With collections made by artists across the globe, there's something for everyone, and every project. All art is customizable—play with "
+        }
+      ]
+    },
+    {
+      "asin": "B0CDW6J1W8",
+      "product_name": "View Personal Blender on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Blender vs Personal Blender: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/blender-vs-personal-blender-deciding.html",
+          "published": "2026-11-13T03:42:40.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "saltandumber.com",
+          "title": "15 Best Personal Blenders for 2026 That Blend Like Pros - Salt and Umber",
+          "url": "https://saltandumber.com/best-personal-blender",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 15 Best Personal Blenders for 2026 That Blend Like Pros ## Ninja BN301 Nutri-Blender Plus Personal Blender Silver Buy on Amazon Looking to elevate your health routine with a powerful personal blender? The Ninja BN301 Nutri-Blender Plus is here to transform your smoothie game. Its robust 900-peak-watt motor and Pro Extractor Blades effortlessly crush ice and blend whole fruits and vegetables, ensuring you extract ma"
+        },
+        {
+          "domain": "weapongenetics.com",
+          "title": "15 Best Personal Blenders for 2026 (Blend Anywhere)",
+          "url": "https://weapongenetics.com/best-personal-blender",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 15 Best Personal Blenders for 2026 (Blend Anywhere) ## Ninja Fit Compact Personal Blender with To-Go Cups Amazon Prime Buy Now If you need a blender that fits easily into a small kitchen or busy lifestyle, the Ninja Fit Compact Personal Blender with To-Go Cups offers a practical solution. Its 700-watt motor delivers strong performance, quickly crushing ice and blending whole fruits, vegetables, and nuts into smooth"
+        },
+        {
+          "domain": "www.getfindsy.com",
+          "title": "Best Blender deals on Amazon (December 2026) | Getfindsy",
+          "url": "https://www.getfindsy.com/blog/deals/best-blender-deals",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Blender deals on Amazon (December 2026) Personal, portable and full-size blenders from Ninja, Nutribullet, Vitamix and Hamilton Beach for smoothies, soups and frozen drinks. We rank every product our Amazon searches found by real discount, Amazon sales rank, deal badges and price history, then keep one listing per product so color and size twins do not crowd the list. [...] ## Top 10 blenders at a glance | \\# "
+        },
+        {
+          "domain": "ecominsights.io",
+          "title": "Top Selling Blender on Amazon in 2025: Best Sellers, Trends & Buyer Favorites - Ecominsights.io",
+          "url": "https://ecominsights.io/top-selling-blender-on-amazon-in-2025-best-sellers-trends-buyer-favorites",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top Selling Blender on Amazon | Ecominsights estimates. Prices and revenue in US dollars. | | | | | | | | |---|---|---|---|---|---|---|---| | B0CDW6J1W8 | KOIOS Smoothie Blender, 900W Personal Blender for Shakes and Smoothies for Kitchen with 2 No-BPA 22oz Portable Cups, Single Serve Smoothies Maker Mixer for Juices, Nutritious Recipe (Grey Blue) | KOIOS | Lifestar Store | Kitchen & Dining | 39.98 | 7,365 | 261,964"
+        },
+        {
+          "domain": "shopping.yahoo.com",
+          "title": "The best personal blenders of 2026, tested and reviewed",
+          "url": "https://shopping.yahoo.com/home-garden/kitchen/article/best-personal-blenders-224743186.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The best personal blenders of 2026, tested and reviewed ## These compact powerhouses are great for blitzing morning smoothies, desk-side protein shakes and more. You can grab a smoothie or protein shake just about anywhere these days, but paying for one every time the urge strikes? That'll add up real fast. A personal blender is what you need. They're small in stature but big in brawniness — our favorites created u"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "✅Best Personal Blenders in 2026! 🔥 Top Picks You Can Buy Right Now💥💥",
+          "url": "https://www.youtube.com/watch?v=1gIlhHWPCmU",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# ✅Best Personal Blenders in 2026! 🔥 Top Picks You Can Buy Right Now💥💥 👇 LINKS TO ALL PRODUCTS BELOW 👇 1🛒► Joydeem Cooking Blender (JD-D16). ●Amazon: 2 🛒► Blendtec Classic 575. ●Amazon: 3🛒 ► Vitamix VX1. ●Amazon: 4 🛒► utribullet Pro 900. ●Amazon: 5 🛒►Vitamix VX3. ●Amazon: [...] \\#BestPersonalBlender #PersonalBlender2026 #BestBlender #SmoothieBlender #PortableBlender #SingleServeBlender #BlenderReview #KitchenGadgets "
+        },
+        {
+          "domain": "theculinarygene.com",
+          "title": "12 Best Personal Blender for Protein Shakes and Meal Prep in 2026 - The Culinary Gene",
+          "url": "https://theculinarygene.com/vetted/12-best-personal-blender-for-protein-shakes-and-meal-prep-in-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 12 Best Personal Blender for Protein Shakes and Meal Prep in 2026 The NutriBullet Pro stands out as the overall best for its reliable performance and ease of use. The Ninja Blast Max offers portability with a twist-and-go design, perfect for busy mornings. However, many options struggle to balance blending power with size, often sacrificing durability or affordability. Continue reading for a detailed breakdown of t"
+        }
+      ]
+    },
+    {
+      "asin": "B0CF586TH4",
+      "product_name": "View Storage Baskets on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "3 Home Decor Picks Reviewed Against the Criteria That Matter",
+          "url": "https://www.honesttrove.com/2026/11/3-home-decor-picks-reviewed-against.html",
+          "published": "2026-11-17T05:42:37.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.thirstybear.com",
+          "title": "10 Best Storage Baskets (December 2026) Expert Reviews",
+          "url": "https://www.thirstybear.com/best-storage-baskets",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Storage Baskets in 2026: Quick Overview | Product | Specifications | Action | |---|---|---| | Criusia 4 Pack Fabric Closet Baskets | | Check Price on Amazon | | BINO Woven Plastic Basket 5-Pack | | Check Price on Amazon | | NETANY Plastic Storage Baskets 8 Pack | | Check Price on Amazon | | Posprica Black Woven Drawer Bins | | Check Price on Amazon | | Goodpick Woven Storage Basket | | Check Price on Amazon | "
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Are these the most durable storage baskets on Amazon? (Storage Works Wicker Baskets)",
+          "url": "https://www.youtube.com/watch?v=7nh4kBY3pqY",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Are these the most durable storage baskets on Amazon? (Storage Works Wicker Baskets) Affiliate Disclosure: Some links in this description are affiliate links, meaning I may earn a commission if you make a purchase or sign up through them, at no additional cost to you. Thank you for supporting the channel! - Author: Adam Reviews - Channel: - Published: 2026-12-10 - View count: 1 view"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Kitchen Storage Baskets: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/kitchen-storage-baskets",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Selling Kitchen Storage Baskets: See Top Product Rankings by Sales Volume & Market Trends Wardrobe Storage, Space-Saving Clothes Storage Drawer Organizer, White5 Pack Stackable Closet Storage Basket - Stackable Storage Bins, Multifunctional & Foldable Closet Organizer Waterproof, Wardrobe Cupboard Space-Saving Hat Storage Drawer Organizer, WhiteClearSpace Clear Plastic Storage Bins – Pantry Organizers & Storag"
+        }
+      ]
+    },
+    {
+      "asin": "B0CHXY8WQW",
+      "product_name": "View Blood Pressure Monitor on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Health & Wellness Buying Guide: 3 Picks Ranked by Real Criteria",
+          "url": "https://www.honesttrove.com/2026/11/health-wellness-buying-guide-3-picks.html",
+          "published": "2026-11-15T03:45:17.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "oklar.com",
+          "title": "OKLAR Blood Pressure Monitors | Health Products",
+          "url": "https://oklar.com",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Asin： B0CCXHL3JJ C02-White Blood Pressure Monitor Upper Arm Blood Pressure Monitors for Home Use BP Machine C02-White Blood Pressure Monitor Upper Arm Blood Pressure Monitors for Home Use BP Machine Model： C02 Asin： B0F9JLS8DS W1101L Blood Pressure Monitors for Home Use Rechargeable Blood Pressure Machine W1101L Blood Pressure Monitors for Home Use Rechargeable Blood Pressure Machine Model： W1101L Asin： B0CHXY8WQW [."
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Blood Pressure Monitor Rechargeable: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/blood-pressure-monitor-rechargeable",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Selling Blood Pressure Monitor Rechargeable: See Top Product Rankings by Sales Volume & Market Trends Based on monthly sales analytics, our Shoppers' Top Picks highlights that ASIN B01C5QS1T8 currently leads the blood pressure monitor rechargeable market with 80K monthly sales, followed closely by B0CHXY8WQW with 40K monthly sales and B0CCXHL3JJ with 30K monthly sales. Meanwhile, ASIN B0CHXY8WQW stands out as "
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Oklar Blood Pressure Monitor Review: The Perfect Health Companion B0CHXY8WQW",
+          "url": "https://www.youtube.com/watch?v=hIS6unkBo6g",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Oklar Blood Pressure Monitor Review: The Perfect Health Companion B0CHXY8WQW ## Channel: Ballin' Under Budget ### Description The Oklar Blood Pressure Monitor offers fast, accurate readings in just 35 seconds with its automatic wrist cuff and large LED backlit display for easy visibility. Its dual-user mode stores up to 240 readings, features voice broadcast, and includes a rechargeable battery with a Type-C cable "
+        }
+      ]
+    },
+    {
+      "asin": "B0CJRM936N",
+      "product_name": "View Lint Remover on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Lint Remover vs Pet Hair Remover: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/lint-remover-vs-pet-hair-remover.html",
+          "published": "2026-11-21T03:24:09.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "slickdeals.net",
+          "title": "Peiyuu Rechargable Fabric Shaver & Lint Remover (various colors) - 2025-10-07",
+          "url": "https://slickdeals.net/f/18676465-peiyuu-rechargable-fabric-shaver-lint-remover-various-colors-6-free-shipping",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Peiyuu Rechargable Fabric Shaver & Lint Remover (various colors) ## $6.00 ### $13 Product Info | | | | --- | --- | | Rating: | (4.6 out of 5 stars) | | Reviews: | 9,862 Amazon Reviews | | Manufacturer: | Shenzhen Maijindian Technology Co., Ltd | | Model Number: | Q20 | | Product SKU: | B0CJRM936N | | ASIN: | B0CJRM936N | | Brand: | Peiyuu | | Item Dimensions LxWxH: | 2.5 x 2.36 x 6.25 inches | | Item Weight: | 0.46"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "🧶🔥 The 7 BEST Lint Removers on Amazon [2026] ✅ Fabric Shavers & Manual Options",
+          "url": "https://www.youtube.com/watch?v=z0ID2LaFpW4&vl=it",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 🧶🔥 The 7 BEST Lint Removers on Amazon ✅ Fabric Shavers & Manual Options ## Channel: ChoiceCrafter 2.32K subscribers 0 likes ### Description 15 views Posted: 2026-09-30 ⬇️ If you're looking for lint remover on Amazon, here you'll find a selection of options that are good, affordable, and have an excellent value for money. Take a look! 🛒 🔺 7. BEAUTURAL 719NA 0001: (Amazon) 🔺 6. OXO 12168800: (Amazon) 🔺 5. Gleener GN "
+        }
+      ]
+    },
+    {
+      "asin": "B0CK2MTXXK",
+      "product_name": "View Lifting Straps on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Lifting Straps vs Weight Lifting Gloves: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/lifting-straps-vs-weight-lifting-gloves.html",
+          "published": "2026-11-15T23:46:17.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "TOP 5 BEST LIFTING STRAPS 2026 | Weight Lifting STRAPS on AMAZON",
+          "url": "https://www.youtube.com/watch?v=qovcRlZ55vw&vl=en",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# TOP 5 BEST LIFTING STRAPS 2026 / Weight Lifting STRAPS on AMAZON 👇Buy Here 👇 5️⃣: MANUEKLEAR Weight Lifting Straps with Cushion: 🔸Amazon: 4️⃣: Gymreapers Padded Wrist Straps 18\": 🔸Amazon: 3️⃣: Weight Lifting Wrist Strap Pair: 🔸Amazon: 2️⃣: Fitgriff® Weightlifting Wrist Straps: 🔸Amazon: 1️⃣: RDX Figure 8 Weight Lifting Straps: 🔸Amazon: 📧 Contact: thebestselectionen10@gmail.com [...] ## Transcript The design and qual"
+        },
+        {
+          "domain": "gymblazer.com",
+          "title": "10 Best Lifting Straps for 2026: Top Picks for Grip Support, Comfort, and Heavy Pulls - Gym Blazer",
+          "url": "https://gymblazer.com/best-lifting-straps",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 10 Best Lifting Straps for 2026: Top Picks for Grip Support, Comfort, and Heavy Pulls ## Best 10 Lifting Straps Picks for 2026 ### Gymreapers Classic Cotton Lifting Straps Best For: Heavy pulling sessions where grip fatigue limits performance Read Our AnalysisCheck Price On Amazon ### WSAKOUE Grip-Assist Lifting Straps Padded Neoprene, Black Padded Neoprene, Black * Easy wrap-and-remove design * Padded neoprene for"
+        }
+      ]
+    },
+    {
+      "asin": "B0CP2XN8N3",
+      "product_name": "View Cutting Mat on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Crafts & Hobbies: 3 Candidates Judged on the Same Criteria",
+          "url": "https://www.honesttrove.com/2026/11/crafts-hobbies-3-candidates-judged-on.html",
+          "published": "2026-11-24T03:24:13.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "kingcup.com.tw",
+          "title": "KingCup Company History｜The #1 Cutting Mat Manufacturer",
+          "url": "https://kingcup.com.tw/cutting-mat-manufacturer/kingcup-company-history",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Since 1973, KingCup companyhas always based on the Top Priority of ” Quality is our culture” as a cutting mat distributor, and KingCup engaged the international business trade from all over the world. We have customers from America, Europe, Asia, Australia, etc… We believes that our clients success is our success, and we keep researching and developing more new products for our customers a variety of selection. [...]"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Trending Cutting Mat - Find Verified Manufacturers | Alibaba.com",
+          "url": "https://www.alibaba.com/large-cutting-mat-suppliers.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Large Rotary Cutting Mat Factory With Iso Bsci Certifications Verified suppliers · 3 lists Verified Manufacturer · 6s yrs · Zhejiang, CN 🇨🇳 Taizhou Dedao Industry Co., Ltd. Taizhou Dedao Industry Co., Ltd. Matches 6 / 6 Supports shipping to FBA warehouses 100% quality control across all production lines Provides e-commerce design services 5.0/5.0 (3) Rating &lt;15% Reorder 80.8% On-time ≤4h Reply Main categories Ch"
+        }
+      ]
+    },
+    {
+      "asin": "B0CRR811N5",
+      "product_name": "View Retractable Clothesline on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Clothes Brush vs Clothes Line: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/clothes-brush-vs-clothes-line-deciding.html",
+          "published": "2026-11-07T23:44:56.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Retractable Clothesline 2026",
+          "url": "https://www.asinsight.com/report/US/retractable-clothesline",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Selling Retractable Clothesline 2026"
+        }
+      ]
+    },
+    {
+      "asin": "B0CSZ7WBYW",
+      "product_name": "Choosing An Air Fryer for Meal Preppers: Trade-Offs Included",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Choosing An Air Fryer for Meal Preppers: Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/choosing-air-fryer-for-meal-preppers.html",
+          "published": "2026-11-22T23:25:32.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "fitnessvolt.com",
+          "title": "8 Best Air Fryers for High-Protein Meal Prep in 2026 – FitnessVolt",
+          "url": "https://fitnessvolt.com/best-air-fryers-high-protein-meal-prep",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "For most lifters, the Cosori TurboBlaze is the best starting point: its 6-quart basket, broad measured cooking surface, 1,725-watt heater, and dishwasher-safe ceramic parts line up well with repeat chicken, potato, and vegetable prep. Choose the Ninja Flip SP151 or Emeril 26QT French Door when tray space and multi-use cooking matter more than a compact basket. Choose the BELLA Slim when the counter is the limiting fa"
+        },
+        {
+          "domain": "airfryerhub.com",
+          "title": "14 Best Toaster Oven Air Fryer for Meal Prep in 2026 - Air Fryer Hub",
+          "url": "https://airfryerhub.com/vetted/14-best-toaster-oven-air-fryer-for-meal-prep-in-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 14 Best Toaster Oven Air Fryer for Meal Prep in 2026 The Ninja Foodi Dual Heat Air Fry Oven stands out as a top overall choice thanks to its versatile 13-in-1 functions and large capacity, ideal for batch cooking. The Breville Smart Oven Air Fryer Pro offers precise cooking and premium build quality, making it perfect for those who prioritize finesse. Meanwhile, the BLACK+DECKER Crisp ‘N Bake Air Fryer Toaster Oven"
+        },
+        {
+          "domain": "fashionide.com",
+          "title": "15 Best Air Fryers of 2026 That Deliver Crispy Perfection - Fashionide",
+          "url": "https://fashionide.com/vetted/best-air-fryers-2025",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 15 Best Air Fryers of 2026 That Deliver Crispy Perfection Meanwhile, budget-conscious buyers will appreciate the Chefman 2 Qt Mini Air Fryer for its compact design and simplicity. Each option has its tradeoffs, like size, price, and feature set. Continue reading for a detailed breakdown that will help you find the perfect fit for your needs. Which air fryer should you buy? ★ Top Pick Ninja Air Fryer Pro 5 Qt 5-in- "
+        },
+        {
+          "domain": "saltandumber.com",
+          "title": "15 Best Air Fryers for 2026: A Detailed Comparison Guide - Salt and Umber",
+          "url": "https://saltandumber.com/best-air-fryer-comparison",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 15 Best Air Fryers for 2026: A Detailed Comparison Guide When choosing the best air fryer for 2026, it’s essential to consider key factors like capacity, cooking functions, and ease of cleanup. Models such as the Cosori 9-in-1 TurboBlaze and Ninja 4-in-1 Pro are great options for versatile cooking, utilizing health-focused technology to create delicious meals. On the other hand, the Emeril Lagasse French Door and C"
+        },
+        {
+          "domain": "freshsteal.com",
+          "title": "Best Air Fryers for 2026: Our Top Picks and Buying Guide",
+          "url": "https://freshsteal.com/blog/best-air-fryers-for-2026-our-top-picks-tested",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Air Fryers for 2026: Our Top Picks and Buying Guide ## Trade-Offs: What You Can Safely Skip A huge number of air fryer models boast preset cooking programs—fish, poultry, vegetables, desserts, etc.—but in reality, nearly all air frying comes down to two variables: time and temperature. Once you learn to set these yourself (which takes a few experiments), preset buttons become clutter. Avoid paying a premium fo"
+        },
+        {
+          "domain": "saltandumber.com",
+          "title": "13 Best Air Fryers for Meal Prep in 2026 (Time-Saving Picks) - Salt and Umber",
+          "url": "https://saltandumber.com/best-air-fryer-for-meal-prep",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 13 Best Air Fryers for Meal Prep in 2026 (Time-Saving Picks) Models like the Cosori TurboBlaze 9-in-1 and the Ninja 4-in-1 Pro 5QT stand out for their versatility and large capacities. They feature advanced technologies such as TurboBlaze or AIR CRISP, which make for healthier cooking options. Another great choice is the Ninja DZ201 DualZone, which allows you to cook two dishes at once, making it perfect for multit"
+        },
+        {
+          "domain": "www.skinnygfchef.com",
+          "title": "Best Air Fryer For Meal Prep - 2026 Reviews - Skinny GF Chef",
+          "url": "https://www.skinnygfchef.com/best-air-fryer-for-meal-prep",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Air Fryer For Meal Prep – 2026 Reviews ## Ninja DZ201 Foodi 8 Quart 6-in-1 DualZone 2-Basket Air Fryer #### The Not-So-Great: The unit is quite wide on the counter, and the individual 4-quart baskets might feel a bit small if you’re trying to cook a very large quantity of a single item. #### Bottom Line: If you want to cut your meal prep time in half and love the idea of perfectly synchronized cooking, this is"
+        },
+        {
+          "domain": "cookhavenly.com",
+          "title": "Best Air Fryer Under 200: 5 Tested Picks for 2026",
+          "url": "https://cookhavenly.com/best-air-fryer-under-200",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# 5 Best Air Fryer Under $200 for 2026: Tested & Reviewed ## List of Top 5 Best Best Air Fryer Under $200 ### 4. CHEFMAN 2 Qt Mini Air Fryer #### Trade-offs The 2-quart capacity is simply too small for meal prepping or feeding more than two people. There’s no dehydrate or proof function, so you’re limited to basic air frying and roasting. A few buyers mention the cord is shorter than expected, which could limit place"
+        }
+      ]
+    },
+    {
+      "asin": "B0CW5DRMMH",
+      "product_name": "Paint Brush Set",
+      "verified_product_title": "Nicpro 30pcs Paint Brush Set for Acrylic Painting, Oil, Watercolor, Gouache",
+      "posts": [
+        {
+          "title": "Paint Brush Set: Judging Surface Priming Against Real Use",
+          "url": "https://www.honesttrove.com/2026/11/paint-brush-set-judging-surface-priming.html",
+          "published": "2026-11-24T09:22:27.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Black Friday Artist Brush Sets for 2026 – Get Creative!",
+          "url": "https://www.youtube.com/watch?v=0Rb3vD2zsnc",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Top 5 Black Friday Artist Brush Sets for 2026 – Get Creative! ## Transcript If you're looking for an affordable option without compromising quality, this set is definitely worth considering. Next, we introduce the Nick Pro 30 PCS paintbrush set. Priced at $26.98, this set boasts an impressive rating of 4.8 out of five, a testament to its quality. Designed for acrylic painting, oil, watercolor, and gouache, it's ver"
+        },
+        {
+          "domain": "www.cherrypicksreviews.com",
+          "title": "The 30 Best Art Paintbrush Sets of 2026 [Verified] - Cherry Picks",
+          "url": "https://www.cherrypicksreviews.com/art-paintbrush-sets",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 30 Art Paintbrush Sets on Amazon (Verified You can Buy) [...] ## Transon Artist Paint Brush Set of 12 for Watercolor Acrylic Gouache Oil and Tempera Painting [...]"
+        },
+        {
+          "domain": "www.nicpro.com",
+          "title": "Nicpro 30pcs Paint Brush Set, Aesthetic Pastel Paintbrushes with Paint",
+          "url": "https://www.nicpro.com/products/nicpro-30pcs-paint-brush-set-aesthetic-pastel-paintbrushes-with-paint-spatula-and-cloth-roll-craft-paint-brushes-for-acrylic-painting-oil-watercolor-gouache-art-supplies-for-women-artists-beginners",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Nicpro 30pcs Paint Brush Set, Aesthetic Pastel Paintbrushes with Paint Spatula and Cloth Roll, Craft Paint Brushes for Acrylic Painting Oil Watercolor Gouache, Art Supplies for Women Artists BeginnersMG1034 product detail image 2MG1034 product detail image 3MG1034 product detail image 4MG1034 product detail image 5MG1034 product detail image 6MG1034 product detail image 7Nicpro 30pcs Paint Brush Set, Aesthetic Pastel"
+        }
+      ]
+    },
+    {
+      "asin": "B0CXPWMSX6",
+      "product_name": "View Protein Shaker on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Health & Wellness for Gym Goers: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-health-wellness-for-gym-goers-3.html",
+          "published": "2026-11-16T05:44:01.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Shaker Bottles For Protein Mixes: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/shaker-bottles-for-protein-mixes",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Selling Shaker Bottles For Protein Mixes: See Top Product Rankings by Sales Volume & Market Trends Based on monthly sales analytics, our Shoppers' Top Picks highlights that ASIN B0CXPWMSX6 currently leads the shaker bottles for protein mixes market with 20K monthly sales, followed closely by B084PVQGH1 with 10K monthly sales and B0D5HM82NS with 10K monthly sales. Meanwhile, ASIN B0FZMTKC6S stands out as the fa"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "6 Best Protein Shaker Bottle 2026",
+          "url": "https://www.youtube.com/watch?v=yDxj7qpBWks",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 6 Best Protein Shaker Bottle 2026 6 Best Protein Shaker Bottle 2026 Amazon Product Links 👇: 6. VOLTRX Electric Protein Shaker Bottle — 5. BlenderBottle Classic V2 — 4. BlenderBottle Radian Insulated Stainless Steel — 3. HELIMIX 2.0 Vortex Blender Shaker Bottle — 2. BrüMate MultiShaker — 1. Ice Shaker Stainless Steel Shaker Bottle — [...] Pro Picks is a participant in the Amazon Services LLC Associates Program, an a"
+        }
+      ]
+    },
+    {
+      "asin": "B0CYSY6MDR",
+      "product_name": "View Walking Cane on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Health & Wellness Buying Guide: 3 Picks Ranked by Real Criteria",
+          "url": "https://www.honesttrove.com/2026/11/health-wellness-buying-guide-3-picks.html",
+          "published": "2026-11-15T03:45:17.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Walking Canes for 2026 - Best Options for Stability and Support",
+          "url": "https://www.youtube.com/watch?v=2atMGjbnlfU",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Walking Canes for 2026 - Best Options for Stability and Support Looking for the best Walking cane in 2026? In this video, we compare top-rated Walking cane picks available on Amazon so you can quickly check the features, value, customer reviews, and current deals before buying. We selected these options based on practical everyday use, value for money, ease of use, customer feedback, and overall usefulness fo"
+        }
+      ]
+    },
+    {
+      "asin": "B0D299XNWB",
+      "product_name": "Garden Tools Shortlist: 3 Options, Trade-Offs Included",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Garden Tools Shortlist: 3 Options, Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/garden-tools-shortlist-3-options-trade.html",
+          "published": "2026-11-13T23:44:36.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.bobvila.com",
+          "title": "The Best Gardening Tools of 2026- Picks by Our Editors",
+          "url": "https://www.bobvila.com/articles/best-gardening-tools",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Bully Tools 16-Inch Bow Rake With Fiberglass Handle This American-made garden rake has extra-thick, commercial-grade, 10-gauge steel tines and a high-strength fiberglass handle. If you need to manage large sections of soil, it’s an easy way to streamline the job. Get the Bully Tools bow rake at Tractor Supply Co., The Home Depot, or Northern Tool + Equipment, starting at $41.99. ## Tabor Tools Digging Fork Photo: A"
+        },
+        {
+          "domain": "m.joybuy.de",
+          "title": "Cordless Garden Tools: The Ultimate 2026 Buying Guide",
+          "url": "https://m.joybuy.de/blog/cordless-garden-tools-2026-guide/tyS7O3J0",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Cordless Garden Tools: 2026 Buyer's Guide and Recommendations ## Buyer's Guide: Technical Selection Criteria ### 3. Tool Types and Functional Scope The choice of tool depends on the primary task in your garden. * Cordless Pole Saw / Cordless Pruning Saw: Equipped with a telescopic pole, these tools allow for the safe cutting of high branches from the ground. * Cordless Mini Chainsaw / One-Hand Chainsaw: Compact saw"
+        },
+        {
+          "domain": "www.workiz.com",
+          "title": "Best Landscaping Tools for Every Project in 2026",
+          "url": "https://www.workiz.com/blog/tips-tricks/best-tools-for-landscaping",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Essential landscaping hand tools ## Fiskars 46-Inch Steel D-handle Square Garden Spade Sharp, square blade for precise turf cutting and edging. ### Kent & Stowe Capability Digging Spade Robust build and comfortable feel for heavy-duty soil work. ### Wilkinson Sword Ultralight Pointed Digging Spade Lightweight with a pointed, serrated edge for easy penetration. ### Spear Head Spade Gardening Shovel Hybrid design mov"
+        },
+        {
+          "domain": "www.gardepot.com",
+          "title": "China Garden Tools, Garden Tools Manufacturer - GarDepot",
+          "url": "https://www.gardepot.com",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "03 About Gardepot As one of China's leading garden tool exporters for over 20 years, Gardepot ships a significant number of containers worldwide every month. Gardepot at the October 2026 Canton Fair Oct. 27, 2026 Gardepot participated in the October 2026 Canton Fair at Booth 8.0F08 in Guangzhou, presenting gardening products for international buyers. Trimmer Line Sizes and Shapes: A Selection Guide Oct. 16, 2026 [..."
+        },
+        {
+          "domain": "www.mensjournal.com",
+          "title": "Best Lawn and Garden Tools of 2026 | Top Mowers, Trimmers & Leaf Blowers - Men's Journal",
+          "url": "https://www.mensjournal.com/home-living/best-lawn-garden-tools",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Lawn and Garden Tools of 2026 ## Best Garden Tool Set: Fiskars Lopper, Hedge Shear, & Pruner Garden Tool 3-Piece Set Fiskars Lopper and Pruner Garden Tool 3-Piece Set on a white background, part of Men's Journal's Best Tools. Courtesy Image [...] ### Why We Chose It Whether you have a small yard or a big one, owning a set of pruning tools is a must. Fiskars Lopper, Hedge Shear and Pruner Garden Tool 3-Piece Se"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Garden Tool Sets 2026 - Equip Your Garden with Essential Tools",
+          "url": "https://www.youtube.com/watch?v=XqBimmYdRI0",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Garden Tool Sets 2026 - Equip Your Garden with Essential Tools ⭐ #4 Greenworks 40V 12 in String Trimmer & 390 CFM Blower Combo ✔ Check current price and availability ✔ Compare features, reviews, and value ✔ See if it fits your needs and budget 🔗 Best price here: 🥉 #3 Tietoc Chainsaw 6 Inch Mini Electric Chainsaw Cordless ✔ Check current price and availability ✔ Compare features, reviews, and value ✔ See "
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "20 Gardening Tools on Amazon Every Gardener Needs in 2026",
+          "url": "https://www.youtube.com/watch?v=2WboSpjS1dA",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 20 Gardening Tools on Amazon Every Gardener Needs in 2026 We’ve carefully curated a list of high-quality, durable, and budget-friendly gardening tools that combine functionality with comfort. Watch as we break down each tool’s features, usability, and performance so you can choose the perfect set for your home garden. Don’t forget to check out the links below to get these tools today and elevate your gardening expe"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "7 INSANE Garden Tools on Home Depot That Are Worth It in 2026",
+          "url": "https://www.youtube.com/watch?v=YKeddXDj-t8",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 7 INSANE Garden Tools on Home Depot That Are Worth It in 2026 01:20 - 2. Hand Trowel (Best Tool for Planting & Digging) 02:04 - 3. Pruning Shears (Best for Trimming & Shaping Plants) 02:42 - 4. Garden Hose (Best for Kink-Free & Hassle-Free Watering) 03:27 - 5. Plant Labels and Markers (Best for Organizing Garden Beds) 04:10 - 6. Basic Garden Tool Set (Best Complete Beginner Kit) 05:01 - 7. Seed Starter Kit (Best fo"
+        }
+      ]
+    },
+    {
+      "asin": "B0D3D5LKG9",
+      "product_name": "View Mattress Topper on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Mattress Topper or Cooling Mattress Topper? The Honest Comparison",
+          "url": "https://www.honesttrove.com/2026/11/mattress-topper-or-cooling-mattress.html",
+          "published": "2026-11-14T03:45:41.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.sleepfoundation.org",
+          "title": "Best Mattress Toppers on Amazon 2026, Tested by Our Experts",
+          "url": "https://www.sleepfoundation.org/best-mattress-toppers/best-mattress-topper-on-amazon",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Mattress Toppers on Amazon in 2026 Up-to-Date A mattress topper can be an easy and affordable way to modify the feel of your sleep surface without replacing the whole mattress. Toppers are extra layers that rest on top of the bed. Most options measure between 1 and 4 inches thick and can make your sleep surface feel either softer or firmer. If your mattress is still in good condition but just isn’t as comforta"
+        },
+        {
+          "domain": "www.clevelandheart.com",
+          "title": "12 Best Amazon Black Friday Sale Mattress Topper Deals (November 2026 Sale)",
+          "url": "https://www.clevelandheart.com/best-amazon-black-friday-sale-mattress-topper-deals-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# All 12 Mattress Toppers Compared in 2026 | Product | Specifications | Action | |---|---|---| | Sure2Sleep Gel Swirl Memory Foam Mattress Topper | | Check Price on Amazon | | Panyu King Mattress Topper | | Check Price on Amazon | | LIANLAM 2000 Pillow Top | | Check Price on Amazon | | Decroom Memory Foam Mattress Topper | | Check Price on Amazon | | Fracho King Memory Foam Mattress Topper | | Check Price on Amazon |"
+        },
+        {
+          "domain": "www.prnewswire.com",
+          "title": "Bedlore's King Mattress Topper Drops to $44.64 for Its Lowest Price of 2026",
+          "url": "https://www.prnewswire.com/news-releases/bedlores-king-mattress-topper-drops-to-44-64-for-its-lowest-price-of-2026--302938787.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Bedlore's King Mattress Topper Drops to $44.64 for Its Lowest Price of 2026 Starting November 19, the Amazon offer takes approximately 43% off a plush layer for everyday beds and holiday guest rooms, with savings on other sizes, too. [...] SACRAMENTO, Calif. and AUSTIN, Texas, Nov. 17, 2026 /PRNewswire/ -- Before replacing a mattress that feels too firm, there is a smaller upgrade to consider. Starting November 19,"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Mattress Topper 2026 | Top-Rated Mattress Topper",
+          "url": "https://www.youtube.com/watch?v=F7H2TSkyYYk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Mattress Topper 2026 / Top-Rated Mattress Topper Top 5 Best Mattress Topper 2026 | Top-Rated Mattress Topper 1. Amazon Basics Cooling Gel King Mattress Topper, 2 2. BrandX Elite Dual-Layer Queen Memory Foam Topper 3. Sleepyhead Twin XL 3\" Gel Memory Foam Topper 4. COONP Twin Cooling Pillowtop Mattress Topper 5. Viscose Bamboo Queen Mattress Topper – Cool & Soft [...] ## Transcript Number one, Amazon Basi"
+        },
+        {
+          "domain": "www.accio.com",
+          "title": "Amazon Best Seller Mattress Topper: Top Cooling & Certified Picks",
+          "url": "https://www.accio.com/business/amazon-best-seller-mattress-topper",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# amazon best seller mattress topper Researched 15 sources from 13 unique websites 2026-12-04 15 Sources icon 15 Sources Reddit Best Mattress Topper? Looking for Reddit Recommendations I've heard some good things about the Tempur-Pedic, Lucid, and Linenspa brands. Anyone has experience with these or any other brands you'd recommend? Tom's Guide Best mattress toppers 2025: 10 expert-tested picks for every budget [...]"
+        },
+        {
+          "domain": "www.thestreet.com",
+          "title": "Amazon is selling a $70 mattress topper for $42",
+          "url": "https://www.thestreet.com/deals/bedlore-deluxe-mattress-topper-amazon-sale",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Title: Amazon is selling a $70 mattress topper for $42"
+        },
+        {
+          "domain": "boundbyflame.com",
+          "title": "15 Best Big Spring Sale Mattress Topper Deals (March 2026) on Amazon",
+          "url": "https://boundbyflame.com/best-big-spring-sale-mattress-topper-deals-on-amazon",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: 15 Best Big Spring Sale Mattress Topper Deals (March 2026) on Amazon Best Big Spring Sale Mattress Topper Deals. # 15 Best Big Spring Sale Mattress Topper Deals (March 2026) on Amazon. Spring has arrived and Amazon is delivering some serious savings on mattress toppers that could transform your sleep without breaking the bank. I have spent the last three weeks testing and researching the top deals during Amazo"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Best Amazon Mattress Toppers - My Top 5 Favorite Toppers Of The Year!",
+          "url": "https://www.youtube.com/watch?v=G4e6q0x9Uqo",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Amazon Mattress Toppers - My Top 5 Favorite Toppers Of The Year! ## Channel: Sleep Advisor ### Description Whatever the case may be, a mattress topper is a great, affordable solution if you don’t want to purchase a new mattress. Mattress toppers are generally about 2-4 inches thick and are placed on top of a mattress to provide extra comfort, support, or firmness, depending on your needs and the topper that yo"
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
