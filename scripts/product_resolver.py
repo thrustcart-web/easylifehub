@@ -203,9 +203,11 @@ def _fallback_provider_names(primary: str) -> list[str]:
     except (OSError, json.JSONDecodeError):
         configured = []
     allowed = {"serper", "apify"}
+    fallbacks = [name for name in configured if name in allowed and name != primary]
     if primary == "creators_api":
-        allowed.add("serpapi")
-    return [name for name in configured if name in allowed and name != primary]
+        # SerpApi is a discovery-only fallback; its own paid spend guard still applies.
+        fallbacks.insert(0, "serpapi")
+    return fallbacks
 
 
 def _is_global_provider_error(exc: Exception) -> bool:
@@ -1271,8 +1273,11 @@ def resolve_items(
         if not api_token:
             reason = f"{_provider_secret_name(provider)} is missing"
         else:
-            spend_variable = "SERPAPI_SPEND_ENABLED" if provider == "serpapi" else "APIFY_SPEND_ENABLED"
-            reason = f"{provider} spending is disabled; set {spend_variable}=true after reviewing the allowance"
+            spend_variable = (
+                "CREATORS_API_ENABLED" if provider == "creators_api"
+                else ("SERPAPI_SPEND_ENABLED" if provider == "serpapi" else "APIFY_SPEND_ENABLED")
+            )
+            reason = f"{provider} is disabled; set {spend_variable}=true after reviewing the provider settings"
         raise ProductResolutionError(reason + "; refusing to publish an unverified product URL")
 
     def apply_rows(rows: list[dict], source: str, indexes: list[int]) -> list[int]:
