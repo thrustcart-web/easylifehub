@@ -1,0 +1,40 @@
+name: test-creators-api
+
+# Manual read-only smoke test. Does not write queue files, change affiliate links, or call Blogger.
+on:
+  workflow_dispatch:
+    inputs:
+      keywords:
+        description: "SearchItems test keywords"
+        required: true
+        default: "DERMAFLASH DERMAPORE device"
+      credential_version:
+        description: "Credential version shown in Amazon Creators API"
+        required: true
+        type: choice
+        options:
+          - "3.1"
+          - "3.2"
+          - "3.3"
+        default: "3.1"
+
+permissions:
+  contents: read
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - name: Verify Amazon Creators API (read-only)
+        env:
+          AMAZON_CREATORS_CLIENT_ID: ${{ secrets.AMAZON_CREATORS_CLIENT_ID }}
+          AMAZON_CREATORS_CLIENT_SECRET: ${{ secrets.AMAZON_CREATORS_CLIENT_SECRET }}
+          AMAZON_CREATORS_CREDENTIAL_VERSION: ${{ inputs.credential_version }}
+        run: |
+          python3 -m py_compile scripts/product_resolver.py scripts/test_creators_api.py
+          python3 scripts/test_creators_api.py "${{ inputs.keywords }}"
