@@ -584,7 +584,7 @@ function productItemStockReady_(item) {
   // Automated checks remain preferred. A user-pasted Amazon product page is
   // accepted only when it explicitly showed IN_STOCK and was manually marked
   // verified in the repair manifest; the same 24-hour freshness limit applies.
-  var automatedEvidence = source === 'serpapi' || source === 'apify';
+  var automatedEvidence = source === 'serpapi' || source === 'apify' || source === 'creators_api';
   var verifiedUserPage = source === 'user_amazon_page' && item.manual_verified === true;
   if (!automatedEvidence && !verifiedUserPage) return false;
   var checkedAt = Number(item.stock_checked_at || 0);
@@ -1913,6 +1913,38 @@ function amazonLinkAsin_(anchorAttrs) {
   return match ? match[1].toUpperCase() : '';
 }
 
+function replaceAmazonAnchorAsin_(anchorAttrs, newAsin) {
+  var asin = String(newAsin || '').trim().toUpperCase();
+  if (!/^[A-Z0-9]{10}$/.test(asin)) return String(anchorAttrs || '');
+  var newUrl = 'https://www.amazon.com/dp/' + asin + '?tag=' + encodeURIComponent(AMAZON_ASSOCIATE_TAG_);
+  var replaced = false;
+  var attrs = String(anchorAttrs || '').replace(
+    /\bhref\s*=\s*(["'])(.*?)\1/i,
+    function (full, quote) {
+      replaced = true;
+      return 'href=' + quote + newUrl + quote;
+    }
+  );
+  return replaced ? attrs : String(anchorAttrs || '');
+}
+
+function amazonStockEvidenceFresh_(stock, now) {
+  if (!stock) return false;
+  var source = String(stock.stock_source || '').toLowerCase();
+  if (['creators_api', 'serpapi', 'apify'].indexOf(source) === -1) return false;
+  var checkedAt = Number(stock.stock_checked_at || 0);
+  return checkedAt > 0 && checkedAt <= now &&
+    (now - checkedAt) <= AMAZON_STOCK_MAX_AGE_SECONDS;
+}
+
+function amazonStockStatusExplicitlyBad_(status) {
+  return [
+    'OUT_OF_STOCK', 'OUTOFSTOCK', 'UNAVAILABLE',
+    'AVAILABLEDATE', 'AVAILABLE_DATE', 'LEADTIME',
+    'PREORDER', 'ITEM_NOT_FOUND'
+  ].indexOf(String(status || '').toUpperCase()) !== -1;
+}
+
 function disableAmazonLinksForAsins_(html, disallowed) {
   return String(html || '').replace(/<a\b([^>]*)>([\s\S]*?)<\/a\s*>/gi, function (full, attrs, inner) {
     var asin = amazonLinkAsin_(attrs);
@@ -2175,7 +2207,9 @@ function syncPublishedProductLinks() {
       var meta = slug ? bySlug[slug] : null;
       var rawPostContent = String(post.content || '');
       var originalContent = sanitizePostHtml_(rawPostContent);
-      var hasEditorialEnhancement = rawPostContent.indexOf('<!-- honest-trove-enhancement:v1 -->') !== -1;
+      var hasEditorialEnhancement =
+        rawPostContent.indexOf('<!-- honest-trove-enhancement:v1 -->') !== -1 ||
+        rawPostContent.indexOf('<!-- honest-trove-product-health:v1 -->') !== -1;
       // Once an article has been editorially enhanced, Blogger becomes the
       // source of truth for its body. Queue HTML is older and must never
       // overwrite the added editorial sections during a later stock sync.
@@ -2184,26 +2218,46 @@ function syncPublishedProductLinks() {
         : (meta && meta.html_file
           ? fetchText_(cfg('RAW_BASE') + '/' + cfg('QUEUE_DIR') + '/' + meta.html_file)
           : rawPostContent);
-      // Preserve every direct Amazon product anchor in existing articles.
-      // A stale/missing stock audit must never turn a useful product link into
-      // dead text. Amazon itself can show availability on the destination page.
+      // Keep healthy Amazon links. Only explicit, recent Amazon evidence can
+      // deactivate an unavailable/deleted ASIN; API/network uncertainty is fail-open.
       var preservedLinks = 0;
+      var blockedLinksForPost = 0;
+      var replacedLinksForPost = 0;
       html = html.replace(/<a\b([^>]*)>([\s\S]*?)<\/a\s*>/gi, function (full, attrs, inner) {
         var asin = amazonLinkAsin_(attrs);
         if (!asin) return full;
         preservedLinks++;
         var stock = stockByAsin[asin];
         var parent = String(stock && stock.parent_asin || asin).toUpperCase();
-        // Reserve product families only when the audit is fresh and trusted.
-        // This affects future product selection, never the clickability here.
         var status = String(stock && stock.availability_type || '').toUpperCase();
-        var checkedAt = Number(stock && stock.stock_checked_at || 0);
-        var stockSource = String(stock && stock.stock_source || '').toLowerCase();
-        var fresh = manualVerifiedAsins[asin] === true ||
-          ((stockSource === 'apify' || stockSource === 'serpapi' || stockSource === 'creators_api') &&
-            checkedAt > 0 && now >= checkedAt &&
-            (now - checkedAt) <= (stockSource === 'creators_api'
-              ? 60 * 60 : AMAZON_STOCK_MAX_AGE_SECONDS));
+        var fresh = amazonStockEvidenceFresh_(stock, now);
+
+        if (fresh && amazonStockStatusExplicitlyBad_(status)) {
+          var replacementAsin = String(stock.replacement_asin || '').trim().toUpperCase();
+          var replacement = replacementAsin ? stockByAsin[replacementAsin] : null;
+          var replacementStatus = String(replacement && replacement.availability_type || '').toUpperCase();
+          var replacementFresh = amazonStockEvidenceFresh_(replacement, now);
+          if (/^[A-Z0-9]{10}$/.test(replacementAsin) &&
+              replacementAsin !== asin &&
+              replacementFresh &&
+              AMAZON_STOCK_ALLOWED[replacementStatus]) {
+            replacedLinksForPost++;
+            usedAsins[replacementAsin] = true;
+            usedParents[String(replacement.parent_asin || replacementAsin).toUpperCase()] = true;
+            Logger.log('REPLACED UNAVAILABLE AMAZON ASIN: ' + asin + ' -> ' + replacementAsin +
+              ' | ' + post.title);
+            return '<a' + replaceAmazonAnchorAsin_(attrs, replacementAsin) + '>' + inner + '</a>';
+          }
+
+          blockedLinksForPost++;
+          blockedLinks++;
+          Logger.log('BLOCKED AMAZON LINK: ' + asin + ' | ' + status + ' | ' + post.title);
+          return '<span class="amazon-product-unavailable" data-amazon-unavailable-asin="' +
+            asin + '">' + inner + ' <em>(currently unavailable at Amazon)</em></span>';
+        }
+
+        // Reserve only a currently verified, available product. Unknown,
+        // stale, or missing API results never change link clickability.
         if (AMAZON_STOCK_ALLOWED[status] && fresh) {
           usedAsins[asin] = true;
           usedParents[parent] = true;
@@ -2211,7 +2265,15 @@ function syncPublishedProductLinks() {
         return full;
       });
       if (preservedLinks) {
-        Logger.log('PRESERVED AMAZON LINKS: ' + post.title + ' | links=' + preservedLinks);
+        Logger.log(
+          'AMAZON LINK HEALTH: ' + post.title +
+          ' | checked anchors=' + preservedLinks +
+          ' | replaced=' + replacedLinksForPost +
+          ' | blocked=' + blockedLinksForPost
+        );
+      }
+      if (blockedLinksForPost || replacedLinksForPost) {
+        html = '<!-- honest-trove-product-health:v1 -->\\n' + html;
       }
 
       html = ensureAffiliateDisclosures_(html);
