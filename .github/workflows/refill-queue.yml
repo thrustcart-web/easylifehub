@@ -62,7 +62,11 @@ jobs:
           TAVILY_MAX_RESEARCH_CALLS_PER_RUN: '3'
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
           TEST_API: ${{ secrets.TEST_API || secrets.APIFY_API_TOKEN }}
-          PRODUCT_DISCOVERY_PROVIDER: serpapi
+          PRODUCT_DISCOVERY_PROVIDER: ${{ vars.PRODUCT_DISCOVERY_PROVIDER || 'serpapi' }}
+          CREATORS_API_ENABLED: ${{ vars.CREATORS_API_ENABLED || 'false' }}
+          AMAZON_CREATORS_CLIENT_ID: ${{ secrets.AMAZON_CREATORS_CLIENT_ID }}
+          AMAZON_CREATORS_CLIENT_SECRET: ${{ secrets.AMAZON_CREATORS_CLIENT_SECRET }}
+          AMAZON_CREATORS_CREDENTIAL_VERSION: ${{ vars.AMAZON_CREATORS_CREDENTIAL_VERSION || '3.1' }}
           SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
           SERPAPI_API_KEY_2: ${{ secrets.SERPAPI_API_KEY_2 }}
           SERPAPI_API_KEY_3: ${{ secrets.SERPAPI_API_KEY_3 }}
@@ -86,6 +90,7 @@ jobs:
             # Amazon lookup spend guards OFF and never fall through to keywords.
             export SERPAPI_SPEND_ENABLED=false
             export APIFY_SPEND_ENABLED=false
+            export CREATORS_API_ENABLED=false
             python3 main.py --count "$COUNT" --mode "$MODE" --focus manual_products --no-seed --verbose
           elif [ "$FOCUS" = "monitor_arm" ]; then
             # The run-level approval still applies; each provider also checks its own spend variable.
