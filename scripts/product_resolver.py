@@ -901,9 +901,10 @@ def _creators_get_items_by_asin(asins: list[str]) -> dict[str, dict]:
             is_item_not_found = "ResourceNotFoundException" in error_type
             if not is_item_not_found:
                 raise
+            # A GetItems ResourceNotFoundException is Amazon's documented
+            # response when every ASIN in this request is invalid.
             for asin in batch:
-                if not resource_id or resource_id == asin or len(batch) > 1:
-                    mark_not_found(asin, "ResourceNotFoundException", error_data.get("message", "Item not found"))
+                mark_not_found(asin, "ResourceNotFoundException", error_data.get("message", "Item not found"))
             log.warning("Creators API GetItems confirmed no matching item for %d ASIN(s) in batch.", len(batch))
             continue
 
