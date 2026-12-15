@@ -1,8 +1,8 @@
-"""Resolve verified Amazon ASINs without Amazon Creators API.
+"""Resolve verified Amazon ASINs using Amazon Creators API with guarded fallbacks.
 
-Apify scrapes the Amazon product page and provides an explicit in-stock field.
-Unknown stock is rejected. Paid calls are blocked unless APIFY_SPEND_ENABLED
-and a per-run opt-in are both present.
+Creators API is the preferred official source when explicitly enabled. SerpApi
+and Apify remain configurable fallbacks. Unknown stock is never treated as
+available, and Amazon offer data is kept within its shorter cache lifetime.
 """
 from __future__ import annotations
 
@@ -21,7 +21,11 @@ CACHE_PATH = ROOT / ".cache" / "amazon_asins.json"
 ASIN_RE = re.compile(r"^[A-Z0-9]{10}$")
 TOKEN_RE = re.compile(r"[a-z0-9]+")
 APIFY_ACTOR_ID = "junglee~amazon-crawler"
-CREATORS_TOKEN_URL = "https://api.amazon.com/auth/o2/token"
+CREATORS_TOKEN_URLS = {
+    "3.1": "https://api.amazon.com/auth/o2/token",
+    "3.2": "https://api.amazon.co.uk/auth/o2/token",
+    "3.3": "https://api.amazon.co.jp/auth/o2/token",
+}
 CREATORS_SEARCH_URL = "https://creatorsapi.amazon/catalog/v1/searchItems"
 CREATORS_GET_ITEMS_URL = "https://creatorsapi.amazon/catalog/v1/getItems"
 _CREATORS_ACCESS_TOKEN = ""
@@ -123,9 +127,30 @@ def title_matches(product_name: str, result_title: str) -> bool:
 
 
 def _load_cache() -> dict:
+    """Load resolver cache and expire Creators API content within Amazon's 24h cap."""
     try:
         data = json.loads(CACHE_PATH.read_text(encoding="utf-8"))
-        return data if isinstance(data, dict) else {}
+        if not isinstance(data, dict):
+            return {}
+        now = time.time()
+        changed = False
+        for key, row in list(data.items()):
+            if not isinstance(row, dict):
+                continue
+            source = str(row.get("stock_source") or row.get("price_source") or "").lower()
+            if source != "creators_api":
+                continue
+            try:
+                checked_at = float(row.get("stock_checked_at") or row.get("verified_at_epoch") or 0)
+            except (TypeError, ValueError):
+                checked_at = 0
+            if checked_at <= 0 or now - checked_at > 24 * 60 * 60:
+                # ASINs can be stored indefinitely, but cached product content cannot.
+                data.pop(key, None)
+                changed = True
+        if changed:
+            _save_cache(data)
+        return data
     except (OSError, json.JSONDecodeError):
         return {}
 
@@ -161,23 +186,26 @@ def _selected_provider() -> str:
             provider = str((cfg.get("product_discovery") or {}).get("provider") or "serpapi").strip().lower()
         except (OSError, json.JSONDecodeError):
             provider = "serpapi"
-    if provider not in {"serpapi", "apify"}:
+    if provider not in {"serpapi", "apify", "creators_api"}:
         raise ProductResolutionError(
-            "Amazon Creators API is disabled. PRODUCT_DISCOVERY_PROVIDER must be 'serpapi' or 'apify'."
+            "PRODUCT_DISCOVERY_PROVIDER must be 'creators_api', 'serpapi', or 'apify'."
         )
     return provider
 
 
 def _fallback_provider_names(primary: str) -> list[str]:
-    """Return only configured non-Creators fallbacks; each has its own spend guard."""
-    if primary != "serpapi":
+    """Return configured fallbacks; each provider retains its own enable/spend guard."""
+    if primary not in {"serpapi", "creators_api"}:
         return []
     try:
         cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
         configured = (cfg.get("product_discovery") or {}).get("fallback_providers") or []
     except (OSError, json.JSONDecodeError):
         configured = []
-    return [name for name in configured if name in {"serper", "apify"}]
+    allowed = {"serper", "apify"}
+    if primary == "creators_api":
+        allowed.add("serpapi")
+    return [name for name in configured if name in allowed and name != primary]
 
 
 def _is_global_provider_error(exc: Exception) -> bool:
@@ -243,7 +271,10 @@ def _provider_spending_enabled(provider: str) -> bool:
     # Serper is a capped, prepaid search helper only. It does not prove stock;
     # Apify must be available to verify every ASIN that Serper discovers.
     if provider == "creators_api":
-        return False
+        enabled = os.environ.get("CREATORS_API_ENABLED", "false").strip().lower() in {"1", "true", "yes"}
+        client_id = os.environ.get("AMAZON_CREATORS_CLIENT_ID", "").strip()
+        client_secret = os.environ.get("AMAZON_CREATORS_CLIENT_SECRET", "").strip()
+        return enabled and bool(client_id and client_secret)
     if provider == "serper":
         apify_token = (
             os.environ.get("TEST_API") or os.environ.get("APIFY_API_TOKEN", "")
@@ -609,6 +640,16 @@ def _creators_partner_settings() -> tuple[str, str]:
     return tag, marketplace
 
 
+def _creators_token_endpoint(version: str | None = None) -> str:
+    """Map the credential's regional version to Amazon's Login with Amazon endpoint."""
+    version = str(version or os.environ.get("AMAZON_CREATORS_CREDENTIAL_VERSION") or "3.1").strip()
+    if version not in CREATORS_TOKEN_URLS:
+        raise ProductResolutionError(
+            "AMAZON_CREATORS_CREDENTIAL_VERSION must be 3.1 (NA), 3.2 (EU), or 3.3 (FE)"
+        )
+    return CREATORS_TOKEN_URLS[version]
+
+
 def _creators_access_token() -> str:
     """Obtain and cache the Creators API OAuth token for this workflow process."""
     global _CREATORS_ACCESS_TOKEN, _CREATORS_TOKEN_EXPIRES_AT
@@ -618,7 +659,7 @@ def _creators_access_token() -> str:
     client_secret = os.environ.get("AMAZON_CREATORS_CLIENT_SECRET", "").strip()
     if not client_id or not client_secret:
         raise ProductResolutionError("Set AMAZON_CREATORS_CLIENT_ID and AMAZON_CREATORS_CLIENT_SECRET")
-    token_url = os.environ.get("AMAZON_CREATORS_TOKEN_URL", "").strip() or CREATORS_TOKEN_URL
+    token_url = os.environ.get("AMAZON_CREATORS_TOKEN_URL", "").strip() or _creators_token_endpoint()
     payload = {
         "grant_type": "client_credentials", "client_id": client_id,
         "client_secret": client_secret, "scope": "creatorsapi::default",
@@ -649,7 +690,7 @@ def _creators_access_token() -> str:
 
 
 def _availability_from_listings(listings: list[dict]) -> str:
-    """Return an explicit Amazon availability value; unknown is never treated as stock."""
+    """Return explicit availability from New offers; unknown is never treated as stock."""
     statuses = []
     for listing in listings or []:
         if not isinstance(listing, dict):
@@ -666,6 +707,24 @@ def _availability_from_listings(listings: list[dict]) -> str:
         if preferred in statuses:
             return preferred
     return statuses[0] if statuses else "UNKNOWN"
+
+
+def _creators_usd_price_from_listings(listings: list[dict]) -> float | None:
+    """Extract a New offer's USD price without persisting image or display assets."""
+    for listing in listings or []:
+        if not isinstance(listing, dict):
+            continue
+        condition = listing.get("condition") or {}
+        condition_value = str(condition.get("value") or "").upper()
+        if condition_value and condition_value != "NEW":
+            continue
+        money = ((listing.get("price") or {}).get("money") or {})
+        amount = money.get("amount")
+        currency = str(money.get("currency") or "").upper()
+        value = _parse_usd_price(amount, currency)
+        if value is not None:
+            return value
+    return None
 
 
 def _creators_rows_from_items(items: list[dict], include_unavailable: bool = False) -> list[dict]:
@@ -687,14 +746,23 @@ def _creators_rows_from_items(items: list[dict], include_unavailable: bool = Fal
         parent_asin = str(item.get("parentASIN") or asin).strip().upper()
         if not ASIN_RE.fullmatch(parent_asin):
             parent_asin = asin
-        rows.append({
+        row = {
             "title": title,
             "asin": asin,
             "parent_asin": parent_asin,
             "availability_type": availability_type,
             "stock_checked_at": checked_at,
+            "stock_source": "creators_api",
             "url": str(item.get("detailPageURL") or ""),
-        })
+        }
+        price_usd = _creators_usd_price_from_listings(listings)
+        if price_usd is not None:
+            row.update({
+                "price_usd": price_usd,
+                "price_checked_at": checked_at,
+                "price_source": "creators_api",
+            })
+        rows.append(row)
     return rows
 
 
@@ -775,6 +843,7 @@ def _creators_get_items_by_asin(asins: list[str]) -> dict[str, dict]:
                 "itemInfo.title",
                 "offersV2.listings.availability",
                 "offersV2.listings.condition",
+                "offersV2.listings.price",
                 "parentASIN",
             ],
         }
@@ -839,6 +908,7 @@ def _search_amazon_creators_api(product_name: str) -> list[dict]:
             "itemInfo.title",
             "offersV2.listings.availability",
             "offersV2.listings.condition",
+            "offersV2.listings.price",
             "parentASIN",
         ],
     }
@@ -888,7 +958,9 @@ def _search_amazon_with_provider(product_name: str, provider: str, api_token: st
         return _search_amazon_apify(product_name, api_token)
     if provider == "serper":
         return _search_amazon_serper(product_name, api_token)
-    raise ProductResolutionError("Amazon Creators API is disabled; provider must be SerpApi, Apify, or Serper discovery.")
+    if provider == "creators_api":
+        return _search_amazon_creators_api(product_name)
+    raise ProductResolutionError("Provider must be Creators API, SerpApi, Apify, or Serper discovery.")
 
 
 def _search_amazon(product_name: str, api_token: str) -> list[dict]:
@@ -900,7 +972,9 @@ def _stock_check_fresh(item: dict) -> bool:
         checked_at = float(item.get("stock_checked_at") or 0)
     except (TypeError, ValueError):
         return False
-    return checked_at > 0 and 0 <= (time.time() - checked_at) <= STOCK_MAX_AGE_SECONDS
+    source = str(item.get("stock_source") or item.get("price_source") or "").lower()
+    max_age = 60 * 60 if source == "creators_api" else STOCK_MAX_AGE_SECONDS
+    return checked_at > 0 and 0 <= (time.time() - checked_at) <= max_age
 
 
 def _trusted_item(item: dict) -> bool:
@@ -914,7 +988,7 @@ def _trusted_item(item: dict) -> bool:
         and bool(ASIN_RE.fullmatch(asin))
         and title_matches(name, verified_title)
         and availability in STOCK_ALLOWED
-        and str(item.get("stock_source") or "").lower() in {"serpapi", "apify"}
+        and str(item.get("stock_source") or "").lower() in {"serpapi", "apify", "creators_api"}
         and _stock_check_fresh(item)
     )
 
@@ -1037,7 +1111,7 @@ def _apply_candidate(
             continue
         if not (
             asin and title and availability in STOCK_ALLOWED
-            and str(row.get("stock_source") or "").lower() in {"serpapi", "apify"}
+            and str(row.get("stock_source") or "").lower() in {"serpapi", "apify", "creators_api"}
             and _stock_check_fresh(row)
             and asin not in used_asins
             and parent_asin not in used_parent_asins
@@ -1152,14 +1226,17 @@ def resolve_items(
             and title_matches(name, str(cached.get("title") or ""))
             and (not item.get("strict_asin") or cached_asin == asin)
             and str(cached.get("availability_type") or "").upper() in STOCK_ALLOWED
-            and str(cached.get("stock_source") or "").lower() in {"serpapi", "apify"}
+            and str(cached.get("stock_source") or "").lower() in {"serpapi", "apify", "creators_api"}
             and _stock_check_fresh(cached)
             and (
                 item.get("selection_override") is True
                 or (
                     _parse_usd_price(cached.get("price_usd")) is not None
-                    and _stock_check_fresh({"stock_checked_at": cached.get("price_checked_at")})
-                    and str(cached.get("price_source") or cached.get("stock_source") or "").lower() in {"serpapi", "apify"}
+                    and _stock_check_fresh({
+                        "stock_checked_at": cached.get("price_checked_at"),
+                        "stock_source": cached.get("price_source") or cached.get("stock_source"),
+                    })
+                    and str(cached.get("price_source") or cached.get("stock_source") or "").lower() in {"serpapi", "apify", "creators_api"}
                 )
             )
             and cached_asin not in used_asins
@@ -1526,21 +1603,46 @@ def audit_queue_products() -> dict:
                     asin, str(item.get("search_term") or item.get("display_name") or item.get("name") or "")
                 )
 
-    # Use Apify product-page details first. If its subscription/quota is
-    # unavailable, try SerpApi and accept only the exact same ASIN with stock.
+    # Prefer official Creators API GetItems for existing ASINs. Apify and
+    # SerpApi remain guarded fallbacks when the official offer is missing/stale.
     stock_by_asin: dict[str, dict] = {}
-    apify_enabled = bool(audit_api_token) and _provider_spending_enabled("apify")
-    if all_existing_asins and apify_enabled:
+    creators_enabled = _provider_spending_enabled("creators_api")
+    if all_existing_asins and creators_enabled:
         try:
-            stock_by_asin = _apify_get_items_by_asin(sorted(all_existing_asins), audit_api_token)
-            log.info("Apify daily stock check returned %d of %d ASINs.", len(stock_by_asin), len(all_existing_asins))
+            stock_by_asin = _creators_get_items_by_asin(sorted(all_existing_asins))
+            log.info(
+                "Creators API daily stock check returned %d of %d ASINs.",
+                len(stock_by_asin), len(all_existing_asins),
+            )
         except ProductResolutionError as exc:
-            log.warning("Apify daily stock check unavailable; trying SerpApi fallback: %s", exc)
+            log.warning("Creators API daily stock check unavailable; trying guarded fallbacks: %s", exc)
+
+    unresolved_asins = {
+        asin for asin in all_existing_asins
+        if asin not in stock_by_asin
+        or stock_by_asin[asin].get("availability_type") not in STOCK_ALLOWED
+    }
+    apify_enabled = bool(audit_api_token) and _provider_spending_enabled("apify")
+    if unresolved_asins and apify_enabled:
+        try:
+            apify_rows = _apify_get_items_by_asin(sorted(unresolved_asins), audit_api_token)
+            stock_by_asin.update(apify_rows)
+            log.info(
+                "Apify fallback stock check returned %d of %d unresolved ASINs.",
+                len(apify_rows), len(unresolved_asins),
+            )
+        except ProductResolutionError as exc:
+            log.warning("Apify fallback stock check unavailable; trying SerpApi fallback: %s", exc)
 
     serpapi_keys = _serpapi_api_keys()
     serpapi_enabled = bool(serpapi_keys) and _provider_spending_enabled("serpapi")
-    if all_existing_asins - set(stock_by_asin) and serpapi_enabled:
-        for asin in sorted(all_existing_asins - set(stock_by_asin)):
+    unresolved_asins = {
+        asin for asin in all_existing_asins
+        if asin not in stock_by_asin
+        or stock_by_asin[asin].get("availability_type") not in STOCK_ALLOWED
+    }
+    if unresolved_asins and serpapi_enabled:
+        for asin in sorted(unresolved_asins):
             query = f'{product_names_by_asin.get(asin, "")} {asin}'.strip()
             for api_key in serpapi_keys:
                 try:
@@ -1603,7 +1705,7 @@ def audit_queue_products() -> dict:
             can_keep = (
                 bool(official)
                 and official.get("availability_type") in STOCK_ALLOWED
-                and str(official.get("stock_source") or "").lower() in {"apify", "serpapi"}
+                and str(official.get("stock_source") or "").lower() in {"apify", "serpapi", "creators_api"}
                 and title_matches(name, str(official.get("title") or ""))
                 and old_asin not in used_asins
                 and parent not in used_parents
@@ -1617,7 +1719,7 @@ def audit_queue_products() -> dict:
                     "verified_product_title": official["title"],
                     "availability_type": official["availability_type"],
                     "stock_checked_at": official["stock_checked_at"],
-                    "stock_source": "apify",
+                    "stock_source": str(official.get("stock_source") or "creators_api").lower(),
                 })
                 kept_existing += 1
             else:
