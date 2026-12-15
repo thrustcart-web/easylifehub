@@ -819,7 +819,12 @@ def _creators_catalog_json(req: request.Request, operation: str) -> dict:
 
 
 def _creators_get_items_by_asin(asins: list[str]) -> dict[str, dict]:
-    """Bulk-check up to 10 ASINs per official GetItems request, including stock and parent ASIN."""
+    """Check ASINs and retain explicit unavailable/not-found outcomes.
+
+    A missing item without an explicit Amazon error remains UNKNOWN. This is
+    important: transport, quota, and partial-response failures must never be
+    mistaken for proof that a product was deleted.
+    """
     unique = []
     seen = set()
     for value in asins or []:
@@ -833,6 +838,20 @@ def _creators_get_items_by_asin(asins: list[str]) -> dict[str, dict]:
     token = _creators_access_token()
     partner_tag, marketplace = _creators_partner_settings()
     found: dict[str, dict] = {}
+    checked_at = int(time.time())
+
+    def mark_not_found(asin: str, code: str, message: str) -> None:
+        found[asin] = {
+            "asin": asin,
+            "title": "",
+            "parent_asin": asin,
+            "availability_type": "ITEM_NOT_FOUND",
+            "stock_checked_at": checked_at,
+            "stock_source": "creators_api",
+            "stock_error_code": code,
+            "stock_error_message": str(message or "")[:240],
+        }
+
     for offset in range(0, len(unique), 10):
         batch = unique[offset:offset + 10]
         payload = {
@@ -861,10 +880,36 @@ def _creators_get_items_by_asin(asins: list[str]) -> dict[str, dict]:
             },
             method="POST",
         )
-        data = _creators_catalog_json(req, "Creators API GetItems")
-        # Amazon's current GetItems reference uses "itemResults", while its
-        # troubleshooting examples use "itemsResult". Accept both response
-        # spellings so a partial-success response is not mistaken for zero items.
+        try:
+            data = _creators_catalog_json(req, "Creators API GetItems")
+        except ProductResolutionError as exc:
+            # Amazon documents HTTP 404 ResourceNotFoundException when every
+            # requested GetItems identifier is invalid. Other 404s/errors are
+            # not interpreted as deleted products.
+            message = str(exc)
+            marker = "HTTP 404:"
+            if marker not in message:
+                raise
+            raw = message.split(marker, 1)[1].strip()
+            try:
+                error_data = json.loads(raw)
+            except json.JSONDecodeError:
+                raise
+            error_type = str(error_data.get("__type") or "")
+            # This request targets GetItems with ASIN identifiers; Amazon's
+            # documented all-invalid response is ResourceNotFoundException.
+            is_item_not_found = "ResourceNotFoundException" in error_type
+            if not is_item_not_found:
+                raise
+            # A GetItems ResourceNotFoundException is Amazon's documented
+            # response when every ASIN in this request is invalid.
+            for asin in batch:
+                mark_not_found(asin, "ResourceNotFoundException", error_data.get("message", "Item not found"))
+            log.warning("Creators API GetItems confirmed no matching item for %d ASIN(s) in batch.", len(batch))
+            continue
+
+        # Amazon's response examples use itemsResult; current API references
+        # may also expose itemResults. Accept both spellings.
         result_key = ""
         result = data.get("itemResults")
         if isinstance(result, dict):
@@ -880,12 +925,25 @@ def _creators_get_items_by_asin(asins: list[str]) -> dict[str, dict]:
         for row in rows:
             found[row["asin"]] = row
 
+        for error_row in data.get("errors") or []:
+            if not isinstance(error_row, dict):
+                continue
+            code = str(error_row.get("code") or "")
+            message = str(error_row.get("message") or "")
+            # The documented partial response names an invalid ASIN in the
+            # error message. Only map errors that explicitly identify the ID.
+            if code not in {"ItemNotFound", "InvalidParameterValue"}:
+                continue
+            error_text = json.dumps(error_row, ensure_ascii=False)
+            for asin in batch:
+                if asin in error_text.upper():
+                    mark_not_found(asin, code, message)
+
         if data.get("errors"):
             log.warning(
                 "Creators API GetItems partial response: returned=%d requested=%d "
-                "container=%s errors=%s",
-                len(rows), len(batch), result_key or "missing",
-                str(data.get("errors"))[:400],
+                "container=%s errors=%d",
+                len(rows), len(batch), result_key or "missing", len(data.get("errors") or []),
             )
         elif not result_key:
             log.warning(
@@ -1601,8 +1659,20 @@ def audit_queue_products() -> dict:
     ))
 
     external_asins = sorted(_json_string_set("EXTERNAL_ASINS_JSON"))
-    all_existing_asins: set[str] = set()
-    product_names_by_asin: dict[str, str] = {}
+    # Live Blogger ASINs are included in the same official GetItems audit.
+    # Their title evidence enables only exact-title replacement searches.
+    blogger_asins = _json_string_set("BLOGGER_ASINS_JSON")
+    try:
+        raw_blogger_names = json.loads(os.environ.get("BLOGGER_PRODUCT_NAMES_JSON", "{}") or "{}")
+    except json.JSONDecodeError:
+        raw_blogger_names = {}
+    blogger_product_names = {
+        str(asin).strip().upper(): str(name or "").strip()
+        for asin, name in (raw_blogger_names.items() if isinstance(raw_blogger_names, dict) else [])
+        if ASIN_RE.fullmatch(str(asin).strip().upper()) and str(name or "").strip()
+    }
+    all_existing_asins: set[str] = set(blogger_asins)
+    product_names_by_asin: dict[str, str] = dict(blogger_product_names)
     for meta in metadata_by_path.values():
         for item in meta.get("items") or []:
             asin = str(item.get("asin") or "").strip().upper()
@@ -1635,7 +1705,17 @@ def audit_queue_products() -> dict:
     if unresolved_asins and apify_enabled:
         try:
             apify_rows = _apify_get_items_by_asin(sorted(unresolved_asins), audit_api_token)
-            stock_by_asin.update(apify_rows)
+            # Do not let an inconclusive Apify result erase an explicit negative
+            # status already returned by Amazon Creators API.
+            for asin, row in apify_rows.items():
+                availability = str(row.get("availability_type") or "UNKNOWN").upper()
+                previous = stock_by_asin.get(asin) or {}
+                previous_status = str(previous.get("availability_type") or "").upper()
+                if availability != "UNKNOWN" or previous_status not in {
+                    "OUT_OF_STOCK", "OUTOFSTOCK", "UNAVAILABLE", "AVAILABLEDATE",
+                    "AVAILABLE_DATE", "LEADTIME", "PREORDER", "ITEM_NOT_FOUND",
+                }:
+                    stock_by_asin[asin] = row
             log.info(
                 "Apify fallback stock check returned %d of %d unresolved ASINs.",
                 len(apify_rows), len(unresolved_asins),
@@ -1675,6 +1755,73 @@ def audit_queue_products() -> dict:
             "No automated stock provider returned results. Articles will remain queued; "
             "generation and the daily audit schedule can continue."
         )
+
+    # For a live Blogger ASIN that Amazon explicitly marks unavailable or
+    # cannot find, try a tightly matched replacement. Unknown/missing responses
+    # are not treated as deleted products and never trigger replacement.
+    blogger_replacements = 0
+    replacement_search_limit = 8
+    replacement_searches = 0
+    used_for_replacements = set(all_existing_asins)
+    parent_for_replacements = {
+        str(row.get("parent_asin") or row.get("asin") or "").upper()
+        for row in stock_by_asin.values()
+        if str(row.get("parent_asin") or row.get("asin") or "").upper()
+    }
+    explicit_unavailable = {
+        "OUT_OF_STOCK", "OUTOFSTOCK", "UNAVAILABLE", "AVAILABLEDATE",
+        "AVAILABLE_DATE", "LEADTIME", "PREORDER", "ITEM_NOT_FOUND",
+    }
+    if creators_enabled:
+        for old_asin in sorted(blogger_asins):
+            old_row = stock_by_asin.get(old_asin) or {}
+            status = str(old_row.get("availability_type") or "UNKNOWN").upper()
+            if status not in explicit_unavailable:
+                continue
+            query = product_names_by_asin.get(old_asin) or str(old_row.get("title") or "").strip()
+            if not query or replacement_searches >= replacement_search_limit:
+                continue
+            replacement_searches += 1
+            try:
+                rows = _search_amazon_creators_api(query)
+            except ProductResolutionError as exc:
+                log.warning("Creators API replacement search failed for live ASIN %s: %s", old_asin, str(exc)[:180])
+                continue
+            rows = [row for row in rows if str(row.get("asin") or "").upper() != old_asin]
+            candidate = _apply_candidate(
+                {"display_name": query},
+                rows,
+                used_asins=(used_for_replacements - {old_asin}),
+                used_parent_asins=(parent_for_replacements - {
+                    str(old_row.get("parent_asin") or old_asin).upper()
+                }),
+            )
+            if not candidate:
+                continue
+            replacement_asin = str(candidate.get("asin") or "").upper()
+            replacement_parent = str(candidate.get("parent_asin") or replacement_asin).upper()
+            old_row["replacement_asin"] = replacement_asin
+            old_row["replacement_title"] = str(candidate.get("verified_product_title") or candidate.get("title") or "")
+            stock_by_asin[old_asin] = old_row
+            stock_by_asin[replacement_asin] = {
+                "asin": replacement_asin,
+                "title": str(candidate.get("verified_product_title") or ""),
+                "parent_asin": replacement_parent,
+                "availability_type": str(candidate.get("availability_type") or "UNKNOWN").upper(),
+                "stock_checked_at": int(candidate.get("stock_checked_at") or time.time()),
+                "stock_source": str(candidate.get("stock_source") or "creators_api").lower(),
+            }
+            used_for_replacements.add(replacement_asin)
+            parent_for_replacements.add(replacement_parent)
+            blogger_replacements += 1
+            log.info("Verified replacement found for live Blogger ASIN %s -> %s", old_asin, replacement_asin)
+
+    blogger_unavailable_unreplaced = sum(
+        1 for asin in blogger_asins
+        if str((stock_by_asin.get(asin) or {}).get("availability_type") or "").upper() in explicit_unavailable
+        and not str((stock_by_asin.get(asin) or {}).get("replacement_asin") or "").strip()
+    )
+
     used_asins = set(external_asins)
     used_parents = set()
     external_products = {
@@ -1867,6 +2014,9 @@ def audit_queue_products() -> dict:
         "queue_duplicate_articles_removed": len(duplicate_queue_slugs),
         "removed_duplicate_slugs": duplicate_queue_slugs,
         "blogger_titles_reserved": len(blogger_titles),
+        "blogger_links_audited": len(blogger_asins),
+        "blogger_replacements_found": blogger_replacements,
+        "blogger_unavailable_without_replacement": blogger_unavailable_unreplaced,
         "external_products": external_products,
         "external_asins": sorted(external_asins),
         "stock_by_asin": {
@@ -1876,6 +2026,9 @@ def audit_queue_products() -> dict:
                 "availability_type": row.get("availability_type", "UNKNOWN"),
                 "stock_checked_at": int(row.get("stock_checked_at") or now),
                 "stock_source": str(row.get("stock_source") or "apify"),
+                "stock_error_code": str(row.get("stock_error_code") or ""),
+                "replacement_asin": str(row.get("replacement_asin") or ""),
+                "replacement_title": str(row.get("replacement_title") or ""),
             }
             for asin, row in stock_by_asin.items()
         },

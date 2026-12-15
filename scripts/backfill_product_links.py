@@ -11,7 +11,9 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from daily_product_link_review import _anchor_asins, load_published_feed  # noqa: E402
+from daily_product_link_review import (  # noqa: E402
+    _anchor_asins, build_product_inventory, load_published_feed,
+)
 from product_resolver import (  # noqa: E402
     _provider_api_key,
     _provider_spending_enabled,
@@ -36,14 +38,33 @@ def load_blogger_reservations() -> None:
             slugs.add(slug[:-5])
         asins.update(_anchor_asins(str(post.get("content") or "")))
 
-    # Apps Script and the GitHub generator both use these reservations to avoid
-    # publishing or assigning products already used by live Blogger articles.
+    # Build exact product-name evidence for live Blogger links so an unavailable
+    # ASIN can only be replaced with a title-matching, currently available item.
+    index_path = ROOT / "content" / "queue" / "index.json"
+    try:
+        index = json.loads(index_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        index = {"posts": []}
+    inventory = build_product_inventory(posts, index)
+    product_names = {
+        str(row.get("asin") or "").upper(): str(
+            row.get("verified_product_title") or row.get("product_name") or ""
+        ).strip()
+        for row in inventory
+        if row.get("asin") and (row.get("verified_product_title") or row.get("product_name"))
+    }
+
+    # Apps Script and GitHub both reserve live products; the daily audit now
+    # checks these ASINs as well as queue ASINs.
     os.environ["BLOGGER_TITLES_JSON"] = json.dumps(sorted(titles))
     os.environ["PUBLISHED_SLUGS_JSON"] = json.dumps(sorted(slugs))
     os.environ["EXTERNAL_ASINS_JSON"] = json.dumps(sorted(asins))
+    os.environ["BLOGGER_ASINS_JSON"] = json.dumps(sorted(asins))
+    os.environ["BLOGGER_PRODUCT_NAMES_JSON"] = json.dumps(product_names)
     print(
         "Blogger reservations loaded: "
-        f"{len(titles)} titles, {len(slugs)} published slugs, {len(asins)} ASINs."
+        f"{len(titles)} titles, {len(slugs)} published slugs, {len(asins)} ASINs, "
+        f"{len(product_names)} product names available for exact replacement matching."
     )
 
 
