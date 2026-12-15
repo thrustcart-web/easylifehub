@@ -1610,6 +1610,15 @@
       "ts": "2026-12-15T02:26:21Z",
       "source": "ai:groq",
       "words": 799
+    },
+    {
+      "slug": "review-clinique-moisture-surge-auto-replenishin-cf3f6f6e1097",
+      "title": "Clinique Moisture Surge Auto Replenishing Hydrator for Buyers Comparing Facial Moisturizers: Ju",
+      "template": "review",
+      "keyword": "Clinique Moisture Surge Auto Replenishing Hydrator",
+      "ts": "2026-12-15T14:35:52Z",
+      "source": "ai:gemini",
+      "words": 834
     }
   ],
   "published": [],
@@ -1792,7 +1801,8 @@
     "review-tatcha-moisturizer-hyaluronic-hyaluronic-dca3e33deaff",
     "review-sunday-riley-rapid-flash-brightening-8730f35795aa",
     "review-elemis-antioxidant-antioxidant-rich-radi-02adeb428be6",
-    "review-youth-people-superfood-hyaluronic-air-wh-5638a6248945"
+    "review-youth-people-superfood-hyaluronic-air-wh-5638a6248945",
+    "review-clinique-moisture-surge-auto-replenishin-cf3f6f6e1097"
   ],
   "keywords_used": {
     "Electronics": "2026-11-04",
@@ -2375,7 +2385,8 @@
     "Kids Backpack": "2026-12-14",
     "Sunday Riley Rapid Flash Brightening": "2026-12-15",
     "ELEMIS Antioxidant Antioxidant Rich Radiance Enhancing Lightweight": "2026-12-15",
-    "Youth People Superfood Hyaluronic Air Whip": "2026-12-15"
+    "Youth People Superfood Hyaluronic Air Whip": "2026-12-15",
+    "Clinique Moisture Surge Auto Replenishing Hydrator": "2026-12-15"
   },
   "titles_used": [
     "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
@@ -3039,7 +3050,29 @@
     "Which {F} Should You Buy? {N} Candidates Compared",
     "Is {A} {P} Worth It? A Buyer's Assessment",
     "{A} vs {B}: Deciding Between Two Good Options",
-    "Choosing Between {A} and {B}: A Practical Comparison"
+    "Choosing Between {A} and {B}: A Practical Comparison",
+    "{P} Review: Who It Is For and Who Should Skip It",
+    "{P} Explained: What You Are Really Paying For",
+    "{P} for {AUD}: Judging {FEAT} Honestly",
+    "{P} with {FEAT}: Does It Matter or Is It Marketing?",
+    "Before You Buy {A} {P}: The Honest Version",
+    "{P}: Judging {FEAT} Against Real Use",
+    "Which {F}{AUD} Is Right for You? {N} Compared",
+    "{N} {F} Picks Reviewed Against the Criteria That Matter",
+    "{A} vs {B}: Deciding Between Two Good Options",
+    "{P} for {AUD}: An Honest Buying Guide",
+    "{N} {F} Tested Against the Same Checklist",
+    "{F} Buying Guide: {N} Picks Ranked by Real Criteria",
+    "Best {F}{AUD}: {N} Picks Compared by Real Criteria",
+    "Which {F} Should You Buy? {N} Candidates Compared",
+    "The {N} {F} Worth Your Money (and {N2} to Avoid)",
+    "Best {F}{AUD}: {N} Picks, Ranked by What Matters",
+    "{N} {F} Compared: Where Each One Wins and Loses",
+    "{N} {F} Picks Reviewed Against the Criteria That Matter",
+    "Best {F}{AUD}: {N} Options We Would Actually Buy",
+    "{P} for {AUD}: Which Specs Actually Change Anything",
+    "Which {F}{AUD} Is Right for You? {N} Compared",
+    "Does {FEAT} Matter in {A} {P}? An Honest Look"
   ],
   "last_publish_ts": null,
   "failures": {
@@ -3048,7 +3081,7 @@
     "last_error": null
   },
   "counters": {
-    "total_generated": 179,
+    "total_generated": 180,
     "total_published": 0
   },
   "blogger_titles": [
