@@ -2124,7 +2124,7 @@ function syncPublishedProductLinks() {
       if (!meta || !meta.slug) return;
       bySlug[meta.slug] = meta;
       // A newly generated item may be newer than the last site-wide audit.
-      // Only a fresh, explicitly sourced SerpApi or Apify stock check is valid until it expires.
+      // Only a fresh, explicitly sourced Creators API, SerpApi, or Apify stock check is valid until it expires.
       (meta.items || []).forEach(function (item) {
         var asin = String(item && item.asin || '').toUpperCase();
         var checkedAt = Number(item && item.stock_checked_at || 0);
@@ -2138,7 +2138,7 @@ function syncPublishedProductLinks() {
             stock_checked_at: checkedAt,
             stock_source: 'manual'
           };
-        } else if (/^[A-Z0-9]{10}$/.test(asin) && (stockSource === 'apify' || stockSource === 'serpapi') &&
+        } else if (/^[A-Z0-9]{10}$/.test(asin) && (stockSource === 'apify' || stockSource === 'serpapi' || stockSource === 'creators_api') &&
             checkedAt > Number(existing && existing.stock_checked_at || 0)) {
           stockByAsin[asin] = {
             parent_asin: String(item.parent_asin || asin).toUpperCase(),
@@ -2200,9 +2200,10 @@ function syncPublishedProductLinks() {
         var checkedAt = Number(stock && stock.stock_checked_at || 0);
         var stockSource = String(stock && stock.stock_source || '').toLowerCase();
         var fresh = manualVerifiedAsins[asin] === true ||
-          ((stockSource === 'apify' || stockSource === 'serpapi') &&
+          ((stockSource === 'apify' || stockSource === 'serpapi' || stockSource === 'creators_api') &&
             checkedAt > 0 && now >= checkedAt &&
-            (now - checkedAt) <= AMAZON_STOCK_MAX_AGE_SECONDS);
+            (now - checkedAt) <= (stockSource === 'creators_api'
+              ? 60 * 60 : AMAZON_STOCK_MAX_AGE_SECONDS));
         if (AMAZON_STOCK_ALLOWED[status] && fresh) {
           usedAsins[asin] = true;
           usedParents[parent] = true;

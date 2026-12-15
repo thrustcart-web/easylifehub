@@ -1,0 +1,44 @@
+name: refresh-amazon-product-content
+
+# Amazon Product Advertising Content is time-limited. Refresh every 12 hours.
+# Blogger sync remains separately disabled until Amazon mobile-site permission is confirmed.
+
+on:
+  schedule:
+    - cron: '25 1,13 * * *' # 03:25 and 15:25 Africa/Cairo
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: amazon-product-content
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+
+      - name: Fetch fresh Amazon product images and factual details
+        env:
+          AMAZON_CREATORS_CLIENT_ID: ${{ secrets.AMAZON_CREATORS_CLIENT_ID }}
+          AMAZON_CREATORS_CLIENT_SECRET: ${{ secrets.AMAZON_CREATORS_CLIENT_SECRET }}
+          AMAZON_CREATORS_CREDENTIAL_VERSION: ${{ vars.AMAZON_CREATORS_CREDENTIAL_VERSION || '3.1' }}
+          BLOG_URL: https://www.honesttrove.com
+        run: |
+          python3 -m py_compile scripts/amazon_product_content.py scripts/refresh_amazon_product_content.py scripts/product_resolver.py
+          python3 scripts/refresh_amazon_product_content.py --output data/amazon-product-content.json --max-asins 300
+
+      - name: Upload short-lived Amazon product-content manifest
+        uses: actions/upload-artifact@v4
+        with:
+          name: amazon-product-content
+          path: data/amazon-product-content.json
+          if-no-files-found: error
+          retention-days: 1
