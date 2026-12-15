@@ -18,12 +18,12 @@
       "asin": "B0036OQU56",
       "asin_verified": true,
       "verified_product_title": "Copco 3-Tier Spice Rack Organizer for Cabinet - 15 Inch Non-Skid Pantry Organizer and Storage Shelf for Spices, Canned Goods, Seasonings - White and Gray Kitchen Cabinet Organizer",
-      "parent_asin": "B0036OQU56",
+      "parent_asin": "B0G2XTMF3H",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797278481,
+      "stock_checked_at": 1797377325,
       "search_term": "spice rack for bulk shoppers",
       "url": "https://www.amazon.com/dp/B0036OQU56?tag=hotr0e-20",
-      "stock_source": "apify"
+      "stock_source": "creators_api"
     }
   ],
   "html_file": "review-spice-rack-14684677a742.html",
@@ -33,7 +33,7 @@
   "editorial_review_required": false,
   "review_required": false,
   "product_review_required": false,
-  "products_audited_at": 1797278038,
+  "products_audited_at": 1797377359,
   "stock_check_max_age_seconds": 86400,
   "hero_image": {
     "rights": "StockCake CC0",

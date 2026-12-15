@@ -17,13 +17,13 @@
       "name": "LEVOIT Core 300-P Air Purifier",
       "asin": "B07RSZSYNC",
       "asin_verified": true,
-      "verified_product_title": "Levoit Core 300-P Air Purifier Replacement Filter, Genuine Air Filters",
+      "verified_product_title": "Levoit Core 300-P Air Purifier Replacement Filter, Genuine Air Filters | AHAM VERIFIDE, Supports HEPA Sleep Mode, Activated Carbon, Removes Smoke Odor, Allergens, Pet Hair, Core 300-RF, 1 Pack",
       "search_term": "LEVOIT Core 300-P Air Purifier",
       "url": "https://www.amazon.com/dp/B07RSZSYNC?tag=hotr0e-20",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797277407,
-      "parent_asin": "B07RSZSYNC",
-      "stock_source": "apify"
+      "stock_checked_at": 1797377329,
+      "parent_asin": "B0D83K6TQZ",
+      "stock_source": "creators_api"
     }
   ],
   "html_file": "review-levoit-air-purifier-core-300-853749094376.html",
@@ -31,7 +31,7 @@
   "draft": false,
   "product_links_verified": true,
   "review_required": true,
-  "products_audited_at": 1797278038,
+  "products_audited_at": 1797377359,
   "stock_check_max_age_seconds": 86400,
   "editorial_review_required": true,
   "product_review_required": false,

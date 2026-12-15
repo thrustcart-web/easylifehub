@@ -28,10 +28,10 @@
       "asin": "B0DD5V22JV",
       "asin_verified": true,
       "verified_product_title": "T3 Aire 360 Ceramic Air Styler Blowout System",
-      "parent_asin": "B0DD5V22JV",
+      "parent_asin": "B0DWNBZ1K1",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797277808,
-      "stock_source": "apify",
+      "stock_checked_at": 1797377339,
+      "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
       "price_source": "",
@@ -56,6 +56,6 @@
     "added_at": "2026-12-14T17:37:14Z"
   },
   "product_review_required": false,
-  "products_audited_at": 1797278038,
+  "products_audited_at": 1797377359,
   "stock_check_max_age_seconds": 86400
 }

@@ -28,10 +28,10 @@
       "asin": "B078MPKN8B",
       "asin_verified": true,
       "verified_product_title": "Sunday Riley Good Genes All-in-One Lactic Acid Treatment Face Serum",
-      "parent_asin": "B078MPKN8B",
+      "parent_asin": "B08MDCMBVP",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797277374,
-      "stock_source": "apify",
+      "stock_checked_at": 1797377328,
+      "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
       "price_source": "",
@@ -56,6 +56,6 @@
     "added_at": "2026-12-14T17:37:01Z"
   },
   "product_review_required": false,
-  "products_audited_at": 1797278038,
+  "products_audited_at": 1797377359,
   "stock_check_max_age_seconds": 86400
 }

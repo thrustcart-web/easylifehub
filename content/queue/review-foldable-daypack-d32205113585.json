@@ -21,9 +21,9 @@
       "search_term": "G4Free 20L Lightweight Packable Backpack Travel Hiking Daypack Foldable",
       "url": "https://www.amazon.com/dp/B07QV16HKB?tag=hotr0e-20",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797277407,
-      "parent_asin": "B07QV16HKB",
-      "stock_source": "apify"
+      "stock_checked_at": 1797377329,
+      "parent_asin": "B0C4H9CCWR",
+      "stock_source": "creators_api"
     }
   ],
   "html_file": "review-foldable-daypack-d32205113585.html",
@@ -31,7 +31,7 @@
   "draft": false,
   "product_links_verified": true,
   "review_required": false,
-  "products_audited_at": 1797278038,
+  "products_audited_at": 1797377359,
   "stock_check_max_age_seconds": 86400,
   "editorial_review_required": false,
   "product_review_required": false,

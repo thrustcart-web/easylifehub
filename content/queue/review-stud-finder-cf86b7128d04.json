@@ -17,13 +17,13 @@
       "name": "Stud Finder",
       "asin": "B0H8RNLJWJ",
       "asin_verified": true,
-      "verified_product_title": "Stud Finder Wall Scanner for Wood Metal Electric Wire Beam Joist",
+      "verified_product_title": "Stud Finder Wall Scanner for Wood Metal Electric Wire Beam Joist | Fast & Accurate Detection, Auto Calibrate, Smart Chip, HD LCD Display, Easy to Use, for Drywalls Floors Ceilings",
       "search_term": "stud finder for diy beginners",
       "url": "https://www.amazon.com/dp/B0H8RNLJWJ?tag=hotr0e-20",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797278030,
-      "parent_asin": "B0H8RNLJWJ",
-      "stock_source": "apify"
+      "stock_checked_at": 1797377346,
+      "parent_asin": "B0DGGX334S",
+      "stock_source": "creators_api"
     }
   ],
   "html_file": "review-stud-finder-cf86b7128d04.html",
@@ -31,7 +31,7 @@
   "draft": false,
   "product_links_verified": true,
   "review_required": false,
-  "products_audited_at": 1797278038,
+  "products_audited_at": 1797377359,
   "stock_check_max_age_seconds": 86400,
   "editorial_review_required": false,
   "product_review_required": false,

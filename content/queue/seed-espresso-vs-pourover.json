@@ -17,13 +17,13 @@
       "name": "Breville Bambino Espresso Machine",
       "asin": "B07JVD78TT",
       "asin_verified": true,
-      "verified_product_title": "Breville BES500BSS Bambino Plus Espresso Machine, Brushed Stainless Steel",
+      "verified_product_title": "Breville BES500BSS Bambino Plus Espresso Machine, Brushed Stainless Steel | Make café-quality espresso, lattes and cappuccinos at home with this compact, semi-automatic coffee maker for home baristas",
       "search_term": "Breville BES450BSS Bambino Espresso Machine",
       "url": "https://www.amazon.com/dp/B07JVD78TT?tag=hotr0e-20",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797278139,
-      "parent_asin": "B07JVD78TT",
-      "stock_source": "apify"
+      "stock_checked_at": 1797377329,
+      "parent_asin": "B0GMLHB678",
+      "stock_source": "creators_api"
     },
     {
       "name": "Maestri House Pour Over Coffee Maker",
@@ -32,10 +32,10 @@
       "verified_product_title": "Bee House Pour Over Coffee Dripper - Ceramic Coffee Maker with Elegant Peek Hole, Drip Cone Brewer Coffee Gifts, Brewing Accessories - Jeans Blue, Standard Size",
       "search_term": "Maestri House Pour Over Coffee Maker Magnetic Coffee Dripper",
       "url": "",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797277976,
-      "parent_asin": "B0F3TRMSSP",
-      "stock_source": "apify"
+      "availability_type": "AVAILABLE_DATE",
+      "stock_checked_at": 1797377342,
+      "parent_asin": "B0F3V2CQYR",
+      "stock_source": "creators_api"
     }
   ],
   "html_file": "seed-espresso-vs-pourover.html",
@@ -43,7 +43,7 @@
   "draft": false,
   "product_links_verified": false,
   "review_required": true,
-  "products_audited_at": 1797278038,
+  "products_audited_at": 1797377359,
   "stock_check_max_age_seconds": 86400,
   "editorial_review_required": false,
   "product_review_required": true,

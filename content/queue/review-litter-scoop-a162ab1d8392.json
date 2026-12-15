@@ -17,13 +17,13 @@
       "name": "Litter Scoop",
       "asin": "B0002DHA4O",
       "asin_verified": true,
-      "verified_product_title": "Petmate Scoop N' Hide Cat Litter Scoop with Discreet Holder, Brushed Nickel",
+      "verified_product_title": "Petmate Scoop N' Hide Cat Litter Scoop with Discreet Holder, Brushed Nickel | Features a Deep Bucket Scoop with Built-In Rake to Sift Litter and a Hinged Stand That Hides the Scoop Between Cleanings",
       "search_term": "litter scoop for multi cat homes",
       "url": "https://www.amazon.com/dp/B0002DHA4O?tag=hotr0e-20",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797277295,
-      "parent_asin": "B0002DHA4O",
-      "stock_source": "apify"
+      "stock_checked_at": 1797377325,
+      "parent_asin": "B0026L5O3E",
+      "stock_source": "creators_api"
     }
   ],
   "html_file": "review-litter-scoop-a162ab1d8392.html",
@@ -31,7 +31,7 @@
   "draft": false,
   "product_links_verified": true,
   "review_required": false,
-  "products_audited_at": 1797278038,
+  "products_audited_at": 1797377359,
   "stock_check_max_age_seconds": 86400,
   "editorial_review_required": false,
   "product_review_required": false,

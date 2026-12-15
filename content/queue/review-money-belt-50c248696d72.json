@@ -18,12 +18,12 @@
       "asin": "B0199S7IUS",
       "asin_verified": true,
       "verified_product_title": "Alpha Keeper Hidden Money Belt for Travel Women Men, RFID Pouch, Black",
-      "parent_asin": "B0199S7IUS",
+      "parent_asin": "B095KM39TW",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797278341,
+      "stock_checked_at": 1797377327,
       "search_term": "money belt for business trips",
       "url": "https://www.amazon.com/dp/B0199S7IUS?tag=hotr0e-20",
-      "stock_source": "apify"
+      "stock_source": "creators_api"
     }
   ],
   "html_file": "review-money-belt-50c248696d72.html",
@@ -33,7 +33,7 @@
   "editorial_review_required": false,
   "review_required": false,
   "product_review_required": false,
-  "products_audited_at": 1797278038,
+  "products_audited_at": 1797377359,
   "stock_check_max_age_seconds": 86400,
   "hero_image": {
     "rights": "StockCake CC0",

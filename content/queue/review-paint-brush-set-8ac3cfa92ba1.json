@@ -18,12 +18,12 @@
       "asin": "B0CW5DRMMH",
       "asin_verified": true,
       "verified_product_title": "Nicpro 30pcs Paint Brush Set for Acrylic Painting, Oil, Watercolor, Gouache",
-      "parent_asin": "B0CW5DRMMH",
+      "parent_asin": "B0FL7B775D",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797278567,
+      "stock_checked_at": 1797377338,
       "search_term": "paint brush set for large canvases",
       "url": "https://www.amazon.com/dp/B0CW5DRMMH?tag=hotr0e-20",
-      "stock_source": "apify"
+      "stock_source": "creators_api"
     }
   ],
   "html_file": "review-paint-brush-set-8ac3cfa92ba1.html",
@@ -33,7 +33,7 @@
   "editorial_review_required": false,
   "review_required": false,
   "product_review_required": false,
-  "products_audited_at": 1797278038,
+  "products_audited_at": 1797377359,
   "stock_check_max_age_seconds": 86400,
   "hero_image": {
     "rights": "StockCake CC0",

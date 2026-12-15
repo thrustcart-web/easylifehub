@@ -17,13 +17,13 @@
       "name": "Mattress Protector",
       "asin": "B07HC2WHS1",
       "asin_verified": true,
-      "verified_product_title": "PlushDeluxe Bamboo Waterproof Mattress Protector, Queen Size, Ultra Soft",
+      "verified_product_title": "PlushDeluxe Bamboo Waterproof Mattress Protector, Queen Size, Ultra Soft | Breathable, Noiseless, Hypoallergenic, Washable, 60x80\" Up to 18\" Deep, Viscose Derived from Bamboo Mattress Cover, White",
       "search_term": "mattress protector for back sleepers",
       "url": "https://www.amazon.com/dp/B07HC2WHS1?tag=hotr0e-20",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797277390,
-      "parent_asin": "B07HC2WHS1",
-      "stock_source": "apify"
+      "stock_checked_at": 1797377329,
+      "parent_asin": "B06XVVJ4BG",
+      "stock_source": "creators_api"
     }
   ],
   "html_file": "review-mattress-protector-7baedfdfd6e4.html",
@@ -31,7 +31,7 @@
   "draft": false,
   "product_links_verified": true,
   "review_required": false,
-  "products_audited_at": 1797278038,
+  "products_audited_at": 1797377359,
   "stock_check_max_age_seconds": 86400,
   "editorial_review_required": false,
   "product_review_required": false,

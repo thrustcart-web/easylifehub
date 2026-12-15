@@ -1,12 +1,12 @@
 {
   "mattress protector": {
     "asin": "B07HC2WHS1",
-    "parent_asin": "B07HC2WHS1",
-    "title": "PlushDeluxe Bamboo Waterproof Mattress Protector, Queen Size, Ultra Soft",
+    "parent_asin": "B06XVVJ4BG",
+    "title": "PlushDeluxe Bamboo Waterproof Mattress Protector, Queen Size, Ultra Soft | Breathable, Noiseless, Hypoallergenic, Washable, 60x80\" Up to 18\" Deep, Viscose Derived from Bamboo Mattress Cover, White",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797277390,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:56:46Z"
+    "stock_checked_at": 1797377329,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:20Z"
   },
   "hammock": {
     "asin": "B01E3EHRFY",
@@ -34,30 +34,30 @@
   },
   "sleeping bag": {
     "asin": "B0756TV6XG",
-    "parent_asin": "B0756TV6XG",
-    "title": "Warm Weather Sleeping Bag - Portable, Waterproof, Compact Lightweight, Comfort with Compression Sack - Great for Outdoor Camping, Backpacking & Hiking-83 L x 30\" W Fits Adults",
+    "parent_asin": "B08Z3P6G7V",
+    "title": "ECOOPRO Warm Weather Sleeping Bag - Portable, Waterproof, Compact Lightweight, Comfort with Compression Sack - Great for Outdoor Camping, Backpacking & Hiking-83 L x 30\" W Fits Adults (B-Black)",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797277365,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:55:14Z"
+    "stock_checked_at": 1797377328,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:19Z"
   },
   "compass": {
     "asin": "B097NKDLZY",
-    "parent_asin": "B097NKDLZY",
-    "title": "Orienteering Compass - Hiking Backpacking Compass - Advanced Scout Compass Camping and Navigation - Boy Scout Compass Kids - Childrens Compasses for Map Reading - Baseplate Compass Survival",
+    "parent_asin": "B0C31HDKGB",
+    "title": "Orienteering Compass - Hiking Backpacking Compass - Advanced Scout Compass Camping and Navigation - Boy Scout Compass Kids - Childrens Compasses for Map Reading - Baseplate Compass Survival (Orange)",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797277478,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:55:14Z"
+    "stock_checked_at": 1797377333,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:19Z"
   },
   "mortar and pestle": {
     "asin": "B0084O4LIG",
-    "parent_asin": "B0084O4LIG",
+    "parent_asin": "B0HHQ2JVYK",
     "title": "HIC Kitchen Mortar and Pestle Set, Solid Carrara Marble, 3.8-Inch, Spice Herb Grinder, Pill Crusher, Nut Butter Maker",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797278226,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:57:06Z"
+    "stock_checked_at": 1797377326,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:20Z"
   },
   "portable power station": {
     "asin": "B082TMBYR6",
@@ -150,12 +150,12 @@
   },
   "plant pots": {
     "asin": "B0DGXF9B8S",
-    "parent_asin": "B0DGXF9B8S",
+    "parent_asin": "B0DB8S1W58",
     "title": "Bamworld Plant Stand with Grow Light Plant Shelf for Mutiple Pots Large Plant Holder for Living Room Patio Boho Home Decor for Gardening Warm Light",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797277818,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:57:06Z"
+    "stock_checked_at": 1797377339,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:20Z"
   },
   "insulated lunch bag": {
     "asin": "B0B56CHMSC",
@@ -214,21 +214,21 @@
   },
   "litter scoop": {
     "asin": "B0002DHA4O",
-    "parent_asin": "B0002DHA4O",
-    "title": "Petmate Scoop N' Hide Cat Litter Scoop with Discreet Holder, Brushed Nickel",
+    "parent_asin": "B0026L5O3E",
+    "title": "Petmate Scoop N' Hide Cat Litter Scoop with Discreet Holder, Brushed Nickel | Features a Deep Bucket Scoop with Built-In Rake to Sift Litter and a Hinged Stand That Hides the Scoop Between Cleanings",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797277295,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:57:06Z"
+    "stock_checked_at": 1797377325,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:20Z"
   },
   "stud finder": {
     "asin": "B07QJD6VLL",
     "parent_asin": "B07QJD6VLL",
     "title": "CRAFTSMAN Stud Finder, 3/4-Inch Depth (CMHT77633)",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797277390,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:57:06Z"
+    "stock_checked_at": 1797377329,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:20Z"
   },
   "cotton sheets": {
     "asin": "B07RY59C3W",
@@ -380,12 +380,12 @@
   },
   "trekking poles": {
     "asin": "B088P9Z562",
-    "parent_asin": "B088P9Z562",
-    "title": "Cascade Mountain Tech Lightweight Aircraft-Grade Aluminum Trekking Poles with Extended Down Grip Plus Tip Kit",
+    "parent_asin": "B0CGDXBZ5N",
+    "title": "Cascade Mountain Tech Lightweight Aircraft-Grade Aluminum Trekking Poles with Extended Down Grip Plus Tip Kit, 2 Count (Pack of 1)",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797278114,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:55:14Z"
+    "stock_checked_at": 1797377332,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:19Z"
   },
   "l shaped desk": {
     "asin": "B0FVXMDM4L",
@@ -453,12 +453,12 @@
   },
   "levoit core 300-p air purifier": {
     "asin": "B0CTJF48C1",
-    "parent_asin": "B0CTJF48C1",
-    "title": "Core 300 Replacement Filter for LEVOIT Core 300-P Core 300S-P Air Purifier",
+    "parent_asin": "B0HVK4WG4K",
+    "title": "Core 300 Replacement Filter for LEVOIT Core 300-P Core 300S-P Air Purifier | Compatible with LEVOIT Core 300 Core 300-P Core 300S Core 300S-P Air Purifier, Core 300-RF, 2 Pack",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797277686,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:53:58Z"
+    "stock_checked_at": 1797377338,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:19Z"
   },
   "levoit core 300 air purifier true hepa bedroom": {
     "asin": "B07VVK39F7",
@@ -467,12 +467,12 @@
   },
   "ninja creami nc301": {
     "asin": "B08QXB9BH5",
-    "parent_asin": "B08QXB9BH5",
-    "title": "Ninja® CREAMi® 7-in-1 Ice Cream Maker,  Ice Cream, Gelato and more, NC301",
+    "parent_asin": "B0H8MGLTX6",
+    "title": "Ninja® CREAMi® 7-in-1 Ice Cream Maker, Ice Cream, Gelato and more, NC301 | Ninja CREAMi transforms frozen bases into ice cream, sorbet and milkshakes at a button touch, from healthy to indulgent.",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797277430,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:53:58Z"
+    "stock_checked_at": 1797377332,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:19Z"
   },
   "obsbot tiny 2 lite 4k webcam": {
     "asin": "B0CZ6XY78Y",
@@ -503,13 +503,13 @@
     "verified_at": "2026-11-06"
   },
   "g4free 20l foldable daypack": {
-    "asin": "B0DDXNWMQC",
-    "parent_asin": "B0DDXNWMQC",
+    "asin": "B07QV16HKB",
+    "parent_asin": "B0C4H9CCWR",
     "title": "G4Free 20L Lightweight Packable Backpack Travel Hiking Daypack Foldable Backpack for Men Women",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797277818,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:56:46Z"
+    "stock_checked_at": 1797377329,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:19Z"
   },
   "g4free 20l lightweight packable backpack travel hiking daypack foldable": {
     "asin": "B07QV16HKB",
@@ -518,12 +518,12 @@
   },
   "mnn portable monitor": {
     "asin": "B0B9NNWXVP",
-    "parent_asin": "B0B9NNWXVP",
-    "title": "MNN 15.6\" 1080P Portable Monitor IPS USB-C HDMI Gaming Screen for Laptop",
+    "parent_asin": "B0HMH45HJS",
+    "title": "MNN 15.6\" 1080P Portable Monitor IPS USB-C HDMI Gaming Screen for Laptop | 15.6\" FHD IPS HDR, USB-C one-cable, PC/Mac/Phone/Switch, Smart Case,Laptop , low blue, work&game",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797277535,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:56:35Z"
+    "stock_checked_at": 1797377334,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:19Z"
   },
   "mnn 15.6 fhd 60hz portable monitor": {
     "asin": "B0B9NNWXVP",
@@ -532,12 +532,12 @@
   },
   "land guard raised garden bed": {
     "asin": "B0DX1L1SNL",
-    "parent_asin": "B0DX1L1SNL",
+    "parent_asin": "B0HHN67D4G",
     "title": "Land Guard 12×4×1ft Galvanized Raised Garden Bed Kit for Vegetables 2 Pack, Galvanized Super Large Metal Planter Raised Garden Boxes Outdoor (Gray)",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797277830,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:53:58Z"
+    "stock_checked_at": 1797377341,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:19Z"
   },
   "land guard 4x2 galvanized raised garden bed kit": {
     "asin": "B09C8HR4Z9",
@@ -545,13 +545,13 @@
     "verified_at": "2026-11-06"
   },
   "fit simplify resistance bands": {
-    "asin": "B0DXTY57D2",
-    "parent_asin": "B0DXTY57D2",
+    "asin": "B089NCPHJX",
+    "parent_asin": "B09MJKJYLQ",
     "title": "Fit Simplify Resistance Loop Exercise Bands with Instruction Guide and Carry Bag, Set of 5",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797278206,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:56:46Z"
+    "stock_checked_at": 1797377332,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:19Z"
   },
   "fit simplify resistance loop exercise bands set of 5": {
     "asin": "B01AVDVHTI",
@@ -560,12 +560,12 @@
   },
   "ring battery doorbell 2k": {
     "asin": "B0FHJ7TKZM",
-    "parent_asin": "B0FHJ7TKZM",
-    "title": "Ring Battery Doorbell 2K (newest model), Speckled Gray",
+    "parent_asin": "B0GTYB16NH",
+    "title": "Ring Battery Doorbell 2K (newest model), Speckled Gray | Retinal wide-angle video, Up to 6x enhanced zoom, Two-way talk, Built-in battery",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797277985,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:53:58Z"
+    "stock_checked_at": 1797377342,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:19Z"
   },
   "ring battery doorbell 2k 2nd generation": {
     "asin": "B0FHJ7TKZM",
@@ -754,11 +754,12 @@
   },
   "roborock q5 pro robot vacuum": {
     "asin": "B0F334DN9J",
-    "parent_asin": "B0HRKKNNQC",
-    "title": "Roborock Q7 L5 Robot Vacuum and Mop Combo, 8,000Pa Suction | Upgraded from Q5 Pro, Dual Anti-Tangle System, LiDAR Navigation, Multi-Level Mapping, Self-Charging Robotic Vacuum, Black",
+    "parent_asin": "B0HRFFV6MW",
+    "title": "roborock Q7 L5 Robot Vacuum and Mop Combo, 8,000Pa Suction | Upgraded from Q5 Pro, Dual Anti-Tangle System, LiDAR Navigation, Multi-Level Mapping, Self-Charging Robotic Vacuum, Black",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1794911835,
-    "verified_at": "2026-11-17T10:37:24Z"
+    "stock_checked_at": 1797377341,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:19Z"
   },
   "roborock q5 pro robot vacuum and mop combo": {
     "asin": "B0C7VLHMQR",
@@ -767,12 +768,12 @@
   },
   "shark powerdetect stick vacuum": {
     "asin": "B0DW237ZLB",
-    "parent_asin": "B0DW237ZLB",
-    "title": "Shark® PowerDetect® Pet Plus Clean & Empty Cordless Stick Vacuum, IP3253",
+    "parent_asin": "B0HLBX3JSY",
+    "title": "Shark® PowerDetect® Pet Plus Clean & Empty Cordless Stick Vacuum, IP3253 | Auto-Empty System, Powerful Suction, HEPA, Carpet & Hard Floor, Portable, Vacuum for Pet Hair, 70-Min Runtime, Gray",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797278186,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:56:26Z"
+    "stock_checked_at": 1797377341,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:19Z"
   },
   "shark powerdetect clean and empty cordless stick vacuum ip3251": {
     "asin": "B0DBVW1RFW",
@@ -781,12 +782,12 @@
   },
   "breville bambino espresso machine": {
     "asin": "B07JVD78TT",
-    "parent_asin": "B07JVD78TT",
-    "title": "Breville BES500BSS Bambino Plus Espresso Machine, Brushed Stainless Steel",
+    "parent_asin": "B0GMLHB678",
+    "title": "Breville BES500BSS Bambino Plus Espresso Machine, Brushed Stainless Steel | Make café-quality espresso, lattes and cappuccinos at home with this compact, semi-automatic coffee maker for home baristas",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797278139,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:55:39Z"
+    "stock_checked_at": 1797377329,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:19Z"
   },
   "breville bes450bss bambino espresso machine": {
     "asin": "B0B1JPPG2L",
@@ -809,12 +810,12 @@
   },
   "pamray l shaped desk": {
     "asin": "B0FVXLBQ72",
-    "parent_asin": "B0FVXLBQ72",
+    "parent_asin": "B0CW1BCQJB",
     "title": "Pamray 40 Inch L Shaped Computer Desk with Reversible Side Storage Shelves, Small Corner Desk for Small Space Home Office, Writing Study Table PC Desk for Bedroom, White",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797278195,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:56:35Z"
+    "stock_checked_at": 1797377343,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:19Z"
   },
   "pamray 40 inch l shaped computer desk with reversible side storage shelves": {
     "asin": "B0FVXMDM4L",
@@ -857,12 +858,12 @@
   },
   "hammock underquilt": {
     "asin": "B08938G2DS",
-    "parent_asin": "B08938G2DS",
-    "title": "OneTigris Hideout Hammock Underquilt, Lightweight 4 Season Hammock Gear for Camping, Hiking, Backpacking, Travel, Beach, Backyard, Patio, Portable",
+    "parent_asin": "B089383ZK7",
+    "title": "OneTigris Hideout Hammock Underquilt, Thermal Hammock Quilt for Camping | Quick Setup, Full Length, Ultralight, Warm 4 Season Under Quilt for Hammock Camping Hiking Backpacking Travel",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797278125,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:55:25Z"
+    "stock_checked_at": 1797377332,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:19Z"
   },
   "onetigris hideout hammock underquilt": {
     "asin": "B08936QVJD",
@@ -1451,12 +1452,12 @@
   },
   "stainless steel pan": {
     "asin": "B00008CM6F",
-    "parent_asin": "B00008CM6F",
-    "title": "Cuisinart Chef's Classic 10 In. Skillet, Stainless Steel Pan, 722-24",
+    "parent_asin": "B0D323V4WT",
+    "title": "Cuisinart Chef's Classic 10 In. Skillet, Stainless Steel Pan, 722-24 | Uncoated finish with an aluminum encapsulated base for even heat, induction safe, 1 count, stainless steel",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797278363,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T19:59:23Z"
+    "stock_checked_at": 1797377325,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:21Z"
   },
   "instant pot": {
     "asin": "B00FLYWNYQ",
@@ -1522,12 +1523,12 @@
   },
   "legal pad": {
     "asin": "B0FR8Q9PSG",
-    "parent_asin": "B0FR8Q9PSG",
-    "title": "3 Pack Legal Pads，8.5\" x 11\"Note Pad，Wide Ruled Pad，30 Sheets Per（White）",
+    "parent_asin": "B0FR8MSBGP",
+    "title": "3 Pack Legal Pads，8.5\" x 11\"Note Pad，Wide Ruled Pad，30 Sheets Per（White） | Office Supplies，Micro Perforated Lined Note Writing Pads，Double-Side Printed Legal Note Pad for School,Home,Office,Business",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1795515693,
-    "stock_source": "apify",
-    "verified_at": "2026-11-24T10:21:33Z"
+    "stock_checked_at": 1797377343,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:21Z"
   },
   "car sun shade": {
     "asin": "B07Q72HJ65",
@@ -1677,12 +1678,12 @@
   },
   "spice rack": {
     "asin": "B0036OQU56",
-    "parent_asin": "B0036OQU56",
+    "parent_asin": "B0G2XTMF3H",
     "title": "Copco 3-Tier Spice Rack Organizer for Cabinet - 15 Inch Non-Skid Pantry Organizer and Storage Shelf for Spices, Canned Goods, Seasonings - White and Gray Kitchen Cabinet Organizer",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797278481,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T20:01:21Z"
+    "stock_checked_at": 1797377325,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:22Z"
   },
   "seat gap organizer": {
     "asin": "B0CBJTXH64",
@@ -2931,21 +2932,21 @@
   },
   "dyson airwrap multi-styler": {
     "asin": "B0HDVVDGZW",
-    "parent_asin": "B0HDVVDGZW",
-    "title": "Dyson Airwrap i.d. Multi-Styler, 6-in-1, Dryer, Curler, No Heat Damage",
+    "parent_asin": "B0DZ3JGG8Z",
+    "title": "Dyson Airwrap i.d. Multi-Styler, 6-in-1, Dryer, Curler, No Heat Damage | Allure Winner, For Straight and Wavy hair, Intelligent Hair Dryer & Styler, Coanda Auto Wrap Curling, Salon Blowout",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797278030,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T20:02:55Z"
+    "stock_checked_at": 1797377346,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:24Z"
   },
   "dyson co-anda2x multi-styler": {
     "asin": "B0H5FZ1G48",
-    "parent_asin": "B0H5FZ1G48",
-    "title": "Dyson Airwrap Co-anda2x™ Multi-Styler and Dryer (2026 Model)",
+    "parent_asin": "B0HJ2PK47K",
+    "title": "Dyson Airwrap Co-anda2x Multi-Styler and Dryer (2026 Model), High speed | 6-in-1, For Straight and Wavy hair, Air Straightening, Coanda Auto Curling , Fast Drying, Intelligent Hair Dryer & Styler",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797185610,
-    "stock_source": "apify",
-    "verified_at": "2026-12-13T18:29:33Z"
+    "stock_checked_at": 1797377346,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:25Z"
   },
   "elemis dynamic resurfacing facial pads": {
     "asin": "B07BH28VBB",
@@ -3138,20 +3139,92 @@
   },
   "roche posay toleriane double repair moisturizer": {
     "asin": "B01NCWV3KM",
-    "parent_asin": "B01NCWV3KM",
-    "title": "La Roche-Posay Toleriane Double Repair Face Moisturizer",
+    "parent_asin": "B0HJHPH2SW",
+    "title": "La Roche-Posay Toleriane Double Repair UV SPF 30 Face Moisturizer, 3.38oz | Daily face cream with glycerin, niacinamide and ceramide for all skin types. Oil free and fragrance free.",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797277365,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T20:02:59Z"
+    "stock_checked_at": 1797377328,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:30Z"
   },
   "sunday riley tidal hydration plumping": {
     "asin": "B0G1N22K4W",
-    "parent_asin": "B0G1N22K4W",
+    "parent_asin": "B0GGCKQP6F",
     "title": "Sunday Riley Tidal Deep Hydration and Plumping Serum",
     "availability_type": "IN_STOCK",
-    "stock_checked_at": 1797277993,
-    "stock_source": "apify",
-    "verified_at": "2026-12-14T20:03:00Z"
+    "stock_checked_at": 1797377343,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:31Z"
+  },
+  "dr. dennis gross vitamin c lactic dewy deep cream (2 oz)": {
+    "asin": "B0B5FQ3VYK",
+    "parent_asin": "B0HPNFDNGJ",
+    "title": "Dr Dennis Gross Vitamin C Lactic Dewy Deep Cream - Ultra-rich - For Dewier & Visibly Firmer, Lifted Skin - All Skin Types - 2 oz",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797377334,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:24Z"
+  },
+  "lyma laser pro, cold laser for face, neck & body (fda-cleared)": {
+    "asin": "B0FC3M9ZC1",
+    "parent_asin": "B0FC3M9ZC1",
+    "title": "LYMA Laser PRO, 3x Faster Cold Laser for Face, Neck & Body, FDA-Cleared | Medical-grade cold laser skincare device targeting wrinkles, dark spots, skin tightening, skin texture, scars, neck and jowls",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797377342,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:27Z"
+  },
+  "lyma laser, cold laser for face & targeted areas of concern, fda-cleared": {
+    "asin": "B0DB3WWJD8",
+    "parent_asin": "B0DB3WWJD8",
+    "title": "LYMA Laser, Cold Laser for Face & Targeted Areas of Concern, FDA-Cleared | Medical-grade cold laser skincare device targeting wrinkles, dark spots, skin tightening, skin texture, neck and jowls",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797377338,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:27Z"
+  },
+  "sunday riley correct brightening depuffing": {
+    "asin": "B07B8DZN6B",
+    "parent_asin": "B0CKXHZ383",
+    "title": "Sunday Riley Auto Correct Brightening and Depuffing Eye Contour Cream",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797377328,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:31Z"
+  },
+  "clinique dramatically moisturizer lotion jumbo": {
+    "asin": "B00JGLEQAO",
+    "parent_asin": "B0H4H9VG4G",
+    "title": "Clinique Dramatically Different Moisturizing Lotion+ | Hydrating Face Moisturizer With Glycerin and Urea | Strengthens Skin Barrier | Step 3 in 3-Step Skin Care Routine, Jumbo Size 6.7 Fl Oz",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797377327,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:31Z"
+  },
+  "elemis antioxidant antioxidant rich radiance enhancing lightweight": {
+    "asin": "B01HGSJPMW",
+    "parent_asin": "B0BT2SXJ7L",
+    "title": "ELEMIS Superfood Facial Oil, Nourishing Antioxidant Serum, 15ml Travel size | Antioxidant-rich nourishing serum and radiance-enhancing lightweight skin elixir. Hydration booster with a botanical blend.",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797377327,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:32Z"
+  },
+  "youth people superfood hyaluronic air whip": {
+    "asin": "B018A0MGH6",
+    "parent_asin": "B0CT4KC3RW",
+    "title": "Youth To The People Superfood Air-Whip Face Moisturizer - Full Size (2 oz) | Hyaluronic Acid Facial Cream - Up to 48H Hydration, Strengthen Skin Barrier, Smooth Fine Lines + Plump Skin, Non-comedogenic",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797377327,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:32Z"
+  },
+  "clinique moisture surge auto replenishing hydrator": {
+    "asin": "B091482YD7",
+    "parent_asin": "B0G4WMZM1S",
+    "title": "Clinique Moisture Surge 100H Auto-Replenishing Hydrator Oil Free Face Moisturizer | With Hyaluronic Acid, Aloe Bioferment and Vitamins C + E | For All Skin Types | Hydrating + Moisturizing, 1.7 Fl Oz",
+    "availability_type": "IN_STOCK",
+    "stock_checked_at": 1797377333,
+    "stock_source": "creators_api",
+    "verified_at": "2026-12-15T23:29:32Z"
   }
 }

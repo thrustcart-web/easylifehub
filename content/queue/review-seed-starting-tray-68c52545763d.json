@@ -18,12 +18,12 @@
       "asin": "B07R9S38VX",
       "asin_verified": true,
       "verified_product_title": "Gardzen 5-Set Seed Starter Tray Kits, Durable Plant Germination Trays with Humidity Vented Domes and Bases, Ideal for Seed Starting, Indoor Gardening, and Greenhouse (Total 200 Cells)",
-      "parent_asin": "B07R9S38VX",
+      "parent_asin": "B0CBV5ZX2T",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797278523,
+      "stock_checked_at": 1797377329,
       "search_term": "seed starting tray",
       "url": "https://www.amazon.com/dp/B07R9S38VX?tag=hotr0e-20",
-      "stock_source": "apify"
+      "stock_source": "creators_api"
     }
   ],
   "html_file": "review-seed-starting-tray-68c52545763d.html",
@@ -33,7 +33,7 @@
   "editorial_review_required": false,
   "review_required": false,
   "product_review_required": false,
-  "products_audited_at": 1797278038,
+  "products_audited_at": 1797377359,
   "stock_check_max_age_seconds": 86400,
   "hero_image": {
     "rights": "StockCake CC0",
