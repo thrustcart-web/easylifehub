@@ -4,6 +4,10 @@ name: test-creators-api
 on:
   workflow_dispatch:
     inputs:
+      asin:
+        description: "Known Amazon.com ASIN for GetItems"
+        required: true
+        default: "B0CDF3MQKG"
       keywords:
         description: "SearchItems test keywords"
         required: true
@@ -37,4 +41,4 @@ jobs:
           AMAZON_CREATORS_CREDENTIAL_VERSION: ${{ inputs.credential_version }}
         run: |
           python3 -m py_compile scripts/product_resolver.py scripts/test_creators_api.py
-          python3 scripts/test_creators_api.py "${{ inputs.keywords }}"
+          python3 scripts/test_creators_api.py --asin "${{ inputs.asin }}" --keywords "${{ inputs.keywords }}"
