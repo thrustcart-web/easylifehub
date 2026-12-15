@@ -1,6 +1,6 @@
 name: audit-amazon-products
 
-# Audits queued Amazon offers with Apify product-page stock checks and SerpApi/Apify replacement search, reserves products
+# Audits queued Amazon offers with Creators API first and guarded SerpApi/Apify fallback, reserves products
 # already used by live/scheduled Blogger posts, replaces unavailable/duplicate items,
 # and removes CTAs when a safe in-stock replacement cannot be verified.
 
@@ -40,8 +40,8 @@ jobs:
         if: ${{ github.event_name == 'schedule' || inputs.allow_paid_lookup == true }}
         env:
           TEST_API: ${{ secrets.TEST_API || secrets.APIFY_API_TOKEN }}
-          PRODUCT_DISCOVERY_PROVIDER: ${{ vars.PRODUCT_DISCOVERY_PROVIDER || 'serpapi' }}
-          CREATORS_API_ENABLED: ${{ vars.CREATORS_API_ENABLED || 'false' }}
+          PRODUCT_DISCOVERY_PROVIDER: ${{ vars.PRODUCT_DISCOVERY_PROVIDER || 'creators_api' }}
+          CREATORS_API_ENABLED: ${{ vars.CREATORS_API_ENABLED || 'true' }}
           AMAZON_CREATORS_CLIENT_ID: ${{ secrets.AMAZON_CREATORS_CLIENT_ID }}
           AMAZON_CREATORS_CLIENT_SECRET: ${{ secrets.AMAZON_CREATORS_CLIENT_SECRET }}
           AMAZON_CREATORS_CREDENTIAL_VERSION: ${{ vars.AMAZON_CREATORS_CREDENTIAL_VERSION || '3.1' }}
