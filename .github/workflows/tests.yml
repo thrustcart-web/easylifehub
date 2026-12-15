@@ -21,7 +21,8 @@ jobs:
         run: |
           cp appsscript/Code.gs /tmp/easylifehub-appsscript.js
           node --check /tmp/easylifehub-appsscript.js
-          node --check appsscript/AmazonContentSync.gs
+          cp appsscript/AmazonContentSync.gs /tmp/honest-trove-amazon-content.js
+          node --check /tmp/honest-trove-amazon-content.js
       - name: Run pipeline tests
         run: |
           python3 tests/test_pipeline.py
