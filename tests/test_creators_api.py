@@ -106,5 +106,64 @@ class CreatorsApiOfflineTests(unittest.TestCase):
             self.assertIn("Fresh product", loaded)
 
 
+    def test_getitems_preserves_explicit_out_of_stock_and_item_not_found(self):
+        def item(asin, availability):
+            return {
+                "asin": asin,
+                "parentASIN": asin,
+                "itemInfo": {"title": {"displayValue": "Example Device Model"}},
+                "offersV2": {"listings": [{
+                    "condition": {"value": "New"},
+                    "availability": {"type": availability},
+                }]},
+            }
+
+        response = {
+            "itemsResult": {
+                "items": [
+                    item("B012345679", "IN_STOCK"),
+                    item("B012345680", "OUTOFSTOCK"),
+                ]
+            },
+            "errors": [{
+                "code": "ItemNotFound",
+                "message": "Item B012345678 was not found.",
+            }],
+        }
+        with patch.object(resolver, "_creators_access_token", return_value="token"), patch.object(
+            resolver, "_creators_partner_settings", return_value=("tag-20", "www.amazon.com")
+        ), patch.object(resolver, "_creators_catalog_json", return_value=response):
+            rows = resolver._creators_get_items_by_asin([
+                "B012345678", "B012345679", "B012345680"
+            ])
+
+        self.assertEqual(rows["B012345678"]["availability_type"], "ITEM_NOT_FOUND")
+        self.assertEqual(rows["B012345678"]["stock_error_code"], "ItemNotFound")
+        self.assertEqual(rows["B012345679"]["availability_type"], "IN_STOCK")
+        self.assertEqual(rows["B012345680"]["availability_type"], "OUTOFSTOCK")
+
+    def test_getitems_all_invalid_404_marks_requested_asins_not_found(self):
+        error = resolver.ProductResolutionError(
+            'Creators API GetItems HTTP 404: '
+            '{"__type":"com.amazon.creators#ResourceNotFoundException",'
+            '"message":"No items found"}'
+        )
+        with patch.object(resolver, "_creators_access_token", return_value="token"), patch.object(
+            resolver, "_creators_partner_settings", return_value=("tag-20", "www.amazon.com")
+        ), patch.object(resolver, "_creators_catalog_json", side_effect=error):
+            rows = resolver._creators_get_items_by_asin(["B012345678", "B012345679"])
+
+        self.assertEqual(rows["B012345678"]["availability_type"], "ITEM_NOT_FOUND")
+        self.assertEqual(rows["B012345679"]["availability_type"], "ITEM_NOT_FOUND")
+
+    def test_getitems_transport_or_throttle_error_is_not_item_not_found(self):
+        error = resolver.ProductResolutionError("Creators API GetItems HTTP 429: throttled")
+        with patch.object(resolver, "_creators_access_token", return_value="token"), patch.object(
+            resolver, "_creators_partner_settings", return_value=("tag-20", "www.amazon.com")
+        ), patch.object(resolver, "_creators_catalog_json", side_effect=error):
+            with self.assertRaises(resolver.ProductResolutionError):
+                resolver._creators_get_items_by_asin(["B012345678"])
+
+
 if __name__ == "__main__":
     unittest.main()
