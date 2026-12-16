@@ -1619,6 +1619,33 @@
       "ts": "2026-12-15T14:35:52Z",
       "source": "ai:gemini",
       "words": 834
+    },
+    {
+      "slug": "review-elemis-pro-collagen-marine-cream-spf-f25dc4c8453a",
+      "title": "Choosing ELEMIS Pro Collagen Marine Cream SPF: Six Things That Actually Matter",
+      "template": "review",
+      "keyword": "ELEMIS Pro Collagen Marine Cream SPF",
+      "ts": "2026-12-16T02:28:25Z",
+      "source": "ai:gemini",
+      "words": 778
+    },
+    {
+      "slug": "review-tata-harper-resurfacing-nontoxic-glow-gi-c70e2ce19f2c",
+      "title": "Before You Buy Tata Harper Resurfacing Nontoxic Glow Giving for Buyers Comparing Facial Serums:",
+      "template": "review",
+      "keyword": "Tata Harper Resurfacing Nontoxic Glow Giving",
+      "ts": "2026-12-16T02:30:39Z",
+      "source": "ai:gemini",
+      "words": 734
+    },
+    {
+      "slug": "review-estee-lauder-multi-protection-anti-oxida-fa1392a40f34",
+      "title": "Choosing Estee Lauder Multi Protection Anti Oxidant Combination for Buyers Comparing Facial Moi",
+      "template": "review",
+      "keyword": "Estee Lauder Multi Protection Anti Oxidant Combination",
+      "ts": "2026-12-16T02:32:24Z",
+      "source": "ai:gemini",
+      "words": 837
     }
   ],
   "published": [],
@@ -1802,7 +1829,10 @@
     "review-sunday-riley-rapid-flash-brightening-8730f35795aa",
     "review-elemis-antioxidant-antioxidant-rich-radi-02adeb428be6",
     "review-youth-people-superfood-hyaluronic-air-wh-5638a6248945",
-    "review-clinique-moisture-surge-auto-replenishin-cf3f6f6e1097"
+    "review-clinique-moisture-surge-auto-replenishin-cf3f6f6e1097",
+    "review-elemis-pro-collagen-marine-cream-spf-f25dc4c8453a",
+    "review-tata-harper-resurfacing-nontoxic-glow-gi-c70e2ce19f2c",
+    "review-estee-lauder-multi-protection-anti-oxida-fa1392a40f34"
   ],
   "keywords_used": {
     "Electronics": "2026-11-04",
@@ -2386,7 +2416,10 @@
     "Sunday Riley Rapid Flash Brightening": "2026-12-15",
     "ELEMIS Antioxidant Antioxidant Rich Radiance Enhancing Lightweight": "2026-12-15",
     "Youth People Superfood Hyaluronic Air Whip": "2026-12-15",
-    "Clinique Moisture Surge Auto Replenishing Hydrator": "2026-12-15"
+    "Clinique Moisture Surge Auto Replenishing Hydrator": "2026-12-15",
+    "ELEMIS Pro Collagen Marine Cream SPF": "2026-12-16",
+    "Tata Harper Resurfacing Nontoxic Glow Giving": "2026-12-16",
+    "Estee Lauder Multi Protection Anti Oxidant Combination": "2026-12-16"
   },
   "titles_used": [
     "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
@@ -3072,7 +3105,37 @@
     "Best {F}{AUD}: {N} Options We Would Actually Buy",
     "{P} for {AUD}: Which Specs Actually Change Anything",
     "Which {F}{AUD} Is Right for You? {N} Compared",
-    "Does {FEAT} Matter in {A} {P}? An Honest Look"
+    "Does {FEAT} Matter in {A} {P}? An Honest Look",
+    "{P} with {FEAT}: Does It Matter or Is It Marketing?",
+    "Choosing {A} {P}: Six Things That Actually Matter",
+    "Before You Buy {A} {P} for {AUD}: Read This",
+    "Choosing {A} {P} for {AUD}: Trade-Offs Included",
+    "{P} for {AUD}: Judging {FEAT} Honestly",
+    "{F} Shortlist: {N} Options, Trade-Offs Included",
+    "{P}: The Questions Worth Asking First",
+    "Choosing Between {A} and {B}: A Practical Comparison",
+    "Is {A} {P} Worth It? A Buyer's Assessment",
+    "{N} {F} Tested Against the Same Checklist",
+    "Best {F}{AUD}: {N} Picks Compared by Real Criteria",
+    "Best {F}{AUD}: {N} Options We Would Actually Buy",
+    "Best {F}: {N} Picks Compared Honestly",
+    "{A} or {B}? The Honest Comparison",
+    "Which {F}{AUD} Is Right for You? {N} Compared",
+    "Best {F}{AUD}: {N} Picks, Ranked by What Matters",
+    "{N} {F} Picks Reviewed Against the Criteria That Matter",
+    "{A} vs {B}: Deciding Between Two Good Options",
+    "{F} Shortlist: {N} Options, Trade-Offs Included",
+    "{N} {F} Compared: Where Each One Wins and Loses",
+    "Which {F} Should You Buy? {N} Candidates Compared",
+    "Best {F}{AUD}: {N} Options We Would Actually Buy",
+    "{N} {F} Options Worth Your Money (and the Ones to Skip)",
+    "{P}: An Honest Look at the Trade-Offs",
+    "Choosing Between {A} and {B}: A Practical Comparison",
+    "{F}: {N} Candidates Judged on the Same Criteria",
+    "{A} vs {B}: Deciding Between Two Good Options",
+    "{P} for {AUD}: Judging {FEAT} Honestly",
+    "{P}: Judging {FEAT} Against Real Use",
+    "{P}: The Questions Worth Asking First"
   ],
   "last_publish_ts": null,
   "failures": {
@@ -3081,7 +3144,7 @@
     "last_error": null
   },
   "counters": {
-    "total_generated": 180,
+    "total_generated": 183,
     "total_published": 0
   },
   "blogger_titles": [
