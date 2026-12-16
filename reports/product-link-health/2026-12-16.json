@@ -1,0 +1,1282 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2026-12-16",
+  "created_at": "2026-12-16T14:36:37.261311+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 103,
+  "unique_products_found": 77,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 0,
+  "external_out_of_stock_signals": 0,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B0GWCXW55N",
+      "product_name": "View Circular Saw on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Power Tools for Curved Cuts: 3 Picks, Ranked by What Matters",
+          "url": "https://www.honesttrove.com/2026/11/best-power-tools-for-curved-cuts-3.html",
+          "published": "2026-11-23T05:26:04.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "The 5 Best Circular Saws on Amazon 2026 | Powerful Cutting, Precision & Easy Handling",
+          "url": "https://www.youtube.com/watch?v=kWVPOM3uMqw",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The 5 Best Circular Saws on Amazon 2026 / Powerful Cutting, Precision & Easy Handling Whether you're a DIY enthusiast, woodworker, contractor, or home workshop user, these circular saws can help you make straight cuts, crosscuts, and angled cuts for a variety of woodworking and construction projects. ► Check the Updated Product Prices of the Best Circular Saws for 2026 from the Link Below: 1. ► DEWALT 20V MAX Circu"
+        },
+        {
+          "domain": "knowledgelib.io",
+          "title": "Best Circular Saws (2026): 21 Compared (24 Sources) | knowledgelib.io",
+          "url": "https://knowledgelib.io/home/tools/circular-saws/2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Best Circular Saws (2026): 21 Compared (24 Sources) ## Best Circular Saws in the US — December 2026 We earn a commission if you buy through links on this page. It never changes our picks. | Pick | Role | Price | US availability | Channel | Status | |---|---|---|---|---|---| | SKIL 5280-01 | Best value | $59.00 (as of 12/12/2026 06:25 UTC - Details) | In stock (as of 12/12/2026 06:25 UTC - Details) | Amazon.com (aut"
+        },
+        {
+          "domain": "toolbuck.com",
+          "title": "Circular Saws: Prices and Deals | ToolBuck",
+          "url": "https://toolbuck.com/tools/saws/circular-saws",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Circular Saws ## DeWalt DCS391P1 Circular saw kit, 6-1/2 in., 5.0 Ah batteryDeWalt DCS391P1 Circular saw kit, 6-1/2 in., 5.0 Ah battery usually $243.82 Checked Nov 6 2026, 4:57 PM ET View on Amazon ### Makita XSH06PT Circular saw kit, 7-1/4 in., 36V (18V X2), 5.0 AhMakita XSH06PT Circular saw kit, 7-1/4 in., 36V (18V X2), 5.0 Ah Circular Saws / Makita 18V LXT / Kit * 10% below usual $329.55 usually $369.00 Checked "
+        },
+        {
+          "domain": "www.cherrypicksreviews.com",
+          "title": "The 30 Best Power Circular Saws of 2026 [Verified] - Cherry Picks",
+          "url": "https://www.cherrypicksreviews.com/power-circular-saws",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 30 Power Circular Saws on Amazon (Verified You can Buy) ## DEWALT Circular Saw, 15 Amp, 57 Degree Bevel, Electric Brake, Corded (DWE575SB) DEWALT DWE575SB 16.25 x 10.125 x 10.5 Inches 8.8 Pounds #### Ratings for DEWALT (CPR Score) 9.8 View on Amazon Add To Cart [...] Durable high grade Aluminum smooth base for accurate cuts Lower guard design improves performance when making bevel cuts and cutting shims An inte"
+        },
+        {
+          "domain": "www.familyhandyman.com",
+          "title": "The Best Circular Saws of 2026 | The Family Handyman",
+          "url": "https://www.familyhandyman.com?p=454713",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Best Circular Saws of 2026 ## Features to consider when buying a circular saw ##### Ryobi One+ 5-1/2-in. Circular Saw A circular saw is positioned with its blade facing down, featuring a red and black design, ready for cutting materials in a workshop setting. ##### Skil 15-Amp 7-1/4-In. Circular Saw A circular saw is positioned upright, showcasing its blade and handle, designed for cutting wood. The background "
+        },
+        {
+          "domain": "shopping.yahoo.com",
+          "title": "The Best Circular Saws of 2026",
+          "url": "https://shopping.yahoo.com/home-garden/home-improvement/articles/best-circular-saws-2026-113632286.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# The Best Circular Saws of 2026 Via Merchant Best Circular Saw Overall ### Makita 18V X2 LXT Circular Saw Shop on Ace Hardware Shop on Home Depot Shop on Amazon $259 at Acme Tools The price tag qualifies it as splurge. But if you aren't on a budget, the Makita 18V X2 LXT Circular Saw delivers corded power in a cordless model. It features a 7-1/4-in. blade, 2-5/8-in. cutting depth and a brushless worm-drive motor tha"
+        }
+      ]
+    },
+    {
+      "asin": "B0GYMS143S",
+      "product_name": "Cutting Board for Families of Four: Judging Dishwasher Safe Parts Honestly",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Cutting Board for Families of Four: Judging Dishwasher Safe Parts Honestly",
+          "url": "https://www.honesttrove.com/2026/11/cutting-board-for-families-of-four.html",
+          "published": "2026-11-14T07:45:25.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "thekatoricuttingboard.com",
+          "title": "Katori Cutting Board (Official Retailer) 2026",
+          "url": "https://thekatoricuttingboard.com/product/katori-cutting-board",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Katori Cutting Board (Official Retailer) 2026 Say goodbye to deep knife grooves that harbor bacteria, wood splinters, and microplastic shedding in your food. Tough enough to resist warping and rust, yet gentle on your sharpest chef knives, Katori is effortless to clean, dishwasher-safe, and built to last a lifetime. Free Worldwide Shipping [...] ## How to Use Katori Cutting Board Place your board on a flat countert"
+        },
+        {
+          "domain": "cuttivoultra.net",
+          "title": "Cuttivo Ultra Cutting Board (Official Retailer) 2026",
+          "url": "https://cuttivoultra.net/product/cuttivo-ultra-cutting-board",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Cuttivo Ultra Cutting Board (Official Retailer) 2026 Cuttivo Ultra Cutting BoardCuttivo Ultra Cutting Board. # Cuttivo Ultra Cutting Board (Official Retailer) 2026. The Cuttivo Ultra Cutting Board is a revolutionary kitchen essential featuring a titanium-coated, non-porous surface that blocks bacteria, odors, and stains for unmatched hygiene. Dishwasher-safe and free from microplastics, Cuttivo Ultra delivers "
+        },
+        {
+          "domain": "apexcuttingboard.com",
+          "title": "Apex Cutting Board (Official Retailer) 2026",
+          "url": "https://apexcuttingboard.com/product/apex-cutting-board",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Apex Cutting Board (Official Retailer) 2026 Apex Cutting BoardApex Cutting Board. # Apex Cutting Board (Official Retailer) 2026. The Apex Cutting Board is a revolutionary kitchen essential featuring a titanium-coated, non-porous surface that blocks bacteria, odors, and stains for unmatched hygiene. Dishwasher-safe and free from microplastics, Apex delivers safe, effortless food prep every day. ## **About Apex "
+        },
+        {
+          "domain": "katuchefcuttingboard.net",
+          "title": "KatuChef Cutting Board (Official Retailer) 2026",
+          "url": "https://katuchefcuttingboard.net/product/katuchef-cutting-board/comment-page-2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: KatuChef Cutting Board (Official Retailer) 2026"
+        },
+        {
+          "domain": "katuchefcuttingboard.net",
+          "title": "KatuChef Cutting Board (Official Retailer) 2026",
+          "url": "https://katuchefcuttingboard.net/product/katuchef-cutting-board?rating=1",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: KatuChef Cutting Board (Official Retailer) 2026 Easy to clean and maintain, the KatuChef Cutting Board is built to last a lifetime—offering the ultimate combination of hygiene, functionality, and style. ## **About KatuChef Cutting Board**. Crafted with precision, KatuChef Cutting Board offers a non-porous, antibacterial surface that resists scratches, odors, and stains. ## **How Does KatuChef Cutting Board Wor"
+        },
+        {
+          "domain": "katuchefcuttingboard.net",
+          "title": "KatuChef Cutting Board (Official Retailer) 2026",
+          "url": "https://katuchefcuttingboard.net/product/katuchef-cutting-board?rating=2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: KatuChef Cutting Board (Official Retailer) 2026 Easy to clean and maintain, the KatuChef Cutting Board is built to last a lifetime—offering the ultimate combination of hygiene, functionality, and style. ## **About KatuChef Cutting Board**. Crafted with precision, KatuChef Cutting Board offers a non-porous, antibacterial surface that resists scratches, odors, and stains. ## **How Does KatuChef Cutting Board Wor"
+        },
+        {
+          "domain": "katuchefcuttingboard.net",
+          "title": "KatuChef Cutting Board (Official Retailer) 2026",
+          "url": "https://katuchefcuttingboard.net/product/katuchef-cutting-board?rating=4",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: KatuChef Cutting Board (Official Retailer) 2026 Easy to clean and maintain, the KatuChef Cutting Board is built to last a lifetime—offering the ultimate combination of hygiene, functionality, and style. ## **About KatuChef Cutting Board**. Crafted with precision, KatuChef Cutting Board offers a non-porous, antibacterial surface that resists scratches, odors, and stains. ## **How Does KatuChef Cutting Board Wor"
+        },
+        {
+          "domain": "katuchefcuttingboard.net",
+          "title": "KatuChef Cutting Board (Official Retailer) 2026",
+          "url": "https://katuchefcuttingboard.net/product/katuchef-cutting-board?verified=1",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: KatuChef Cutting Board (Official Retailer) 2026 Easy to clean and maintain, the KatuChef Cutting Board is built to last a lifetime—offering the ultimate combination of hygiene, functionality, and style. ## **About KatuChef Cutting Board**. Crafted with precision, KatuChef Cutting Board offers a non-porous, antibacterial surface that resists scratches, odors, and stains. ## **How Does KatuChef Cutting Board Wor"
+        }
+      ]
+    },
+    {
+      "asin": "B0H3KSXC25",
+      "product_name": "View Storage Bins on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Under Bed Storage or Storage Bins? The Honest Comparison",
+          "url": "https://www.honesttrove.com/2026/11/under-bed-storage-or-storage-bins.html",
+          "published": "2026-11-16T07:46:03.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.accio.com",
+          "title": "Top 10 Manufacturer or distributor storage with customer pickup 2026 | Accio",
+          "url": "https://www.accio.com/wow/supplier-manufacturer-or-distributor-storage-with-customer-pickup.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Top 10 Manufacturer or distributor storage with customer pickup Comparison ## Top manufacturer or distributor storage with customer pickup ### Ningbo Mateyness Household Co., Ltd. Newest Food Storage Container Set Transparent Airtight Cereal & Dry Food Storage Bins Cereal Storage Set With Measuring Cup $1.30-1.60Modern Clear Plastic Pantry Organizer Bins Stackable Rectangle Food Storage Basket with Wide Open Front "
+        }
+      ]
+    },
+    {
+      "asin": "B0H3XHRCXT",
+      "product_name": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro: Judging LED Skincare Device Use and Feature Cons",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro: Judging LED Skincare Device Use and Feature Cons",
+          "url": "https://www.honesttrove.com/2026/12/dr-dennis-gross-drx-spectralite.html",
+          "published": "2026-12-03T05:23:15.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "petalbeautyskincare.com",
+          "title": "Dr. Dennis Gross SpectraLite FaceWare Pro Review: Is It Worth Buying in 2026? - Petal Beauty Skincare",
+          "url": "https://petalbeautyskincare.com/dr-dennis-gross-spectralite-faceware-pro",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Quick Specs Table | Feature | Dr. Dennis Gross SpectraLite FaceWare Pro | |---|---| | Current price | Roughly $455–$498, depending on retailer — verify current price before buying | | Treatment time | 3 minutes, automatic shutoff | | Light modes | Red / Blue / Combined | | LED count | Retailer listings vary — commonly cited as 100 red + 60–62 blue LEDs (162 total), though exact counts differ slightly by source | [."
+        },
+        {
+          "domain": "grokipedia.com",
+          "title": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro — Grokipedia",
+          "url": "https://grokipedia.com/page/Dr_Dennis_Gross_DRx_SpectraLite_FaceWare_Pro",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Dr. Dennis Gross DRx SpectraLite FaceWare Prois an FDA-cleared, hands-free, wireless LED light therapy mask developed by board-certified dermatologist Dr. Dennis Gross for at-home use, featuring approximately 160 LEDs (100 red and 60 blue) across multiple wavelengths—including 605 nm (amber), 630 nm (red), 660 nm (deep red), 880 nm (infrared), and 415 nm (blue)—to target wrinkles, fine lines, acne, redness, and disco"
+        },
+        {
+          "domain": "www.cosmeterie.com",
+          "title": "Dr. Dennis Gross DRx SpectraLite™ FaceWare Pro - Cosmeterie Online Shop",
+          "url": "https://www.cosmeterie.com/dr-dennis-gross/drx-spectralite-faceware-pro",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross DRx SpectraLite™ FaceWare Pro ## High-Tech LED mask smooths wrinkles, counteracts discolouration & clears spots ### Description - Red light therapy: anti-aging - Blue light therapy: acne fighting - Red + blue light therapy: anti-aging & acne fighting - Automatic shutoff after 3 minutes - Adjustable head strap for universal fit Directions for use: - After cleansing and Alpha Beta® Peel, place device"
+        },
+        {
+          "domain": "www.sephora.com",
+          "title": "DRx SpectraLite&#8482; FaceWare Pro - Dr. Dennis Gross Skincare | Sephora",
+          "url": "https://www.sephora.com/product/spectralite-faceware-pro-P435378",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Dr. Dennis Gross Skincare DRx SpectraLite™ FaceWare Pro 3-Minute LED Device Highly rated by customers for: , , $455.00or 4 payments of $113.75 with Standard size ## Highlights ## About the Product Item 2109718 What it is:An FDA-cleared LED device for the face that targets wrinkles and blemishes for visibly smoother, clearer skin in just three minutes. Normal, Dry, Combination, and Oily Skin Type: Skin Type: [...] W"
+        },
+        {
+          "domain": "www.dermstore.com",
+          "title": "Dr Dennis Gross SpectraLite™ FaceWare Pro (1 piece) | Dermstore",
+          "url": "https://www.dermstore.com/p/dr-dennis-gross-skincare-drx-spectralite-faceware-pro/12747871",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Dr Dennis Gross # Dr Dennis Gross SpectraLite™ FaceWare Pro (1 piece) ## An anti-aging light therapy device that smooths wrinkles and combats acne for a more radiant complexion. $455.00 Or 4 payments of $113.75 with sezzle In stock | Usually dispatched within 24 hours Image 1 - Person wearing a metallic silver LED face mask with red light and text just 3-minutes once a day FDA-cleared. [...] . returns policy SpectraL"
+        },
+        {
+          "domain": "www.t3.com",
+          "title": "Dr Dennis Gross DRx SpectraLite FaceWare Pro LED Device review: A luxury device that lives up to its high-end price tag | T3",
+          "url": "https://www.t3.com/home-living/beauty/dr-dennis-gross-drx-spectralite-faceware-pro",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr Dennis Gross DRx SpectraLite FaceWare Pro LED Device review: A luxury device that lives up to its high-end price tag ## DR DENNIS GROSS DRX SPECTRALITE FACEWARE PRO REVIEW: PRICE AND AVAILABILITY The Dr Dennis Gross DRx SpectraLite FaceWare Pro LED Device is now available to buy in the UK for a recommended retail price of £465 from Cult Beauty, Look Fantastic, and Selfridges. In the US, you can buy it directly f"
+        },
+        {
+          "domain": "www.bloomingdales.com",
+          "title": "Dr. Dennis Gross Skincare DRx SpectraLite™ Faceware Pro | Bloomingdale's Beauty & Cosmetics",
+          "url": "https://www.bloomingdales.com/shop/product/dr.-dennis-gross-skincare-drx-spectralite-faceware-pro?ID=3126207",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross SkincareDRx SpectraLite™ Faceware Pro ## Product Details - WHAT IT IS: A combination of red LED lights + blue LED lights that work together to smooth wrinkles, firm skin, diminish discoloration and clear acne for a beautiful, youthful complexion. WHAT IT DOES: [...] After cleansing, place device comfortably over face, securing strap around head. Press and hold power button for 2 seconds to turn on "
+        },
+        {
+          "domain": "www.lovelyskin.com",
+          "title": "Dr. Dennis Gross Skincare SpectraLite Faceware Pro | LovelySkin",
+          "url": "https://www.lovelyskin.com/o/dr-dennis-gross-skincare-spectralite-faceware-pro",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "This LED mask delivers professional-grade light therapy to help smooth fine lines and wrinkles while firming the skin for a visibly younger-looking complexion. It's designed to clear mild to moderate breakouts, calm the look of redness and soften the appearance of sun spots, age spots and discoloration for a more even tone. Set Contains: Clinical Results: Key Features: Device Details: Includes a 1-year limited warran"
+        }
+      ]
+    },
+    {
+      "asin": "B0H425MTND",
+      "product_name": "Dr. Dennis Gross All is Calm Holiday Gift Set: The Questions Worth Asking First",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Dr. Dennis Gross All is Calm Holiday Gift Set: The Questions Worth Asking First",
+          "url": "https://www.honesttrove.com/2026/12/dr-dennis-gross-all-is-calm-holiday.html",
+          "published": "2026-12-02T07:22:33.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.lovelyskin.com",
+          "title": "Dr. Dennis Gross Skincare All is Calm Kit - Limited Edition | LovelySkin",
+          "url": "https://www.lovelyskin.com/o/dr-dennis-gross-skincare-all-is-calm-kit-limited-edition",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Skip to navigation Skip to main content LovelySkin #1 Best Beauty Retailer | Newsweek Reader's Choice Award 2026 Today's Special Offer: 30% Off Cyber Week Sale + FREE $198 SkinMedica Gift Set Shop Now LovelySkin My Account - Login - Create Account - Order Status - Check Gift Card Balance 0 items in cart ## Your cart is empty Have an account? Log in to see your cart items. Log In - Brands Shop All Brands Search Our Br"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Limited Edition: All is Calm Gift Set ($56 Value) | Dr Dennis Gross",
+          "url": "https://www.drdennisgross.com/limited-edition%3A-all-is-calm-gift-set-%2456-value/695866597032.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Promotions Dr Dennis Gross Meet Your Skin Goals. For Life.™ Meet your replenishing routine for bright, clear, and balanced skin. Featuring our Alpha Beta Bestsellers, this set, perfect for day or night, gives you clear, calm and restored skin even during the busy holiday season. First cleanse and then apply our Universal Daily Peel to reveal a brighter, firmer, clearer complexion in just 2 minutes. Follow with our "
+        },
+        {
+          "domain": "www.kiehls.com",
+          "title": "All Is Calm & Soothed Holiday 2026 Cleansing Gift Set | Kiehl’s",
+          "url": "https://www.kiehls.com/gifts-and-value-sets/gifts-for-all/all-is-calm-and-soothed-gift-set/3605973115637.html?GeoRedirectOff=Off&gclsrc=aw.ds&bvstate=pg%3A2%2Fct%3Ar",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# All Is Calm & Soothed Gift Set $59 ($87 Value) A gift set of two Calendula favorites to gently cleanse and comfort skin. Average rating includes incentivized reviews 30% OFF $87 VALUE 30% OFF! DISCOUNT APPLIED IN CART FREE 5-PIECE GIFT WITH ORDERS $125+ FREE 5-PIECE GIFT WITH ORDERS $125+ \\You have chosen to pick up your item in store. If you would like to ship items to your home, you must create a separate order o"
+        },
+        {
+          "domain": "www.sephora.com",
+          "title": "All Is Calm Mini Gift Set - Dr. Dennis Gross Skincare | Sephora",
+          "url": "https://www.sephora.com/ca/en/product/ddg-hol26-all-is-calm-P526721",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Skincare All Is Calm Mini Gift Set ## About the Product Formulation: Wipes What Else You Need to Know: Featuring the Alpha Beta Bestsellers, this set, perfect for day or night, gives you visibly clear, calm, and restored skin even during the busy holiday season. Alpha Beta AHA/BHA Daily Cleansing Gel: Your essential daily cleanser. This pH-balanced, luxurious foaming gel intensely cleanses without "
+        },
+        {
+          "domain": "www.kiehls.com",
+          "title": "All Is Calm & Soothed Holiday 2026 Cleansing Gift Set | Kiehl’s",
+          "url": "https://www.kiehls.com/gifts-and-value-sets/gifts-for-all/all-is-calm-and-soothed-gift-set/WW0383KIE.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# All Is Calm & Soothed Gift Set ## join my kiehl’s rewards Featuring limited edition holiday design by artist Jordan Robertson Reviews - Calendula Foaming Face Wash gently removes impurities without stripping skin. - Calendula Toner helps soothe, refresh, and rebalance skin. [...] Great gift to share or keep! Featuring limited edition holiday design by artist Jordan Robertson Calendula Face Wash Apply a small amount"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Holiday Skincare Gift Guide | Dr Dennis Gross Skincare",
+          "url": "https://www.drdennisgross.com/holiday-gifts",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# The Gold Standard of Favorites The Gold Standard ## The Gold Standard of Stocking Stuffers Shop Stocking Stuffers Shop Stocking Stuffers 30% Off Product image : Limited Edition: All is Calm Gift Set ($56 Value) Old price$45.00$31.50 now $31.50 , 4.8 1413 Ratings BESTSELLER Product image : Alpha Beta® Universal Daily Peel Old price$22.00$15.40 now $15.40 , Bestseller Product image : DermInfusions™ Plump + Repair Pep"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Dr. Dennis Gross Skincare",
+          "url": "https://tavily.com/knowledge/company/lf7sOYLBdV3i",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Skincare www.drdennisgross.com Legal name: Dr. Dennis Gross Skincare™ LLC Industry: Personal Care Product Manufacturing Headquarters: New York, United States LinkedIn: www.linkedin.com/company/dr--dennis-gross-skincare · 43,072 followers [...] Description: Dr. Dennis Gross Skincare™ was established in 2000 as a line of multi-tasking products that help skin meet its most beautiful potential – provid"
+        },
+        {
+          "domain": "dermstreet.com",
+          "title": "Best Skincare Gift Sets of 2026 | DermStreet",
+          "url": "https://dermstreet.com/blogs/trends/best-skincare-gift-sets-holiday-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Best Skincare Gift Sets to Give at DermStreet ## For the anti-aging devotee - Dr. Dennis Gross Skincare Fill, Plump & Firm DermInfusions Gift Set — A limited-edition trio: a 1 oz Fill + Repair Serum plus the eye cream and lip treatment, layered with hyaluronic acid, peptides and niacinamide. Reviewers mention plumper-looking skin and a hydrated under-eye area.Deal at DermStreet: 25% off with code HOLIDAY25 [..."
+        }
+      ]
+    },
+    {
+      "asin": "B0H4H9TRD7",
+      "product_name": "View Knee Brace on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Health & Wellness for Gym Goers: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-health-wellness-for-gym-goers-3.html",
+          "published": "2026-11-16T05:44:01.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": []
+    },
+    {
+      "asin": "B0H5V6KWF5",
+      "product_name": "View Jigsaw on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Power Tools Roundup: 3 Picks With the Trade-Offs Stated",
+          "url": "https://www.honesttrove.com/2026/11/power-tools-roundup-3-picks-with-trade.html",
+          "published": "2026-11-13T09:44:19.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Jigsaws 2026 - Perfect Tools for Every DIY Enthusiast",
+          "url": "https://www.youtube.com/watch?v=KiatOz4NHyQ",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Jigsaws 2026 - Perfect Tools for Every DIY Enthusiast #jigsaw #bestjigsaw2026 #amazonfinds Looking for the best jigsaw in 2026? In this video, we compare top-rated jigsaw picks available on Amazon so you can quickly check the features, value, customer reviews, and current deals before buying. We selected these options based on practical everyday use, value for money, ease of use, customer feedback, and o"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "✅Top 10 Best Jigsaws 2026",
+          "url": "https://www.youtube.com/watch?v=qv33Ylzq740&vl=en",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# ✅Top 10 Best Jigsaws 2026 ## Channel: The10 Bestones ### Description The10BestOnes is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. As an Amazon Associate, I earn from qualifying purchases. ### Transcript [0:00] Hey guys, [music] in this video we're going to be che"
+        }
+      ]
+    },
+    {
+      "asin": "B0HDJ496DX",
+      "product_name": "Cabinet Locks with Width Range: Does It Matter or Is It Marketing?",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Cabinet Locks with Width Range: Does It Matter or Is It Marketing?",
+          "url": "https://www.honesttrove.com/2026/11/cabinet-locks-with-width-range-does-it.html",
+          "published": "2026-11-14T05:42:51.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "cabinetlock.co",
+          "title": "Best Digital Cabinet Lock Guide 2026 | Technology Comparison & Buying Tips | CabinetLock",
+          "url": "https://cabinetlock.co/blog/best-digital-cabinet-lock",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Best Digital Cabinet Lock Buying Guide for 2026: Types, Features, and Top Picks ## Best Digital Cabinet Lock: Installation and Compatibility existing cabinet preparation — most commonly a 19 mm or 21 mm mounting hole for standard cam lock cutouts, with lock body dimensions typically 50-70 mm in length, 25-35 mm in width, and 15-25 mm in thickness — and the cam must align with the cabinet's locking bar or latch "
+        },
+        {
+          "domain": "www.accio.com",
+          "title": "Bronze Cabinet Lock: Durable & Secure 2026",
+          "url": "https://www.accio.com/plp/bronze-cabinet-lock",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# bronze cabinet lock ## Key considerations Manufacturer Only 4.5+ Supplier Rating Standard Customizable Key Customizable Finish Customizable Size Customizable Material Customizable Package Customizable [...] ## All products 2/2 Matches all High Security ANSI Grade 2 Cylindrical Lock 2 Keys Cabinets Tool Boxes Game Machines Zinc Alloy Key Bright Chrome Plated Storage $1.75 Min. order: 50 pieces Guangzhou Tai Chang Me"
+        },
+        {
+          "domain": "www.zhizhouda.com",
+          "title": "2026 Best Metal Cabinet Lock for Global Buyers What to Know?",
+          "url": "https://www.zhizhouda.com/blog/best-metal-cabinet-lock-2026-global-buyers-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 2026 Best Metal Cabinet Lock for Global Buyers What to Know? ## Overview of Metal Cabinet Locks and Their Importance Metal cabinet locks play a crucial role in providing security for various environments, ranging from offices to warehouses. According to a recent report from the Security Industry Association (SIA), nearly 40% of workplace thefts occur due to inadequate locking mechanisms. This highlights the importa"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "The Top 5 Best Cabinet Locks in 2026 - Must Watch Before Buying!",
+          "url": "https://www.youtube.com/watch?v=M6e19DroCUo",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Top 5 Best Cabinet Locks in 2026 - Must Watch Before Buying! ## Choice Champions ### Transcript: With its compact dimensions, it easily fits into closets, shelves, or drawers remaining out of sight. Despite its small size, it provides 0.23 cubic feet of space for your cash, jewelry, and important documents. This safe features a classic flat key lock, offering straightforward and dependable security. It ensures "
+        },
+        {
+          "domain": "vmaisi8.com",
+          "title": "Top 10 Best Adhesive Cabinet Locks in 2026 – Vmaisi Safety",
+          "url": "https://vmaisi8.com/blogs/helpful-ideas/top-10-best-adhesive-cabinet-locks",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 10 Best Adhesive Cabinet Locks in 2026 Adhesive cabinet locks matter most when a child begins crawling, pulling up, or quietly testing every cabinet door in the kitchen. Lower cabinets often hold cleaners, trash bags, dishwasher pods, tools, cosmetics, medicines, or sharp utensils, and a simple no-drill lock can add an important layer of child resistance without putting holes in your cabinets. [...] ## Best adh"
+        },
+        {
+          "domain": "www.accio.com",
+          "title": "Exterior Cabinet Lock 2026: Secure & Smart Solutions",
+          "url": "https://www.accio.com/business/exterior-cabinet-lock",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Business Research Report on Exterior Cabinet Locks Key market drivers include a heightening focus on home security (prioritized by 74% of consumers) and the integration of smart home technologies Businessresearchinsights. Consumer preferences are shifting towards weather-resistant materials like stainless steel and marine-grade polymers, which account for 65% of buyer preferences in the outdoor counter cabinet sect"
+        },
+        {
+          "domain": "www.facebook.com",
+          "title": "Winnersmartlock on Facebook: \"We're a professional manufacturer of smart cabinet locks in China. We specialize in smart electronic…\"",
+          "url": "https://www.facebook.com/61572919847545/posts/were-a-professional-manufacturer-of-smart-cabinet-locks-in-china-we-specialize-i/122201001506763994",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- Author: Winnersmartlock - Posted: 2026-11-02T09:04:07+00:00 - Reactions: 149 - Comment count: 1 - Shares: 1 - Privacy: Public"
+        },
+        {
+          "domain": "www.linkedin.com",
+          "title": "Armstrong Lock: Products, Models & UAE Buyer's Guide",
+          "url": "https://www.linkedin.com/pulse/armstrong-lock-products-models-uae-buyers-guide-safinatgroup-0gylf",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Armstrong Lock: Products, Models & UAE Buyer's Guide ## Armstrong Lock vs Other Furniture Lock Brands cabinet locksWide range including fingerprint and RFIDLimited digital cabinet rangeLimited digital cabinet rangeUAE availabilityThrough authorised distributorsWide retail and distributorWide retail and distributor Armstrong Locks are commonly specified when a project requires a wide catalogue of furniture-specific "
+        }
+      ]
+    },
+    {
+      "asin": "B0HFN3GNBJ",
+      "product_name": "Sleep Gear : 3 Picks Ranked by Real Criteria",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Sleep Gear Buying Guide: 3 Picks Ranked by Real Criteria",
+          "url": "https://www.honesttrove.com/2026/11/sleep-gear-buying-guide-3-picks-ranked.html",
+          "published": "2026-11-07T08:46:19.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "babygearranked.com",
+          "title": "Best Bassinets 2026: Four Picks That Clear the Federal Standard, Routed by Budget and Sleep Situation – Baby Gear Ranked",
+          "url": "https://babygearranked.com/best-bassinets-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Bassinets 2026: Four Picks That Clear the Federal Standard, Routed by Budget and Sleep Situation ## Bottom Line Every pick here meets CPSC 16 CFR 1218 / ASTM F2194 and aligns with AAP 2022 flat-surface safe-sleep guidance. The HALO BassiNest Swivel Sleeper 3.0 is the best fit for most room-sharing families; the Chicco LullaGo Anywhere is the portable and value pick (a Consumer Reports top performer); the SNOO "
+        },
+        {
+          "domain": "bedgear.com",
+          "title": "This Year, Make the Holidays Personal: BEDGEAR’s 2026 Holiday Gift Gui",
+          "url": "https://bedgear.com/blogs/gift-guides/2026-holidays",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# This Year, Make the Holidays Personal: BEDGEAR’s 2026 Holiday Gift Guide BEDGEAR remains the only brand engineering sleep essentials that are fit to the individual, from body type and sleep position to temperature preference. With an emphasis on breathability, airflow, and durable construction, these picks are designed to help everyone on your list sleep better and wake up ready for the year ahead. [...] ## Gifts f"
+        },
+        {
+          "domain": "www.getfindsy.com",
+          "title": "Best Bedroom Upgrades on Amazon (2026): 5 Picks for Better Sleep",
+          "url": "https://www.getfindsy.com/blog/best-bedroom-upgrades-amazon",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Bedroom Upgrades on Amazon (2026): 5 Picks for Better Sleep ## Our top 3 picks 1. #1 · Best for Gentler mornings, especially in winter Philips SmartSleep Wake-up Light ✓ Wakes you with light instead of noise Trade-off: Expensive for an alarm clock Check price on Amazon 2. #2 · Best for Allergies and dusty bedrooms LEVOIT Core 300 ✓ Quiet in sleep mode Trade-off: For small to medium rooms Check price on Amazon "
+        },
+        {
+          "domain": "www.beastcompare.com",
+          "title": "Gifts for People Who Have Trouble Sleeping (2026): 10 Picks",
+          "url": "https://www.beastcompare.com/combo/gifts-for-people-who-have-trouble-sleeping",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Gifts for People Who Have Trouble Sleeping 10 picks, from $10 to $230 1Manta Original Sleep Mask2Yogasleep Dohm Classic3Kindle Paperwhite 16GB (newest model)4Philips SmartSleep Wake-up Light HF35205Mack’s Ultra Soft Foam Earplugs (50 pair)6Levoit NeoClassic 350 Humidifier [...] ## Why this kit A noisy street or a snoring partner: the Yogasleep Dohm Classic white noise machine or Mack’s foam earplugs. A phone that n"
+        },
+        {
+          "domain": "www.sleepfoundation.org",
+          "title": "Sleep Gift Guide 2026: Expert Tested | Sleep Foundation",
+          "url": "http://www.sleepfoundation.org/best-sleep-gifts",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Sleep Gifts of 2026 Our team has personally tested each of the sleep gift recommendations listed below. Our picks include sheets, blankets, and other bedding essentials, as well as sleep garments, accessories, and gadgets geared toward kids and adults. Whether you’re looking for a high-end gift or shopping on a budget, these products cover a wide price range. [...] ## Our Top Picks * Cozy Earth Robes and Pajam"
+        },
+        {
+          "domain": "www.sleepfoundation.org",
+          "title": "The Very Best Sleep Products of 2026 – Get Better Zzz This Year",
+          "url": "https://www.sleepfoundation.org/best-sleep-products",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "When you buy through our links, we may earn a commission. Products or services may be offered by an affiliated entity. Learn more. # The Best Sleep Products of 2026 Methodology Up-to-Date From smart alarms and tracking devices to eye masks and comfy pajamas, sleep products can help you get the rest you need so you can wake up feeling refreshed. Everyone has different needs and preferences, so you should base which sl"
+        },
+        {
+          "domain": "www.sleepfoundation.org",
+          "title": "The Very Best Sleep Products of 2026 – Get Better Zzz This Year",
+          "url": "https://www.sleepfoundation.org/best-pajamas/best-silk-pajamas",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "When you buy through our links, we may earn a commission. Products or services may be offered by an affiliated entity. Learn more. # The Best Sleep Products of 2026 Methodology Up-to-Date From smart alarms and tracking devices to eye masks and comfy pajamas, sleep products can help you get the rest you need so you can wake up feeling refreshed. Everyone has different needs and preferences, so you should base which sl"
+        },
+        {
+          "domain": "www.prnewswire.com",
+          "title": "Sleep Just Got Personal: BEDGEAR Introduces the Next Evolution of Personalized Performance® Sleep at 2026 Las Vegas Market",
+          "url": "https://www.prnewswire.com/news-releases/sleep-just-got-personal-bedgear-introduces-the-next-evolution-of-personalized-performance-sleep-at-2026-las-vegas-market-302666784.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Building on this foundation, BEDGEAR is now introducing the Modular Hybrid Naked Collection, a more intentional evolution of personalized sleep that brings natural materials and sustainability to the forefront. [...] Available in two models, these mattresses combine BEDGEAR's proven modular construction with all-natural latex comfort layers and a cleaner, more minimal aesthetic. Each model features BEDGEAR's Independ"
+        }
+      ]
+    },
+    {
+      "asin": "B0HGPRSSGT",
+      "product_name": "Runner Rug vs Area Rug: Choosing the Right Shape for Your Space",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Runner Rug vs Area Rug: Choosing the Right Shape for Your Space",
+          "url": "https://www.honesttrove.com/2026/11/runner-rug-vs-area-rug-choosing-right.html",
+          "published": "2026-11-08T08:46:02.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "lahomedecor.com",
+          "title": "Runner Rug vs. Area Rug: Sizes, Differences & Tips – Lahome",
+          "url": "https://lahomedecor.com/blogs/comparison/runner-rug-vs-area-rug",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Runner Rug vs. Area Rug: Sizes, Differences & Tips A runner is long and narrow, making it a natural fit for hallways, kitchen walkways, and the space beside a bed. An area rug covers a broader patch of floor, often helping bring a sofa and coffee table together or extending beyond the sides of a bed. Neither is automatically better. The right choice depends on your layout, the furniture around it, and how much floo"
+        },
+        {
+          "domain": "www.alyshaan.com",
+          "title": "How to Choose the Right Rug for Your Space",
+          "url": "https://www.alyshaan.com/how-to-choose-the-right-rug-for-your-space",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose the Right Rug for Your Space ## Select the Right Rug Size ### Hallways and Entryways * Runners: Measure the length of the hallway or entry. A runner rug should leave a few inches (3–6″) of bare floor at each end. * Width: Choose a runner width that leaves space on both sides (often a runner is about 2–3 feet wide for a standard hall). * Doors and traffic: Make sure doors can open over the rug and the "
+        },
+        {
+          "domain": "sleepbloom.com",
+          "title": "What Size Area Rug To Choose: Tips For Selecting The Right Size For Every Room[Updated: May 2026]",
+          "url": "https://sleepbloom.com/what-size-area-rug",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# What Size Area Rug to Choose: Tips for Selecting the Right Size for Every Room ## What Should You Consider When Determining the Size of an Area Rug? Rug Shape: Rug shape can influence both functionality and aesthetics. Common shapes include rectangular, square, round, and runner. Each shape is suitable for different areas; for instance, round rugs work well in small dining spaces, while runners are ideal for narrow"
+        },
+        {
+          "domain": "www.saraswatiglobal.com",
+          "title": "Round, Square or Rectangle? Choosing Rugs - Saraswati Global",
+          "url": "https://www.saraswatiglobal.com/blog/round-square-or-rectangle-choosing-rugs-that-match-your-room",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Round, Square or Rectangle? Choosing Rugs That Match Your Room ## Round vs Square vs Rectangle vs Runner Rugs vs Oval Rugs: Best Rug Shape for Your Room ### Read This : Pet Rug Buying Guide 2026 #### #### Traditional Runners Rugs If you want to provide a royal look in your hall and corridor areas, then choosing traditional runners is ideal for you. These carpets come in narrow, long, and rectangular shapes. Runners"
+        },
+        {
+          "domain": "carpetexchange.com",
+          "title": "Area Rugs 101: How to Choose the Right Style, Size & Material (2026 Guide)",
+          "url": "https://carpetexchange.com/flooring-school/complete-guide-to-area-rugs",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Complete Guide to Area Rugs: Styles, Sizing, Materials & Care (2026 Edition) Everything you need to know about choosing, styling, and maintaining the perfect area rug for your home. Area rugs have a unique way of transforming a space. They’re not just decorative items tossed on the floor for color or comfort, though they do that too; they're foundational elements that tie a room together both aesthetically and "
+        },
+        {
+          "domain": "www.lanyspace.com",
+          "title": "How to Choose the Right Summer Sale Rug in 2026 – Lany Space",
+          "url": "https://www.lanyspace.com/blogs/blog/rug-buying-checklist-for-summer-sale-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Rug Buying Checklist for Summer Sale 2026 ## Check the Sale Price, Not Just the Discount A larger rug will usually cost more, but it also covers more of the room and may be the better choice for a living room or dining area. A 5' × 7' or 7' × 10' rug can make furniture feel more connected, while a smaller 2' × 5' runner or round rug may be enough for a bedside, kitchen counter or compact corner. Before choosing by "
+        },
+        {
+          "domain": "wrfdesigncenter.com",
+          "title": "Area Rugs vs Runners vs Layered Rugs: What's Best for Your Space?",
+          "url": "https://wrfdesigncenter.com/blog/area-rugs-vs-runners-vs-layered-rugs-whats-best-for-your-space",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Area Rugs vs Runners vs Layered Rugs: What’s Best for Your Space Choosing between area rugs, runners, and layered rugs depends entirely on your room’s shape, function, and furniture layout. Area rugs work best for anchoring furniture in living rooms and bedrooms, runner rugs excel in hallways and narrow spaces, while layered rugs offer maximum design flexibility for complex layouts and evolving design needs. What T"
+        },
+        {
+          "domain": "www.topconsumerreviews.com",
+          "title": "Rugs USA vs Super Area Rugs for December 2026 | Best Rug Stores",
+          "url": "https://www.topconsumerreviews.com/best-rug-stores/compare/rugs-usa-vs-super-area-rugs.php",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Maybe you're after a bold, look-at-me pattern, or maybe you just want a hardworking layer to protect the floors; either way, the sheer number of choices can have you scrolling for hours. Rugs span every size, material, and level of cushioning, and it's worth measuring your space and thinking about foot traffic before you dive in. The right pick doesn't just look good - it makes the room feel finished. [...] In other "
+        }
+      ]
+    },
+    {
+      "asin": "B0HMW2GMZ3",
+      "product_name": "Best Budget Tech for Students: 3 Options We Would Actually Buy",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Budget Tech for Students: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-budget-tech-for-students-3-options.html",
+          "published": "2026-11-12T23:45:40.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "primechoiceworld.com",
+          "title": "Best Affordable Tech Gadgets for College Students in 2026 - Prime Choice World",
+          "url": "https://primechoiceworld.com/best-smart-gadgets-for-students-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Smart Gadgets for Students in 2026: Budget and Premium Picks ## Quick Comparison of the Best Smart Gadgets for Students Product prices and availability can change. Check the current retailer listing before purchasing. ## 1. Lenovo IdeaPad Slim 3 16 – Best Budget Laptop for Students A dependable laptop is usually the most important technology investment for a student. The Lenovo IdeaPad Slim 3 16 provides a pra"
+        },
+        {
+          "domain": "www.techcityng.com",
+          "title": "Best Budget Laptops for Students in 2026 (Real Prices) - TechCity",
+          "url": "https://www.techcityng.com/best-budget-laptops-students-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# 2. Acer Swift Air 14: best Windows laptop under $700 Good to know: Buy model SFA14-I31-58V8. The 512GB storage drive can be swapped for a larger one later, which is rare in a laptop this thin. Best Buy includes a protective sleeve in the box. Skip it if: you don’t specifically need Windows. At about the same price, the MacBook Neo is the better laptop. ## 3. HP 14-inch Chromebook Plus: best if your school runs on G"
+        },
+        {
+          "domain": "medium.com",
+          "title": "Medium",
+          "url": "https://medium.com/@tauseefqasim/best-budget-laptop-for-students-in-2026-cb11b65a745c",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Best Budget Laptop for Students in 2026 ## 1. Lenovo IdeaPad Slim 3i, Cheapest Honest Windows Laptop The compromises are real, and you should know them. The 8GB of memory breaks my own 16GB rule, but this is the one exception, because it is the only Windows machine at this price. It also ships in Windows 11 S Mode, so switch out on day one, which is free and takes two minutes. If you can stretch to $550, the Aspire"
+        },
+        {
+          "domain": "www.findingdulcinea.com",
+          "title": "12 Best Budget Laptops for College Students (December 2026)",
+          "url": "https://www.findingdulcinea.com/best-budget-laptops-for-college-students",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Our Top 3 Budget Laptops for College Students for December 2026 After months of testing, these three laptops stand out for different reasons. The acer Aspire Go 15 offers the best overall value with a full FHD display and impressive battery life. The Lenovo V Series delivers performance that punches above its weight class. And the Lenovo IdeaPad 1 provides the best balance of price and features for most students. ["
+        },
+        {
+          "domain": "www.t3.com",
+          "title": "Buying a cheap back-to-school laptop? These are the 3 best options for students | T3",
+          "url": "https://www.t3.com/tech/laptops/need-a-cheap-laptop-for-college-these-are-the-3-best-options",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Buying a cheap back-to-school laptop? Expert picks 3 best student options ## MacBook Air ### Honorable mentions The Acer Aspire 3 is a great laptop at the even more affordable end of the spectrum. Alternatively, the Dell Inspiron 15 sits in the same sort of space. If you can spend a little more, then the Asus Zenbook A14 offers a slim and light build, an OLED screen, and powerful Snapdragon X1 hardware. Rank up aga"
+        },
+        {
+          "domain": "medium.com",
+          "title": "Medium",
+          "url": "https://medium.com/@anhquoc.step/top-5-budget-laptops-for-college-students-in-late-2026-just-enough-tech-without-overpaying-d0465292bc61",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Top 5 Budget Laptops for College Students in Late 2026: “Just Enough” Tech Without Overpaying ## 1. Apple MacBook Neo (~$649–$699) — Best Budget Mac for Students - Why It’s Great for Students: Seamless integration if you already use an iPhone, whisper-quiet fanless operation in silent libraries, and class-leading build quality under $700. - The Trade-Off: There is no backlit keyboard, and storage/RAM cannot be upgr"
+        },
+        {
+          "domain": "thetechvine.com",
+          "title": "Best Budget Laptops for Students in 2026",
+          "url": "https://thetechvine.com/best-budget-laptops-students",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Best Budget Laptops for Students: Affordable Picks for Battery Life, RAM, and Value ## Best Budget Student Laptops | Model | Price | Processor | Memory | Storage | Battery life | | --- | --- | --- | --- | --- | --- | | Apple MacBook Neo | $599 | A18 Pro | 8 GB | 256 GB SSD | 15:35 | | Lenovo IdeaPad Slim 3i | $399.99 | Intel Processor N-series/Core 3 | 8 GB RAM | 128 GB | up to 12 hours | | Acer Chromebook Plus 516"
+        },
+        {
+          "domain": "www.laptopoutlet.co.uk",
+          "title": "Best Budget-Friendly Back to School Tech Deals for Students in 2026",
+          "url": "https://www.laptopoutlet.co.uk/blog/back-to-school-tech-deals-for-students.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Budget-Friendly Back to School Tech Deals for Students in 2026 ## Our Power Pick for Students Who Need More Performance ### Lenovo ThinkBook 16 AMD (21MW0023UK) <!--THE END--> - 8 GB RAM, 256 GB SSD <!--THE END--> - Integrated AMD Radeon 660M Graphics <!--THE END--> - USB Type-C | USB-A | HDMI | Wi-Fi | Bluetooth | Ethernet <!--THE END--> - Grey Colour The Lenovo ThinkBook 16 AMD is a fantastic choice for stud"
+        }
+      ]
+    },
+    {
+      "asin": "B0037AMY6S",
+      "product_name": "Clothes Brush vs Clothes Line: Deciding Between Two Good Options",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Clothes Brush vs Clothes Line: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/clothes-brush-vs-clothes-line-deciding.html",
+          "published": "2026-11-07T23:44:56.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "my-best.com",
+          "title": "洋服ブラシのおすすめ人気ランキング【2026年12月】 | マイベスト",
+          "url": "https://my-best.com/1780",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 洋服ブラシのおすすめ人気ランキング【2026年12月】 お気に入りのコートや大切なスーツを長くきれいに着たいなら、ホコリや花粉、細かな汚れをさっと落とせる洋服ブラシが役立ちます。とはいえ、白馬毛・茶馬毛・豚毛など毛質の違いに加え、カシミヤ用・ウール用など素材別の商品もさまざま。ショージワークスや池本刷子工業のKENT（ケント）のほか、無印良品・ハンズなどでも買えるため、どれを選べばよいか迷いますよね。 今回は、服飾雑貨の専門家の深沢光さんに伺った選び方とともに、おすすめの洋服ブラシをAmazon・楽天市場・Yahoo!ショッピングの売れ筋から人気ランキング形式でご紹介します。機能や価格を比較してみて、ぜひ購入の際の参考にしてください。 深沢光 [...] - 更新以下の商品に新たなクチコミが投稿されました。 - G.B.KENT & SONS｜Clothes Brush オールケア 馬毛洋服ブラシ｜OTHH1 使いやすい｜老"
+        },
+        {
+          "domain": "www.made-in-china.com",
+          "title": "Clothes Brush Price, 2026 Clothes Brush Price Manufacturers & Suppliers | Made-in-China.com",
+          "url": "https://www.made-in-china.com/products-search/hot-china-products/Clothes_Brush_Price.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Business Type Trading Company Group Corporation R&D Capacity Own Brand Cleaning Brush Sticky Roller Shoe Brush Other Daily Use Other Household Chemicals Min Order - OK Product Features Buy Sample Stainless Steel 100% Polyester Shopping Bag Car Seat Hotel Room More More Customized Condition New Used Style Manual Modern Hands Yarn Dyed European Plain Printed Mermaid Brushed Temperature Regulating Iron More Embroidery T"
+        },
+        {
+          "domain": "tech.dhgate.com",
+          "title": "Lint Brush vs Clothes Brush: How to Choose the Right Tool",
+          "url": "https://tech.dhgate.com/lint-brush-vs-clothes-brush-which-one-actually-keeps-your-clothes-cleaner",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Lint Brush vs Clothes Brush: How to Choose the Right Tool"
+        },
+        {
+          "domain": "www.pakmane.com",
+          "title": "Top 10 Cleaning Brush Manufacturers & Suppliers 2026 - Pak Mane",
+          "url": "https://www.pakmane.com/top-cleaning-brush-manufacturers-suppliers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 10 Cleaning Brush Manufacturers: Broom, Dustpan, Coconut & Ceiling Brush Suppliers 2026 ## 5. Lola Products OEM/ODM Support: Private label manufacturing available for retailers; customized cleaning brush programs offered to trade partners. Certifications: American-owned manufacturer; eco-certified recycled-material products; retail-qualified (products meet strict retailer standards for shelf listing) Best For: "
+        },
+        {
+          "domain": "360life.shinyusha.co.jp",
+          "title": "【2026年】洋服ブラシのおすすめランキング7選。プロが無印など人気ブランドの商品を徹底比較",
+          "url": "https://360life.shinyusha.co.jp/articles/-/54569",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "洋服ブラシのおすすめランキング。無印良品など人気ブランドの商品をプロが徹底比較 # 【2026年】洋服ブラシのおすすめランキング7選。プロが無印など人気ブランドの商品を徹底比較 2026年1月23日更新 愛用のスーツやコート、ニットのおしゃれ着を長く着続けたいなら、洋服ブラシでお手入れするのがおすすめ。ただ、馬毛や豚毛など素材はさまざま。安いのに使い心地が良くてホコリや毛玉がしっかり取れるものがいいですよね。 そこで雑誌『MONOQLO』が、無印良品など人気ブランドの洋服ブラシを服飾のプロと実際に使用して比較検証。おすすめ順に、ランキング形式で紹介します。 ※本記事は編集部と専門家による商品テストの結果のもと作成しています。 記事で紹介した商品を購入すると、Amazonや楽天などのアフィリエイトプログラムを通じて売上の一部が360LiFE（晋遊舎）に還元されます。 ただし、この収益は評価やランキングに一切影響致しません。詳しくは"
+        },
+        {
+          "domain": "www.thebutlerscloset.com",
+          "title": "How to Choose and Use a Clothes Brush for Daily Garment Care – The Butler's Closet",
+          "url": "https://www.thebutlerscloset.com/blogs/expert-advice-blog/how-to-choose-use-clothes-brush-daily-garment-care",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose and Use a Clothes Brush for Daily Garment Care ## Choosing the Right Bristles for Your Clothes Brush ### Why Synthetic Brushes Damage Your Clothes Wool coats brushed with synthetic bristles develop visible surface damage. The fabric develops a slightly abraded appearance. Fine wool and other fibers show this damage most readily. Synthetic brushes also wear out faster. The bristles break or lose their "
+        },
+        {
+          "domain": "www.gentlemansgazette.com",
+          "title": "STOP Using A Lint Roller...Use A Clothes Brush Instead! | Gentleman's Gazette",
+          "url": "https://www.gentlemansgazette.com/stop-using-a-lint-roller",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Outfit Rundown FAQ Why should I use a clothes brush instead of a lint roller? Clothes brushes are designed to gently remove lint, dust, and hair without damaging the fabric. Unlike sticky lint rollers that can leave residue, clothes brushes provide a more sustainable and gentle way to care for your garments. How does a clothes brush preserve my clothing better than a lint roller? [...] While a quality clothes brush"
+        }
+      ]
+    },
+    {
+      "asin": "B004L1W56G",
+      "product_name": "MOSECYOU Deadbolt Lockout Device : What It Blocks and How It Works",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "MOSECYOU Deadbolt Lockout Device Review: What It Blocks and How It Works",
+          "url": "https://www.honesttrove.com/2026/11/before-you-buy-deadbolt-for-key-losing.html",
+          "published": "2026-11-16T09:43:33.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "vxb.com",
+          "title": "Deadbolt Lockout Device for Enhanced Security ✅",
+          "url": "https://vxb.com/products/deadbolt-lockout-device-with-metal-shield-keyhole",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "MOSECYOU metal deadbolt security guard with shield on a door; silver finish, close-up view of the lock Front view of MOSECYOU deadbolt security guard device, aluminum alloy shield in silver, shown on a digital scale. Front view of MOSECYOU deadbolt security guard kit: metal locking case, storage bag, keys on ring, round bracket MOSECYOU deadbolt security guard device on exterior door; round metal shield protects keyh"
+        }
+      ]
+    },
+    {
+      "asin": "B004YAVF8I",
+      "product_name": "Everyday Electronics: 3 Candidates Judged on the Same Criteria",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Everyday Electronics: 3 Candidates Judged on the Same Criteria",
+          "url": "https://www.honesttrove.com/2026/11/everyday-electronics-3-candidates.html",
+          "published": "2026-11-16T03:45:26.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "everydayelektronics.co.za",
+          "title": "Everyday Elektronics | Electronics, Gadgets, & Appliances SA",
+          "url": "https://everydayelektronics.co.za",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Skip to content +27 67 469 8219 WhatsApp Sales@everydayelektronics.co.za Free Nationwide Delivery R675+ Buy Now, Pay Later Free 30 Day Returns Sign in / Sign up # Everyday Elektronics Log in Cart ## Item added to your cart View cart ## Combo Deals Save up to 50% on selected items Shop now ## Smart Security Camera Discover the latest tech gadgets Explore ## Free Delivery Spend R675 or more and get FREE Delivery! Learn"
+        },
+        {
+          "domain": "www.linkedin.com",
+          "title": "https://www.linkedin.com/company/everyday-elektronics",
+          "url": "https://www.linkedin.com/company/everyday-elektronics",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Everyday Elektronics Description: Everyday EleKtronics⚡ Nation-wide delivery. Phones, fridges, laptops, sound systems — Alle elektronika. Shop now! 🇿🇦 LinkedIn: · 2 followers Industry: Retail Type: Privately Held ## Employees - Now: 1 [...] ## Recent posts - 2026-04-08: Laundry day, sorted! Meet our Hisense laundry lineup — built tough, priced right. Pay with Mobicred | Fast Free Delivery Shop now: everydayelektron"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "UP TO 90% 61 CRAZY BLACK FRIDAY Amazon Electronics Deal 2026",
+          "url": "https://www.youtube.com/watch?v=xElp-olTOKo",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# UP TO 90% 61 CRAZY BLACK FRIDAY Amazon Electronics Deal 2026 🛒 SHOP THE PRODUCTS HERE: 1 SIMATE Hoverboard 2 Beelicious Pro 98kPa Smart Vacuum Sealer 3 Cuisinart Bread Maker 4 Focusrite Vocaster Two 5 DREO Smart Fan 6 Acer 7-in-1 Charging Station 7 Cocinare Gooseneck Electric Kettle 8 Saker Blood Pressure Monitor 9 Crock-Pot Electric Lunch Box 10 TOMLOV P10 Microscope 11 HUANUO Triple Monitor Mount 12 Bebird Max Ea"
+        },
+        {
+          "domain": "www.everydayelectronics.online",
+          "title": "Home | EveryDay Electronics",
+          "url": "https://www.everydayelectronics.online",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_OUT_OF_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Explore Our Selections ## Mens Grooming ### TP-LINK 300Mbps Wi-Fi Range Extender PriceBSD 54.95 ### HP Mechanical Gaming Keyboard GK400F PriceBSD 54.95 ### Argom HDMI Cable (50FT) PriceBSD 34.95 ### Argom HDMI Cable (25FT) PriceBSD 21.95 ### Argom HDMI Cable (10FT) PriceBSD 14.95 ### TCL TAB 8LE Out of stock ### Kingston SE9 32GB USB 2.0 Flash Drive PriceBSD 24.95 ### snsok Desk Light with Wireless Charger, USB Cha"
+        },
+        {
+          "domain": "electronics.alibaba.com",
+          "title": "How to Choose Consumer Electronics in 2026 — A Practical Guide",
+          "url": "https://electronics.alibaba.com/buyingguides/2026-electronics-buying-guide-value-over-hype",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "ElectronicsHub by Alibaba.com Menu - Home - Buying Guides - Products - Suppliers - Q&A - HelpCenter [...] # How to Choose Consumer Electronics in 2026 — A Practical Guide ## How to Choose Electronics in 2026: A Step-by-Step Decision Guide Follow this sequence — skipping steps invites regret: 3. Check update commitments: Visit the manufacturer’s support page — find the exact model number, then locate its “Software Sup"
+        },
+        {
+          "domain": "www.bchydro.com",
+          "title": "BC Hydro Retail Discounts Program Fall 2026 Official Terms and Conditions",
+          "url": "https://www.bchydro.com/content/dam/BCHydro/customer-portal/documents/power-smart/residential/programs/fall-2026-retail-program-rebates-terms-and-conditions.pdf",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Visions Electronics Participating Retailer for air fryers: o In-store shopping: Best Buy, Canadian Tire, Costco, Lond Drugs, Rona, The Brick, and Visions Electronics o Online shopping: Best Buy, The Brick and Visions Electronics 6. PURCHASE PERIODS AND KEY DATES Eligible Products must be ordered, purchased and paid in full between the dates and times set out below (each a “Purchase Period”). [...] to January 8, 2027."
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Morning Deals Roundup — Tuesday, December 1, 2026",
+          "url": "https://www.youtube.com/watch?v=NsgAphK52yo",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Morning Deals Roundup — Tuesday, December 1, 2026 👍 Give us a like · ➕ Give us a follow · 🔁 Give us a share — tell your friends and family where the good deals live! 📸 Instagram · 📌 Pinterest · 🎵 TikTok — @everydayconsumerh everywhere 👥 Our Facebook group gets even MORE deals — link in the first comment! 👉 Sony 85-Inch BRAVIA XR X90L 4K TV, right here: 👉 Bose Smart Ultra Soundbar, right here: 👉 Lenovo Yoga 9i 2-in-"
+        },
+        {
+          "domain": "shop.com",
+          "title": "Everyday Electronics Emporium - Shop",
+          "url": "https://shop.com/m/e4w7dparn9",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Suggested searches Plant-based protein powders Vegan leather handbags Bedroom decor Waterproof jackets Hoodies Learn more about how we use your data to personalize your experience and ads. Recommendations are for informational purposes only. Shop all Audio Accessories Computer Accessories Mobile Accessories Gaming Electronics Smart Home Devices Power & Charging Cameras & Imaging Office Electronics Automotive Electron"
+        }
+      ]
+    },
+    {
+      "asin": "B0092L64M6",
+      "product_name": "View Travel Yoga Mat on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Home Fitness Gear: 3 Picks Compared Honestly",
+          "url": "https://www.honesttrove.com/2026/11/best-home-fitness-gear-3-picks-compared.html",
+          "published": "2026-11-15T07:45:57.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "madtasting.com",
+          "title": "11 Best Travel-Friendly Yoga Mats for 2026 - Mad Tasting",
+          "url": "https://madtasting.com/vetted/best-travel-friendly-yoga-mats",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "View on Amazon → Gaiam Essentials 1/4\" Readaeer Foldable Yoga Mat wit Rocalt Foldable Cork Yoga Mat WeiLa Foldable Yoga Mat Manduka eKO SuperLite Yoga Mat Roam & Wrap Travel Yoga Mat Pa Avoalre Yoga Mat Foldable HAPBEAR Foldable Yoga Mat Readaeer Double Color Yoga Mat HAPBEAR Foldable Yoga Mat with Manduka eKO SuperLite Travel Y ## Complete the kit Gaiam Yoga Block - Supportive Latex-Free EVA Foam, 2 Pack Add to your"
+        },
+        {
+          "domain": "byretreat.com",
+          "title": "11 Best Travel Yoga Mat Premium Lightweight Options for 2026",
+          "url": "https://byretreat.com/vetted/best-travel-yoga-mat-premium-lightweight",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Start your free Prime trial →Free trial for eligible customers · Cancel anytime Manduka PRO Travel Yoga Mat See on Amazon → Manduka PRO Yoga Mat View on Amazon → Roam & Wrap Travel Yoga Mat Pa View on Amazon → Gaiam Dry-Grip Yoga Mat View on Amazon → Gaiam Yoga Mat Classic Print View on Amazon → Manduka PRO Travel Yoga Mat Roam & Wrap Travel Yoga Mat Pa Gaiam Dry-Grip Yoga Mat HAPBEAR Foldable Yoga Mat Manduka GRP Ad"
+        },
+        {
+          "domain": "www.yoga-sequencing.com",
+          "title": "Best Travel Yoga Mats for Teachers (2026)",
+          "url": "https://www.yoga-sequencing.com/blog/best-travel-yoga-mats-for-yoga-teachers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Travel Yoga Mats for Yoga Teachers (2026) Travel yoga mats folded compact on an airport bench, ready for carry-on > As an Amazon Associate, FLOW may earn from qualifying purchases. Links below use our tracking tag — no cost to you, and it funds reviews like this one. A travel mat is a different product from a studio mat. You're not optimizing for 10-year longevity or studio-floor cushion. You're optimizing for"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "TOP 5 Best Travel Yoga Mats 2026",
+          "url": "https://www.youtube.com/watch?v=qdPYpqXHMo0",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# TOP 5 Best Travel Yoga Mats 2026 🛒 5. Amazon: Related Keyword: best travel yoga mat,foldable yoga mat,lightweight yoga mat,eco-friendly yoga mat,travel-friendly yoga mat,portable yoga mat,yoga mat for travel,compact yoga mat,tear-resistant yoga mat,Manduka eKO SuperLite,Gaiam folding yoga mat,best yoga mat for hot yoga,best hot yoga mat,best non slip yoga mat,best cheap yoga mat,best yoga mat brands,best yoga mat f"
+        },
+        {
+          "domain": "solsalute.com",
+          "title": "The 6 Best Travel Yoga Mats 2026: A Traveling Yoga Teacher's Favorites",
+          "url": "https://solsalute.com/blog/guide-to-choosing-the-best-travel-yoga-mat",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Best Travel Yoga Mats [Updated 2026] ## My Favorite Travel Yoga Mats [2026 Edition] ### 2. Manduka EKO superlite Travel Mat #### Manduka Eko Superlite at a Glance * Weight: 1.1 kg (2.2 lbs) * Thickness: 1.5 mm * Dimensions: 71″ x 24″ * Material: Orange Peel Top Surface for traction, non-Amazon tree rubber #### ✅ Pros * Grippy texture offers stability in poses like Warrior 2 * Dependable brand reputation * Easy "
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
