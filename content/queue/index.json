@@ -127,59 +127,6 @@
       "stock_check_max_age_seconds": 86400
     },
     {
-      "slug": "review-dr-dennis-gross-vitamin-c-lactic-dewy-de-3cda69f0836a",
-      "title": "Does Moisturizer Format and Skincare-routine Compatibility Matter in Dr. Dennis Gross Vitamin C",
-      "meta_description": "Explore the Dr. Dennis Gross Vitamin C Lactic Dewy Deep Cream (2 oz) format and skincare routine compatibility to make an informed buying decision.",
-      "template": "review",
-      "niche": "beauty & skincare",
-      "keyword": "Dr. Dennis Gross Vitamin C Lactic Dewy Deep Cream (2 oz)",
-      "labels": [
-        "Reviews",
-        "Beauty & Skincare"
-      ],
-      "source": "ai:gemini",
-      "provider": "gemini",
-      "words": 584,
-      "selection_policy_version": 1,
-      "selection_priority": 100,
-      "items": [
-        {
-          "name": "Dr. Dennis Gross Vitamin C Lactic Dewy Deep Cream (2 oz)",
-          "asin": "B0B5FQ3VYK",
-          "asin_verified": true,
-          "verified_product_title": "Dr Dennis Gross Vitamin C Lactic Dewy Deep Cream - Ultra-rich - For Dewier & Visibly Firmer, Lifted Skin - All Skin Types - 2 oz",
-          "parent_asin": "B0HPNFDNGJ",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1797431866,
-          "stock_source": "creators_api",
-          "price_usd": null,
-          "price_checked_at": 0,
-          "price_source": "",
-          "commission_rate_percent": 10.0,
-          "selection_override": true,
-          "strict_asin": true,
-          "manual_verified": true,
-          "selection_priority": 100,
-          "search_term": "Dr. Dennis Gross Vitamin C Lactic Dewy Deep Cream (2 oz)",
-          "url": "https://www.amazon.com/dp/B0B5FQ3VYK?tag=hotr0e-20"
-        }
-      ],
-      "html_file": "review-dr-dennis-gross-vitamin-c-lactic-dewy-de-3cda69f0836a.html",
-      "layout_version": 4,
-      "draft": false,
-      "product_links_verified": true,
-      "editorial_review_required": false,
-      "review_required": false,
-      "hero_image": {
-        "rights": "StockCake CC0",
-        "license": "CC0-1.0",
-        "added_at": "2026-12-14T17:31:22Z"
-      },
-      "product_review_required": false,
-      "products_audited_at": 1797431880,
-      "stock_check_max_age_seconds": 86400
-    },
-    {
       "slug": "review-drip-irrigation-kit-46846b19bbd3",
       "title": "Before You Buy Drip Irrigation Kit for Beginners: Read This",
       "meta_description": "Learn what the 100FT Drip Irrigation Kit offers beginners, including features, setup steps, maintenance tips, and who will benefit most before purchasing.",
@@ -4233,6 +4180,71 @@
       "product_review_required": false,
       "products_audited_at": 1797431880,
       "stock_check_max_age_seconds": 86400
+    },
+    {
+      "slug": "review-sunday-riley-superstars-kit-2-0-f523ce122dbb",
+      "title": "Before You Buy Sunday Riley Superstars Kit 2 0 for Buyers Comparing Facial Serums: Read This",
+      "meta_description": "Find out if the Sunday Riley Superstars Kit 2 0 serum set fits your facial serum comparison needs, its format, compatibility and what to verify before buying.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "Sunday Riley Superstars Kit 2 0",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare",
+        "Beauty & Skincare · Sunday Riley"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 771,
+      "selection_policy_version": 2,
+      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+      "cluster_id": "beauty-skincare-sunday-riley",
+      "cluster_name": "beauty & skincare | Beauty & Skincare · Sunday Riley",
+      "cluster_label": "Beauty & Skincare · Sunday Riley",
+      "cluster_terms": [
+        "Sunday Riley",
+        "2 0",
+        "Sunday Riley Superstars Kit 2 0"
+      ],
+      "target_queries": [],
+      "cluster_role": "individual-product-review",
+      "search_intent": "commercial-investigation",
+      "research_sources": [],
+      "research_note_count": 0,
+      "faq_count": 4,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Sunday Riley Superstars Kit 2 0",
+          "asin": "B08D7GZTWF",
+          "asin_verified": true,
+          "verified_product_title": "Sunday Riley Superstars Kit 2 0",
+          "parent_asin": "B08D7GZTWF",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 0.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Sunday Riley Superstars Kit 2 0",
+          "url": "https://www.amazon.com/dp/B08D7GZTWF?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-sunday-riley-superstars-kit-2-0-f523ce122dbb.html",
+      "layout_version": 4,
+      "affiliate_link_required": true,
+      "affiliate_link_minimum": 1,
+      "affiliate_link_count": 1,
+      "affiliate_link_status": "LINK_PRESENT",
+      "draft": false,
+      "product_links_verified": false,
+      "editorial_review_required": false,
+      "review_required": true
     },
     {
       "slug": "review-sunday-riley-tidal-hydration-plumping-df12c0b4a25a",
