@@ -30,7 +30,7 @@
       "verified_product_title": "ghd Chronos Professional HD Motion-Responsive Styler",
       "parent_asin": "B0FNN685XG",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797377341,
+      "stock_checked_at": 1797431872,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -56,6 +56,6 @@
     "added_at": "2026-12-14T17:32:58Z"
   },
   "product_review_required": false,
-  "products_audited_at": 1797377359,
+  "products_audited_at": 1797431880,
   "stock_check_max_age_seconds": 86400
 }

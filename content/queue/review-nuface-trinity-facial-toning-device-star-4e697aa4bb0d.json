@@ -22,7 +22,7 @@
       "verified_product_title": "NuFACE Trinity Facial Toning Device (Starter Kit)",
       "parent_asin": "B09BGHVQQP",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797377333,
+      "stock_checked_at": 1797431865,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -48,6 +48,6 @@
     "added_at": "2026-12-14T17:34:57Z"
   },
   "product_review_required": false,
-  "products_audited_at": 1797377359,
+  "products_audited_at": 1797431880,
   "stock_check_max_age_seconds": 86400
 }

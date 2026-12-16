@@ -27,10 +27,10 @@
       "name": "Sunday Riley Genes Lactic Treatment",
       "asin": "B0037LRZHA",
       "asin_verified": true,
-      "verified_product_title": "Sunday Riley Genes Lactic Treatment",
+      "verified_product_title": "Sunday Riley Good Genes All-in-One Lactic Acid Treatment Face Serum 1.0oz",
       "parent_asin": "B08MDCMBVP",
-      "availability_type": "OUT_OF_STOCK",
-      "stock_checked_at": 1797377325,
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797431856,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -47,15 +47,15 @@
   "html_file": "review-sunday-riley-genes-lactic-treatment-cf0723d233f6.html",
   "layout_version": 4,
   "draft": false,
-  "product_links_verified": false,
+  "product_links_verified": true,
   "editorial_review_required": false,
-  "review_required": true,
+  "review_required": false,
   "hero_image": {
     "rights": "StockCake CC0",
     "license": "CC0-1.0",
     "added_at": "2026-12-14T17:37:01Z"
   },
-  "product_review_required": true,
-  "products_audited_at": 1797377359,
+  "product_review_required": false,
+  "products_audited_at": 1797431880,
   "stock_check_max_age_seconds": 86400
 }
