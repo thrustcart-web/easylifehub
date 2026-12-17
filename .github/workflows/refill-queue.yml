@@ -77,7 +77,12 @@ jobs:
           APIFY_SPEND_ENABLED: ${{ inputs.allow_paid_lookup && vars.APIFY_SPEND_ENABLED == 'true' && 'true' || 'false' }}
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then
-            COUNT="6"
+            COUNT="$(sed -n 's/^COUNT=//p' .github/dispatch/manual-products-once.txt | tail -n 1 | tr -d '[:space:]')"
+            COUNT="${COUNT:-6}"
+            case "$COUNT" in
+              ''|*[!0-9]*) COUNT="6" ;;
+            esac
+            if [ "$COUNT" -gt 21 ]; then COUNT="21"; fi
             MODE="auto"
             FOCUS="manual_products"
           else
@@ -91,7 +96,14 @@ jobs:
             export SERPAPI_SPEND_ENABLED=false
             export APIFY_SPEND_ENABLED=false
             export CREATORS_API_ENABLED=false
-            python3 main.py --count "$COUNT" --mode "$MODE" --focus manual_products --no-seed --verbose
+            REMAINING="$COUNT"
+            while [ "$REMAINING" -gt 0 ]; do
+              BATCH="$REMAINING"
+              if [ "$BATCH" -gt 6 ]; then BATCH="6"; fi
+              echo "Generating manual product batch: $BATCH articles ($REMAINING remaining)."
+              python3 main.py --count "$BATCH" --mode "$MODE" --focus manual_products --no-seed --verbose
+              REMAINING=$((REMAINING - BATCH))
+            done
           elif [ "$FOCUS" = "monitor_arm" ]; then
             # The run-level approval still applies; each provider also checks its own spend variable.
             python3 main.py --count "$COUNT" --mode "$MODE" --focus "$FOCUS" --no-seed --verbose
