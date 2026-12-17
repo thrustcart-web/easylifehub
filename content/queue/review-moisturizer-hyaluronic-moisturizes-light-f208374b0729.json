@@ -35,10 +35,10 @@
       "asin": "B00C8FVXQA",
       "asin_verified": true,
       "verified_product_title": "Moisturizer Hyaluronic Moisturizes Lightweight Sensitive",
-      "parent_asin": "B00C8FVXQA",
-      "availability_type": "UNKNOWN",
-      "stock_checked_at": 0,
-      "stock_source": "pending_audit",
+      "parent_asin": "B0DMP9525R",
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1797502061,
+      "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
       "price_source": "",
@@ -58,7 +58,10 @@
   "affiliate_link_count": 1,
   "affiliate_link_status": "LINK_PRESENT",
   "draft": false,
-  "product_links_verified": false,
+  "product_links_verified": true,
   "editorial_review_required": false,
-  "review_required": true
+  "review_required": false,
+  "product_review_required": false,
+  "products_audited_at": 1797502083,
+  "stock_check_max_age_seconds": 86400
 }

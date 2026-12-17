@@ -30,7 +30,7 @@
       "verified_product_title": "ghd Helios Professional Hair Dryer",
       "parent_asin": "B096TKNRMD",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797431862,
+      "stock_checked_at": 1797502066,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -56,6 +56,6 @@
     "added_at": "2026-12-14T17:33:06Z"
   },
   "product_review_required": false,
-  "products_audited_at": 1797431880,
+  "products_audited_at": 1797502083,
   "stock_check_max_age_seconds": 86400
 }

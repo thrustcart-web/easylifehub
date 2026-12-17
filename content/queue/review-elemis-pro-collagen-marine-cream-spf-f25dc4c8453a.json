@@ -38,7 +38,7 @@
       "verified_product_title": "ELEMIS Pro-Collagen Marine Cream SPF 30, Anti-Wrinkle Moisturizer, 50 ml | Lightweight anti-wrinkle daily facial moisturizer & sunscreen for face. Firms and hydrates all skin types.",
       "parent_asin": "B0CGLWFJPL",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797431860,
+      "stock_checked_at": 1797502065,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -63,6 +63,6 @@
   "editorial_review_required": false,
   "review_required": false,
   "product_review_required": false,
-  "products_audited_at": 1797431880,
+  "products_audited_at": 1797502083,
   "stock_check_max_age_seconds": 86400
 }
