@@ -1,0 +1,78 @@
+{
+  "slug": "review-tata-harper-rejuvenating-serum-30ml-2ba84ff2f891",
+  "title": "Tata Harper Rejuvenating Serum 30ml for Buyers Comparing Facial Moisturizers: Which Specs Actua",
+  "meta_description": "Compare Tata Harper Rejuvenating Serum 30ml features, ingredients, and skincare routine compatibility to determine if it fits your facial moisturizer needs.",
+  "template": "review",
+  "niche": "beauty & skincare",
+  "keyword": "Tata Harper Rejuvenating Serum 30ml",
+  "labels": [
+    "Reviews",
+    "Beauty & Skincare",
+    "Beauty & Skincare · Tata Harper Rejuvenating Serum 30Ml"
+  ],
+  "source": "ai:gemini",
+  "provider": "gemini",
+  "words": 778,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "beauty-skincare-tata-harper-rejuvenating-serum-30ml",
+  "cluster_name": "beauty & skincare | Beauty & Skincare · Tata Harper Rejuvenating Serum 30Ml",
+  "cluster_label": "Beauty & Skincare · Tata Harper Rejuvenating Serum 30Ml",
+  "cluster_terms": [
+    "Tata Harper Rejuvenating Serum 30ml"
+  ],
+  "target_queries": [],
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [
+    {
+      "matched_product": "Tata Harper Rejuvenating Serum 30ml",
+      "source_title": "Tata Harper Rejuvenating Serum 30ml | Cult Beauty",
+      "source_domain": "www.cultbeauty.co.uk",
+      "source_url": "https://www.cultbeauty.co.uk/p/tata-harper-rejuvenating-serum-30ml/13350035?rctxt=default",
+      "source_type": "independent-reference"
+    },
+    {
+      "matched_product": "Tata Harper Rejuvenating Serum 30ml",
+      "source_title": "Tata Harper - Rejuvenating Serum 30ml | Citrine Natural Beauty Bar",
+      "source_domain": "citrinenaturalskin.com",
+      "source_url": "https://citrinenaturalskin.com/products/tata-harper-rejuvenating-serum-30",
+      "source_type": "independent-reference"
+    }
+  ],
+  "research_note_count": 2,
+  "faq_count": 4,
+  "selection_priority": 100,
+  "items": [
+    {
+      "name": "Tata Harper Rejuvenating Serum 30ml",
+      "asin": "B00D8ZR0IY",
+      "asin_verified": true,
+      "verified_product_title": "Tata Harper Rejuvenating Serum 30ml",
+      "parent_asin": "B00D8ZR0IY",
+      "availability_type": "UNKNOWN",
+      "stock_checked_at": 0,
+      "stock_source": "pending_audit",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 100,
+      "search_term": "Tata Harper Rejuvenating Serum 30ml",
+      "url": "https://www.amazon.com/dp/B00D8ZR0IY?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-tata-harper-rejuvenating-serum-30ml-2ba84ff2f891.html",
+  "layout_version": 4,
+  "affiliate_link_required": true,
+  "affiliate_link_minimum": 1,
+  "affiliate_link_count": 1,
+  "affiliate_link_status": "LINK_PRESENT",
+  "draft": false,
+  "product_links_verified": false,
+  "editorial_review_required": false,
+  "review_required": true
+}

@@ -1655,6 +1655,24 @@
       "ts": "2026-12-16T18:23:51Z",
       "source": "ai:groq",
       "words": 771
+    },
+    {
+      "slug": "review-tata-harper-rejuvenating-serum-30ml-2ba84ff2f891",
+      "title": "Tata Harper Rejuvenating Serum 30ml for Buyers Comparing Facial Moisturizers: Which Specs Actua",
+      "template": "review",
+      "keyword": "Tata Harper Rejuvenating Serum 30ml",
+      "ts": "2026-12-17T06:27:37Z",
+      "source": "ai:gemini",
+      "words": 778
+    },
+    {
+      "slug": "review-moisturizer-hyaluronic-moisturizes-light-f208374b0729",
+      "title": "Moisturizer Hyaluronic Moisturizes Lightweight Sensitive: The Questions Worth Asking First",
+      "template": "review",
+      "keyword": "Moisturizer Hyaluronic Moisturizes Lightweight Sensitive",
+      "ts": "2026-12-17T06:30:51Z",
+      "source": "ai:groq",
+      "words": 917
     }
   ],
   "published": [],
@@ -1842,7 +1860,9 @@
     "review-elemis-pro-collagen-marine-cream-spf-f25dc4c8453a",
     "review-tata-harper-resurfacing-nontoxic-glow-gi-c70e2ce19f2c",
     "review-estee-lauder-multi-protection-anti-oxida-fa1392a40f34",
-    "review-sunday-riley-superstars-kit-2-0-f523ce122dbb"
+    "review-sunday-riley-superstars-kit-2-0-f523ce122dbb",
+    "review-tata-harper-rejuvenating-serum-30ml-2ba84ff2f891",
+    "review-moisturizer-hyaluronic-moisturizes-light-f208374b0729"
   ],
   "keywords_used": {
     "Electronics": "2026-11-04",
@@ -2430,7 +2450,9 @@
     "ELEMIS Pro Collagen Marine Cream SPF": "2026-12-16",
     "Tata Harper Resurfacing Nontoxic Glow Giving": "2026-12-16",
     "Estee Lauder Multi Protection Anti Oxidant Combination": "2026-12-16",
-    "Sunday Riley Superstars Kit 2 0": "2026-12-16"
+    "Sunday Riley Superstars Kit 2 0": "2026-12-16",
+    "Tata Harper Rejuvenating Serum 30ml": "2026-12-17",
+    "Moisturizer Hyaluronic Moisturizes Lightweight Sensitive": "2026-12-17"
   },
   "titles_used": [
     "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
@@ -3164,7 +3186,27 @@
     "Best {F}{AUD}: {N} Options We Would Actually Buy",
     "{N} {F} Options Worth Your Money (and the Ones to Skip)",
     "{A} or {B}? The Honest Comparison",
-    "Choosing {A} {P} for {AUD}: Trade-Offs Included"
+    "Choosing {A} {P} for {AUD}: Trade-Offs Included",
+    "{P} for {AUD}: Which Specs Actually Change Anything",
+    "{P} Review: What I Would Check Before Buying",
+    "{P}: The Questions Worth Asking First",
+    "{P} for {AUD}: An Honest Buying Guide",
+    "{P}: Judging {FEAT} Against Real Use",
+    "{N} {F} Tested Against the Same Checklist",
+    "Best {F}{AUD}: {N} Picks, Ranked by What Matters",
+    "The {N} {F} Worth Your Money (and {N2} to Avoid)",
+    "Which {F}{AUD} Is Right for You? {N} Compared",
+    "{A} vs {B}: Deciding Between Two Good Options",
+    "Choosing {A} {P} for {AUD}: Trade-Offs Included",
+    "{P} Buying Guide: The Details Listings Leave Out",
+    "{A} vs {B}: Which One Should You Actually Buy?",
+    "{P} for {AUD}: Five Things Listings Skip",
+    "Before You Buy {A} {P} for {AUD}: Read This",
+    "{N} {F}{AUD}: Honest Comparisons, No Sponsored Picks",
+    "{A} {P} Review: What I Would Check Before Buying",
+    "{P} for {AUD}: Which Specs Actually Change Anything",
+    "{F} Buying Guide: {N} Picks Ranked by Real Criteria",
+    "Choosing Between {A} and {B}: A Practical Comparison"
   ],
   "last_publish_ts": null,
   "failures": {
@@ -3173,7 +3215,7 @@
     "last_error": null
   },
   "counters": {
-    "total_generated": 184,
+    "total_generated": 186,
     "total_published": 0
   },
   "blogger_titles": [

@@ -127,118 +127,6 @@
       "stock_check_max_age_seconds": 86400
     },
     {
-      "slug": "review-drip-irrigation-kit-46846b19bbd3",
-      "title": "Before You Buy Drip Irrigation Kit for Beginners: Read This",
-      "meta_description": "Learn what the 100FT Drip Irrigation Kit offers beginners, including features, setup steps, maintenance tips, and who will benefit most before purchasing.",
-      "template": "review",
-      "niche": "garden",
-      "keyword": "drip irrigation kit for beginners",
-      "labels": [
-        "Reviews",
-        "Garden"
-      ],
-      "source": "ai:groq",
-      "provider": "groq",
-      "words": 693,
-      "items": [
-        {
-          "name": "Drip Irrigation Kit",
-          "asin": "B0FBWDWK4R",
-          "asin_verified": true,
-          "verified_product_title": "VIVOSUN Automatic Drip Irrigation Kit, Smart Watering System | 16 Drip Emitters, 4mm Fast Flow, App-Controlled A10 GrowHub, Quiet 15W Pump, Anti-Siphon & Filtered for Indoor Plants",
-          "parent_asin": "B0C73L8RYM",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1797431874,
-          "search_term": "drip irrigation kit for beginners",
-          "url": "https://www.amazon.com/dp/B0FBWDWK4R?tag=hotr0e-20",
-          "stock_source": "creators_api"
-        }
-      ],
-      "html_file": "review-drip-irrigation-kit-46846b19bbd3.html",
-      "layout_version": 4,
-      "draft": false,
-      "product_links_verified": true,
-      "editorial_review_required": false,
-      "review_required": false,
-      "product_review_required": false,
-      "products_audited_at": 1797431880,
-      "stock_check_max_age_seconds": 86400,
-      "hero_image": {
-        "rights": "StockCake CC0",
-        "license": "CC0-1.0",
-        "added_at": "2026-12-14T17:31:23Z"
-      }
-    },
-    {
-      "slug": "review-drybar-the-double-shot-blow-dryer-brush-97dac496b53c",
-      "title": "Drybar The Double Shot Blow-Dryer Brush with Oval Blow-dryer Brush Format and Styling Workflow ",
-      "meta_description": "Discover how Drybar The Double Shot Blow‑Dryer Brush’s oval shape and ionic tech add volume, shine, and reduce frizz for all hair types and checks before buying.",
-      "template": "review",
-      "niche": "hair styling",
-      "keyword": "Drybar The Double Shot Blow-Dryer Brush",
-      "labels": [
-        "Reviews",
-        "Hair Styling"
-      ],
-      "source": "ai:groq",
-      "provider": "groq",
-      "words": 805,
-      "selection_policy_version": 2,
-      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
-      "cluster_id": "hair-styling-brush",
-      "cluster_name": "hair styling | brush",
-      "cluster_role": "individual-product-review",
-      "search_intent": "commercial-investigation",
-      "research_sources": [
-        {
-          "matched_product": "Drybar The Double Shot Blow-Dryer Brush",
-          "source_title": "The Double Shot Blow-Dryer Brush - Drybar | Sephora",
-          "source_domain": "www.sephora.com",
-          "source_url": "https://www.sephora.com/product/drybar-the-double-shot-blow-dryer-brush-P453282",
-          "source_type": "independent-reference"
-        }
-      ],
-      "research_note_count": 1,
-      "faq_count": 4,
-      "selection_priority": 100,
-      "items": [
-        {
-          "name": "Drybar The Double Shot Blow-Dryer Brush",
-          "asin": "B08XV5MF92",
-          "asin_verified": true,
-          "verified_product_title": "Drybar The Double Shot Blow-Dryer Brush",
-          "parent_asin": "B0DWNBZ1K1",
-          "availability_type": "IN_STOCK",
-          "stock_checked_at": 1797431865,
-          "stock_source": "creators_api",
-          "price_usd": null,
-          "price_checked_at": 0,
-          "price_source": "",
-          "commission_rate_percent": 10.0,
-          "selection_override": true,
-          "strict_asin": true,
-          "manual_verified": true,
-          "selection_priority": 100,
-          "search_term": "Drybar The Double Shot Blow-Dryer Brush",
-          "url": "https://www.amazon.com/dp/B08XV5MF92?tag=hotr0e-20"
-        }
-      ],
-      "html_file": "review-drybar-the-double-shot-blow-dryer-brush-97dac496b53c.html",
-      "layout_version": 4,
-      "draft": false,
-      "product_links_verified": true,
-      "editorial_review_required": false,
-      "review_required": false,
-      "hero_image": {
-        "rights": "StockCake CC0",
-        "license": "CC0-1.0",
-        "added_at": "2026-12-14T17:31:24Z"
-      },
-      "product_review_required": false,
-      "products_audited_at": 1797431880,
-      "stock_check_max_age_seconds": 86400
-    },
-    {
       "slug": "review-drybar-the-single-shot-round-blow-dryer-6c474dc2fa76",
       "title": "Before You Buy Drybar The Single Shot Round Blow-Dryer Brush for Buyers Comparing Round Blow-dr",
       "meta_description": "Review the Drybar The Single Shot Round Blow-Dryer Brush. Learn about its 2.25-inch size, temperature settings, and ideal hair length for styling waves.",
@@ -1817,6 +1705,70 @@
         "license": "CC0-1.0",
         "added_at": "2026-12-14T17:34:10Z"
       }
+    },
+    {
+      "slug": "review-moisturizer-hyaluronic-moisturizes-light-f208374b0729",
+      "title": "Moisturizer Hyaluronic Moisturizes Lightweight Sensitive: The Questions Worth Asking First",
+      "meta_description": "Explore whether the Moisturizer Hyaluronic Moisturizes Lightweight Sensitive lives up to its claims, what to verify, and who it suits before you buy.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "Moisturizer Hyaluronic Moisturizes Lightweight Sensitive",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare",
+        "Beauty & Skincare · Sensitive"
+      ],
+      "source": "ai:groq",
+      "provider": "groq",
+      "words": 917,
+      "selection_policy_version": 2,
+      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+      "cluster_id": "beauty-skincare-sensitive",
+      "cluster_name": "beauty & skincare | Beauty & Skincare · Sensitive",
+      "cluster_label": "Beauty & Skincare · Sensitive",
+      "cluster_terms": [
+        "sensitive",
+        "Moisturizer Hyaluronic Moisturizes Lightweight Sensitive"
+      ],
+      "target_queries": [],
+      "cluster_role": "individual-product-review",
+      "search_intent": "commercial-investigation",
+      "research_sources": [],
+      "research_note_count": 0,
+      "faq_count": 5,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Moisturizer Hyaluronic Moisturizes Lightweight Sensitive",
+          "asin": "B00C8FVXQA",
+          "asin_verified": true,
+          "verified_product_title": "Moisturizer Hyaluronic Moisturizes Lightweight Sensitive",
+          "parent_asin": "B00C8FVXQA",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 0.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Moisturizer Hyaluronic Moisturizes Lightweight Sensitive",
+          "url": "https://www.amazon.com/dp/B00C8FVXQA?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-moisturizer-hyaluronic-moisturizes-light-f208374b0729.html",
+      "layout_version": 4,
+      "affiliate_link_required": true,
+      "affiliate_link_minimum": 1,
+      "affiliate_link_count": 1,
+      "affiliate_link_status": "LINK_PRESENT",
+      "draft": false,
+      "product_links_verified": false,
+      "editorial_review_required": false,
+      "review_required": true
     },
     {
       "slug": "review-moka-pot-2973dd7ad9a9",
@@ -4688,6 +4640,84 @@
       "product_review_required": false,
       "products_audited_at": 1797431880,
       "stock_check_max_age_seconds": 86400
+    },
+    {
+      "slug": "review-tata-harper-rejuvenating-serum-30ml-2ba84ff2f891",
+      "title": "Tata Harper Rejuvenating Serum 30ml for Buyers Comparing Facial Moisturizers: Which Specs Actua",
+      "meta_description": "Compare Tata Harper Rejuvenating Serum 30ml features, ingredients, and skincare routine compatibility to determine if it fits your facial moisturizer needs.",
+      "template": "review",
+      "niche": "beauty & skincare",
+      "keyword": "Tata Harper Rejuvenating Serum 30ml",
+      "labels": [
+        "Reviews",
+        "Beauty & Skincare",
+        "Beauty & Skincare · Tata Harper Rejuvenating Serum 30Ml"
+      ],
+      "source": "ai:gemini",
+      "provider": "gemini",
+      "words": 778,
+      "selection_policy_version": 2,
+      "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+      "cluster_id": "beauty-skincare-tata-harper-rejuvenating-serum-30ml",
+      "cluster_name": "beauty & skincare | Beauty & Skincare · Tata Harper Rejuvenating Serum 30Ml",
+      "cluster_label": "Beauty & Skincare · Tata Harper Rejuvenating Serum 30Ml",
+      "cluster_terms": [
+        "Tata Harper Rejuvenating Serum 30ml"
+      ],
+      "target_queries": [],
+      "cluster_role": "individual-product-review",
+      "search_intent": "commercial-investigation",
+      "research_sources": [
+        {
+          "matched_product": "Tata Harper Rejuvenating Serum 30ml",
+          "source_title": "Tata Harper Rejuvenating Serum 30ml | Cult Beauty",
+          "source_domain": "www.cultbeauty.co.uk",
+          "source_url": "https://www.cultbeauty.co.uk/p/tata-harper-rejuvenating-serum-30ml/13350035?rctxt=default",
+          "source_type": "independent-reference"
+        },
+        {
+          "matched_product": "Tata Harper Rejuvenating Serum 30ml",
+          "source_title": "Tata Harper - Rejuvenating Serum 30ml | Citrine Natural Beauty Bar",
+          "source_domain": "citrinenaturalskin.com",
+          "source_url": "https://citrinenaturalskin.com/products/tata-harper-rejuvenating-serum-30",
+          "source_type": "independent-reference"
+        }
+      ],
+      "research_note_count": 2,
+      "faq_count": 4,
+      "selection_priority": 100,
+      "items": [
+        {
+          "name": "Tata Harper Rejuvenating Serum 30ml",
+          "asin": "B00D8ZR0IY",
+          "asin_verified": true,
+          "verified_product_title": "Tata Harper Rejuvenating Serum 30ml",
+          "parent_asin": "B00D8ZR0IY",
+          "availability_type": "UNKNOWN",
+          "stock_checked_at": 0,
+          "stock_source": "pending_audit",
+          "price_usd": null,
+          "price_checked_at": 0,
+          "price_source": "",
+          "commission_rate_percent": 0.0,
+          "selection_override": true,
+          "strict_asin": true,
+          "manual_verified": true,
+          "selection_priority": 100,
+          "search_term": "Tata Harper Rejuvenating Serum 30ml",
+          "url": "https://www.amazon.com/dp/B00D8ZR0IY?tag=hotr0e-20"
+        }
+      ],
+      "html_file": "review-tata-harper-rejuvenating-serum-30ml-2ba84ff2f891.html",
+      "layout_version": 4,
+      "affiliate_link_required": true,
+      "affiliate_link_minimum": 1,
+      "affiliate_link_count": 1,
+      "affiliate_link_status": "LINK_PRESENT",
+      "draft": false,
+      "product_links_verified": false,
+      "editorial_review_required": false,
+      "review_required": true
     },
     {
       "slug": "review-tata-harper-resurfacing-nontoxic-glow-gi-c70e2ce19f2c",
