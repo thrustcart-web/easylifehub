@@ -1,3 +1,6 @@
-One-shot request: generate up to 6 articles exclusively from data/products.csv entries marked manual_verified=true. Do not publish to Blogger.
-
-Priority batch requested 2026-12-04: use the newly added and title-resolved manual ASINs first; preserve every exact ASIN; skip unresolved title placeholders; no Blogger publishing.
+One-shot request: generate a manual-products-only batch from data/products.csv.
+COUNT=21
+Use only entries marked manual_verified=true and strict_asin=true. Preserve each exact user-supplied ASIN; do not substitute during drafting and do not fall through to keyword products.
+Generate in sequential batches of at most 6 to respect the per-run manual catalogue limit.
+One supplied ASIN (B07JVD78TT) is already reserved in the queued Espresso Machine vs Pour Over Coffee Maker comparison; do not create a duplicate article for that ASIN.
+Do not publish directly to Blogger. Leave new product links pending until the daily Amazon stock audit confirms the exact ASIN and current availability.
