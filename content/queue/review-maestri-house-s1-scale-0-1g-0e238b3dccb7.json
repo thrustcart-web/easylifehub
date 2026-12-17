@@ -1,0 +1,63 @@
+{
+  "slug": "review-maestri-house-s1-scale-0-1g-0e238b3dccb7",
+  "title": "Maestri House S1 Scale 0.1g Explained: What You Are Really Paying For",
+  "meta_description": "Evaluate the Maestri House S1 Scale 0.1g for coffee dosing. Discover its 0.1g precision benefits, workflow fit, and key setup checks before buying.",
+  "template": "review",
+  "niche": "coffee & espresso",
+  "keyword": "Maestri House S1 Scale 0.1g",
+  "labels": [
+    "Reviews",
+    "Coffee & Espresso",
+    "Coffee & Espresso · Maestri House S1 Scale 0.1G"
+  ],
+  "source": "ai:gemini",
+  "provider": "gemini",
+  "words": 738,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "coffee-espresso-maestri-house-s1-scale-0-1g",
+  "cluster_name": "coffee & espresso | Coffee & Espresso · Maestri House S1 Scale 0.1G",
+  "cluster_label": "Coffee & Espresso · Maestri House S1 Scale 0.1G",
+  "cluster_terms": [
+    "Maestri House S1 Scale 0.1g"
+  ],
+  "target_queries": [],
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [],
+  "research_note_count": 0,
+  "faq_count": 4,
+  "selection_priority": 300,
+  "items": [
+    {
+      "name": "Maestri House S1 Scale 0.1g",
+      "asin": "B0CBK9QHLY",
+      "asin_verified": true,
+      "verified_product_title": "Maestri House S1 Scale 0.1g",
+      "parent_asin": "B0CBK9QHLY",
+      "availability_type": "UNKNOWN",
+      "stock_checked_at": 0,
+      "stock_source": "pending_audit",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 300,
+      "search_term": "Maestri House S1 Scale 0.1g",
+      "url": "https://www.amazon.com/dp/B0CBK9QHLY?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-maestri-house-s1-scale-0-1g-0e238b3dccb7.html",
+  "layout_version": 4,
+  "affiliate_link_required": true,
+  "affiliate_link_minimum": 1,
+  "affiliate_link_count": 1,
+  "affiliate_link_status": "LINK_PRESENT",
+  "draft": false,
+  "product_links_verified": false,
+  "editorial_review_required": false,
+  "review_required": true
+}

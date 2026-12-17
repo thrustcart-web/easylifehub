@@ -1,0 +1,92 @@
+{
+  "slug": "review-kingrinder-k6-79e2fbb8336c",
+  "title": "KINGrinder K6 for Buyers Comparing Hand Grinders for Espresso and Brewed Coffee: An Honest Buyi",
+  "meta_description": "Explore the KINGrinder K6 hand grinder’s stainless‑steel build, adjustable burrs, and compact design, and learn key checks before buying for espresso or brewed coffee.",
+  "template": "review",
+  "niche": "coffee & espresso",
+  "keyword": "KINGrinder K6",
+  "labels": [
+    "Reviews",
+    "Coffee & Espresso",
+    "Coffee & Espresso · Kingrinder K6"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 639,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "coffee-espresso-kingrinder-k6",
+  "cluster_name": "coffee & espresso | Coffee & Espresso · Kingrinder K6",
+  "cluster_label": "Coffee & Espresso · Kingrinder K6",
+  "cluster_terms": [
+    "kingrinder k6"
+  ],
+  "target_queries": [],
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [
+    {
+      "matched_product": "KINGrinder K6",
+      "source_title": "User manual KINGrinder K6 (English - 4 pages)",
+      "source_domain": "www.manua.ls",
+      "source_url": "https://www.manua.ls/kingrinder/k6/manual",
+      "source_type": "potential-official-or-support-source"
+    },
+    {
+      "matched_product": "KINGrinder K6",
+      "source_title": "KINGrinder K6 manual (English - 4 pages)",
+      "source_domain": "www.manual.nz",
+      "source_url": "https://www.manual.nz/kingrinder/k6/manual",
+      "source_type": "potential-official-or-support-source"
+    },
+    {
+      "matched_product": "KINGrinder K6",
+      "source_title": "KINGRINDER K6 MANUAL Pdf Download | ManualsLib",
+      "source_domain": "www.manualslib.com",
+      "source_url": "https://www.manualslib.com/manual/3457832/Kingrinder-K6.html",
+      "source_type": "potential-official-or-support-source"
+    },
+    {
+      "matched_product": "KINGrinder K6",
+      "source_title": "KINGrinder K6-EN",
+      "source_domain": "uploads.strikinglycdn.com",
+      "source_url": "https://uploads.strikinglycdn.com/files/ee29f87e-528d-40eb-9e1d-3ac54583a9dd/KINGrinder+K6-EN.pdf",
+      "source_type": "independent-reference"
+    }
+  ],
+  "research_note_count": 4,
+  "faq_count": 4,
+  "selection_priority": 300,
+  "items": [
+    {
+      "name": "KINGrinder K6",
+      "asin": "B0GKFDZ725",
+      "asin_verified": true,
+      "verified_product_title": "KINGrinder K6",
+      "parent_asin": "B0GKFDZ725",
+      "availability_type": "UNKNOWN",
+      "stock_checked_at": 0,
+      "stock_source": "pending_audit",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 300,
+      "search_term": "KINGrinder K6",
+      "url": "https://www.amazon.com/dp/B0GKFDZ725?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-kingrinder-k6-79e2fbb8336c.html",
+  "layout_version": 4,
+  "affiliate_link_required": true,
+  "affiliate_link_minimum": 1,
+  "affiliate_link_count": 1,
+  "affiliate_link_status": "LINK_PRESENT",
+  "draft": false,
+  "product_links_verified": false,
+  "editorial_review_required": false,
+  "review_required": true
+}
