@@ -1,0 +1,1173 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2026-12-17",
+  "created_at": "2026-12-17T10:06:29.390429+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 103,
+  "unique_products_found": 77,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 0,
+  "external_out_of_stock_signals": 0,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B00BAGTNAQ",
+      "product_name": "View Pet Hair Remover on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Lint Remover vs Pet Hair Remover: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/lint-remover-vs-pet-hair-remover.html",
+          "published": "2026-11-21T03:24:09.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "ChomChom Roller Pet Hair Remover – Original Size Reusable Lint Roller for Cat & Dog Hair on Furniture, Couch, Carpet, Car, Rugs & Bedding – Portable, Eco-Friendly (White)",
+          "url": "https://camelcamelcamel.com/product/B00BAGTNAQ",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "ID: 18020321 UPC: 641517551892 EAN: 0641517551892 PRODUCT GROUP: Pet Products CATEGORY: Hair Removal Mitts & Rollers MANUFACTURER: ChomChom Roller MODEL: 2323445 View all sizes / colors ### Amazon Price History This is our record of Amazon price changes for ChomChom Roller Pet Hair Remover – Original Size Reusable Lint Roller for Cat & Dog Hair on Furniture, Couch, Carpet, Car, Rugs & Bedding – Portable, Eco-Friendly"
+        },
+        {
+          "domain": "uk.camelcamelcamel.com",
+          "title": "ChomChom Roller Pet Hair Remover – Original Size Reusable Lint Roller for Cat & Dog Hair on Furniture, Couch, Carpet, Car, Rugs & Bedding – Portable, Eco-Friendly (White) | Amazon price tracker / tracking, Amazon price history charts, Amazo",
+          "url": "https://uk.camelcamelcamel.com/product/B00BAGTNAQ",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: ChomChom Roller Pet Hair Remover – Original Size Reusable Lint Roller for Cat & Dog Hair on Furniture, Couch, Carpet, Car, Rugs & Bedding – Portable, Eco-Friendly (White) | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts | camelcamelcamel.com ChomChom Roller Pet Hair Remover – Original Size Reusable Lint Roller for Cat & Dog Hair on Furniture, Couch,"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Chom Chom Roller Pet Hair Remover: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/chom-chom-roller-pet-hair-remover",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Selling Chom Chom Roller Pet Hair Remover: Top 10 Ranked by Real Sales 2026"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Pet Hair Scraper: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/pet-hair-scraper",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Selling Pet Hair Scraper: See Top Product Rankings by Sales Volume & Market Trends Based on monthly sales analytics, our Shoppers' Top Picks highlights that ASIN B00BAGTNAQ currently leads the pet hair scraper market with 20K monthly sales, followed closely by B0FD9MGDKV with 10K monthly sales and B0FWBBRCLJ with 9K monthly sales. Meanwhile, ASIN B074CHX3HH stands out as the fastest-growing product, achieving "
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Pet Hair Remover Roller: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/pet-hair-remover-roller",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Selling Pet Hair Remover Roller: See Top Product Rankings by Sales Volume & Market Trends Based on monthly sales analytics, our Shoppers' Top Picks highlights that ASIN B07R5S96P2 currently leads the pet hair remover roller market with 50K monthly sales, followed closely by B0B7CQKP5Z with 40K monthly sales and B00BAGTNAQ with 20K monthly sales. By tracking competitor sales performance and shifts in market dem"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Pet Hair Remover 2026 - Effortless Cleanup for Pet Owners",
+          "url": "https://www.youtube.com/watch?v=NkmfUh1RLhw",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Pet Hair Remover 2026 - Effortless Cleanup for Pet Owners #pethairremover #bestpethairremover2026 #amazonfinds Looking for the best pet hair remover in 2026? In this video, we compare top-rated pet hair remover picks available on Amazon so you can quickly check the features, value, customer reviews, and current deals before buying. [...] ⭐ #4 ChomChom Roller Pet Hair Remover ✔ Check current price and ava"
+        }
+      ]
+    },
+    {
+      "asin": "B00CPKH9Y8",
+      "product_name": "Before You Buy Dr. Dennis Gross Alpha Beta Extra Strength Daily Peel (60 Treatments): The Hones",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Before You Buy Dr. Dennis Gross Alpha Beta Extra Strength Daily Peel (60 Treatments): The Hones",
+          "url": "https://www.honesttrove.com/2026/12/before-you-buy-dr-dennis-gross-alpha.html",
+          "published": "2026-12-02T09:22:53.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.ebay.com",
+          "title": "Dr. Dennis Gross Skincare Alpha Beta Extra Strength Daily Peel | 60 Treatments 827138740161| eBay",
+          "url": "https://www.ebay.com/itm/306549541762",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Skincare Alpha Beta Extra Strength Daily Peel / 60 Treatments ## Item specifics New: A brand-new, unused, unopened, undamaged item in its original packaging (where packaging is applicable). Packaging should be the same as what is found in a retail store, unless the item is handmade or was packaged by the manufacturer in non-retail packaging, such as an unprinted box or plastic bag. See the seller's"
+        },
+        {
+          "domain": "www.fragrancenet.com",
+          "title": "Dr Dennis Gross Alpha Beta Extra Strength Daily Peel | Free US Shipping | FragranceNet.com",
+          "url": "https://www.fragrancenet.com/skincare/dr.-dennis-gross/dr-dennis-gross/alpha-beta-extra-strength-daily-peel",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Dr Dennis Gross ## Alpha Beta Extra Strength Daily Peel 60 Treatments Pay in 4 interest-free payments of $37.75 with oror ... Sign up and purchase to earn755 reward pointsⓘ product description - A more powerful version of Alpha Beta Daily Face Peel - Offers higher concentrations of Alpha Beta® Acids - Contains new anti-aging boosters to give a stronger peel without irritation or recovery time - Eliminates fine line"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Dr. Dennis Gross Extra Strength Alpha Beta Peel Pad Applications - 60 Sheets for sale online | eBay",
+          "url": "https://www.ebay.com/p/1520639209",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Picture 1 of 4 Stock photo Stock photo Dr Dennis Gross MD Skincare Alpha Beta Peels 10 Packs EXP 2026!! - Picture 1 of 4 Dr Dennis Gross MD Skincare Alpha Beta Peels 10 Packs EXP 2026!! - Picture 2 of 4 Dr Dennis Gross MD Skincare Alpha Beta Peels 10 Packs EXP 2026!! - Picture 3 of 4 Dr Dennis Gross MD Skincare Alpha Beta Peels 10 Packs EXP 2026!! - Picture 4 of 4 Stock photo Stock photo Picture 1 of 4 Picture 2 of"
+        },
+        {
+          "domain": "cultbeauty.co.uk",
+          "title": "Dr Dennis Gross Skincare Alpha Beta Extra Strength Daily Peel (Pack of 60) | Cult Beauty",
+          "url": "https://cultbeauty.co.uk/p/dr-dennis-gross-skincare-alpha-beta-extra-strength-daily-peel-pack-of-60/11422035?rctxt=default",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr Dennis Gross Skincare Alpha Beta Extra Strength Daily Peel (Pack of 60) Developed for anyone who’s sampled other anti-ageing treatments without success, or whose complexion is looking uneven, scarred or lack-lustre – these revolutionary pads are rich in five alpha- and beta-hydroxy acids (glycolic, lactic, malic, citric and salicylic) to dissolve the skin’s dulling ‘stratum corneum’ (the oldest, thinnest, top-la"
+        },
+        {
+          "domain": "ontrendbeauty.com.au",
+          "title": "Dr Dennis Gross Alpha Beta Peel Extra Strength Daily Peel 60 Packettes – On Trend Beauty",
+          "url": "https://ontrendbeauty.com.au/products/dr-dennis-gross-alpha-beta-peel-extra-strength-daily-peel-60-packettes",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr Dennis Gross Alpha Beta Peel Extra Strength Daily Peel 60 Packettes Couldn't load pickup availability The Alpha Beta Extra Strength Daily Peel is specially formulated for combination, balanced or oily skin. This easy 2-step peel is designed to minimise the appearance of uneven skin tone and texture. Softens the appearance of fine lines, the look of wrinkles and enlarged pores. Cleans away dead skin, excess oil a"
+        }
+      ]
+    },
+    {
+      "asin": "B00GSFSFF8",
+      "product_name": "View Cutting Mat on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Crafts & Hobbies for Electronics Hobbies: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-crafts-hobbies-for-electronics.html",
+          "published": "2026-11-23T03:25:52.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.ebay.com",
+          "title": "25+ Cutting Mat for sale | Updated Dec 2026",
+          "url": "https://www.ebay.com/b/Cutting-Mat/46282/bn_2695855",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Cutting Mat ### NIP, 8 Flexible Plastic Chopping Cutting Boards Mats 12\" x15\" Dishwasher Safe Brand New • Cooking ConceptsUS $24.95Free shipping - US $15.00$6.36 shipping - US $16.50Free shipping - Free shipping - 3 watchingUS $10.59Free shipping - Only 1 left! ### Flexible Plastic Cutting Boards for Kitchen Set of 3, Color Coded Cutting Mat... Brand New • UnbrandedUS $20.46Was: US $25.57or Best OfferFree shipping "
+        },
+        {
+          "domain": "www.sewingpath.com",
+          "title": "anezus 12inch — researched review · SewingPath",
+          "url": "https://www.sewingpath.com/gear/cutting-mats/anezus-self-healing-sewing-mat",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# anezus 12inch x 18inch Self Healing Sewing Mat ## Others in Cutting Mats Price and availability last pulled October 9, 2026and refreshed on a cycle; Amazon's live listing is the source of truth. Seehow we score gear."
+        },
+        {
+          "domain": "blazing-needles.com",
+          "title": "Best Self Healing Cutting Mats: 7 for Sewing and Crafts",
+          "url": "https://blazing-needles.com/best-self-healing-cutting-mats",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Our verdict ## Top Picks Self-healing cutting mats differ more than the name suggests: some are for rotary cutters only, some take a craft knife, and published thickness runs from 1.5 mm to 1/8 inch. Here are seven, from a small budget mat to a 35 x 70 inch set, all in stock on Amazon when we checked on 15 November 2026. Finder [...] # Detailed Reviews ## OLFA RM-MG 24×36, Best Overall - Thinner than some brands, per"
+        }
+      ]
+    },
+    {
+      "asin": "B00JDI2ER2",
+      "product_name": "View Derma Roller on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Personal Care Shortlist: 3 Options, Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/personal-care-shortlist-3-options-trade.html",
+          "published": "2026-11-21T23:23:33.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "shopping.yahoo.com",
+          "title": "The Sdara Skincare Derma Roller is on sale at Amazon",
+          "url": "https://shopping.yahoo.com/beauty/article/sdara-derma-roller-sale-160739930.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Skip to main content - Home - Mail - NewsHas submenu. Press right arrow to enter the submenu, up and down to navigate between items, left arrow or escape to close it. - News - US - Politics - World - Tech - Science - Originals - 2026 Elections - Newsletters - FinanceHas submenu. Press right arrow to enter the submenu, up and down to navigate between items, left arrow or escape to close it. [...] - Sports - Fantasy Fo"
+        },
+        {
+          "domain": "athomeipl.com",
+          "title": "Derma Roller: 7 Ultimate Steps For Amazing Skin In 2026",
+          "url": "https://athomeipl.com/product-review/derma-roller-review-2025",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Derma Roller: 7 Ultimate Steps For Amazing Skin In 2026 * gadgets beacongadgets beacon * Beauty Tech * Overall Rating Rated 3 out of 5 * Quality Rated 3 out of 5 * Value for Money Rated 3 out of 5 * Ease of Use Rated 3 out of 5 * Features Rated 3 out of 5 4.3/5Overall Score Read MoreCheck Price on Amazon [...] Upgrade your skincare routine with the Sdara Skincare Derma Roller Microneedling Roller for Face, a durabl"
+        },
+        {
+          "domain": "beautymag.com",
+          "title": "The 10 Best Dermarollers for Your Skin in 2026 - Beauty Mag",
+          "url": "https://beautymag.com/best-dermarollers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The 10 Best Dermarollers for Your Skin in 2026 ## What to Consider When Buying a Dermaroller ### Add-Ons Dermarollers can come with all kinds of extras, from a basic storage case or disinfection basin to instruction manuals, e-books, and skincare. We’ll let you know what kind of extras each dermaroller comes with, although it’s not a major focus of our reviews. Now that you know what to look out for, let’s get into"
+        },
+        {
+          "domain": "www.hchsonline.org",
+          "title": "9 Best Derma Rollers for Skincare (October 2026): Expert Reviews",
+          "url": "https://www.hchsonline.org/best-derma-rollers-for-skincare",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 9 Best Derma Rollers for Skincare (October 2026): Expert Reviews ## Top 3 Derma Rollers for Skincare in 2026 ### ROSELYNBOUTIQUE Derma Roller Check Price TOP RATED Koi Beauty 540 Microneedle Roller ### Koi Beauty 540 Microneedle Roller ★★★★★★★★★★4.6 * 540 titanium needles * Frosted grip * Matte black design * No bending needles * Beginner friendly Check Price As an Amazon Associate we earn from qualifying purchases"
+        },
+        {
+          "domain": "bestreviews.com",
+          "title": "5 Best Microneedle Derma Rollers - Feb. 2026 - BestReviews",
+          "url": "https://bestreviews.com/beauty-and-personal-care/skin-care/best-microneedle-derma-rollers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Microneedle Derma Rollers Derma Roller Best for Beginners This convenient derma roller helps exfoliate dead skin cells and uncover brighter-looking skin. Check Price at Amazon View at Amazon YaFex 6 in 1 Derma Roller Kit Multipurpose Application A versatile derma roller with 5 attachment heads for use on the face and body. Check Price at Amazon View at Amazon Koi Beauty Professional Derma Roller Quality Materi"
+        },
+        {
+          "domain": "www.thirstybear.com",
+          "title": "8 Best Derma Rollers (September 2026) Tested and Compared",
+          "url": "https://www.thirstybear.com/best-derma-rollers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 8 Best Derma Rollers (September 2026) Tested and Compared ## Best Derma Rollers in 2026: Quick Overview We earn from qualifying purchases. CERTAIN CONTENT THAT APPEARS ON THIS SITE COMES FROM AMAZON. THIS CONTENT IS PROVIDED 'AS IS' AND IS SUBJECT TO CHANGE OR REMOVAL AT ANY TIME. ## 1. Sdara Skincare Derma Roller — Best All-Round Beginner Pick BEST BUY Sdara Skincare Derma Roller Microneedling Roller for Face – In"
+        }
+      ]
+    },
+    {
+      "asin": "B00OW16ZR0",
+      "product_name": "View Blender on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Blender vs Personal Blender: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/blender-vs-personal-blender-deciding.html",
+          "published": "2026-11-13T03:42:40.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "toksickmagazine.com",
+          "title": "15 Best Blenders for Smoothies in 2026 You’ll Love - Toksick Magazine",
+          "url": "https://toksickmagazine.com/vetted/best-blenders-for-smoothies",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 15 Best Blenders for Smoothies in 2026 You’ll Love ## Key Takeaways B00OW16ZR0 #### Amazon Product B00OW16ZR0 AmazonView Latest Price As an affiliate, we earn on qualifying purchases. [...] ## Our Best Blender Picks #### Amazon Product B00OW16ZR0 As an affiliate, we earn on qualifying purchases. BLACK+DECKER Countertop Blender with Glass Jar Sangcon 1000W Portable Blender with Cups and Caps Ninja BN701 Professional"
+        },
+        {
+          "domain": "kayakcambria.com",
+          "title": "10 Best Amazon Black Friday Sale Blender Deals (November 2026 Sale)",
+          "url": "https://kayakcambria.com/best-amazon-black-friday-sale-blender-deals-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 10 Best Amazon Black Friday Sale Blender Deals (November 2026 Sale) ## Our 3 Favorite Blenders in 2026 ### Hamilton Beach Quiet Blender - Best for: Early riser drink makers - Power source: ac - 2 container count - 6 x 6.25 x 15.75 in dimensions Check Price on Amazon PREMIUM PICK ### Aeitto Blender - Best for: Large soup and nut cooks - Power source: AC - 6.9 x 7.7 x 16.53 in dimensions - Power: 1800 W Check Price o"
+        },
+        {
+          "domain": "www.foodnetwork.com",
+          "title": "6 Best Blenders 2026 Reviewed | Food Network",
+          "url": "https://www.foodnetwork.com/how-to/packages/shopping/product-reviews/best-blenders",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# 6 Best Blenders of 2026, Tested and Reviewed ## Our Top Blender Picks - Vitamix E310 Explorian Blender $299 at Amazon - Ninja Professional Blender $80 at Amazon - Ninja Compact Kitchen System $180 at Amazon - Breville 3X Bluicer $300 at Amazon - Beast Blender $165 at Crate & Barrel - BlendJet 2 $39 at Amazon [...] ## How We Tested The wide mouth makes adding ingredients easy, and it’s also easier to remove thick it"
+        },
+        {
+          "domain": "www.facebook.com",
+          "title": "HousePicks on Facebook: \"Best Blenders in 2026 | Vitamix E310 vs Ninja Professional BL610 🛒 Shop the Blenders: 1. Vitamix E31…\"",
+          "url": "https://www.facebook.com/TheHousePicks/posts/best-blenders-in-2026-vitamix-e310-vs-ninja-professional-bl610-shop-the-blenders/122133974355475006",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Affiliate Disclosure: As an Amazon Associate, I earn from qualifying purchases. I did not personally test or use these products. Disclaimer: This post is for informational purposes only. Product details, prices, availability, and specifications may change. Always verify the latest information directly with the manufacturer or seller before purchasing."
+        },
+        {
+          "domain": "cookstovepicks.com",
+          "title": "Best Blender Usd (2026) - Cook Stove Picks",
+          "url": "https://cookstovepicks.com/best-blender-usd",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Blender Usd (2026) As an Amazon Associate, we earn from qualifying purchases. This means if you click on a link and buy a product, we may receive a small commission at no extra cost to you. This helps support our site and allows us to continue providing helpful content. [...] | | | | | | | | | |---|---|---|---|---|---|---|---| | Lilogi Portable Blender, 500ML Blenders for Smoothies with LED Display | 12-Blade "
+        },
+        {
+          "domain": "ukshortlists.co.uk",
+          "title": "Best Blenders for Smoothies in the UK (2026) | UK Shortlists",
+          "url": "https://ukshortlists.co.uk/shortlists/best-blenders-for-smoothies-uk-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Blenders for Smoothies in the UK (2026) ## Compare all four options ### Vitamix Explorian E310 Blender with 1.4L Container Trade-off:A larger countertop jug can be disproportionate for a simple one-person drink routine. Pick 4 - Best specialist or alternative ### Breville Blend Active Pro View Amazon results At a glance:UK buyers comparing blenders Trade-off:Feature set should be matched to your actual use cas"
+        }
+      ]
+    },
+    {
+      "asin": "B01H2NVSG2",
+      "product_name": "View Under Bed Storage on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Under Bed Storage or Storage Bins? The Honest Comparison",
+          "url": "https://www.honesttrove.com/2026/11/under-bed-storage-or-storage-bins.html",
+          "published": "2026-11-16T07:46:03.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "homedecorworldfx.com",
+          "title": "Top 10 Under-Bed Storage Solutions on Amazon (2026)",
+          "url": "https://homedecorworldfx.com/top-under-bed-storage-amazon",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Under-bed storage is one of the smartest, cheapest, and easiest ways to reclaim square footage in a bedroom, dorm room, apartment, or tiny house. Instead of letting that space collect dust bunnies, you can turn it into a fully functional storage zone for shoes, seasonal clothing, extra bedding, books, or even holiday decorations. [...] # 1. Clear Plastic Under-Bed Storage Bins with Wheels Best for: Shoes, folded clot"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Under Bed Storage Solutions for Black Friday 2026",
+          "url": "https://www.youtube.com/watch?v=9sf4LOyhcWo",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Under Bed Storage Solutions for Black Friday 2026 ✅ #5 Budding Joy 80L 2 Pack Adjustable Under Bed Storage with Wheels ✔ Check current price and availability ✔ Compare features, reviews, and value ✔ See if it fits your needs and budget ⭐ #4 Tsinglax 66L 2-Pack ✔ Check current price and availability ✔ Compare features, reviews, and value ✔ See if it fits your needs and budget [...] 🥉 #3 Sterilite Wheeled Latch"
+        },
+        {
+          "domain": "cleverhomestorage.com",
+          "title": "Best Under-Bed Storage Containers with Wheels in 2026",
+          "url": "https://cleverhomestorage.com/best-under-bed-storage-containers-with-wheels",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Best Under-Bed Storage Containers with Wheels in 2026 Many products described online as \"wheeled under-bed storage\" are ordinary latch boxes, fabric bags without casters, or tall totes that do not fit under a standard frame. The safest buying method is to verify three things for the exact model: wheels are included, the assembled exterior height fits your clearance, and the seller is offering the count you exp"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Under Bed Storage Containers 2026 - Maximize Your Space Efficiently",
+          "url": "https://www.youtube.com/watch?v=V6yBjGbs3Ls",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Under Bed Storage Containers 2026 - Maximize Your Space Efficiently ## Top Deal Radar ### Description Avoid wasting money on the wrong product Use the links to check current pricing, reviews, and availability ⚠️ Prices, coupons, and stock can change quickly, so check the links for the latest availability before you decide. 🎁 AMAZON GIFT CARD GIVEAWAY To enter: ✅ Subscribe to the channel ✅ Comment which p"
+        },
+        {
+          "domain": "knowyourbest.com",
+          "title": "12 Best Under-Bed Storage Bins",
+          "url": "https://knowyourbest.com/best-under-bed-storage-bins",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: 12 Best Under-Bed Storage Bins Searching for the best under bed storage bins? The top pick for overall value is the **Rubbermaid 68 Quart Storage Boxes**, thanks to their durable design and easy-glide wheels. For those prioritizing versatility, the **Yecaye Under Bed Storage with Wheels** offers mobility and ample space, while the **ZOBER 4-Pack Storage Bags** excel for soft, flexible storage needs. Readers of"
+        }
+      ]
+    },
+    {
+      "asin": "B01MYXBH5T",
+      "product_name": "5 Garden Tools for Watering, Pruning, and Moving Supplies",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "5 Garden Tools for Watering, Pruning, and Moving Supplies",
+          "url": "https://www.honesttrove.com/2026/11/5-garden-tools-for-watering-pruning-and.html",
+          "published": "2026-11-06T23:46:24.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.agricultural-tool.com",
+          "title": "Top 10 Garden Tools Manufacturers in China: 2026 pick - Linkwin",
+          "url": "https://www.agricultural-tool.com/best-garden-tools-manufacturers-in-china",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Gardepot is the garden brand of Hebei Sinotools Industrial and presents itself as a China garden tools supplier and exporter with more than 20 years in the business. Its catalogue is one of the widest in this list, organized into 16 categories that run from digging tools and pruning tools to watering systems, cordless hedge trimmers, plant supports and garden protection items such as gloves, kneelers and rain boots. "
+        },
+        {
+          "domain": "bestagentyiwu.com",
+          "title": "Top 10 Garden Supplies Manufacturers in the World 2026 - Union Chance",
+          "url": "https://bestagentyiwu.com/top-garden-supplies-manufacturers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 10 Garden Supplies Manufacturers in the World 2026 ## Quick Comparison Table | Company | Headquarters | Founded | Main Products | | --- | --- | --- | --- | | Bosch | Gerlingen, Germany | 1886 | Cordless lawn mowers, hedge trimmers, high-pressure washers | | Einhell | Landau an der Isar, Germany | 1964 | Power X-Change cordless garden tools, lawn mowers, pumps | | FELCO | Les Geneveys-sur-Coffrane, Switzerland |"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Gardening Tools 2026!",
+          "url": "https://www.youtube.com/watch?v=FKyt_S5_dQU",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Gardening Tools 2026! ## Channel: TooManyAccessories ### Transcript [2:30] to what can often feel like chaotic yard work. Organized tools create smoother routines. When everything you need fits neatly into one bag, tending plants feels less overwhelming and more like a peaceful ritual that restores both your garden and your mood. [2:44] The third one on our list is Fiskars Bypass Pruning Shears. A single"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "20 Gardening Tools on Amazon Every Gardener Must Have in 2026",
+          "url": "https://www.youtube.com/watch?v=67YuW3JyeQw",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 20 Gardening Tools on Amazon Every Gardener Must Have in 2026 Discover high-quality hand tools, garden gloves, watering systems, and more that combine practicality with comfort. Watch as we explore their features, durability, and smart design choices to help you choose the perfect set for your garden. Don’t miss out on tools that turn your gardening chores into a relaxing and productive hobby. Check out the full li"
+        },
+        {
+          "domain": "www.360iresearch.com",
+          "title": "Household Garden Tools Market 2026 | 360iResearch",
+          "url": "https://www.360iresearch.com/library/intelligence/household-garden-tools",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Household Garden Tools: Market Scope and Value Chain Household garden tools are consumer products used to maintain gardens and outdoor spaces around homes. The category spans hand tools for digging, cultivating, cutting, pruning, and clearing; powered equipment for lawn, hedge, and general garden maintenance; and related watering products, batteries, accessories, and replacement parts. Some ranges overlap with prof"
+        },
+        {
+          "domain": "www.bobvila.com",
+          "title": "The Best Gardening Tools of 2026- Picks by Our Editors",
+          "url": "https://www.bobvila.com/reviews/best-gardening-tools-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Best Gardening Tools to Grow and Maintain a Beautiful Yard—Pruners, Shovels, Rakes, and More ## In This Article - The Gardener's Friend Ratchet Pruning Shears - Tudoccy 30-Piece Stainless Steel Garden Tools Set - Bully Tools 14-Gauge Round Point Shovel - Roamwild Multi-Digger Garden Spade - Bully Tools 16-Inch Bow Rake With Fiberglass Handle - Tabor Tools Digging Fork - Mecheer 3-Piece Garden Tool Set - Black+D"
+        },
+        {
+          "domain": "www.exportersindia.com",
+          "title": "Retailer of Garden Watering Tools from Bangalore, Karnataka by Kasb Agro Solutions",
+          "url": "https://www.exportersindia.com/kasb-agro-solutions/garden-watering-tools.htm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Kasb Agro Solutions Aavalahalli, Bangalore, Karnataka. GST : **29AAHFK4373P1ZK** Verified Write a Review. 1. Horticulture & Gardening Tools 5 Products available. 2. Power Saws 3 Products available. * Turbocut & Super Turbo Cut Professional Pruning Saws. 3. Electric Cutting Tools 2 Products available. 4. Blades 1 Products available. 5. Garden Tools 1 Products available. 6. Professional Hand Tools 1 Products availabl"
+        },
+        {
+          "domain": "dtoplist.com",
+          "title": "10 Best Gardening Tools in 2026 – DTOPLIST",
+          "url": "http://dtoplist.com/10-best-gardening-tools",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 10 Best Gardening Tools in 2026 ## Relaxed Gardener 15 Garden Hose Nozzle Sprayer Relaxed Gardener 15 Garden Hose Nozzle SprayerGet it now on Amazon.com The Relaxed Gardener 15 Garden Hose Nozzle Sprayer is the best choice for gardeners who need a versatile and easy-to-use watering solution. It features 8 adjustable spray patterns and a thumb-operated on/off switch, providing comfort and control. The lightweight al"
+        }
+      ]
+    },
+    {
+      "asin": "B073BFF65P",
+      "product_name": "View Acrylic Paint Set on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Crafts & Hobbies: 3 Candidates Judged on the Same Criteria",
+          "url": "https://www.honesttrove.com/2026/11/crafts-hobbies-3-candidates-judged-on.html",
+          "published": "2026-11-24T03:24:13.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "BEST Acrylic Paint Set on Amazon?",
+          "url": "https://www.youtube.com/watch?v=_ID-799ivA8",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# BEST Acrylic Paint Set on Amazon? Buy on Amazon 👉🏻 (affiliate) ... Watch Full Video: Are you hunting for the best acrylic paint set with canvas and brushes? I’ve got just the one for you today, and I can't wait to show it off. This set not only comes packed with vibrant acrylic paint tubes, but it also includes essentials like canvases and brushes, making it a perfect choice for anyone passionate about creating art"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Testing A Huge $40 Acrylic Paint Set - Amazon",
+          "url": "https://www.youtube.com/watch?v=-QgfQy9rCFI",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Testing A Huge $40 Acrylic Paint Set - Amazon Get This Set Here Get My Paints Here www.gundampros.shop Get My Airbrush Here Get My Airbrush Here Follow me on Instagram barbatos_rex65 On Reddit u/Barbatos-Rex Email triggerfish65@gmail.com Logo Opener by Free Music | / fm_freemusic​​. . Music promoted by Creative Commons Attribution 3.0 Unported License #amazon #airbrush #warhammer40k [...] - Author: Barbatos Rex - C"
+        },
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Acrylic Paint Set Paints for Painting Muticolors | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts | camelcamelcamel.com",
+          "url": "https://camelcamelcamel.com/product/B0H9YB8Q6M",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "40 Pcs Acrylic Paint Set, 24 Colors 2oz/60ml with Brushes, Knives & Palette (B0CG2VXP96) Amazon Price History, Amazon Price Tracking 40 Pcs Classic & Metallic & Pastel Acrylic Paint Set with 12 Brushes, 2 Knives & Palette, 24 Colors (2oz/60ml) - for Adults, Kids, Artists & Beginners - Arts and Crafts Painting Kit (B0FH1K2PK3) Amazon Price History, Amazon Price Tracking [...] - camelcamelcamel - Sign Up - Sign In - Po"
+        }
+      ]
+    },
+    {
+      "asin": "B07CT6C6CR",
+      "product_name": "Choosing Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl oz): Six Things That",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Choosing Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl oz): Six Things That",
+          "url": "https://www.honesttrove.com/2026/12/choosing-dr-dennis-gross-drx-blemish.html",
+          "published": "2026-12-03T01:25:13.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.awin1.com",
+          "title": "Dr Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl. oz.) | Dermstore",
+          "url": "https://www.awin1.com/cread.php?awinmid=29069&awinaffid=1506666&campaign=&clickref=&ued=https%3A%2F%2Fwww.dermstore.com%2Fdr-dennis-gross-skincare-drx-blemish-solutions-acne-eliminating-gel-1-fl.-oz%2F12667343.html&platform=pl",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Title: Dr Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl. oz.) | Dermstore Free 2-Day Shipping when you spend $100+ with code SHIP. Dr Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl. ## A lightweight acne gel treatment that targets blemishes and prevents future breakouts. Or 4 interest free payments of $10.50 with. Free delivery is available on all orders over $50. Please see our **shipp"
+        },
+        {
+          "domain": "www.skinmedix.com",
+          "title": "Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel | SkinmedixSkinmedix",
+          "url": "https://www.skinmedix.com/dr-dennis-gross-drx-blemish-solutions-acne-eliminating-gel",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Free Shipping in the USA. Home | Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel. # Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel. Join the waitlist to be emailed when this product becomes available. Dr. Dennis Gross Skincare introduces the DRx Blemish Solutions™ Acne Eliminating Gel, an all-encompassing acne treatment enriched with potent ingredients such as 2% salicylic acid, AHAs, niacina"
+        },
+        {
+          "domain": "fsastore.com",
+          "title": "FSA Eligible Dr Dennis Gross DRx Blemish Solutions™ Acne Eliminating Gel, 1 oz. | FSA Store",
+          "url": "https://fsastore.com/dr-dennis-gross-drx-blemish-solutions-acne-eliminating-gel-1-oz./40323.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: FSA Eligible Dr Dennis Gross DRx Blemish Solutions™ Acne Eliminating Gel, 1 oz. | FSA Store"
+        },
+        {
+          "domain": "hsastore.com",
+          "title": "HSA Eligible Dr Dennis Gross DRx Blemish Solutions™ Acne Eliminating Gel, 1 oz. | HSA Eligible",
+          "url": "https://hsastore.com/dr-dennis-gross-drx-blemish-solutions-acne-eliminating-gel-1-oz./40323.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Set your goals in motion with exclusive savings on therapy, weight loss & more, all online | **Get Started**. 3. Dr Dennis Gross DRx Blemish Solutions™ Acne Eliminating Gel, 1 oz. # Dr Dennis Gross DRx Blemish Solutions™ Acne Eliminating Gel, 1 oz. Shop more Dr Dennis Gross. Dr Dennis Gross DRx Blemish Solutions™ Acne Eliminating Gel, 1 oz. This lightweight gel contains two-percent salicylic acid, niacinamide, and mo"
+        },
+        {
+          "domain": "www.dermstore.com",
+          "title": "Dr Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl. oz.) | Dermstore",
+          "url": "https://www.dermstore.com/p/dr-dennis-gross-skincare-drx-blemish-solutions-acne-eliminating-gel-1-fl.-oz/12667343",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Dr Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl. oz.) | Dermstore This product is the best when it comes to pimples. As soon as I get one, I put this on and it’s gone the next day. And a must to have in your toiletries. Dr. Dennis Gross Skincare's DRx Blemish Solutions™ Acne Eliminating Gel is an all over acne treatment powered by 2% salicylic acid, AHAs, niacinamide and monk's pepper to comba"
+        },
+        {
+          "domain": "bigelowchemists.com",
+          "title": "DRx Blemish Solutions Acne Eliminating Gel – C.O. Bigelow",
+          "url": "https://bigelowchemists.com/products/drx-blemish-solutions-acne-eliminating-gel-1-oz",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# DRx Blemish Solutions Acne Eliminating Gel Description This complexion clearing formula contains 2% salicylic acid that penetrates deep within pores to dissolve acne causing debris and helps to prevent future breakouts. Monk’s pepper and niacinamide reduce visible oiliness, while niacinamide also refines pores and diminishes the appearance of post acne marks. Green tea and aloe vera soothe skin for a visibly cleare"
+        },
+        {
+          "domain": "www.lovelyskin.com",
+          "title": "Dr. Dennis Gross DRx Blemish Solutions™ Acne Eliminating Gel | LovelySkin",
+          "url": "https://www.lovelyskin.com/o/dr-dennis-gross-skincare-drx-blemish-solutions-acne-eliminating-gel",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Title: Dr. Dennis Gross DRx Blemish Solutions™ Acne Eliminating Gel | LovelySkin Today's Special Offer: 30% Off Cyber Week Sale + FREE $198 SkinMedica Gift Set Shop Now. This anti-acne gel uses a combination of clarifying ingredients to treat and clear skin. Salicylic acid penetrates deep into pores to loosen up clogged areas and relieve congestion. Niacinamide and monk's pepper reduce redness and blemishes, while al"
+        },
+        {
+          "domain": "incidecoder.com",
+          "title": "Dr Dennis Gross Drx Blemish Solutions™ Acne Eliminating Gel ingredients (Explained)",
+          "url": "https://incidecoder.com/products/dr-dennis-gross-drx-blemish-solutions-tm-acne-eliminating-gel",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Dr Dennis Gross Drx Blemish Solutions™ Acne Eliminating Gel # Drx Blemish Solutions™ Acne Eliminating Gel ## Ingredients overview Active Ingredients: Salicylic Acid (2.0%) Inactive Ingredients: Water/​Aqua/​Eau, Alcohol Denat, Hamamelis Virginiana (Witch Hazel) Water, PVM/​MA Decadiene Crosspolymer, Dimethyl Isosorbide, Glycerin, Polysorbate 20, Potassium Hydroxide, Carnitine, Vitex Agnus Castus Extract, Glutathione,"
+        }
+      ]
+    },
+    {
+      "asin": "B07KQP1X5T",
+      "product_name": "View Weight Lifting Gloves on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Lifting Straps vs Weight Lifting Gloves: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/lifting-straps-vs-weight-lifting-gloves.html",
+          "published": "2026-11-15T23:46:17.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.asinsight.com",
+          "title": "Workout Gloves For Men Sales Analysis: Trends, Market Share & Top Brand Rankings 2026",
+          "url": "https://www.asinsight.com/market-analysis/US/workout-gloves-for-men",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Workout Gloves For Men Market Report: Sales Volume, Market Share, Leading Brands & Market Trends ## Workout Gloves For Men Market Share & Sales Concentration on Amazon US — July 2026 The most-sold workout gloves for men listing on Amazon US in July 2026 is ASIN B07KQP1X5T (Brand: ATERCEL), which sold 7,000 units at $13.95 apiece — equal to 11.6% of every unit tracked in this report and 17% ahead of the No. 2 listin"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Wheelchair Gloves: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/wheelchair-gloves",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Selling Wheelchair Gloves: See Top Product Rankings by Sales Volume & Market Trends Based on monthly sales analytics, our Shoppers' Top Picks highlights that ASIN B07KQP1X5T currently leads the wheelchair gloves market with 8K monthly sales, followed closely by B0797N2YW1 with 7K monthly sales and B00ZO4WW7Q with 6K monthly sales. Meanwhile, ASIN B00ZO4WW7Q stands out as the fastest-growing product, achieving "
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "🔥 Top 7 WEIGHT LIFTING GLOVES of Amazon [2026] Best and Cheap ✅ Quality/Price",
+          "url": "https://www.youtube.com/watch?v=T-YSvdAyC9I",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 🔥 Top 7 WEIGHT LIFTING GLOVES of Amazon Best and Cheap ✅ Quality/Price ## Transcript Taking the number five spot, the Adderell gloves are designed for people who want protection without sacrificing flexibility. Their lightweight, breathable build helps your hands stay cooler during longer workouts, while the textured palm gives you a more secure hold on dumbbells, bars, and machines. The fingerless design keeps you"
+        },
+        {
+          "domain": "gulfnews.com",
+          "title": "Best weightlifting gloves and gym accessories on Amazon.ae 2026",
+          "url": "https://food@gulfnews.com/best-buys/BestBuys-lifestyle/best-gym-gloves-and-lifting-accessories-on-amazonae-2026-five-picks-for-stronger-training-1.500636178",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best gym gloves and lifting accessories on Amazon.ae 2026: Five picks for stronger training Gloves add palm protection and grip, straps help when your hands tire before the muscles you are training, while a belt gives you a firmer surface to brace against on heavy compound lifts. The right choice therefore depends less on how serious your gym kit looks and more on what you actually train. For a versatile starting p"
+        },
+        {
+          "domain": "fitprops.com",
+          "title": "6 Best Weightlifting Gloves in November 2026",
+          "url": "https://fitprops.com/blog/best-weightlifting-gloves",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Weightlifting Gloves to Buy in November 2026 ### HOZMOZ Ventilated Weight Lifting Gloves, Thick Padded Workout Gym Gloves with Full Palm Protection & Grip & Shock Absorption for Women & Men's Fitness Exercise Training - ULTIMATE COMFORT: 6MM CUSHIONING PAD ELIMINATES HAND STRAIN IN WORKOUTS. - SECURE GRIP: ANTI-SLIP SILICONE ENSURES CONFIDENCE DURING INTENSE EXERCISES. - DURABLE DESIGN: TEAR-RESISTANT WITH A V"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "🧤🔥 The 7 BEST BUDGET gym gloves on Amazon [2026]✅[Value for Money] weight lifting grip",
+          "url": "https://www.youtube.com/watch?v=xSU1rS0KGzk&vl=id",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 🧤🔥 The 7 BEST BUDGET gym gloves on Amazon ✅[Value for Money] weight lifting grip ## Transcript MHIL workout gloves flex to better follow the contours of your hands without shedding material or leaving stains. They can even be worn alongside a watch, adding convenience for anyone tracking workout time or performance. Use this pair for deadlifts, powerlifting, chin-ups, calisthenics, parkour, kaying, water skiing, or"
+        }
+      ]
+    },
+    {
+      "asin": "B07Q72HJ65",
+      "product_name": "View Car Sun Shade on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Which Car Accessories for Long Drives Is Right for You? 3 Compared",
+          "url": "https://www.honesttrove.com/2026/11/which-car-accessories-for-long-drives.html",
+          "published": "2026-11-17T03:44:59.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.asinsight.com",
+          "title": "Sun Shade For Car Sales Analysis: Trends, Market Share & Top Brand Rankings 2026",
+          "url": "https://www.asinsight.com/market-analysis/US/sun-shade-for-car",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Sun Shade For Car Market Share & Sales Concentration on Amazon US — July 2026 ## Sales Volume of Top ASINs for 'Sun Shade For Car' on Amazon on AmazonAutovir Windshield Sun Shade, Foldable Car Window Shades, 280T Visor Shade (ASIN B0CR6B5BVK), rank #3 by monthly sales volume for 'Sun Shade For Car' on AmazonMunchkin Brica Sun Safety Car Window Shade with Heat Alert, Helps Block UVA/UVB Rays, 2 Pack, Black (ASIN B00"
+        },
+        {
+          "domain": "autotul.com",
+          "title": "Best Tesla Model Y Retractable Sunshade Picks for 2026",
+          "url": "https://autotul.com/blog/tesla-model-y-sunshade-retractable",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Compare the best Tesla Model Y retractable sunshade options to cut cabin heat, block UV, and keep your open-sky view when you want it."
+        }
+      ]
+    },
+    {
+      "asin": "B07T5SY43L",
+      "product_name": "Dual Monitor Arm Guide: Screen Fit, Weight Capacity, Alignment, and Desk Space",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Dual Monitor Arm Guide: Screen Fit, Weight Capacity, Alignment, and Desk Space",
+          "url": "https://www.honesttrove.com/2026/11/dual-monitor-arm-guide-screen-fit.html",
+          "published": "2026-11-15T05:44:25.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "desksetuphub.com",
+          "title": "Best Monitor Arms for Home Office Setups: 5 Top Picks (2026)",
+          "url": "https://desksetuphub.com/best-monitor-arms-for-home-office-setups",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "| Pick | Best For | Monitor Size (listing) | Weight Capacity (listing) | Type | Amazon Link | |---|---|---|---|---|---| | NB North Bayou Dual (F160) | Budget dual gas-spring (17–27″) | 2× 17–27″ | 4.4–19.8 lb each | Dual arms | View on Amazon | | HUANUO Dual (B07T5SY43L) | Smooth dual adjustment (common 13–32″) | 2× 13–32″ | 4.4–19.8 lb each | Dual arms | View on Amazon | [...] # 4) HUANUO Dual Monitor Stand (B07T5SY"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "HUANUO Dual Monitor Arm Desk Mount – Fully Adjustable",
+          "url": "https://www.ebay.com/itm/326940644188",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "(ASIN B07T5SY43L). Fits most 13\"–32\" monitors (VESA 75x75 & 100x100) Condition: • Used but fully functional • All parts included. Fit Screen Size 32 in VESA"
+        },
+        {
+          "domain": "www.whiteharthotelislay.com",
+          "title": "The Definitive Dual‑Monitor Arm Buying Guide (2026) - Whitehart Hotel Islay",
+          "url": "https://www.whiteharthotelislay.com/the-definitive-dual-monitor-arm-buying-guide-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Key Takeaways - Select gas‑spring full‑motion arms for easy single‑hand height, tilt, swivel, and rotation adjustments to stack or tuck monitors. - Verify weight and VESA compatibility (common: 4.4–44 lb per arm, VESA 75×75/100×100) to ensure stable, space‑saving mounting. - Avoid heavy base designs if surface area is limited; choose clamp/grommet arms or wall mounts for maximal usable desk space. [...] # HUANUO Fl"
+        },
+        {
+          "domain": "boundbyflame.com",
+          "title": "12 Best Dual Monitor Arms for Desks (December 2026) Complete Buying Guide",
+          "url": "https://boundbyflame.com/best-dual-monitor-arms-for-desks",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 1. HUANUO FlowLift Dual Monitor Stand – Fully Adjustable Gaming Monitor Desk Mount Fits 13-32 inch monitors 4.4-19.8 lbs per arm VESA 75x75/100x100mm Dual C-clamp structure 15.75 inch height adjustment Check Price on Amazon(paid link) #### Pros - Gas spring for effortless adjustments - Top seller with 33k+ reviews - Excellent stability with dual C-clamp - Wide monitor size compatibility - Built-in cable management "
+        },
+        {
+          "domain": "huntgamingpc.com",
+          "title": "Best Budget Dual Monitor Arm in 2026: 6 Top Picks Compared",
+          "url": "https://huntgamingpc.com/best-budget-dual-monitor-arm-in-2026-6-top-picks-compared",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The best budget dual monitor arm in 2026 is the HUANUO Dual Monitor Stand, an arm with a gas spring as listed, a C-clamp and grommet mount as listed, a VESA pattern of 75 x 75mm and 100 x 100mm as listed, a weight capacity of up to 17.6 pounds per arm as listed, and a screen size range of 13 to 32 inches as listed, in a shape that suits a reader who wants one arm that holds two monitors on a desk with a clamp as list"
+        },
+        {
+          "domain": "strongmocha.com",
+          "title": "15 Best Dual Monitor Arms for Seamless Multi-Tasking in 2026",
+          "url": "https://strongmocha.com/vetted/best-monitor-arm-dual",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Key Takeaways - Compatibility with different monitor sizes and VESA patterns is crucial for future-proofing your setup. | Our Top Monitor Arm Dual Picks | | | | | | | | |---|---|---|---|---|---|---|---| | ErGear Dual Monitor Stand, Heavy Duty Adjustable Desk Mount for 2 Screens up to 32 Inches | ErGear Dual Monitor Stand, Heavy Duty Adjustable Desk Mount for 2 Screens up to 32 Inches | Best Value Dual Monitor Mount"
+        },
+        {
+          "domain": "cryptogramplatform.com",
+          "title": "14 Best Dual Monitor Arm for Office in 2026 - Cryptogram Platform",
+          "url": "https://cryptogramplatform.com/vetted/15-best-dual-monitor-arm-for-office-in-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Key Takeaways | Our Top Best Dual Monitor Arm For Office Picks | | | | | | | | |---|---|---|---|---|---|---|---| | VIVO Dual Monitor Desk Mount, Holds 2 Screens up to 30 inches and 22 lbs Each, Fully Adjustable Steel Stand with C-Clamp and Grommet, Black | VIVO Dual Monitor Desk Mount, Holds 2 Screens up to 30 inches and 22 lbs Each, Fully Adjustable Steel Stand with C-Clamp and Grommet, Black | Best Budget-Friendl"
+        },
+        {
+          "domain": "www.dognotebook.com",
+          "title": "8 Best Dual Monitor Arms (November 2026) Genuine reviews",
+          "url": "https://www.dognotebook.com/best-dual-monitor-arms",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The right dual monitor arm is one of those upgrades you do not realize you needed until you live with it. A good arm lifts both screens to natural eye level, frees up an entire desk worth of surface area, and lets you pivot one screen toward a coworker in seconds. A bad arm wobbles every time you type, dips under heavier monitors, and slowly droops over the course of a workday. [...] I also share a buying guide on we"
+        }
+      ]
+    },
+    {
+      "asin": "B07VST9VYH",
+      "product_name": "View Posture Corrector on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Health & Wellness Buying Guide: 3 Picks Ranked by Real Criteria",
+          "url": "https://www.honesttrove.com/2026/11/health-wellness-buying-guide-3-picks.html",
+          "published": "2026-11-15T03:45:17.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Posture Correctors of 2026",
+          "url": "https://www.youtube.com/watch?v=UT8UbX_W5ZE",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Posture Correctors of 2026 Top 5 Best Posture Correctors of 2026 visit our website for more details : Today's deals:- ► 1 🛒► Dr. Arthritis Posture Corrector ●Amazon: Aliexpress: 2 🛒► Upright GO 2 Smart Posture Corrector ●Amazon: Aliexpress: 3🛒 ► FlexGuard Support Adjustable Back Brace ●Amazon: 4🛒► Gaiam Restore Posture Corrector ●Amazon: 5🛒► Comfy Brace Posture Corrector ●Amazon: : ➤➤➤➤➤➤➤➤➤➤➤➤➤➤➤➤➤➤➤➤➤➤"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Posture Correctors 2026 - Improve Your Comfort at Work",
+          "url": "https://www.youtube.com/watch?v=H0QwipkwSG8&vl=es",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Posture Correctors 2026 - Improve Your Comfort at Work #posturecorrectors #bestposturecorrectors2026 #amazonfinds Looking for the best Posture Correctors in 2026? In this video, we compare top-rated Posture Correctors picks available on Amazon so you can quickly check the features, value, customer reviews, and current deals before buying. [...] ## Transcript Many people struggle with back pain and poor p"
+        }
+      ]
+    },
+    {
+      "asin": "B07WFSYBSK",
+      "product_name": "Dashboard Cover for Chevy Cavalier 1995–2005: Fit and Material Checks",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Dashboard Cover for Chevy Cavalier 1995–2005: Fit and Material Checks",
+          "url": "https://www.honesttrove.com/2026/11/dashboard-cover-for-chevy-cavalier.html",
+          "published": "2026-11-09T08:46:11.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "carkart.com",
+          "title": "Dashboard Cover Dash Cover Mat Pad Carpet Custom Fit for Chevy Chevrol\n      \n      \n      \n        –\n        Carkart",
+          "url": "https://carkart.com/products/dashboard-cover-dash-cover-mat-pad-carpet-custom-fit-for-chevy-chevrolet-cavalier-1995-2005-black-y46",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dashboard Cover Dash Cover Mat Pad Carpet Custom Fit for Chevy Chevrolet Cavalier 1995-2005 (Black) Y46 Couldn't load pickup availability Sold by Carkart, an authorized reseller. Vendor: Yiz Type: Dash Covers Sku: WBCARB07V68DRDV Available: Available UPC: 699964225903 - No EU import duties. - Ships within 3-5 business days. (USA) - Ships with 8-12 business days. (International) [...] We buy your specific car's dash"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Fit For 1995-2005 Chevrolet Cavalier Dashboard ABS Dash Cover Cap Overlay | 1 Year",
+          "url": "https://www.ebay.com/itm/173912525640",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Fit For 95-05 Chevrolet Cavalier Dash Dashboard Cap Cover Molded Textured Black ## Shop with confidence ### Compatibility This part is compatible with 99 vehicle(s) | Year | Make | Model | Trim | Engine | Notes | | --- | --- | --- | --- | --- | --- | | 2005 | Chevrolet | Cavalier | Base Coupe 2-Door | 2.2L 2198CC 134Cu. In. l4 GAS DOHC Naturally Aspirated | | 2005 | Chevrolet | Cavalier | Base Sedan 4-Door | 2.2L 2"
+        },
+        {
+          "domain": "dashskin.com",
+          "title": "1995–2005 Chevy Cavalier Dash Cover – Made in USA | DashSkin",
+          "url": "https://dashskin.com/products/95-05-cavalier-front-dash-cover-cap-skin-overlay-molded-hard-plastic",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "4.7 oz tube of adhesive&lt;br&gt;&lt;/br&gt;(1) Vehicle-specific install guide&lt;br&gt;&lt;/br&gt;(1) Lifetime Warranty&lt;/p&gt; &lt;h3&gt;Description&lt;/h3&gt; &lt;p&gt;Restore the interior of your 1995–2005 Chevrolet Cavalier with a DashSkin molded dash cover, engineered to install directly over your cracked, faded, or sun-damaged factory dash pad. [...] This overlay provides an immediate, factory-style upgrade "
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Dashboard Replacement",
+          "url": "https://www.walmart.com/c/kp/dashboard-replacement",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Dashboard Replacement(1000+) Kojem Dashboard Bezel for 1998-2002 Dodge Ram 1500 2500 3500 Instrument Cluster Bezel Dash Board Panel Cover W/Vent Black 1999 2000 2001 Best seller Sponsored Now$3499 current price Now $34.99, Was $49.99 $49.99 Kojem Dashboard Bezel for 1998-2002 Dodge Ram 1500 2500 3500 Instrument Cluster Bezel Dash Board Panel Cover W/Vent Black 1999 2000 2001 124.5 out of 5 Stars. 12 reviews Dash Da"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Wolf 7600023 DashMat Dashboard Cover Fits select: 2003-2005 CHEVROLET CAVALIER, 2001-2002 CHEVROLET CAVALIER BASE/CNG - Walmart.com",
+          "url": "https://www.walmart.com/ip/Wolf-7600023-DashMat-Dashboard-Cover-Fits-select-2003-2005-CHEVROLET-CAVALIER-2001-2002-CHEVROLET-CAVALIER-BASE-CNG/179331491",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Wolf 7600023 DashMat Dashboard Cover Fits select: 2003-2005 CHEVROLET CAVALIER, 2001-2002 CHEVROLET CAVALIER BASE/CNG Wolf 7600023 DashMat Dashboard Cover Fits select: 2003-2005 CHEVROLET CAVALIER, 2001-2002 CHEVROLET CAVALIER BASE/CNG Wolf 7600023 DashMat Dashboard Cover Fits select 2003 2005 CHEVROLET CAVALIER 2001 2002 CHEVROLET CAVALIER BASE CNG Wolf 7600025 DashMat Black Dashboard Cover Covercraft DashMat Cust"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Buick Lesabre Dashboard Cover",
+          "url": "https://www.walmart.com/c/auto/buick-lesabre-dashboard-cover",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Buick Lesabre Dashboard Cover(110) ## KOJEM Molded Dash Cap Cover Fit for 1995-2005 Chevrolet Cavalier Glue-in Black Overlay Dashboard $39.90 ### AUTOXBERT Car Dashboard Cover Dashmat Dash Cover Mat for Chevrolet Silverado 1988-1994 Black KOJEM Molded Dash Cap Cover Fit for 1995-2005 Chevrolet Cavalier Glue-in Black Overlay Dashboard ### KOJEM Molded Dash Cap Cover Fit for 1995-2005 Chevrolet Cavalier Glue-in Black"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Dash Covers for Auto Interior Protection",
+          "url": "https://www.walmart.com/c/kp/dash-covers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Dash Covers(1000+) ## Dash Dashboard Cap Cover Overlay Molded Fit For 1995-2005 Chevy Cavalier TPE Dash Cover Cap Black 15 out of 5 Stars. 1 reviews ### Best seller Canvcle Dashboard Cover Mat for 1997-2000 Chevy Chevrolet Silverado/GMC Sierra C1500 C2500 C3500 K1500 K2500 K3500, 1997-1999 GMC Yukon/Chevy Tahoe Accessories From $18.99 Best seller Canvcle Dashboard Cover Mat for 1997-2000 Chevy Chevrolet Silverado/G"
+        }
+      ]
+    },
+    {
+      "asin": "B07Z93LQDB",
+      "product_name": "View Acrylic Paint Set on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Crafts & Hobbies for Electronics Hobbies: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-crafts-hobbies-for-electronics.html",
+          "published": "2026-11-23T03:25:52.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "BEST Acrylic Paint Set on Amazon?",
+          "url": "https://www.youtube.com/watch?v=_ID-799ivA8",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# BEST Acrylic Paint Set on Amazon? Buy on Amazon 👉🏻 (affiliate) ... Watch Full Video: Are you hunting for the best acrylic paint set with canvas and brushes? I’ve got just the one for you today, and I can't wait to show it off. This set not only comes packed with vibrant acrylic paint tubes, but it also includes essentials like canvases and brushes, making it a perfect choice for anyone passionate about creating art"
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
