@@ -1673,6 +1673,87 @@
       "ts": "2026-12-17T06:30:51Z",
       "source": "ai:groq",
       "words": 917
+    },
+    {
+      "slug": "review-breville-barista-express-bes870xl-4dae31280051",
+      "title": "Is Breville Barista Express BES870XL Worth It for Home Baristas Comparing All-in-one Espresso M",
+      "template": "review",
+      "keyword": "Breville Barista Express BES870XL",
+      "ts": "2026-12-17T13:48:30Z",
+      "source": "ai:groq",
+      "words": 809
+    },
+    {
+      "slug": "review-breville-barista-pro-bes878bss-0200151303d2",
+      "title": "Choosing Breville Barista Pro BES878BSS for Home Espresso Buyers Comparing Integrated Grinder M",
+      "template": "review",
+      "keyword": "Breville Barista Pro BES878BSS",
+      "ts": "2026-12-17T13:50:35Z",
+      "source": "ai:gemini",
+      "words": 792
+    },
+    {
+      "slug": "review-de-longhi-dedica-arte-b5da33ce32a0",
+      "title": "De'Longhi Dedica Arte for Buyers with Limited Counter Space Comparing Espresso Machines: Five T",
+      "template": "review",
+      "keyword": "De'Longhi Dedica Arte",
+      "ts": "2026-12-17T13:50:45Z",
+      "source": "ai:groq",
+      "words": 792
+    },
+    {
+      "slug": "review-baratza-encore-esp-621e7ed29925",
+      "title": "Choosing Baratza Encore ESP: Six Things That Actually Matter",
+      "template": "review",
+      "keyword": "Baratza Encore ESP",
+      "ts": "2026-12-17T14:06:56Z",
+      "source": "ai:groq",
+      "words": 836
+    },
+    {
+      "slug": "review-baratza-encore-esp-pro-4eca9e021cd5",
+      "title": "Baratza Encore ESP Pro Review: Who It Is For and Who Should Skip It",
+      "template": "review",
+      "keyword": "Baratza Encore ESP Pro",
+      "ts": "2026-12-17T14:07:07Z",
+      "source": "ai:groq",
+      "words": 903
+    },
+    {
+      "slug": "review-philips-3200-lattego-ep3241-54-d1d776cd9223",
+      "title": "Philips 3200 LatteGo EP3241/54: The Questions Worth Asking First",
+      "template": "review",
+      "keyword": "Philips 3200 LatteGo EP3241/54",
+      "ts": "2026-12-17T14:20:32Z",
+      "source": "ai:groq",
+      "words": 929
+    },
+    {
+      "slug": "review-fellow-opus-2-d49082a110b9",
+      "title": "Before You Buy Fellow Opus 2: The Honest Version",
+      "template": "review",
+      "keyword": "Fellow Opus 2",
+      "ts": "2026-12-17T14:23:34Z",
+      "source": "ai:groq",
+      "words": 926
+    },
+    {
+      "slug": "review-df54-single-dose-4acb2bc77bce",
+      "title": "Does Single-dose Grinding Workflow, Retention Questions, and Counter Setup Matter in DF54 Singl",
+      "template": "review",
+      "keyword": "DF54 Single Dose",
+      "ts": "2026-12-17T14:24:51Z",
+      "source": "ai:gemini",
+      "words": 916
+    },
+    {
+      "slug": "review-gaggia-e24-ri9380-46-19624ca9ead8",
+      "title": "Gaggia E24 RI9380/46 for Home Baristas Comparing Traditional Espresso Machines: Judging Home Es",
+      "template": "review",
+      "keyword": "Gaggia E24 RI9380/46",
+      "ts": "2026-12-17T14:31:10Z",
+      "source": "ai:gemini",
+      "words": 831
     }
   ],
   "published": [],
@@ -1862,7 +1943,16 @@
     "review-estee-lauder-multi-protection-anti-oxida-fa1392a40f34",
     "review-sunday-riley-superstars-kit-2-0-f523ce122dbb",
     "review-tata-harper-rejuvenating-serum-30ml-2ba84ff2f891",
-    "review-moisturizer-hyaluronic-moisturizes-light-f208374b0729"
+    "review-moisturizer-hyaluronic-moisturizes-light-f208374b0729",
+    "review-breville-barista-express-bes870xl-4dae31280051",
+    "review-breville-barista-pro-bes878bss-0200151303d2",
+    "review-de-longhi-dedica-arte-b5da33ce32a0",
+    "review-baratza-encore-esp-621e7ed29925",
+    "review-baratza-encore-esp-pro-4eca9e021cd5",
+    "review-philips-3200-lattego-ep3241-54-d1d776cd9223",
+    "review-fellow-opus-2-d49082a110b9",
+    "review-df54-single-dose-4acb2bc77bce",
+    "review-gaggia-e24-ri9380-46-19624ca9ead8"
   ],
   "keywords_used": {
     "Electronics": "2026-11-04",
@@ -2452,7 +2542,16 @@
     "Estee Lauder Multi Protection Anti Oxidant Combination": "2026-12-16",
     "Sunday Riley Superstars Kit 2 0": "2026-12-16",
     "Tata Harper Rejuvenating Serum 30ml": "2026-12-17",
-    "Moisturizer Hyaluronic Moisturizes Lightweight Sensitive": "2026-12-17"
+    "Moisturizer Hyaluronic Moisturizes Lightweight Sensitive": "2026-12-17",
+    "Breville Barista Express BES870XL": "2026-12-17",
+    "Breville Barista Pro BES878BSS": "2026-12-17",
+    "De'Longhi Dedica Arte": "2026-12-17",
+    "Baratza Encore ESP": "2026-12-17",
+    "Baratza Encore ESP Pro": "2026-12-17",
+    "Philips 3200 LatteGo EP3241/54": "2026-12-17",
+    "Fellow Opus 2": "2026-12-17",
+    "DF54 Single Dose": "2026-12-17",
+    "Gaggia E24 RI9380/46": "2026-12-17"
   },
   "titles_used": [
     "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
@@ -3206,7 +3305,28 @@
     "{A} {P} Review: What I Would Check Before Buying",
     "{P} for {AUD}: Which Specs Actually Change Anything",
     "{F} Buying Guide: {N} Picks Ranked by Real Criteria",
-    "Choosing Between {A} and {B}: A Practical Comparison"
+    "Choosing Between {A} and {B}: A Practical Comparison",
+    "{P} Explained: What You Are Really Paying For",
+    "{P} for {AUD}: An Honest Buying Guide",
+    "Is {A} {P} Worth It for {AUD}? The Honest Answer",
+    "Choosing {A} {P} for {AUD}: Trade-Offs Included",
+    "{P} for {AUD}: Five Things Listings Skip",
+    "Does {FEAT} Matter in {A} {P}? An Honest Look",
+    "{P} for {AUD}: Judging {FEAT} Honestly",
+    "{P}: Judging {FEAT} Against Real Use",
+    "{P} Review: What I Would Check Before Buying",
+    "{P} with {FEAT}: Does It Matter or Is It Marketing?",
+    "Choosing {A} {P}: Six Things That Actually Matter",
+    "{P} Review: Who It Is For and Who Should Skip It",
+    "{P} Explained: What You Are Really Paying For",
+    "Is {A} {P} Worth It? A Buyer's Assessment",
+    "{P}: The Questions Worth Asking First",
+    "Choosing {A} {P} for {AUD}: Trade-Offs Included",
+    "Before You Buy {A} {P}: The Honest Version",
+    "Does {FEAT} Matter in {A} {P}? An Honest Look",
+    "{P} Buying Guide: The Details Listings Leave Out",
+    "{P}: Judging {FEAT} Against Real Use",
+    "{P} for {AUD}: Judging {FEAT} Honestly"
   ],
   "last_publish_ts": null,
   "failures": {
@@ -3215,7 +3335,7 @@
     "last_error": null
   },
   "counters": {
-    "total_generated": 186,
+    "total_generated": 195,
     "total_published": 0
   },
   "blogger_titles": [

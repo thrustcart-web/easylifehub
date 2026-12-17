@@ -1,0 +1,93 @@
+{
+  "slug": "review-gaggia-e24-ri9380-46-19624ca9ead8",
+  "title": "Gaggia E24 RI9380/46 for Home Baristas Comparing Traditional Espresso Machines: Judging Home Es",
+  "meta_description": "Evaluating the Gaggia E24 RI9380/46 espresso machine for home baristas. Explore design, portafilter workflow, and maintenance checks for this Italian-made model.",
+  "template": "review",
+  "niche": "coffee & espresso",
+  "keyword": "Gaggia E24 RI9380/46",
+  "labels": [
+    "Reviews",
+    "Coffee & Espresso",
+    "Coffee & Espresso · Ri9380 46"
+  ],
+  "source": "ai:gemini",
+  "provider": "gemini",
+  "words": 831,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "coffee-espresso-ri9380-46",
+  "cluster_name": "coffee & espresso | Coffee & Espresso · Ri9380 46",
+  "cluster_label": "Coffee & Espresso · Ri9380 46",
+  "cluster_terms": [
+    "ri9380 46",
+    "Gaggia E24 RI9380/46"
+  ],
+  "target_queries": [],
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [
+    {
+      "matched_product": "Gaggia E24 RI9380/46",
+      "source_title": "User manual Gaggia CLASSIC E24 (English - 64 pages)",
+      "source_domain": "www.manua.ls",
+      "source_url": "https://www.manua.ls/gaggia/classic-e24/manual",
+      "source_type": "potential-official-or-support-source"
+    },
+    {
+      "matched_product": "Gaggia E24 RI9380/46",
+      "source_title": "Gaggia Classic Pro Review (2026): Specs & Reliability",
+      "source_domain": "caffro.com",
+      "source_url": "https://caffro.com/gaggia-classic-pro-review",
+      "source_type": "independent-reference"
+    },
+    {
+      "matched_product": "Gaggia E24 RI9380/46",
+      "source_title": "Gaggia RI9380/46 E24 Espresso Machine, Brushed Stainless Steel | Gaggia | $451.89",
+      "source_domain": "www.style-review.com",
+      "source_url": "https://www.style-review.com/price-tracker/coffee-machines/gaggia-ri938046-e24-espresso-machine-brushed-b07rq3nl76",
+      "source_type": "independent-reference"
+    },
+    {
+      "matched_product": "Gaggia E24 RI9380/46",
+      "source_title": "Gaggia Classic Pro E24 Dimensions, Specs & Price",
+      "source_domain": "espressoreceipt.com",
+      "source_url": "https://espressoreceipt.com/machines/gaggia-classic-pro-e24",
+      "source_type": "independent-reference"
+    }
+  ],
+  "research_note_count": 4,
+  "faq_count": 3,
+  "selection_priority": 300,
+  "items": [
+    {
+      "name": "Gaggia E24 RI9380/46",
+      "asin": "B07RQ3NL76",
+      "asin_verified": true,
+      "verified_product_title": "Gaggia E24 RI9380/46",
+      "parent_asin": "B07RQ3NL76",
+      "availability_type": "UNKNOWN",
+      "stock_checked_at": 0,
+      "stock_source": "pending_audit",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 300,
+      "search_term": "Gaggia E24 RI9380/46",
+      "url": "https://www.amazon.com/dp/B07RQ3NL76?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-gaggia-e24-ri9380-46-19624ca9ead8.html",
+  "layout_version": 4,
+  "affiliate_link_required": true,
+  "affiliate_link_minimum": 1,
+  "affiliate_link_count": 1,
+  "affiliate_link_status": "LINK_PRESENT",
+  "draft": false,
+  "product_links_verified": false,
+  "editorial_review_required": false,
+  "review_required": true
+}

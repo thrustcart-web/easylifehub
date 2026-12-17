@@ -1,0 +1,93 @@
+{
+  "slug": "review-breville-barista-express-bes870xl-4dae31280051",
+  "title": "Is Breville Barista Express BES870XL Worth It for Home Baristas Comparing All-in-one Espresso M",
+  "meta_description": "Discover if the Breville Barista Express BES870XL lives up to its all‑in‑one espresso and grinder claim for baristas, with details on features, setup and upkeep.",
+  "template": "review",
+  "niche": "coffee & espresso",
+  "keyword": "Breville Barista Express BES870XL",
+  "labels": [
+    "Reviews",
+    "Coffee & Espresso",
+    "Coffee & Espresso · Bes870Xl"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 809,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "coffee-espresso-bes870xl",
+  "cluster_name": "coffee & espresso | Coffee & Espresso · Bes870Xl",
+  "cluster_label": "Coffee & Espresso · Bes870Xl",
+  "cluster_terms": [
+    "bes870xl",
+    "Breville Barista Express BES870XL"
+  ],
+  "target_queries": [],
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [
+    {
+      "matched_product": "Breville Barista Express BES870XL",
+      "source_title": "Coffee machine BREVILLE the Barista Express BES870XL - User manual and instructions",
+      "source_domain": "www.notice-facile.com",
+      "source_url": "https://www.notice-facile.com/en/manual/477028/breville+the-barista-express-bes870xl",
+      "source_type": "potential-official-or-support-source"
+    },
+    {
+      "matched_product": "Breville Barista Express BES870XL",
+      "source_title": "User manual Breville the Barista Express BES870XL (English - 112 pages)",
+      "source_domain": "www.manua.ls",
+      "source_url": "https://www.manua.ls/breville/the-barista-express-bes870xl/manual",
+      "source_type": "potential-official-or-support-source"
+    },
+    {
+      "matched_product": "Breville Barista Express BES870XL",
+      "source_title": "Manual de usuario Breville the Barista Express BES870XL (Español - 112 páginas)",
+      "source_domain": "www.manuales.com.co",
+      "source_url": "https://www.manuales.com.co/breville/the-barista-express-bes870xl/manual",
+      "source_type": "potential-official-or-support-source"
+    },
+    {
+      "matched_product": "Breville Barista Express BES870XL",
+      "source_title": "Breville the Barista Express BES870XL manual (English - 112 pages)",
+      "source_domain": "www.manual.nz",
+      "source_url": "https://www.manual.nz/breville/the-barista-express-bes870xl/manual",
+      "source_type": "potential-official-or-support-source"
+    }
+  ],
+  "research_note_count": 4,
+  "faq_count": 4,
+  "selection_priority": 300,
+  "items": [
+    {
+      "name": "Breville Barista Express BES870XL",
+      "asin": "B00CH9QWOU",
+      "asin_verified": true,
+      "verified_product_title": "Breville Barista Express BES870XL",
+      "parent_asin": "B00CH9QWOU",
+      "availability_type": "UNKNOWN",
+      "stock_checked_at": 0,
+      "stock_source": "pending_audit",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 300,
+      "search_term": "Breville Barista Express BES870XL",
+      "url": "https://www.amazon.com/dp/B00CH9QWOU?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-breville-barista-express-bes870xl-4dae31280051.html",
+  "layout_version": 4,
+  "affiliate_link_required": true,
+  "affiliate_link_minimum": 1,
+  "affiliate_link_count": 1,
+  "affiliate_link_status": "LINK_PRESENT",
+  "draft": false,
+  "product_links_verified": false,
+  "editorial_review_required": false,
+  "review_required": true
+}

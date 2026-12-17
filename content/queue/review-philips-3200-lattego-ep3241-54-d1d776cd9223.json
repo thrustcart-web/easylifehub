@@ -1,0 +1,93 @@
+{
+  "slug": "review-philips-3200-lattego-ep3241-54-d1d776cd9223",
+  "title": "Philips 3200 LatteGo EP3241/54: The Questions Worth Asking First",
+  "meta_description": "Learn if the Philips 3200 LatteGo EP3241/54 fits your home coffee needs, its key features, what to verify before buying, and who it’s best for today.",
+  "template": "review",
+  "niche": "coffee & espresso",
+  "keyword": "Philips 3200 LatteGo EP3241/54",
+  "labels": [
+    "Reviews",
+    "Coffee & Espresso",
+    "Coffee & Espresso · Ep3241 54"
+  ],
+  "source": "ai:groq",
+  "provider": "groq",
+  "words": 929,
+  "selection_policy_version": 2,
+  "editorial_framework_version": "honest-trove-review-framework-2026-12-v1",
+  "cluster_id": "coffee-espresso-ep3241-54",
+  "cluster_name": "coffee & espresso | Coffee & Espresso · Ep3241 54",
+  "cluster_label": "Coffee & Espresso · Ep3241 54",
+  "cluster_terms": [
+    "ep3241 54",
+    "Philips 3200 LatteGo EP3241/54"
+  ],
+  "target_queries": [],
+  "cluster_role": "individual-product-review",
+  "search_intent": "commercial-investigation",
+  "research_sources": [
+    {
+      "matched_product": "Philips 3200 LatteGo EP3241/54",
+      "source_title": "User manual Philips Series 3200 EP3241 (English - 167 pages)",
+      "source_domain": "www.manualpdf.in",
+      "source_url": "https://www.manualpdf.in/philips/series-3200-ep3241/manual?p=2",
+      "source_type": "potential-official-or-support-source"
+    },
+    {
+      "matched_product": "Philips 3200 LatteGo EP3241/54",
+      "source_title": "Series 3200 Fully automatic espresso machines EP3241/54 | Philips",
+      "source_domain": "www.usa.philips.com",
+      "source_url": "https://www.usa.philips.com/c-p/EP3241_54/series-3200-fully-automatic-espresso-machines.store-locator?reviews-page=45",
+      "source_type": "independent-reference"
+    },
+    {
+      "matched_product": "Philips 3200 LatteGo EP3241/54",
+      "source_title": "Philips 3200 vs De’Longhi Magnifica: Exact Models and Milk Systems",
+      "source_domain": "www.artdevivrecoffee.com",
+      "source_url": "https://www.artdevivrecoffee.com/philips-3200-vs-delonghi-magnifica-comparison",
+      "source_type": "independent-reference"
+    },
+    {
+      "matched_product": "Philips 3200 LatteGo EP3241/54",
+      "source_title": "Philips 3200 LatteGo review: easy milk, discontinued model | Coffeedant",
+      "source_domain": "coffeedant.com",
+      "source_url": "https://coffeedant.com/espresso-machine/philips-3200-lattego",
+      "source_type": "independent-reference"
+    }
+  ],
+  "research_note_count": 4,
+  "faq_count": 5,
+  "selection_priority": 300,
+  "items": [
+    {
+      "name": "Philips 3200 LatteGo EP3241/54",
+      "asin": "B07VFY4MXM",
+      "asin_verified": true,
+      "verified_product_title": "Philips 3200 LatteGo EP3241/54",
+      "parent_asin": "B07VFY4MXM",
+      "availability_type": "UNKNOWN",
+      "stock_checked_at": 0,
+      "stock_source": "pending_audit",
+      "price_usd": null,
+      "price_checked_at": 0,
+      "price_source": "",
+      "commission_rate_percent": 0.0,
+      "selection_override": true,
+      "strict_asin": true,
+      "manual_verified": true,
+      "selection_priority": 300,
+      "search_term": "Philips 3200 LatteGo EP3241/54",
+      "url": "https://www.amazon.com/dp/B07VFY4MXM?tag=hotr0e-20"
+    }
+  ],
+  "html_file": "review-philips-3200-lattego-ep3241-54-d1d776cd9223.html",
+  "layout_version": 4,
+  "affiliate_link_required": true,
+  "affiliate_link_minimum": 1,
+  "affiliate_link_count": 1,
+  "affiliate_link_status": "LINK_PRESENT",
+  "draft": false,
+  "product_links_verified": false,
+  "editorial_review_required": false,
+  "review_required": true
+}
