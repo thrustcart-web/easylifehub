@@ -526,8 +526,48 @@ function appendRelated_(post, meta, labels) {
  * so this cannot contribute to a spam-pattern signal.
  */
 function syncCategoryPage() {
-  Logger.log('Category hub page creation is disabled.');
-  return null;
+  var categoryEnabled = String(cfg('CATEGORIES_ENABLED', 'true')).toLowerCase() !== 'false';
+  if (!categoryEnabled) {
+    Logger.log('Category hub sync skipped: CATEGORIES_ENABLED=false.');
+    return null;
+  }
+
+  var blogId = String(cfg('BLOG_ID') || '').trim();
+  if (!blogId) throw new Error('Cannot sync category page: BLOG_ID is missing.');
+
+  var rawUrl = String(cfg('RAW_BASE') || '').replace(/\\/+$/, '') + '/content/categories/index.html';
+  var response = UrlFetchApp.fetch(rawUrl, { muteHttpExceptions: true });
+  if (response.getResponseCode() !== 200) {
+    throw new Error('Category hub HTML not found in GitHub (HTTP ' + response.getResponseCode() + '). Run queue generation first.');
+  }
+
+  var html = response.getContentText();
+  html = absolutizeLinks_(html);
+  var title = 'Categories';
+  var pages = (bloggerCall_('GET', '/blogs/' + blogId + '/pages', { maxResults: 150 }) || {}).items || [];
+  var existing = pages.filter(function(page) {
+    return String(page.title || '').trim().toLowerCase() === title.toLowerCase();
+  })[0] || null;
+
+  if (existing && existing.id) {
+    if (String(existing.content || '') === html) {
+      Logger.log('Category page is already up to date: ' + title);
+      return existing;
+    }
+    var updated = bloggerCall_('PUT', '/blogs/' + blogId + '/pages/' + existing.id, {
+      title: title,
+      content: html
+    });
+    Logger.log('CATEGORY PAGE UPDATED: ' + title + ' -> ' + String(updated.url || 'Blogger page'));
+    return updated;
+  }
+
+  var created = bloggerCall_('POST', '/blogs/' + blogId + '/pages', {
+    title: title,
+    content: html
+  });
+  Logger.log('CATEGORY PAGE CREATED: ' + title + ' -> ' + String(created.url || 'Blogger page'));
+  return created;
 }
 
 /**
@@ -2321,6 +2361,11 @@ function syncPublishedProductLinks() {
     P.setProperty('BLOG_EXTERNAL_ASINS', JSON.stringify(externalAsins));
     P.setProperty('BLOG_EXTERNAL_PARENT_ASINS', JSON.stringify(externalParents));
     P.setProperty('AMAZON_AUDIT_LAST_SYNC_MS', String(Date.now()));
+    try {
+      syncCategoryPage();
+    } catch (categoryError) {
+      Logger.log('CATEGORY PAGE SYNC FAILED (product-link sync continues): ' + String(categoryError).slice(0, 300));
+    }
     Logger.log(
       'Stock-safe product sync complete. Updated posts=' + updated +
       ', disabled links=' + blockedLinks + ', skipped=' + skipped
