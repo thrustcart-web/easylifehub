@@ -52,7 +52,13 @@ def _prose_only(html: str) -> str:
 
 
 # ------------------------------------------------------------ quality gate ---
-def quality_gate(html: str, article: dict, cfg: dict, expected_product_count: int | None = None) -> tuple[bool, list[str]]:
+def quality_gate(
+    html: str,
+    article: dict,
+    cfg: dict,
+    expected_product_count: int | None = None,
+    allowed_source_urls: list[str] | set[str] | None = None,
+) -> tuple[bool, list[str]]:
     """Final pre-publish check on the rendered HTML. (ok, reasons)."""
     reasons: list[str] = []
     min_words = int(cfg.get("content", {}).get("min_words", 501))
@@ -94,21 +100,35 @@ def quality_gate(html: str, article: dict, cfg: dict, expected_product_count: in
     expected_tag = str(cfg.get("affiliate", {}).get("tag") or "").strip()
     all_anchors = re.findall(r"<a\b([^>]*)>", html, re.I | re.S)
     anchors = []
+    allowed_sources = {
+        unescape(str(url or "")).strip()
+        for url in (allowed_source_urls or [])
+        if str(url or "").strip().startswith("https://")
+    }
     for attrs in all_anchors:
-        if not re.search(r"""\bdata-image-attribution\s*=\s*["']1["']""", attrs, re.I):
-            anchors.append(attrs)
+        if re.search(r"""\bdata-image-attribution\s*=\s*["']1["']""", attrs, re.I):
+            image_href = re.search(
+                r"""\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""",
+                attrs, re.I | re.S,
+            )
+            href_value = unescape(next((part for part in image_href.groups() if part is not None), "")).strip() if image_href else ""
+            try:
+                image_host = (urlsplit(href_value).hostname or "").lower()
+            except ValueError:
+                image_host = ""
+            if image_host not in {"commons.wikimedia.org", "creativecommons.org"}:
+                reasons.append("image attribution link must point to Wikimedia Commons or Creative Commons")
             continue
-        image_href = re.search(
-            r"""\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""",
-            attrs, re.I | re.S,
-        )
-        href_value = unescape(next((part for part in image_href.groups() if part is not None), "")).strip() if image_href else ""
-        try:
-            image_host = (urlsplit(href_value).hostname or "").lower()
-        except ValueError:
-            image_host = ""
-        if image_host not in {"commons.wikimedia.org", "creativecommons.org"}:
-            reasons.append("image attribution link must point to Wikimedia Commons or Creative Commons")
+        if re.search(r"""\bdata-ht-source\s*=\s*["']1["']""", attrs, re.I):
+            source_href = re.search(
+                r"""\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""",
+                attrs, re.I | re.S,
+            )
+            source_url = unescape(next((part for part in source_href.groups() if part is not None), "")).strip() if source_href else ""
+            if not source_url.startswith("https://") or source_url not in allowed_sources:
+                reasons.append("research source link is not in the trusted source manifest")
+            continue
+        anchors.append(attrs)
     link_count = 0
     linked_asins: set[str] = set()
     linked_asin_counts: dict[str, int] = {}
