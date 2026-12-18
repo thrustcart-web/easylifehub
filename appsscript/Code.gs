@@ -1819,15 +1819,15 @@ function amazonImageSetHtmlAttr_(tag, name, value) {
     .replace(/&/g, '&amp;')
     .replace(/"/g, '&quot;')
     .replace(/</g, '&lt;');
-  var re = new RegExp("\\s+" + name + "\\s*=\\s*(?:"[^"]*"|'[^']*'|[^\\s>]+)", 'i');
+  var re = new RegExp("\\s+" + name + "\\s*=\\s*(?:\\x22[^\\x22]*\\x22|\\x27[^\\x27]*\\x27|[^\\s>]+)", "i");
   if (re.test(tag)) return tag.replace(re, ' ' + name + '="' + escaped + '"');
-  return tag.replace(/\\s*\\/?\\s*>$/, function (ending) {
+  return tag.replace(/\s*\/?\s*>$/, function (ending) {
     return ' ' + name + '="' + escaped + '"' + ending;
   });
 }
 
 function amazonImageFetchTime_(tag) {
-  var match = /\\bdata-ht-amazon-image-fetched-at=["'](\\d+)["']/i.exec(tag);
+  var match = /\bdata-ht-amazon-image-fetched-at=["'](\d+)["']/i.exec(tag);
   return match ? Number(match[1]) : 0;
 }
 
@@ -1841,7 +1841,7 @@ function refreshAmazonImageTag_(tag, image, fetchedAt) {
 }
 
 function hideExpiredAmazonImageTag_(tag) {
-  var updated = tag.replace(/\\s+src\\s*=\\s*(?:"[^"]*"|'[^']*'|[^\\s>]+)/i, '');
+  var updated = tag.replace(/\s+src\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/i, '');
   updated = amazonImageSetHtmlAttr_(updated, 'data-ht-amazon-image-expired', 'true');
   updated = amazonImageSetHtmlAttr_(updated, 'alt', 'Amazon product image temporarily unavailable; use the product link for current details.');
   return amazonImageSetHtmlAttr_(updated, 'style', 'display:none;');
@@ -1867,10 +1867,10 @@ function refreshAmazonProductImages() {
     var asinSet = {};
     posts.forEach(function (post) {
       var html = String(post.content || '');
-      var tags = html.match(/<img\\b[^>]*>/gi) || [];
+      var tags = html.match(/<img\b[^>]*>/gi) || [];
       tags.forEach(function (tag) {
-        if (!/\\bdata-ht-amazon-image=["']true["']/i.test(tag)) return;
-        var m = /\\bdata-amazon-image-asin=["']([A-Z0-9]{10})["']/i.exec(tag);
+        if (!/\bdata-ht-amazon-image=["']true["']/i.test(tag)) return;
+        var m = /\bdata-amazon-image-asin=["']([A-Z0-9]{10})["']/i.exec(tag);
         if (m) asinSet[m[1].toUpperCase()] = true;
       });
     });
@@ -1897,9 +1897,9 @@ function refreshAmazonProductImages() {
     posts.forEach(function (post) {
       var originalHtml = String(post.content || '');
       var changedInPost = false;
-      var updatedHtml = originalHtml.replace(/<img\\b[^>]*>/gi, function (tag) {
-        if (!/\\bdata-ht-amazon-image=["']true["']/i.test(tag)) return tag;
-        var m = /\\bdata-amazon-image-asin=["']([A-Z0-9]{10})["']/i.exec(tag);
+      var updatedHtml = originalHtml.replace(/<img\b[^>]*>/gi, function (tag) {
+        if (!/\bdata-ht-amazon-image=["']true["']/i.test(tag)) return tag;
+        var m = /\bdata-amazon-image-asin=["']([A-Z0-9]{10})["']/i.exec(tag);
         if (!m) return tag;
         var asin = m[1].toUpperCase();
         var image = images[asin];
