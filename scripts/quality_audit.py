@@ -27,7 +27,7 @@ TRUSTED_INDEPENDENT_DOMAINS = {
     "techradar.com", "pcmag.com", "cnet.com", "theverge.com", "soundguys.com",
     "digitaltrends.com", "trustedreviews.com", "goodhousekeeping.com",
     "outdoorgearlab.com", "gearjunkie.com", "petmd.com", "akc.org",
-    "reviewed.usatoday.com", "which.co.uk", "zdnet.com", "thespruce.com",
+    "reviewed.usatoday.com", "which.co.uk", "zdnet.com", "thespruce.com", "techgearlab.com",
 }
 GOVERNMENT_DOMAINS = {"fda.gov", "cpsc.gov", "ftc.gov", "energy.gov", "nist.gov"}
 
