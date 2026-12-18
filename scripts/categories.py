@@ -65,11 +65,71 @@ NICHES: dict[str, tuple[str, str, str]] = {
     "security & safety": ("Security & Safety", "\U0001F512", "Cameras, locks and detectors - the purchases you hope never matter."),
     "crafts & hobbies": ("Crafts & Hobbies", "\U0001F9F5", "Sewing, art and maker gear for people with too many projects."),
     "laundry & storage": ("Laundry & Storage", "\U0001F9FA", "Washing, drying and keeping a small space organised."),
+
 }
+
+# Public navigation groups keep the menu focused while preserving all existing
+# Blogger labels and their URLs. The original niche labels remain the landing pages.
+NICHE_GROUPS: list[dict] = [
+    {
+        "label": "Home & Living",
+        "icon": "⌂",
+        "description": "Practical choices for the rooms, routines and systems in a home.",
+        "niches": ["kitchen", "home office", "home cleaning", "smart home", "home decor",
+                   "laundry & storage", "office & school supplies", "sleep"],
+    },
+    {
+        "label": "Technology & Entertainment",
+        "icon": "⌘",
+        "description": "Devices, connected technology, gaming and personal entertainment.",
+        "niches": ["electronics", "budget tech", "audio", "gaming", "photography & video",
+                   "security & safety"],
+    },
+    {
+        "label": "Beauty & Personal Care",
+        "icon": "✦",
+        "description": "Grooming, skin-care tools and everyday personal accessories.",
+        "niches": ["personal care", "fashion & accessories"],
+    },
+    {
+        "label": "Health & Fitness",
+        "icon": "＋",
+        "description": "Fitness equipment and wellness products, with claims checked against evidence.",
+        "niches": ["fitness", "health & wellness"],
+    },
+    {
+        "label": "Pets & Family",
+        "icon": "♡",
+        "description": "Useful everyday products for pets, babies and family life.",
+        "niches": ["pets", "baby & kids"],
+    },
+    {
+        "label": "Garden, Outdoor & Travel",
+        "icon": "⌁",
+        "description": "Products for growing, outdoor activities and getting away.",
+        "niches": ["garden", "outdoor", "travel"],
+    },
+    {
+        "label": "Tools & Automotive",
+        "icon": "⚙",
+        "description": "Workshop, repair, automotive and maker equipment.",
+        "niches": ["car", "tools", "crafts & hobbies"],
+    },
+    {
+        "label": "Food & Coffee",
+        "icon": "◒",
+        "description": "Coffee equipment, kitchen consumables and pantry organisation.",
+        "niches": ["coffee & espresso", "food & pantry"],
+    },
+]
 
 HUB_CSS = """
 <style>
-.cat-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1c1f23;line-height:1.7;font-size:17px;max-width:860px}
+.cat-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1c1f23;line-height:1.7;font-size:16px;max-width:980px}
+.cat-body h3{font-size:1.14rem;margin:1.5rem 0 .7rem;font-weight:800;letter-spacing:-.01em}
+.cat-group{margin:0 0 1.6rem}
+.cat-group-intro{color:#5b6472;margin:-.35rem 0 .8rem;font-size:.92rem}
+.cat-card{min-height:116px;display:flex;flex-direction:column;justify-content:space-between}
 .cat-body h2{font-size:1.4rem;margin:1.8rem 0 .8rem;font-weight:800;letter-spacing:-.015em}
 .cat-body p.lead{color:#5b6472;margin:0 0 1.4rem}
 .cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:0 0 1.6rem;padding:0;list-style:none}
@@ -79,8 +139,6 @@ HUB_CSS = """
 .cat-name{font-weight:700;font-size:1.02rem;display:block}
 .cat-desc{color:#5b6472;font-size:.9rem;margin-top:4px;display:block;line-height:1.5}
 .cat-count{display:inline-block;margin-top:8px;font-size:.78rem;font-weight:700;color:#146c43;background:#e8f5ee;border-radius:20px;padding:2px 10px}
-.cat-chip{display:inline-block;margin:0 8px 8px 0;padding:6px 13px;border:1px solid #e6e8ec;border-radius:20px;font-size:.88rem;text-decoration:none;color:#0b5cad;background:#fbfcfd}
-.cat-chip:hover{border-color:#0b5cad;background:#f2f7fd}
 .cat-foot{border-top:1px solid #e6e8ec;margin-top:1.6rem;padding-top:1rem;color:#5b6472;font-size:.86rem}
 </style>
 """
@@ -202,44 +260,77 @@ def build_hub(cfg: dict | None = None, state: dict | None = None) -> Path | None
     total_made = sum(made.values())
     updated = datetime.now(timezone.utc).strftime("%d %B %Y")
 
-    cards = []
-    chips = []
+    cards_by_niche = {}
     for niche in niches:
         label, icon, desc = NICHES.get(niche, (label_of(niche), "\U0001F50D", ""))
-        url = label_url(niche)
-        chips.append(f'<a class="cat-chip" href="{url}">{icon} {label}</a>')
         live = made.get(niche, 0)
         badge = (f'<span class="cat-count">{live} published</span>' if live
-                 else f'<span class="cat-count">{topics.get(niche, 0)} guides planned</span>')
+                 else f'<span class="cat-count">{topics.get(niche, 0)} planned guides</span>')
         desc_html = f'<span class="cat-desc">{desc}</span>' if desc else ""
-        cards.append(
+        cards_by_niche[niche] = (
             '<li class="cat-card">'
-            f'<a href="{url}">'
+            f'<a href="{label_url(niche)}">'
             f'<span class="cat-name">{icon} {label}</span>'
             f"{desc_html}{badge}</a></li>"
         )
 
+    group_sections = []
+    assigned: set[str] = set()
+    manifest_groups = []
+    for group in NICHE_GROUPS:
+        child_niches = [n for n in group["niches"] if n in cards_by_niche]
+        if not child_niches:
+            continue
+        assigned.update(child_niches)
+        group_sections.extend([
+            '<section class="cat-group">',
+            f'<h3>{group["icon"]} {group["label"]}</h3>',
+            f'<p class="cat-group-intro">{group["description"]}</p>',
+            '<ul class="cat-grid">',
+            *[cards_by_niche[n] for n in child_niches],
+            '</ul>',
+            '</section>',
+        ])
+        manifest_groups.append({
+            "label": group["label"],
+            "description": group["description"],
+            "niches": [
+                {"niche": n, "label": label_of(n), "url": label_url(n),
+                 "topics": topics.get(n, 0), "live": made.get(n, 0)}
+                for n in child_niches
+            ],
+        })
+
+    remaining = [n for n in niches if n not in assigned]
+    if remaining:
+        group_sections.extend([
+            '<section class="cat-group"><h3>More Topics</h3>',
+            '<ul class="cat-grid">',
+            *[cards_by_niche[n] for n in remaining],
+            '</ul></section>',
+        ])
+        manifest_groups.append({
+            "label": "More Topics",
+            "niches": [
+                {"niche": n, "label": label_of(n), "url": label_url(n),
+                 "topics": topics.get(n, 0), "live": made.get(n, 0)}
+                for n in remaining
+            ],
+        })
+
     html = "\n".join([
         HUB_CSS.strip(),
         '<div class="cat-body">',
-        f"<h2>{title}</h2>",
-        f'<p class="lead">Every guide on this site, sorted by the room or the problem it solves. '
-        f"{len(niches)} categories covering {total_topics:,} product types"
-        + (f", with {total_made} guides live right now" if total_made else "")
-        + ". Each article is written against fixed criteria - capacity, cleaning effort, noise, "
-        "material safety, repairability - so you can compare unlike products without guessing.</p>",
-        '<ul class="cat-grid">',
-        *cards,
-        "</ul>",
-        "<h2>Jump straight to a category</h2>",
-        "<div>",
-        *chips,
-        "</div>",
+        '<h2>Explore Honest Trove</h2>',
+        '<p class="lead">Browse by the kind of decision you are making, then open a focused topic. '
+        'Our guides separate confirmed product information from details you should verify before purchase. '
+        'Unless an article explicitly says otherwise, a research guide is not a hands-on product test.</p>',
+        *group_sections,
         '<div class="cat-foot">',
         f"Last updated {updated}. As an Amazon Associate we earn from qualifying purchases. "
-        "Prices and availability change often - the live price on Amazon is the one that counts.",
-        "</div>",
-        "</div>",
+        "Product availability and terms can change; check the current product listing before you buy.",
+        '</div>',
+        '</div>',
     ])
 
     hub_rel = cat_cfg.get("hub_path", "content/categories/index.html")
@@ -251,6 +342,7 @@ def build_hub(cfg: dict | None = None, state: dict | None = None) -> Path | None
     (out.parent / "index.json").write_text(json.dumps({
         "page_title": title,
         "hub_file": hub_rel,
+        "groups": manifest_groups,
         "categories": [
             {"niche": n, "label": label_of(n), "url": label_url(n),
              "topics": topics.get(n, 0), "live": made.get(n, 0)}
