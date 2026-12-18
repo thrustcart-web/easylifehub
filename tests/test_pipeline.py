@@ -1595,7 +1595,11 @@ class TestAIPath(unittest.TestCase):
         self.assertNotIn("Test Photographer", html)
         self.assertNotIn("data-image-attribution", html)
         quality_ok, quality_problems = safety.quality_gate(
-            html, article, cfg, expected_product_count=1
+            html, article, cfg,
+            expected_product_count=1,
+            allowed_source_urls=[
+                note["source_url"] for note in topic["tavily_research_notes"]
+            ],
         )
         self.assertTrue(quality_ok, quality_problems)
         self.assertEqual(html.count('class="amazon-cta-group"'), 2)
