@@ -339,8 +339,13 @@ function absolutizeLinks_(html) {
  * Final content guard for every Blogger post.
  * Remove embedded CSS/JS and unwrap all non-Amazon links.
  */
-function sanitizePostHtml_(html) {
+function sanitizePostHtml_(html, meta) {
   var value = String(html || '');
+  var allowedSourceUrls = {};
+  (meta && meta.research_sources || []).forEach(function (source) {
+    var url = String(source && source.source_url || '').trim();
+    if (/^https:\/\//i.test(url)) allowedSourceUrls[url] = true;
+  });
   value = value.replace(/<style\b[^>]*>[\s\S]*?<\/style\s*>/gi, '');
   value = value.replace(/<script\b[^>]*>[\s\S]*?<\/script\s*>/gi, '');
 
@@ -371,7 +376,7 @@ function sanitizePostHtml_(html) {
     var imageCredit = /\bdata-image-attribution\s*=\s*["']1["']/i.test(attrs || '');
     if (imageCredit && (host === 'commons.wikimedia.org' || host === 'creativecommons.org')) return full;
     var editorialSource = /\bdata-ht-source\s*=\s*["']1["']/i.test(attrs || '');
-    if (editorialSource && isApprovedEditorialSourceHref_(href)) return full;
+    if (editorialSource && (allowedSourceUrls[href] || isApprovedEditorialSourceHref_(href))) return full;
     if (isInternalBlogHref_(href)) return full;
     return inner || '';
   });
@@ -673,7 +678,11 @@ function isEditorialQueueArticle_(meta) {
 }
 
 function queuePostReady_(meta) {
-  return productLinksReady_(meta);
+  return !!meta &&
+    meta.quality_status === 'READY' &&
+    meta.review_required !== true &&
+    meta.publishable !== false &&
+    productLinksReady_(meta);
 }
 
 /**
@@ -1086,6 +1095,11 @@ function publishNext_(howMany) {
       Logger.log('Skipping article pending editorial review: ' + meta.slug);
       continue;
     }
+    if (meta.quality_status !== 'READY' || meta.publishable === false) {
+      Logger.log('Skipping article: content-quality audit is not READY: ' + meta.slug +
+        ' | ' + String(meta.quality_flags || []).slice(0, 300));
+      continue;
+    }
     if (isManualArticle_(meta) !== passManual && meta.publish_next !== true) {
       Logger.log('Skipping article to preserve the daily manual/regular mix: ' + meta.slug);
       continue;
@@ -1126,7 +1140,7 @@ function publishNext_(howMany) {
     }
     var labels = (meta.labels || []).filter(Boolean);
 
-    html = sanitizePostHtml_(html);
+    html = sanitizePostHtml_(html, meta);
     var post = insertPost_(meta.title, html, labels, editorialOnly);
     appendRelated_(post, meta, labels);
     var manualArticle = isManualArticle_(meta);
@@ -2200,7 +2214,7 @@ function syncPublishedProductLinks() {
         maps.byTitle[String(post.title || '').trim().toLowerCase()] || '';
       var meta = slug ? bySlug[slug] : null;
       var rawPostContent = String(post.content || '');
-      var originalContent = sanitizePostHtml_(rawPostContent);
+      var originalContent = sanitizePostHtml_(rawPostContent, meta);
       var hasEditorialEnhancement =
         rawPostContent.indexOf('<!-- honest-trove-enhancement:v1 -->') !== -1 ||
         rawPostContent.indexOf('<!-- honest-trove-product-health:v1 -->') !== -1;
@@ -2271,7 +2285,7 @@ function syncPublishedProductLinks() {
       }
 
       html = ensureAffiliateDisclosures_(html);
-      html = sanitizePostHtml_(html);
+      html = sanitizePostHtml_(html, meta);
       if (html !== originalContent) {
         bloggerCall_('PATCH', '/blogs/' + cfg('BLOG_ID') + '/posts/' + post.id, {
           content: html
