@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from affiliate import Affiliate
-from ai_writer import AIError, attach_tavily_research, build_prompts, normalise, research_quality_problems, validate
+from ai_writer import AIError, attach_tavily_research, build_prompts, normalise, research_quality_problems, validate, validate_topic_fidelity
 from providers import generate_json
 from product_resolver import _load_cache, _normal_name, _trusted_item, title_matches
 from render import rebuild_index, render_html, save_article
@@ -153,6 +153,10 @@ def write_repair_article(topic: dict, cfg: dict) -> tuple[dict, str]:
             article = normalise(raw, topic)
             article = _remove_customer_opinion_sentences(article)
             ok, problems = validate(article, cfg)
+            fidelity_problems = validate_topic_fidelity(article, topic)
+            if fidelity_problems:
+                problems.extend(fidelity_problems)
+                ok = False
             if ok:
                 return article, provider
             last_problems = problems
@@ -342,11 +346,15 @@ def rebuild(limit: int = 8) -> dict:
             meta = json.loads(meta_path.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError):
             continue
-        # Keep any V4 post that already passes the project's 600-word floor.
-        # Only repair legacy layouts or V4 drafts that are genuinely too thin.
+        # Rebuild V4 pages too when the new evidence-based quality audit has
+        # not approved them. Merely having the newer HTML shell is not enough.
+        minimum_words = int(cfg.get("content", {}).get("min_words") or 800)
         if (
             int(meta.get("layout_version") or 0) >= 4
-            and int(meta.get("words") or 0) >= 600
+            and int(meta.get("words") or 0) >= minimum_words
+            and meta.get("quality_status") == "READY"
+            and meta.get("review_required") is not True
+            and meta.get("publishable") is True
         ):
             continue
         resolved_items = resolved_items_for_meta(meta, cache, aff)
