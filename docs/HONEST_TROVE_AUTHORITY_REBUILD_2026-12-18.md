@@ -209,3 +209,20 @@ Before making final category, URL, or article-priority decisions:
 3. Re-run Search Console page/query exports for the last 90 days, using the newest complete date available, and join those URLs to the LIVE Blogger inventory.
 
 Do not use old-domain Search Console metrics as if they were confirmed current-domain performance.
+
+
+## 14. Immediate publishing pause and LIVE export
+
+A hard-pause implementation has been added to the proposed Apps Script source:
+
+- `pauseAllContentAutomation()` sets `AUTOMATION_ENABLED=false` and `CONTENT_WRITES_PAUSED=true`.
+- It removes the timed triggers for `publishScheduled`, `refillQueueIfLow`, `auditAmazonProducts`, `syncPublishedProductLinks`, `applyPublishedArticleEnhancement`, and `applyPublishedArticleImageUpdate`.
+- `publishNext_()` checks the automation flag, so the manual `publishNow()` path is blocked as well.
+- The automated edits to existing posts also check `CONTENT_WRITES_PAUSED`.
+- The editorial-drafts workflow no longer starts on a daily schedule or on content-file pushes; manual dispatch is retained for a future approved run.
+
+The export-only function `exportLivePostsForAuthorityRebuild()` first applies the hard pause, then reads every Blogger LIVE post and backs up its ID, title, canonical URL, dates, labels, complete HTML, original SHA-256, and detected Amazon product links into small JSON backup parts on GitHub. It does not edit Blogger. The export manifest lists every part and post hash.
+
+**Activation boundary:** the GitHub change does not automatically update or execute the user's Apps Script project. The updated `appsscript/Code.gs` must be copied/synced into the authorized Apps Script project, then run `pauseAllContentAutomation()` once. After the pause is confirmed, run `exportLivePostsForAuthorityRebuild()` once. The two execution logs and returned export batch ID are the only user-supplied outputs needed to start the live-page repair.
+
+Do not run `startPublishedArticleEnhancement()`; it is not the new export workflow and dispatches the additive enhancer.
