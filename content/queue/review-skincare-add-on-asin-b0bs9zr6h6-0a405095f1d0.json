@@ -51,5 +51,21 @@
     "added_at": "2026-12-14T17:36:22Z"
   },
   "products_audited_at": 1797582274,
-  "stock_check_max_age_seconds": 86400
+  "stock_check_max_age_seconds": 86400,
+  "quality_status": "REVIEW_REQUIRED",
+  "quality_flags": [
+    "existing editorial-review hold remains in place",
+    "thin content: 549 words; minimum is 800",
+    "missing decision summary",
+    "missing practical buyer checklist",
+    "missing visible specification table",
+    "missing research-based / no-hands-on-testing transparency note",
+    "hero image is not labelled as illustrative",
+    "fewer than two distinct trusted research domains",
+    "no matching manufacturer or government source",
+    "no independent technical or government reference",
+    "fewer than two inline research citations",
+    "missing visible source list"
+  ],
+  "publishable": false
 }

@@ -59,9 +59,23 @@
   "affiliate_link_status": "LINK_PRESENT",
   "draft": false,
   "product_links_verified": true,
-  "editorial_review_required": false,
-  "review_required": false,
+  "editorial_review_required": true,
+  "review_required": true,
   "product_review_required": false,
   "products_audited_at": 1797582274,
-  "stock_check_max_age_seconds": 86400
+  "stock_check_max_age_seconds": 86400,
+  "quality_status": "REVIEW_REQUIRED",
+  "quality_flags": [
+    "missing decision summary",
+    "missing practical buyer checklist",
+    "missing visible specification table",
+    "missing research-based / no-hands-on-testing transparency note",
+    "hero image is not labelled as illustrative",
+    "fewer than two distinct trusted research domains",
+    "no matching manufacturer or government source",
+    "no independent technical or government reference",
+    "fewer than two inline research citations",
+    "missing visible source list"
+  ],
+  "publishable": false
 }

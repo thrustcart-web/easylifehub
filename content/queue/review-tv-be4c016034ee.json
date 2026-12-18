@@ -63,7 +63,7 @@
   "product_links_verified": false,
   "stock_verification_required": false,
   "review_required": true,
-  "editorial_review_required": false,
+  "editorial_review_required": true,
   "draft": true,
   "publishable": false,
   "hero_image": {
@@ -76,5 +76,24 @@
   "affiliate_link_count": 0,
   "affiliate_link_status": "PENDING_PRODUCT_ASSIGNMENT",
   "affiliate_link_block_reason": "No product is assigned. Select a relevant, verified in-stock Amazon product and add its direct tracked product URL before publication.",
-  "product_assignment_required": true
+  "product_assignment_required": true,
+  "quality_status": "REVIEW_REQUIRED",
+  "quality_flags": [
+    "queue item is marked as draft",
+    "existing editorial-review hold remains in place",
+    "missing decision summary",
+    "missing practical buyer checklist",
+    "missing visible specification table",
+    "missing research-based / no-hands-on-testing transparency note",
+    "hero image is not labelled as illustrative",
+    "no exact product ASIN is assigned",
+    "product_links_verified is not true",
+    "Amazon search-result link is prohibited",
+    "fewer than two distinct trusted research domains",
+    "no matching manufacturer or government source",
+    "no independent technical or government reference",
+    "fewer than two inline research citations",
+    "missing visible source list",
+    "source link is not present in the trusted queue source manifest"
+  ]
 }

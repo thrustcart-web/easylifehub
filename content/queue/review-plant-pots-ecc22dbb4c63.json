@@ -33,11 +33,31 @@
   "review_required": true,
   "products_audited_at": 1797582274,
   "stock_check_max_age_seconds": 86400,
-  "editorial_review_required": false,
+  "editorial_review_required": true,
   "product_review_required": true,
   "hero_image": {
     "rights": "StockCake CC0",
     "license": "CC0-1.0",
     "added_at": "2026-12-14T17:35:26Z"
-  }
+  },
+  "quality_status": "REVIEW_REQUIRED",
+  "quality_flags": [
+    "existing editorial-review hold remains in place",
+    "thin content: 743 words; minimum is 800",
+    "missing decision summary",
+    "missing practical buyer checklist",
+    "missing visible specification table",
+    "missing research-based / no-hands-on-testing transparency note",
+    "hero image is not labelled as illustrative",
+    "B0DGXF9B8S: product is not explicitly in stock (IN_STOCK_SCARCE)",
+    "product_links_verified is not true",
+    "https://www.amazon.com/dp/B0DGXF9B8S?tag=hotr0e-20: expected exactly two clickable CTA buttons; found 0",
+    "article contains a non-clickable or pending Amazon purchase placeholder",
+    "fewer than two distinct trusted research domains",
+    "no matching manufacturer or government source",
+    "no independent technical or government reference",
+    "fewer than two inline research citations",
+    "missing visible source list"
+  ],
+  "publishable": false
 }

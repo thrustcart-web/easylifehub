@@ -30,10 +30,10 @@
   "layout_version": 4,
   "draft": true,
   "product_links_verified": true,
-  "review_required": false,
+  "review_required": true,
   "products_audited_at": 1797582274,
   "stock_check_max_age_seconds": 86400,
-  "editorial_review_required": false,
+  "editorial_review_required": true,
   "product_review_required": false,
   "hero_image": {
     "rights": "StockCake CC0",
@@ -45,5 +45,20 @@
   "affiliate_link_minimum": 1,
   "affiliate_link_count": 0,
   "affiliate_link_status": "PENDING_PRODUCT_VERIFICATION",
-  "affiliate_link_block_reason": "No verified direct Amazon.com /dp/ASIN URL with the Honest Trove Associates tag is currently present. Re-verify the exact product and stock before publication."
+  "affiliate_link_block_reason": "No verified direct Amazon.com /dp/ASIN URL with the Honest Trove Associates tag is currently present. Re-verify the exact product and stock before publication.",
+  "quality_status": "REVIEW_REQUIRED",
+  "quality_flags": [
+    "queue item is marked as draft",
+    "thin content: 642 words; minimum is 800",
+    "missing decision summary",
+    "missing practical buyer checklist",
+    "missing visible specification table",
+    "missing research-based / no-hands-on-testing transparency note",
+    "hero image is not labelled as illustrative",
+    "fewer than two distinct trusted research domains",
+    "no matching manufacturer or government source",
+    "no independent technical or government reference",
+    "fewer than two inline research citations",
+    "missing visible source list"
+  ]
 }

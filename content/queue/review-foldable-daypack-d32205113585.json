@@ -30,14 +30,29 @@
   "layout_version": 4,
   "draft": false,
   "product_links_verified": true,
-  "review_required": false,
+  "review_required": true,
   "products_audited_at": 1797582274,
   "stock_check_max_age_seconds": 86400,
-  "editorial_review_required": false,
+  "editorial_review_required": true,
   "product_review_required": false,
   "hero_image": {
     "rights": "StockCake CC0",
     "license": "CC0-1.0",
     "added_at": "2026-12-14T17:32:53Z"
-  }
+  },
+  "quality_status": "REVIEW_REQUIRED",
+  "quality_flags": [
+    "thin content: 692 words; minimum is 800",
+    "missing decision summary",
+    "missing practical buyer checklist",
+    "missing visible specification table",
+    "missing research-based / no-hands-on-testing transparency note",
+    "hero image is not labelled as illustrative",
+    "fewer than two distinct trusted research domains",
+    "no matching manufacturer or government source",
+    "no independent technical or government reference",
+    "fewer than two inline research citations",
+    "missing visible source list"
+  ],
+  "publishable": false
 }
