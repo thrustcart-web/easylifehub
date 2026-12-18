@@ -535,7 +535,9 @@ function syncCategoryPage() {
   var blogId = String(cfg('BLOG_ID') || '').trim();
   if (!blogId) throw new Error('Cannot sync category page: BLOG_ID is missing.');
 
-  var rawUrl = String(cfg('RAW_BASE') || '').replace(/\\/+$/, '') + '/content/categories/index.html';
+  var rawBase = String(cfg('RAW_BASE') || '');
+  while (rawBase.charAt(rawBase.length - 1) === '/') rawBase = rawBase.slice(0, -1);
+  var rawUrl = rawBase + '/content/categories/index.html';
   var response = UrlFetchApp.fetch(rawUrl, { muteHttpExceptions: true });
   if (response.getResponseCode() !== 200) {
     throw new Error('Category hub HTML not found in GitHub (HTTP ' + response.getResponseCode() + '). Run queue generation first.');
@@ -830,7 +832,6 @@ function amazonButtonLayoutReady_(html, meta) {
       var imageHostMatch = /^https?:\/\/([^\/?#]+)/i.exec(imageHref);
       var imageHost = imageHostMatch ? imageHostMatch[1].toLowerCase().replace(/:\d+$/, '') : '';
       if (imageHost !== 'commons.wikimedia.org' && imageHost !== 'creativecommons.org') return false;
-      continue;
       continue;
     }
     if (/\bdata-ht-source\s*=\s*["']1["']/i.test(imageAttrs)) {
