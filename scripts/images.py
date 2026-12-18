@@ -331,6 +331,7 @@ def _hero_from_stockcake(record: dict, title: str) -> str:
         f'<img src="{_esc(image_url)}" alt="{_esc(record.get("alt") or title)}" '
         f'loading="lazy" width="{width}" height="{height}" '
         'style="display:block;max-width:100%;height:auto;border-radius:14px;"/>'
+        '<figcaption>Illustrative image; this is not a photograph of the reviewed product.</figcaption>'
         '</figure>'
     )
 
