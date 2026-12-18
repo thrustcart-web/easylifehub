@@ -23,6 +23,7 @@ final blog address.
 from __future__ import annotations
 
 import json
+from html import escape as html_escape
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -266,11 +267,11 @@ def build_hub(cfg: dict | None = None, state: dict | None = None) -> Path | None
         live = made.get(niche, 0)
         badge = (f'<span class="cat-count">{live} published</span>' if live
                  else f'<span class="cat-count">{topics.get(niche, 0)} planned guides</span>')
-        desc_html = f'<span class="cat-desc">{desc}</span>' if desc else ""
+        desc_html = f'<span class="cat-desc">{html_escape(desc)}</span>' if desc else ""
         cards_by_niche[niche] = (
             '<li class="cat-card">'
             f'<a href="{label_url(niche)}">'
-            f'<span class="cat-name">{icon} {label}</span>'
+            f'<span class="cat-name">{icon} {html_escape(label)}</span>'
             f"{desc_html}{badge}</a></li>"
         )
 
@@ -284,8 +285,8 @@ def build_hub(cfg: dict | None = None, state: dict | None = None) -> Path | None
         assigned.update(child_niches)
         group_sections.extend([
             '<section class="cat-group">',
-            f'<h3>{group["icon"]} {group["label"]}</h3>',
-            f'<p class="cat-group-intro">{group["description"]}</p>',
+            f'<h3>{group["icon"]} {html_escape(group["label"])}</h3>',
+            f'<p class="cat-group-intro">{html_escape(group["description"])}</p>',
             '<ul class="cat-grid">',
             *[cards_by_niche[n] for n in child_niches],
             '</ul>',
