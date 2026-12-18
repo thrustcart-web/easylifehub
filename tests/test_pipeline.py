@@ -53,6 +53,50 @@ def fresh_cfg() -> dict:
     return cfg
 
 
+class TestCreatorsApiCtaRefresh(unittest.TestCase):
+    def test_creators_api_in_stock_audit_activates_both_pending_ctas(self):
+        import time
+
+        asin = "B012345678"
+        name = "Example Espresso Grinder"
+        old_item = {
+            "name": name,
+            "display_name": name,
+            "asin": asin,
+            "url": "",
+        }
+        new_item = {
+            "name": name,
+            "display_name": name,
+            "asin": asin,
+            "asin_verified": True,
+            "verified_product_title": name,
+            "availability_type": "IN_STOCK",
+            "stock_checked_at": int(time.time()),
+            "stock_source": "creators_api",
+            "url": f"https://www.amazon.com/dp/{asin}?tag=testtag-20",
+        }
+        pending = (
+            f'<span class="amazon-unavailable amazon-cta-pending" '
+            f'data-owner="renderer" data-product-asin="{asin}">Amazon availability check pending</span>'
+        )
+        html = (
+            '<div class="amazon-cta-group">'
+            '<div class="amazon-cta-wrap">' + pending + '</div>'
+            '<div class="amazon-cta-wrap">' + pending + '</div>'
+            '</div>'
+        )
+
+        refreshed = render_mod.refresh_product_ctas(
+            html, old_item, new_item, index=0, aff=affiliate_mod.Affiliate(fresh_cfg())
+        )
+
+        self.assertEqual(refreshed.count('class="amazon-cta"'), 2)
+        self.assertEqual(refreshed.count(f'href="https://www.amazon.com/dp/{asin}?tag=testtag-20"'), 2)
+        self.assertNotIn("amazon-unavailable", refreshed)
+        self.assertNotIn("availability check pending", refreshed)
+
+
 class TestKeywordParsing(unittest.TestCase):
     def test_base_extraction_strips_intent(self):
         cases = {
