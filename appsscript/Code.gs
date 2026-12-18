@@ -376,7 +376,7 @@ function sanitizePostHtml_(html, meta) {
     var imageCredit = /\bdata-image-attribution\s*=\s*["']1["']/i.test(attrs || '');
     if (imageCredit && (host === 'commons.wikimedia.org' || host === 'creativecommons.org')) return full;
     var editorialSource = /\bdata-ht-source\s*=\s*["']1["']/i.test(attrs || '');
-    if (editorialSource && (allowedSourceUrls[href] || isApprovedEditorialSourceHref_(href))) return full;
+    if (editorialSource && allowedSourceUrls[href]) return full;
     if (isInternalBlogHref_(href)) return full;
     return inner || '';
   });
@@ -790,6 +790,18 @@ function amazonButtonLayoutReady_(html, meta) {
       var imageHostMatch = /^https?:\/\/([^\/?#]+)/i.exec(imageHref);
       var imageHost = imageHostMatch ? imageHostMatch[1].toLowerCase().replace(/:\d+$/, '') : '';
       if (imageHost !== 'commons.wikimedia.org' && imageHost !== 'creativecommons.org') return false;
+      continue;
+      continue;
+    }
+    if (/\bdata-ht-source\s*=\s*["']1["']/i.test(imageAttrs)) {
+      var sourceHrefMatch = imageAttrs.match(/\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i);
+      var sourceHref = sourceHrefMatch ? String(sourceHrefMatch[1] || sourceHrefMatch[2] || sourceHrefMatch[3] || '').replace(/&amp;/gi, '&').trim() : '';
+      var allowedSources = {};
+      (meta && meta.research_sources || []).forEach(function (source) {
+        var allowedUrl = String(source && source.source_url || '').trim();
+        if (allowedUrl) allowedSources[allowedUrl] = true;
+      });
+      if (!/^https:\/\//i.test(sourceHref) || !allowedSources[sourceHref]) return false;
       continue;
     }
     anchors.push(allAnchors[j]);
