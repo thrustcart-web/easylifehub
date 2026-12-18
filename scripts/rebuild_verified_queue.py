@@ -390,7 +390,7 @@ def rebuild(limit: int = 8) -> dict:
                     if research_problems:
                         raise AIError("insufficient trusted sources for repair: " + "; ".join(research_problems))
                 article, provider = write_repair_article(topic, cfg)
-            if not article.get("_source"):
+            if str(article.get("_source") or "").strip().lower() in {"", "ai"}:
                 article["_source"] = f"ai:{provider}"
             if not article.get("_provider"):
                 article["_provider"] = provider
