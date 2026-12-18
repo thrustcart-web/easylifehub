@@ -78,7 +78,7 @@ The measurable starting point is a two-cover set with a listed 45 × 22 × 16-in
 
 **Image note:** remove the generic urban-garden photograph. Replace it only with the Amazon SiteStripe/Product Link image embed for the exact verified ASIN, or label a non-product illustration clearly as illustrative.
 
-**Product link state:** `B0GW4YB5Q1` awaits a fresh Creators API check. If unavailable, SearchItems must return an in-stock alternative with a comparable raised-bed footprint and mesh-cover purpose. Any substitute must be clearly labelled as a different product.
+**Product link:** Amazon Creators API GetItems confirmed ASIN `B0GW4YB5Q1`, exact listing identity and `IN_STOCK` at `2026-12-18T22:36:41Z` (UTC). Use the exact product-detail link: [View the 2-pack raised-bed mesh covers on Amazon](https://www.amazon.com/dp/B0GW4YB5Q1?tag=hotr0e-20). Recheck availability immediately before publishing; do not describe the stock state as permanent.
 
 **Sources used for this draft**
 - [Lowe's marketplace listing for the CJGQ 45 × 22 × 16-inch 2-pack](https://www.lowes.com/pd/CJGQ-Pop-Up-Mesh-Plant-Cover-with-Frame-for-Raised-Garden-Beds-45-x-22-x-16-inches-2-Pack/106139901) — retailer listing; useful for the listed dimensions and description, not an independent durability test.
@@ -150,7 +150,7 @@ The Q-MING listing describes a 60W, 110V soldering-iron kit with five tips and a
 
 **Image note:** replace the generic technician photograph with the Amazon Product Link / SiteStripe image for the exact ASIN once verified. Do not present a stock electronics image as the Q-MING product.
 
-**Product link state:** `B087767KNW` awaits a fresh Creators API check. If unavailable, SearchItems should look for a new-condition 60W, 110V adjustable soldering-iron kit with interchangeable tips. An alternative must match the voltage and intended use; a 220V-only model is not an equivalent replacement for a 110V audience.
+**Product link:** Amazon Creators API GetItems confirmed ASIN `B087767KNW`, exact listing identity and `IN_STOCK` at `2026-12-18T22:36:41Z` (UTC). Use the exact product-detail link: [View the 60W, 110V soldering-iron kit on Amazon](https://www.amazon.com/dp/B087767KNW?tag=hotr0e-20). Recheck availability immediately before publishing; do not describe the stock state as permanent.
 
 **Sources used for this draft**
 - [Q-MING kit listing / ASIN data](https://www.desertcart.com.eg/products/202828364-soldering-iron-kit-60w-soldering-iron-with-5pc-interchangeable-tips) — secondary product listing; used only for the stated listing specs.
@@ -227,7 +227,7 @@ The correct product is a single, maze-style slow feeder. Its practical strengths
 
 **Image note:** remove the generic dog-and-owner photograph. Replace it with the Amazon Product Link / SiteStripe image for the exact Drop / medium ASIN once verified.
 
-**Product link state:** `B00L3O4JI6` awaits a fresh Creators API check. If unavailable, search for an in-stock Outward Hound Fun Feeder variant or a comparable 2-cup maze slow feeder. State any differences in pattern, size or slow level immediately before the replacement link.
+**Product link:** Amazon Creators API GetItems confirmed ASIN `B00L3O4JI6`, exact Outward Hound Fun Feeder Drop / 8.8-inch / 2-cup identity and `IN_STOCK` at `2026-12-18T22:36:41Z` (UTC). Use the exact product-detail link: [View the Outward Hound Drop slow-feeder bowl on Amazon](https://www.amazon.com/dp/B00L3O4JI6?tag=hotr0e-20). Recheck availability immediately before publishing; do not describe the stock state as permanent.
 
 **Sources used for this draft**
 - [Outward Hound — Fun Feeder Slo Bowl](https://outwardhound.com/fun-feeder-slo-bowl-slow-feeder-dog-bowl/) — manufacturer page for range, capacity and care information.
@@ -297,7 +297,11 @@ This is a multi-active retinol serum with a manufacturer-described 1 fl oz size,
 
 **Image note:** remove the current laser-procedure image; it is unrelated to the serum and can mislead readers. Replace it only with an approved Amazon Product Link / SiteStripe image for the exact verified ASIN.
 
-**Product link state:** `B0H3XNGXQ4` awaits a fresh Creators API check. If unavailable, SearchItems should find a currently available retinol serum only if its formula and intended use are sufficiently comparable. A generic moisturizer or a different retinol concentration should not be presented as an equivalent. Introduce any replacement with a prominent note that it is a different product.
+**Product-link correction:** Creators API GetItems returned ASIN `B0H3XNGXQ4` as `OUT_OF_STOCK`, and its title identifies a Dr. Dennis Gross Alpha Beta Peel Vault gift set—not the Advanced Retinol + Ferulic Texture Renewal Serum. Do not link the old ASIN. SearchItems returned `B09BG1H16X` as `IN_STOCK` at `2026-12-18T22:36:42Z` (UTC), with the exact title “Dr Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum - 1 oz”. Use the following explicit notice immediately before the replacement link:
+
+> **Replacement product notice:** The previous Amazon listing did not match the serum reviewed here. This link goes to a separate Amazon listing for the named 1 oz Advanced Retinol + Ferulic Texture Renewal Serum (ASIN `B09BG1H16X`), not the previous listing. Confirm the product name and size on Amazon before ordering.
+
+[View the correct 1 oz Texture Renewal Serum on Amazon](https://www.amazon.com/dp/B09BG1H16X?tag=hotr0e-20). Recheck availability immediately before publishing; do not describe the stock state as permanent.
 
 **Sources used for this draft**
 - [Dr. Dennis Gross — Advanced Retinol + Ferulic Texture Renewal Serum](https://www.drdennisgross.com/advanced-retinol-ferulic-texture-renewal-serum/695866572213.html) — primary manufacturer source for size, ingredients, formula description and directions.
@@ -316,4 +320,10 @@ This is a multi-active retinol serum with a manufacturer-described 1 fl oz size,
 | 1031460333761474722 — Slow Feeder | Drafted | ASIN B00L3O4JI6 not yet checked | Run GetItems; alternative must match capacity / slow-feeder function |
 | 5783439241591036712 — Dr. Dennis Gross Serum | Drafted | ASIN B0H3XNGXQ4 not yet checked | Run GetItems; alternative must be a comparable retinol serum |
 
-**Nothing in this file has been published to Blogger.** The drafts must pass exact product identity, current availability, Amazon-link formatting, image-source and URL-preservation checks before any live update.
+## Live Amazon verification result (run 50402954184)
+
+The read-only Creators API audit completed successfully at `2026-12-18T22:36:42Z`. The first three original ASINs were explicitly `IN_STOCK` with matching titles. The former Dr. Dennis Gross ASIN is both mismatched and out of stock; `B09BG1H16X` is the matching in-stock 1 oz Texture Renewal Serum listing. These are time-bound checks, not permanent availability promises.
+
+The successful audit did not request Amazon image resources, so no Amazon image URLs were returned by that run. A follow-up audit has been prepared to request `images.primary.large`. Such image links must remain temporary and be refreshed at least within Amazon's 24-hour limit; do not commit them to this Markdown file or store them as permanent Blogger URLs.
+
+**Nothing in this file has been published to Blogger.** The drafts must pass exact product identity, a fresh availability check, Amazon-link formatting, compliant image-refresh setup and URL-preservation checks before any live update.
