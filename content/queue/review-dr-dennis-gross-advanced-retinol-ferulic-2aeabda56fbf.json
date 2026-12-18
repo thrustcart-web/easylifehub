@@ -21,8 +21,8 @@
       "asin_verified": true,
       "verified_product_title": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz)",
       "parent_asin": "B0HPNG2WJK",
-      "availability_type": "AVAILABLE_DATE",
-      "stock_checked_at": 1797582270,
+      "availability_type": "OUT_OF_STOCK",
+      "stock_checked_at": 1797587511,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -48,7 +48,7 @@
     "added_at": "2026-12-14T17:31:17Z"
   },
   "product_review_required": true,
-  "products_audited_at": 1797582274,
+  "products_audited_at": 1797587559,
   "stock_check_max_age_seconds": 86400,
   "quality_status": "REVIEW_REQUIRED",
   "quality_flags": [
