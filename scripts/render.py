@@ -406,6 +406,65 @@ def _faq_html(article: dict) -> str:
     ) if blocks else ""
 
 
+def _decision_summary(article: dict) -> str:
+    summary = _clean_post_fragment(article.get("decision_summary") or "")
+    if not summary:
+        return ""
+    return (
+        '<section class="decision-summary" aria-label="Quick buying answer">'
+        '<div class="ds-label">The buying answer</div>'
+        '<p>' + summary + '</p></section>'
+    )
+
+
+def _buyer_checklist(article: dict) -> str:
+    checks = [
+        _clean_post_fragment(value)
+        for value in (article.get("checklist") or [])
+        if _clean_post_fragment(value)
+    ][:5]
+    if not checks:
+        return ""
+    items_html = "".join("<li>" + value + "</li>" for value in checks)
+    return '<section class="buyer-checklist"><h2>Before You Buy</h2><ul>' + items_html + '</ul></section>'
+
+
+def _research_sources_html(notes: list[dict]) -> tuple[str, set[str]]:
+    rows = []
+    urls: set[str] = set()
+    for index, note in enumerate((notes or [])[:4], start=1):
+        if not isinstance(note, dict):
+            continue
+        url = str(note.get("source_url") or "").strip()
+        title = str(note.get("source_title") or "").strip()
+        domain = str(note.get("source_domain") or "").strip()
+        if not url.startswith("https://") or not title or not domain:
+            continue
+        parsed = urlsplit(url)
+        if (parsed.hostname or "").lower() != domain.lower():
+            continue
+        safe_url = html_escape(url, quote=True)
+        safe_title = html_escape(title)
+        safe_domain = html_escape(domain)
+        row = (
+            '<li><span class="source-number">[' + str(index) + ']</span> '
+            '<a data-ht-source="1" data-ht-source-index="' + str(index) + '" href="' + safe_url + '" '
+            'target="_blank" rel="noopener noreferrer">' + safe_title + '</a> '
+            '<span class="source-domain">(' + safe_domain + ')</span></li>'
+        )
+        rows.append(row)
+        urls.add(url)
+    if not rows:
+        return "", set()
+    result = (
+        '<section class="research-sources"><h2>Sources and Further Reading</h2>'
+        '<p>Product-specific details are based on the sources cited in the article. '
+        'This is a research-based guide, not a hands-on product test.</p><ol>'
+        + "".join(rows) + "</ol></section>"
+    )
+    return result, urls
+
+
 def _jsonld(article: dict, topic: dict, aff: Affiliate, cfg: dict) -> str:
     blog = cfg.get("blog", {})
     primary = (topic.get("items") or [{}])[0]
