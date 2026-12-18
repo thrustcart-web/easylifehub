@@ -30,7 +30,7 @@
       "verified_product_title": "LYMA Laser PRO, 3x Faster Cold Laser for Face, Neck & Body, FDA-Cleared | Medical-grade cold laser skincare device targeting wrinkles, dark spots, skin tightening, skin texture, scars, neck and jowls",
       "parent_asin": "B0FC3M9ZC1",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797581787,
+      "stock_checked_at": 1797581846,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -56,6 +56,6 @@
     "added_at": "2026-12-14T17:34:06Z"
   },
   "product_review_required": false,
-  "products_audited_at": 1797581794,
+  "products_audited_at": 1797581853,
   "stock_check_max_age_seconds": 86400
 }
