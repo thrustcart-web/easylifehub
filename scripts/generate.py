@@ -461,6 +461,12 @@ def run(count: int | None = None, mode: str = "auto", publish: str = "none",
     removed = render_mod.prune_queue(max_queue) if not dry_run else 0
     render_mod.rebuild_index(cfg)
 
+    category_cfg = cfg.get("categories") or {}
+    if category_cfg.get("enabled"):
+        from categories import build_hub, markdown_copy
+        build_hub(cfg, state)
+        markdown_copy(cfg)
+
     save_state(state)
 
     summary = {
