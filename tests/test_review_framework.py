@@ -132,7 +132,7 @@ class ReviewFrameworkTests(unittest.TestCase):
         self.assertIn("EDITORIAL STRATEGY", user)
         self.assertIn("three adjustable brightness modes", user)
         self.assertIn("never proof of Amazon availability", user)
-        self.assertNotIn("northstar.example", user.split("SUPPLEMENTAL TAVILY RESEARCH NOTES")[1].split("Niche:")[0])
+        self.assertNotIn("northstar.example", user.split("SUPPLEMENTAL VERIFIED RESEARCH NOTES")[1].split("Niche:")[0])
 
     def test_faq_is_visible_and_external_urls_are_removed_from_answers(self):
         html = render._faq_html({
