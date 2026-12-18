@@ -758,16 +758,47 @@ def _content_quality_flags(article: dict, topic: dict, html: str, aff: Affiliate
     flags: list[str] = []
     notes = topic.get("tavily_research_notes") or []
     sources = research_source_manifest(topic)
-    domains = {
-        str(source.get("source_domain") or "").lower()
-        for source in sources if source.get("source_url")
+    trusted_independent = {
+        "rtings.com", "wirecutter.com", "consumerreports.org", "tomsguide.com",
+        "techradar.com", "pcmag.com", "cnet.com", "theverge.com", "soundguys.com",
+        "digitaltrends.com", "trustedreviews.com", "goodhousekeeping.com",
+        "outdoorgearlab.com", "gearjunkie.com", "petmd.com", "akc.org",
+        "reviewed.usatoday.com", "which.co.uk", "zdnet.com", "thespruce.com",
+        "techgearlab.com",
     }
-    kinds = {str(source.get("source_type") or "") for source in sources}
+    govt = {"fda.gov", "cpsc.gov", "ftc.gov", "energy.gov", "nist.gov"}
+    identities = " ".join(
+        str(item.get("verified_product_title") or "") + " " + str(item.get("name") or "")
+        for item in topic.get("items", []) if isinstance(item, dict)
+    ).lower()
+    identity_tokens = {
+        re.sub(r"[^a-z0-9]", "", token)
+        for token in re.findall(r"[a-z][a-z0-9&'-]{2,}", identities)
+    }
+    domains = set()
+    has_official = False
+    has_independent = False
+    for source in sources:
+        domain = str(source.get("source_domain") or "").lower()
+        url = str(source.get("source_url") or "")
+        host = (urlsplit(url).hostname or "").lower()
+        if not domain or host != domain:
+            continue
+        root = ".".join(domain.split(".")[-2:])
+        is_government = domain.endswith(".gov") or root in govt
+        compact_domain = re.sub(r"[^a-z0-9]", "", domain)
+        is_official = is_government or any(token and token in compact_domain for token in identity_tokens)
+        is_independent = is_government or root in trusted_independent
+        if not (is_official or is_independent):
+            continue
+        domains.add(root)
+        has_official = has_official or is_official
+        has_independent = has_independent or is_independent
     if len(domains) < 2:
-        flags.append("fewer than two distinct research domains")
-    if not kinds.intersection({"official-manufacturer", "government-or-regulator"}):
-        flags.append("no manufacturer or government source")
-    if not kinds.intersection({"independent-reference", "government-or-regulator"}):
+        flags.append("fewer than two distinct trusted research domains")
+    if not has_official:
+        flags.append("no matching manufacturer or government source")
+    if not has_independent:
         flags.append("no independent technical or government source")
 
     citations = {int(value) for value in re.findall(r"\[(\d+)\]", html)}
