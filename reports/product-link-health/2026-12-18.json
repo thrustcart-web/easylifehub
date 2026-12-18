@@ -1,0 +1,1272 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2026-12-18",
+  "created_at": "2026-12-18T09:51:21.290007+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 104,
+  "unique_products_found": 78,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 0,
+  "external_out_of_stock_signals": 0,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B082TMBYR6",
+      "product_name": "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
+          "url": "https://www.honesttrove.com/2026/11/the-4-everyday-electronics-worth-your_01219637002.html",
+          "published": "2026-11-11T07:48:19.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.bgr.com",
+          "title": "There's Simply No Point In Buying These 4 Electronics Anymore",
+          "url": "https://www.bgr.com/2260680/old-electronics-no-point-in-buying-anymore",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "© 2026 Static Media. All Rights Reserved BGR BGR There's Simply No Point In Buying These 4 Electronics Anymore * Technology * Accessories [...] # There's Simply No Point In Buying These 4 Electronics Anymore ## Hard disk drives These old-style hard disk drives are mechanical devices that work by physically moving and magnetizing an internal component called a read/write head. This is a problem because any sealed unit"
+        },
+        {
+          "domain": "iholdthetorch.substack.com",
+          "title": "Black Friday 2026: The Deals Actually Worth Your Money… and the Ones to Skip",
+          "url": "https://iholdthetorch.substack.com/p/black-friday-2026-the-deals-actually",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# AirPods Pro 3 for $149. A 65-inch 4K TV for $230. An OLED touchscreen laptop for $450. Deals under $25, in-store giveaways and discounts that continue through Cyber Monday. Here’s where to shop, what to buy, and how to keep more of your money. COMPLETELY FREE — NO PAYWALL It’s Black Friday. Across America, people are heading to stores, checking prices on t…"
+        },
+        {
+          "domain": "www.slashgear.com",
+          "title": "10 Everyday Electronics Worth Buying Refurbished (And 5 To Avoid)",
+          "url": "https://www.slashgear.com/2064741/everyday-electronics-worth-buying-refurbished-ones-to-avoid",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "© 2026 Static Media. All Rights Reserved SlashGear SlashGear 10 Everyday Electronics Worth Buying Refurbished (And 5 To Avoid) * Technology [...] # 10 Everyday Electronics Worth Buying Refurbished (And 5 To Avoid) ## Don't: Televisions A Samsung OLED TV in a living with a man and a dog Samsung TVs are quite expensive, and they're often the centerpiece of a living room for many years before they are replaced. Refurbis"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Why Electronics Are Worse in 2026 (Buyers Beware)",
+          "url": "https://www.youtube.com/watch?v=ghJS8GRY85c&vl=en-US",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Why Electronics Are Worse in 2026 (Buyers Beware) ## Transcript They last longer, look better, and LG's track record for honoring warranties is significantly better than TCL or Vizio. A Costco member review summed it up. I was going to buy three cheap TVs over 6 years. Instead, I bought one good TV and I'm done. The models to avoid. Now, what should you skip? Any TV marketed as Fire TV Edition or Google TV under $3"
+        },
+        {
+          "domain": "electronics.alibaba.com",
+          "title": "Where to Buy Ring Cameras: 2026 Retailer & Availability Guide",
+          "url": "https://electronics.alibaba.com/buyingguides/where-to-buy-ring-cameras-in-2026-a-no-fluff-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Over the past year, Ring camera availability has shifted meaningfully—not in what models are sold, but where and under what conditions. If you’re a typical user, you don’t need to overthink this: Ring’s official site and Amazon remain the only two channels guaranteeing full warranty coverage, firmware priority, and Ring Protect compatibility out of the box. [...] # Key Features and Specifications to Evaluate When ass"
+        },
+        {
+          "domain": "www.altftool.com",
+          "title": "Electronics Buying Guide: Choose The Best Gadgets Online Now",
+          "url": "https://www.altftool.com/blogs/electronics-buying-guide-choose-the-best-gadgets-online-now",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose the Best Electronics for Your Budget ## 3. Compare Specifications That Matter Specifications can look complicated, but a few key details often make the biggest difference. | | | | |---|---|---| | Headphones | Comfort, battery, sound, microphone | Listening and communication | | Smartwatch | Compatibility, battery, sensors | Practical everyday features | | Home appliance | Capacity, energy use, dimensi"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "14 Big ELECTRONICS BRANDS COLLAPSING in Australia 2026 - And 2 Worth Every Dollar!",
+          "url": "https://www.youtube.com/watch?v=0pYEX13jHCo&vl=en",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 14 Big ELECTRONICS BRANDS COLLAPSING in Australia 2026 - And 2 Worth Every Dollar! ## Real Australia Report ### Description This video looks at 14 big electronics brands collapsing in Australia and the 2 that may still be worth every dollar. From Samsung, LG, Sony, Panasonic, Hisense and TCL to other major consumer electronics brands, we compare reliability, product quality, warranty support and overall value to he"
+        }
+      ]
+    },
+    {
+      "asin": "B086WH19WH",
+      "product_name": "View Heat Gun on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Power Tools for Curved Cuts: 3 Picks, Ranked by What Matters",
+          "url": "https://www.honesttrove.com/2026/11/best-power-tools-for-curved-cuts-3.html",
+          "published": "2026-11-23T05:26:04.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon www.amazon.com Legal name: Amazon.com, Inc. Also known as: amazon drive Industry: Software Development Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,756,388 followers Description: Amazon is a company that provides news, stores and shopping, aws, devices, entertainment, artificial intelligence, workplace, sustainability, community, and international news. [..."
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics www.amazon.jobs Legal name: Amazon Robotics LLC. Also known as: amazon robotics (formerly kiva), quidsi, amazon Industry: Software Development Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 184,326 followers [...] ## Technology - Tech stack (50 of 267, most recently seen): active data, adobe illu"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "15+ Bosch Heat Guns for sale | Updated Dec 2026",
+          "url": "https://www.ebay.com/b/Bosch-Heat-Guns/66797/bn_7846818",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Bosch Heat Guns - US $99.99or Best Offer$140.00 shipping - Bosch GHG 20-63 Professional 2000W / 220volt Plug type C / Express [...] Brand New • BoschUS $117.00Free shipping - US $129.99$20.00 shipping - New Listing [...] - US $66.39$29.00 shipping - Only 1 left!US $113.82Was: US $122.39or Best Offer$40.00 shipping - Bosch Heißluftgebläse GHG 20-60 Professional - Schwarz - Blau - Grau"
+        },
+        {
+          "domain": "www.menachite.com",
+          "title": "Best Heat Gun 2026: 10 Models Compared and How to Choose by Application | MONO&MAKE",
+          "url": "https://www.menachite.com/en/gadgets/heat-gun-comparison-guide-en/2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Heat Gun 2026: 10 Models Compared and How to Choose by Application A heat gun (hot air gun) is a tool that heats and processes materials by blowing high-temperature hot air generated by electricity. It is used in a wide range of applications including electrical work, construction, and DIY — such as shrinking heat shrink tubing, stripping paint and adhesives, bending PVC pipes, heat-forming resin parts, removi"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Heat Guns of 2026 | Watch This Before You Buy!",
+          "url": "https://www.youtube.com/watch?v=vD583p9TJP4",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Heat Guns of 2026 / Watch This Before You Buy! ## Transcript What's up, guys? Today, we're taking a look at the five best heat guns of 2026. Whether you're removing paint, working on crafts, repairing plastic, or handling electrical connections, we'll compare six options to help you find the right heat gun for your needs and budget. We'll look at temperature control, performance, cordless convenience, an"
+        },
+        {
+          "domain": "www.fccj.org",
+          "title": "12 Best Craft Heat Guns (December 2026) Buyer's Guide",
+          "url": "https://www.fccj.org/best-craft-heat-guns",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 12 Best Craft Heat Guns (December 2026) | Product | Specifications | Action | |---|---|---| | Chandler Tool Craft Heat Gun(paid link) | | Check Price on Amazon(paid link) | | SEEKONE 1800W Heat Gun | | Check Price on Amazon | | CALPALMY Bubble Tool | | Check Price on Amazon | | SEEKONE Dual-Temp | | Check Price on Amazon | | SEEKONE Mini Heat Gun | | Check Price on Amazon | | Homidic Mini Heat Gun | | Check Price o"
+        }
+      ]
+    },
+    {
+      "asin": "B08NCRHNW9",
+      "product_name": "Is Dr. Dennis Gross DRx SpectraLite dpl FaceWare Pro LED Device Worth It for Buyers Comparing P",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Is Dr. Dennis Gross DRx SpectraLite dpl FaceWare Pro LED Device Worth It for Buyers Comparing P",
+          "url": "https://www.honesttrove.com/2026/12/is-dr-dennis-gross-drx-spectralite-dpl.html",
+          "published": "2026-12-14T14:23:42.429-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "petalbeautyskincare.com",
+          "title": "Dr. Dennis Gross SpectraLite FaceWare Pro Review: Is It Worth Buying in 2026? - Petal Beauty Skincare",
+          "url": "https://petalbeautyskincare.com/dr-dennis-gross-spectralite-faceware-pro",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "If you’ve been circling this Dr. Dennis Gross SpectraLite FaceWare Pro review before hitting “buy,” you already know the sticker shock: this LED mask sits well above $400. Its biggest selling point is unusual, though — a full-face light therapy session that takes only about 3 minutes, compared to the 10-to-20-minute sessions most competitors ask for. That convenience is real, but it doesn’t automatically answer wheth"
+        },
+        {
+          "domain": "trendxplore.com",
+          "title": "Dr. Dennis Gross SpectraLite FaceWare Pro Review: Worth It?",
+          "url": "https://trendxplore.com/dr-dennis-gross-spectralite-faceware-pro-review",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross SpectraLite FaceWare Pro review 2026: Our Honest Verdict After 10 Weeks Dr. Dennis Gross SpectraLite FaceWare Pro Latest Price on Amazon After a 10-week testing period, my honest verdict is that the Dr. Dennis Gross SpectraLite FaceWare Pro earns a solid 4.5 out of 5 stars. It has proven to be a worthy investment for tackling both fine lines and stubborn hormonal acne. [...] Its FDA-cleared combina"
+        },
+        {
+          "domain": "wellworthitlab.com",
+          "title": "Dr. Dennis Gross FaceWare Pro review — Well Worth It Lab",
+          "url": "https://wellworthitlab.com/reviews/dr-dennis-gross-spectralite-review",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Skip to content Well Worth It Lab Recovery & Longevity · Red Light Therapy · Review · Published August 3, 2026 · 3 min read # Dr. Dennis Gross FaceWare Pro review: is the three-minute LED mask worth $455? Check current price on Amazon → We may earn a commission if you buy through this link. Dr. Dennis Gross SpectraLite FaceWare Pro combines red and blue LEDs in a three-minute hands-free routine. Here is what the prod"
+        },
+        {
+          "domain": "www.productreviewcrew.com",
+          "title": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro Review 2026 – Best Multi-Functional Light Therapy | Product Review Crew",
+          "url": "https://www.productreviewcrew.com/product/dr-dennis-gross-drx-spectralite-faceware-pro/best-multi-functional-light-therapy",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross DRx SpectraLite FaceWare Pro Full Comparison → The DRx SpectraLite FaceWare Pro from Dr. Dennis Gross stands out for its multi-functional approach to LED light therapy. This FDA-cleared device combines 100 red LEDs (630nm) and 62 blue LEDs (415nm) to address both anti-aging concerns and acne simultaneously. The red light stimulates collagen production to reduce fine lines and wrinkles, while the bl"
+        },
+        {
+          "domain": "lija.blog",
+          "title": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro Review 2026 -",
+          "url": "https://lija.blog/dr-dennis-gross-drx-spectralite-faceware-pro-review",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross DRx SpectraLite FaceWare Pro Review 2026 Disclosure:As an Amazon Associate we earn from qualifying purchases. We may earn a commission if you click our links and make a purchase, at no extra cost to you. Want light therapy results without leaving your couch? The Dr. Dennis Gross DRx SpectraLite FaceWare Pro promises exactly that. This FDA cleared LED mask uses red and blue light. It packs 162 LEDs "
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Review: Dr. Dennis Gross DRx SpectraLite FaceWare Pro – Dual Red & Blue LED Mask!",
+          "url": "https://www.youtube.com/watch?v=Ajww5PLNbcU",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Review: Dr. Dennis Gross DRx SpectraLite FaceWare Pro – Dual Red & Blue LED Mask! ## Transcript So, is the Dr. Dennis Gross DRX Spectra Light Face Wear Pro worth buying if you want a clinically respected dual light LED mask that tackles aging and blemishes in one easy at home treatment. It's a strong choice backed by science and user results. Regular use and realistic expectations are key. Click the link below for "
+        },
+        {
+          "domain": "www.minjiinseoul.com",
+          "title": "Best LED Face Mask 2026: CurrentBody, Omnilux, or Dr Dennis Gross?",
+          "url": "https://www.minjiinseoul.com/best-led-face-mask-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "My short answer: I would buy the CurrentBody Skin LED Light Therapy Mask Series 2 for the best all-around full-face routine, the Omnilux Contour Face for comfort-first repeat use, and the Dr Dennis Gross DRx SpectraLite FaceWare Pro if you want the fastest, most structured mask session. ## Actual Products Mentioned Use these product photos to match the packaging before you click through or compare listings. Omnilux C"
+        },
+        {
+          "domain": "www.buzzfeed.com",
+          "title": "The Dr. Dennis Gross Skincare LED Mask Is Worth It",
+          "url": "https://www.buzzfeed.com/lourdesavilauribe1/dr-dennis-gross-led-mask?comment_id=1575225455",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "A purchase of the Dr. Dennis Gross DRx SpectraLite FaceWare Pro light mask includes a USB charging cord, a detachable and adjustable head strap, a storage bag and user manual to get you started. Even if you aren’t a beauty or skincare fanatic, you won’t regret adding this device to your rotation. The reviews truly speak for themselves. Add it to your birthday wishlist or save up and treat yourself because you absolut"
+        }
+      ]
+    },
+    {
+      "asin": "B09BG54WLW",
+      "product_name": "Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel (7.5 fl oz) : What I Would Chec",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel (7.5 fl oz) Review: What I Would Chec",
+          "url": "https://www.honesttrove.com/2026/12/dr-dennis-gross-alpha-beta-pore.html",
+          "published": "2026-12-03T14:25:18.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.lovelyskin.com",
+          "title": "Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel",
+          "url": "https://www.lovelyskin.com/o/dr-dennis-gross-alpha-beta-pore-perfecting-cleansing-gel",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_OUT_OF_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Availability: This product is no longer available. Specs. Item Id, S29341. Item Id. Size, 7.5 oz. Skin Type. Combination; Dry; Mature; Normal; Oily; Sensitive."
+        },
+        {
+          "domain": "themadisonapothecary.com",
+          "title": "Dr Dennis Gross Alpha Beta® Pore Perfecting Cleansing Gel , 7.5 oz | The Madison Apothecary",
+          "url": "https://themadisonapothecary.com/products/dr-dennis-gross-alpha-beta%C2%AE-pore-perfecting-cleansing-gel-7-5-oz",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr Dennis Gross Alpha Beta® Pore Perfecting Cleansing Gel , 7.5 oz A cleansing gel that exfoliates and tones with the power of hydroxy acids for a deep cleanse. Soap and sulfate free, this vegan formula works on all skin types to help minimize the look of pores while effectively removing makeup and dirt. Skin Type: Combination, Dry, Normal, Oily Ingredients : [...] Alpha Beta® acids lift away dead skin cells, while"
+        },
+        {
+          "domain": "www.revolve.com",
+          "title": "Dr. Dennis Gross Skincare Alpha Beta Pore Perfecting Cleansing Gel | REVOLVE",
+          "url": "https://www.revolve.com/mobile/dr-dennis-gross-skincare-dr-dennis-gross-skincare-alpha-beta-pore-perfecting-cleansing-gel/dp/DDEN-WU34?d=Womens&sectionURL=%3F%3F%3F%3F%3Fhttps%3A%2F%2Fwww.revolve.com%2Fmobile%2Fmikoh-aren-sarong-in-cascade%2Fdp%2FMIKO-WQ21%2F%3Fd%3DF%26currency%3DSGD%26source%3Dgoogle%26la&srcType=dp_recs_oos",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Alpha Beta Pore Perfecting Cleansing Gel Dr. Dennis Gross Skincare Experience the refreshing sensation of jasmine, clove, and grape extract while cleansing with this non-drying, gel-to-foam formula. AHAs and BHAs visibly minimize pores, fine lines, uneven tone, and texture while farnesol aids in washing away bacteria. Ideal for all skin types and free of soap and sulfates, this cleanser leaves skin feeling soft and"
+        },
+        {
+          "domain": "www.nordstrom.com",
+          "title": "Dr. Dennis Gross Skincare Alpha Beta® Pore Perfecting Cleansing Gel | Nordstrom",
+          "url": "https://www.nordstrom.com/s/dr-dennis-gross-skincare-dr-dennis-gross-skincare-alpha-beta-pore-perfecting-cleansing-gel/4894499",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Alpha Beta® Pore Perfecting Cleansing Gel ## Ingredients Hydrogenated Castor Oil, Mandelic Acid, Glycolic Acid, Salix Alba (Willow) Bark Extract, Phytic Acid, Potassium Azeloyl Diglycinate, Citric Acid, Farnesol, Barosma Betulina Leaf Extract, Sodium PCA, Sodium Hyaluronate, Tremella Fuciformis (Mushroom) Extract, Aloe Barbadensis Leaf Juice, Bisabolol, Hydrolyzed Soy Protein, Camellia Sinensis Leaf Extract, Butyle"
+        },
+        {
+          "domain": "fabufacespa.com",
+          "title": "Dr. Dennis Gross Alpha Beta® Pore Perfecting Cleansing Gel - FABU FACE SPA",
+          "url": "https://fabufacespa.com/product/dr-dennis-gross-alpha-beta-pore-perfecting-cleansing-gel",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Skip to content OUR ONLINE STORE IS NOW LIVE! SHOP NOW! * 404-377-6363 * 805 Church St, Decatur, GA [...] # Dr. Dennis Gross Alpha Beta® Pore Perfecting Cleansing Gel $39.00 SKU: 695866547911 Categories: Cleansers, Dr. Dennis Gross Skin Care, Skin Care * Description * Additional information * Reviews (0) [...] ## Description A cleansing gel that exfoliates and tones with the power of hydroxy acids for a deep cleanse."
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Dr. Dennis Gross Alpha Beta AHA BHA Daily Cleansing Gel 7.5 oz ...",
+          "url": "https://www.ebay.com/itm/158031063087",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The Dr. Dennis Gross Alpha Beta AHA BHA Daily Cleansing Gel is a 7.5 oz facial cleanser designed to target clogged pores. 7.5 oz, 225 ml. suitable for all skin"
+        },
+        {
+          "domain": "www.skinsafeproducts.com",
+          "title": "Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel, 7.5 fl oz Ingredients and Reviews",
+          "url": "https://www.skinsafeproducts.com/dr-dennis-gross-alpha-beta-pore-perfecting-cleansing-gel-7-5-fl-oz",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel, 7.5 fl oz ## Where to Buy SkinSAFE has reviewed the ingredients of Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel, 7.5 fl oz and found it to be 91% Top Allergen Free and free of Gluten, Nickel, Top Common Allergy Causing Preservatives, Lanolin, Paraben, Topical Antibiotic, MCI/MI, Propylene Glycol, Dye, and SLS. Product is Teen Safe. [...] A clea"
+        }
+      ]
+    },
+    {
+      "asin": "B09DY7CCW5",
+      "product_name": "View Soldering Iron on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Crafts & Hobbies for Electronics Hobbies: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-crafts-hobbies-for-electronics.html",
+          "published": "2026-11-23T03:25:52.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "The Only 5 BUDGET SOLDERING IRONS You Should Buy on Amazon [2026] ✅",
+          "url": "https://www.youtube.com/watch?v=2CfR9VQ-tfc",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Only 5 BUDGET SOLDERING IRONS You Should Buy on Amazon ✅ ⬇️ If you're looking for soldering irons on Amazon, here are the best cheap picks with a seriously good quality-to-price ratio. Take a look! 🛒 🔺 1. WEP 882D: (Amazon) 🔺 2. YIHUA 926 III: (Amazon) 🔺 3. Generic Soldering Gun: (Amazon) 🔺 4. Weller WLIR6012A: (Amazon) 🔺 5. LCD Soldering Kit: (Amazon) 👉 Find the best soldering irons deals here: (Amazon) [...] "
+        }
+      ]
+    },
+    {
+      "asin": "B09FT58QQP",
+      "product_name": "4 Everyday Electronics Picks Reviewed Against the Criteria That Matter",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "4 Everyday Electronics Picks Reviewed Against the Criteria That Matter",
+          "url": "https://www.honesttrove.com/2026/11/4-everyday-electronics-picks-reviewed.html",
+          "published": "2026-11-06T08:47:43.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.electronics-brands.com",
+          "title": "Category: Electronics Buying Guide - Electronics Brands",
+          "url": "https://www.electronics-brands.com/category/electronics-buying-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Support our educational content for free when you purchase through links on our site. Learn more ## 13 Best Electronic Products for Every Need in 2026 ⚡ Which electronic products are best? The best choices are the ones that fit your everyday needs, work with the devices you already own, and offer dependable support—not necessarily the ones with the flashiest specs. For most people, that means starting…"
+        },
+        {
+          "domain": "ukshortlists.co.uk",
+          "title": "Best Battery Life Laptops in the UK (2026) | UK Shortlists",
+          "url": "https://ukshortlists.co.uk/shortlists/best-laptops-for-battery-life-uk-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Battery Life Laptops in the UK (2026) ## Compare all four options ### Apple MacBook Air 13-inch M5 MDH74B/A 16GB 512GB Silver, John Lewis SKU 115096016, GTIN 195950687163 At a glance:Readers who want an attributed Apple web-and-video test. Trade-off:Manufacturer maxima do not predict every workload and are not comparable across brands. View product source Official reference; not an affiliate buying link. Compa"
+        },
+        {
+          "domain": "www.cherrypicksreviews.com",
+          "title": "Franklin Electronics Product Guide: 15 Best Things to Buy from Franklin Electronics (Oct. 2026) - Cherry Picks",
+          "url": "https://www.cherrypicksreviews.com/brand/franklin-electronics",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Products Categories Movies & TV Musical Instruments Health & Household Beauty & Personal Care Arts, Crafts & Sewing Cell Phones & Accessories Clothing, Shoes & Jewelry Grocery & Gourmet Food Home & Kitchen Industrial & Scientific Office Products Patio, Lawn & Garden Pet Supplies Sports & Outdoors Tools & Home Improvement Toys & Games Video Games Kitchen & Dining CDs & Vinyl Computers & Accessories Camera & Photo Prod"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Best Amazon Finds Under $300 in 2026",
+          "url": "https://www.youtube.com/watch?v=cge4mYKy4E8",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Best Amazon Finds Under $300 in 2026 ## BuySmart Radar ### Description Subscribe for more Amazon product comparisons, buying guides, and best seller roundups. 📩 Get the BEST Amazon deals daily, free in your inbox → #amazonfinds #bestamazonfinds #top52026 0:00 Intro 0:36 #5 Brady THT-149-422-10 0.5\" Width x 0.5\" H 1:30 #4 32Gb Ddr4-2400 Ecc Rdimm 2:21 #3 Olcorife Flat Extension Cord with Outlet 3:18 #2 Soundcore by "
+        },
+        {
+          "domain": "www.techbloat.com",
+          "title": "12 Best Comfortable Headphones in 2026: Tested Picks",
+          "url": "https://www.techbloat.com/the-12-best-comfortable-headphones-tested-and-reviewed-in-2026.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Quick picks | Pick | Best for | What makes it comfortable | Main compromise | |---|---|---|---| | Sennheiser MOMENTUM 5 Wireless | Battery life and everyday music | Comfortable enough for a full workday for some reviewers | Ear cups may feel small for larger ears | | Bowers & Wilkins Px7 S3 | Premium sound and materials | Comfortable travel-oriented over-ear construction | Not the first choice if maximum ANC is the"
+        },
+        {
+          "domain": "www.which.co.uk",
+          "title": "The best tech products of 2026 – plus great value alternatives - Which?",
+          "url": "https://www.which.co.uk/news/article/the-best-tech-products-of-2026-aPlPE6u2sjlk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "By clicking a retailer link you consent to third-partycookies that track your onward journey. This enables W? to receive an affiliate commission if you make a purchase, which supports our mission to be the UK's consumer champion. # The best tech products of 2026 Set as preferred source Our tech experts have put hundreds of products through their paces this year, from much-hyped flagship smartphones and blisteringly f"
+        },
+        {
+          "domain": "www.thetimes.com",
+          "title": "The best electronic items to buy for Christmas 2026 — chosen by Which?",
+          "url": "https://www.thetimes.com/life-style/property-home/article/the-best-electronic-items-to-buy-for-christmas-2026-which-mmlsj3w7k",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The best electronic items to buy for Christmas 2026 — chosen by Which? When it comes to electronics, the most expensive option isn’t always the best, according to extensive tests done by the consumer champion Puzzles Challenge yourself with today's puzzles. Previous Article Next Article"
+        },
+        {
+          "domain": "www.pinterest.com",
+          "title": "⚡️ 25 Everyday Electronics Brands Worth Knowing | The best electronics, Electronics that i need in my house, Best electronic devices",
+          "url": "https://www.pinterest.com/pin/617063586491929733",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "⚡️ 25 Everyday Electronics Brands Worth Knowing | The best electronics, Electronics that i need in my house, Best electronic devices Skip to content When autocomplete results are available use up and down arrows to review and enter to select. Touch device users, explore by touch or with swipe gestures. the best brands for everyday electronics are on display in this info sheet, which shows their prices [...] the best "
+        }
+      ]
+    },
+    {
+      "asin": "B09GTRVJQM",
+      "product_name": "Is An Air Purifier Worth It? A Buyer's Assessment",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Is An Air Purifier Worth It? A Buyer's Assessment",
+          "url": "https://www.honesttrove.com/2026/11/is-air-purifier-worth-it-buyers.html",
+          "published": "2026-11-23T07:24:10.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "evalshare.com",
+          "title": "Best Levoit Air Purifiers 2026 — Complete Buyer's Guide",
+          "url": "https://evalshare.com/best-levoit-air-purifiers-2026-complete-buyers-guide",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Best Levoit Air Purifiers of 2026 ## Which Model Do You Need? Use Case Best Value Under $100 Core300-P · $89.99 ASIN: B07VVK39F7 · 1,073 ft² coverage Use Case For Bedrooms & Dorm Core Mini-P · $39.97 LEVOIT Core Mini-P Air Purifier — Budget Pick ASIN: B09GTRVJQM · 144 ft² · whisper-quiet Use Case Best for Quiet Sleep Core300-P · $89.99 ASIN: B07VVK39F7 · 24dB sleep mode Use Case For Home Office Core Mini-P · $39.97"
+        },
+        {
+          "domain": "www.iqair.com",
+          "title": "Are air purifiers worth it? | IQAir Malaysia",
+          "url": "https://www.iqair.com/my-en/newsroom/are-air-purifiers-worth-it",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Yes, air purifiers are worth it, provided the right system is matched to the right-sized space and used consistently. Air purifiers span a wide range of prices, from simple desktop models for personal spaces to advanced whole home, HVAC-based systems, and it's reasonable to want proof of value before making that kind of investment. Marketing claims for these devices aren't shy about promising dramatically cleaner air"
+        },
+        {
+          "domain": "yaohehe.github.io",
+          "title": "2026 Desk Air Purifier Showdown - TechPassive",
+          "url": "https://yaohehe.github.io/2026-06-27-2026-desk-air-purifier-showdown-amazon-basics-vs-l-en.html",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 4 Air Purifiers (Amazon Best Sellers Chart + Desk Scenario Test) ## 2. LEVOIT Core Mini-P (B09GTRVJQM) | Spec | Detail | |---|---| | Coverage | ~12–18 m² (130–194 sq ft) | | Filtration | Pre-filter + HEPA + Activated Carbon (3-stage) | | Fan Speeds | 3 + Sleep Mode | | Features | Built-in aroma pad (essential oils), VeSync App control | | Noise (sleep) | ~22 dB | | Filter Life | 6–8 months | | Desk Footprint | "
+        },
+        {
+          "domain": "purifierbeast.com",
+          "title": "IKEA Air Purifier Review 2026 — FÖRNUFTIG Worth Buying?",
+          "url": "https://purifierbeast.com/brands/ikea-air-purifier",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# IKEA Air Purifier Review 2026 — FÖRNUFTIG HEPA Tested Against Real Competitors ## IKEA The honest assessment before the detailed review: the FÖRNUFTIG is IKEA doing what IKEA does — a functional product at the lowest viable price with good industrial design, available without waiting for shipping. Its limitation is equally obvious: 108 sq ft is a small room by any definition. That coverage figure is manufacturer-st"
+        },
+        {
+          "domain": "www.cnn.com",
+          "title": "The best air purifiers in 2026, tested and reviewed | CNN Underscored",
+          "url": "https://www.cnn.com/cnn-underscored/reviews/best-air-purifier",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best small-room air purifier: Honeywell HPA125 Allergen Plus AQSense Tabletop HEPA Air Purifier A lot of air purifiers for small rooms forgo important features to keep costs — and capabilities — at a minimum. We loved the Honeywell HPA125 because, while priced appropriately as an entry-level unit sized for compact spaces, it still has the smarts to run effectively in your home without having to be babysat. Air qual"
+        },
+        {
+          "domain": "www.pureairscout.com",
+          "title": "Black Friday Air Purifier Deals 2026: What's Worth Buying | PureAirScout",
+          "url": "https://www.pureairscout.com/guides/black-friday-air-purifier-deals",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Which air purifiers are worth buying on Black Friday? The models worth watching are the ones with verified airflow, sensible filter costs, and a history of selling below list. These six cover small rooms through open-plan spaces. Prices are list prices at the manufacturer in November 2026 or typical 2026 street ranges, not live quotes. [...] | Model | Smoke CADR | Room size (4.8 ACH) | List or typical price | Filte"
+        },
+        {
+          "domain": "rankingstandard.com",
+          "title": "Best Air Purifier Brands 2026: S–D Tier Rankings",
+          "url": "https://rankingstandard.com/best-air-purifier-brands-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Updated November 2026 | Ranking Standard Brand Rankings Best Air Purifier Brands 2026 is Ranking Standard’s editorial comparison of leading air purifier manufacturers, examining filtration performance, product consistency, noise, replacement-filter costs, and long-term ownership value. Coway, Blueair, Winix, Levoit, Philips, Dyson, Xiaomi, and Honeywell are among the recognizable names in the air purifier market. But"
+        }
+      ]
+    },
+    {
+      "asin": "B09W9HV6MN",
+      "product_name": "View Ab Roller on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Home Fitness Gear: 3 Picks Compared Honestly",
+          "url": "https://www.honesttrove.com/2026/11/best-home-fitness-gear-3-picks-compared.html",
+          "published": "2026-11-15T07:45:57.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Ab Wheel: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/ab-wheel",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Selling Ab Wheel: See Top Product Rankings by Sales Volume & Market Trends Based on monthly sales analytics, our Shoppers' Top Picks highlights that ASIN B07RKW5H68 currently leads the ab wheel market with 10K monthly sales, followed closely by B0CMP6Z2JV with 6K monthly sales and B09W9HV6MN with 4K monthly sales. By tracking competitor sales performance and shifts in market demand, sellers can uncover emergin"
+        }
+      ]
+    },
+    {
+      "asin": "B09YW1BN1X",
+      "product_name": "DERMAFLASH LUXE+ Device, Exfoliating and Dermaplaning Tool for Buyers Comparing At-home Dermapl",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "DERMAFLASH LUXE+ Device, Exfoliating and Dermaplaning Tool for Buyers Comparing At-home Dermapl",
+          "url": "https://www.honesttrove.com/2026/12/dermaflash-luxe-device-exfoliating-and.html",
+          "published": "2026-12-08T14:23:16.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "annakatherinepage.com",
+          "title": "Best At-Home Dermaplaning Tools of 2026, Compared",
+          "url": "https://annakatherinepage.com/best-at-home-dermaplaning-tools-in-2026-tested-picks-for-every-budget",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "The short answer: the Michael Todd Sonicsmooth Pro+ ($172) is the best at-home dermaplaning tool for most people in 2026, a 2-in-1 sonic device that exfoliates and preps skin for serums. The Dermaflash LUXE+ ($199) is the premium pick, and the StackedSkincare tool ($79) is the precision pick. Anna Katherine Page [...] # The three tools worth your money ## Dermaflash LUXE+ Best for: sensitive skin, anti-aging and firs"
+        },
+        {
+          "domain": "patchology.org",
+          "title": "14 Best At-Home Dermaplaning Devices in 2026",
+          "url": "https://patchology.org/vetted/best-at-home-dermaplaning-device-professional",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Choosing an at home dermaplaning device professional can transform your skincare routine by providing salon-quality exfoliation without visits to the spa. The DERMAFLASH LUXE+ stands out as the best overall pick thanks to its advanced features and proven performance. For those on a budget, the Tweezerman Facial Razor offers reliable results at a lower cost, while the Michael Todd Sonicsmooth Pro+ delivers a versatile"
+        },
+        {
+          "domain": "michaeltoddbeauty.com",
+          "title": "The best at-home dermaplaning tools in 2026, and how to choose one – Michael Todd Beauty",
+          "url": "https://michaeltoddbeauty.com/pages/best-dermaplaning-tool",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The best at-home dermaplaning tools in 2026, and how to choose one Short answer. For most women removing peach fuzz and fine facial hair at home, our pick is Sonicsmooth Pro+, a rechargeable sonic dermaplaning tool with single-use blades, a patented safety guard, LED lights and 16 blades in the box. DERMAFLASH LUXE+ is the main alternative, with a 60-day money-back guarantee and a higher average rating on fewer rev"
+        },
+        {
+          "domain": "illwishes.com",
+          "title": "7 Best Dermaplaning Devices for Professionals in 2026 - Ill Wishes",
+          "url": "https://illwishes.com/vetted/7-best-dermaplaning-devices-for-professionals-in-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "When searching for the best dermaplaning device professional, the key factors are performance, ease of use, and safety. The DERMAFLASH LUXE+ stands out as the overall top choice for its advanced sonic technology and versatility for professional use. For those prioritizing affordability, the Sonic Dermaplane Razor for Women offers effective results without a hefty price tag, though it may lack some high-end features. "
+        },
+        {
+          "domain": "patchology.org",
+          "title": "9 Best Dermaplaning Devices for Facial Exfoliation in 2026",
+          "url": "https://patchology.org/vetted/9-best-dermaplaning-devices-for-facial-exfoliation-in-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Meanwhile, the DERMAFLASH LUXE+ caters to those wanting a premium experience with anti-aging benefits. The main tradeoffs in this category typically come down to price, ease of use, and the range of features. Keep reading for a full breakdown to help you pick the best fit for your skincare routine. Two friends laughing in a bathroom while trying new skincare Get beauty and skincare favorites delivered free with Prime"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "DERMAFLASH LUXE+ Sonic – Premium At-Home Dermaplaning Tool",
+          "url": "https://www.youtube.com/watch?v=sOqWEhJAlSo",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# DERMAFLASH LUXE+ Sonic – Premium At-Home Dermaplaning Tool 0:00 Intro 0:07 Review Things that we mentioned in this video: DERMAFLASH LUXE+ Sonic – Premium : B09YW1BN1X - Author: Home Top Reviews - Channel: - Published: 2026-10-04 - View count: 2 views - Chapters: Intro, Review [...] ## Transcript [music] DM LSH Lux Plus Sonic is an at home beauty device designed around dermiplaning, offering a way to incorporate fa"
+        },
+        {
+          "domain": "annakatherinepage.com",
+          "title": "Dermaflash vs Dermaplaning: Device, Razor, or Pro?",
+          "url": "https://annakatherinepage.com/dermaflash-vs-dermaplaning",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Anna Katherine # Dermaflash vs Dermaplaning: Sonic Device, Manual Razor, or a Pro Appointment? Holding a dermaplaning tool against the forehead during an at home dermaplaning pass Written by in The short answer: Dermaflash vs dermaplaning is not an either/or. Dermaplaning is the technique: a blade skims dead surface skin and peach fuzz off the face. Dermaflash is a brand, and its Luxe+ is a sonic device for doing tha"
+        },
+        {
+          "domain": "www.womenshealthmag.com",
+          "title": "The 5 Best Dermaplaning Tools of 2026, Tested By Dermatologists And Editors",
+          "url": "https://www.womenshealthmag.com/g44963801/best-dermaplaning-tools",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# The 5 Best Dermaplaning Tools to Use at Home, Tested by Editors and Dermatologists Dermaflash's Luxe Plus Device came out on top in our testing. By Nicole Saunders VerifiedExpert consulted: Dr. Brendan Camp and Dr. Azadeh Shirazi Justin Steele Women's Health may earn commission from the links on this page, but we only feature products we believe in. Why Trust Us? [...] ## How We Chose $9$7 NOW20%OFF Best Deal tagJU"
+        }
+      ]
+    },
+    {
+      "asin": "B0BQLLB61B",
+      "product_name": "View USB C Hub on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "USB C Hub or USB Charger? The Honest Comparison",
+          "url": "https://www.honesttrove.com/2026/11/usb-c-hub-or-usb-charger-honest.html",
+          "published": "2026-11-24T05:23:10.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "bigbangprice.com",
+          "title": "Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display, 1 x Powered USB-C 5Gbps & 2×Powered USB-A 3.0 5Gbps Data Ports for MacBook Pro, MacBook Air, Dell and More (B0BQLLB61B | BigBangPrice | Amazon Price Tracker & History Charts - B",
+          "url": "https://bigbangprice.com/product/B0BQLLB61B",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display, 1 x Powered USB-C 5Gbps & 2×Powered USB-A 3.0 5Gbps Data Ports for MacBook Pro, MacBook Air, Dell and More (B0BQLLB61B | BigBangPrice | Amazon Price Tracker & History Charts - BigBangPrice"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Usb C Hub: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/usb-c-hub",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Selling Usb C Hub: See Top Product Rankings by Sales Volume & Market Trends Based on monthly sales analytics, our Shoppers' Top Picks highlights that ASIN B0BQLLB61B currently leads the usb c hub market with 10K monthly sales, followed closely by B0CN3F9Y1Z with 10K monthly sales and B0DXJQT19B with 10K monthly sales. Meanwhile, ASIN B0DBTFLPJP stands out as the fastest-growing product, achieving an impressive"
+        },
+        {
+          "domain": "worldpass.m.manufacturer.globalsources.com",
+          "title": "China Usb C Hub Offered by China Manufacturer - Dongguan World Pass Industrial Co.,ltd",
+          "url": "https://worldpass.m.manufacturer.globalsources.com/showroom_6008853278003/usb-c-hub_15645-1.htm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Title: China Usb C Hub Offered by China Manufacturer - Dongguan World Pass Industrial Co.,ltd Dongguan World Pass Industrial Co.,LTD. Retailer, Agent, Distributor, Exporter, Importer, Manufacturer, Online Seller, Other. Asia, Australasia, Central/South America, Eastern Europe, North America, Western Europe. Main Products: Universal laptop docking stations, HDMI cable assemblies, USB C hubs, USB adapters, USB C to HDM"
+        },
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts | camelcamelcamel.com",
+          "url": "https://camelcamelcamel.com/product/B0BQLLB61B",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display ## Amazon Price History This is our record of Amazon price changes for Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display (B0BQLLB61B) since we began monitoring it on on Mar 12, 2023. [...] | Price Type | Lowest Ever | Highest Ever | Current + | Average | |---|---|---|---|---| | Amazon | $17.99 (Dec 01, 2026) | $34.99 (Jan 27, 2024) | \\- | $24"
+        }
+      ]
+    },
+    {
+      "asin": "B0BRLFBZCK",
+      "product_name": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB) : What I Would Check",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "BaBylissPRO Barberology FX3 Professional Double Foil Shaver (FXX3SB) Review: What I Would Check",
+          "url": "https://www.honesttrove.com/2026/12/babylisspro-barberology-fx3.html",
+          "published": "2026-12-05T14:03:43.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "hairsmacho.com",
+          "title": "Babyliss Pro FX3 Shaver Review | Hairsmacho",
+          "url": "https://hairsmacho.com/babyliss-pro-fx3-shaver-review",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Babyliss Pro FX3 Shaver Review / Full Specs & Price ## BaBylissPRO FX3 Shaver (Model FXX3SB) ### BaBylissPRO FX3 Shaver Buy on Amazon | | | | --- | --- | | Specification | Details | | Model Number | FXX3SB | | Product Name | BaBylissPRO Barberology FX3 Collection, Professional High-Speed Double Foil Shaver | | Motor Speed | 10,000 RPM high-torque motor | | Power Mode | Cord / Cordless (Lithium-ion battery) | | Runt"
+        },
+        {
+          "domain": "manuals.plus",
+          "title": "BaBylissPRO Barberology FX3 Double Foil Shaver FXX3SB Instruction Manual",
+          "url": "https://manuals.plus/asin/B0BRLFBZCK",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 9. Specifications | Feature | Specification | |---|---| | Model Number | FXX3SB | | Engine Speed | 10,000 RPM | | Battery Type | Lithium Ion (1 included) | | Runtime | Up to 3 hours | | Power Source | Battery Powered | | Special Feature | Cordless | | UPC | 074108458865 | | Manufacturer | BaBylissPRO |"
+        },
+        {
+          "domain": "www.babylisspro.com",
+          "title": "BaBylissPRO FX3 Professional High Speed Foil Shaver",
+          "url": "https://www.babylisspro.com/fx3-professional-high-speed-foil-shaver/FXX3SB.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "BARBER TOOLS # BaBylissPRO® FX3 Professional High Speed Foil Shaver FXX3SB $124.99 The FX3 Collection is the 3rd generation of European design, High Torque Brushless motor products from BaBylissPRO. Every item features advanced high-torque brushless engines, ultra-sleek ergonomic European housings, and a unique embedded carbon texture grip surface. Buy now, pay later. No fees. Learn more Pay in 3 installments of $41."
+        },
+        {
+          "domain": "www.rosenberryrooms.com",
+          "title": "Best Foil Shavers For a Smooth Shave ([mf] 2026 Review)",
+          "url": "https://www.rosenberryrooms.com?p=41168",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Foil Shavers For a Smooth Shave ([mf] 2026 Review) ## Detailed Foil Shaver Reviews ### BaBylissPRO Barberology Double Foil Shaver FXX3SB FX3... ★★★★★ 4.3 3-hour lithium battery life Hypoallergenic gold foils Powerful rotary motor Rinse-clean capability Ergonomic grip design Professional barber quality Check Current Price #### Pros * Exceptional 3-hour battery life * Gold foils prevent irritation * Powerful mot"
+        },
+        {
+          "domain": "www.babylisspro.ca",
+          "title": "BaBylissPRO FX3 Professional High Speed Foil Shaver",
+          "url": "https://www.babylisspro.ca/BaBylissPRO%C2%AE%20FX3%20Cord%2Fcordless%20High%20Speed%20Double%20Foil%20Shaver%20%28Black%29/FXX3SB.html?lang=en",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "The link has been copied SHAVING # BaBylissPRO® FX3 Cord/cordless High Speed Double Foil Shaver (Black) FXX3SB $149.99 Professional, full-size, foil shaver equipped with a powerful rotary motor. It provides a clean, extra-close shave on the face, neck, and hairline, and seamlessly fuses the blend on bald fades. Free Shipping 30-Day Returns"
+        }
+      ]
+    },
+    {
+      "asin": "B0BVV8MTX9",
+      "product_name": "View Yarn on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Crafts & Hobbies: 3 Candidates Judged on the Same Criteria",
+          "url": "https://www.honesttrove.com/2026/11/crafts-hobbies-3-candidates-judged-on.html",
+          "published": "2026-11-24T03:24:13.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.sullivansintl.com",
+          "title": "Top 10 Best-Selling Yarn on Amazon (June 2026) | Wholesale & Factory Alternatives | Sullivans International",
+          "url": "https://www.sullivansintl.com/blog/amazon-best-sellers/yarn-january-2026-11-20",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Sullivans International - Yarn Supplier Sullivans IntlSullivans International Home Products YarnKnitting & CrochetNeedle Tools & Accessories Blog Amazon Best SellersWalmart Best SellersRakuten Best SellersYarn InsightsCrochet BasicsBuying Guides Solutions Yarn ManufacturerOEM Yarn ManufacturerBulk Yarn SupplierPrivate Label Yarn NewsAbout UsContact Us Cover Image for Top 10 Best-Selling Yarn on Amazon (June 2026) | W"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon www.amazon.com Legal name: Amazon.com, Inc. Also known as: amazon drive Industry: Software Development Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,756,388 followers Description: Amazon is a company that provides news, stores and shopping, aws, devices, entertainment, artificial intelligence, workplace, sustainability, community, and international news. [..."
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon Fulfillment Technologies & Robotics",
+          "url": "https://tavily.com/knowledge/company/f2YvaDaDFHfm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Fulfillment Technologies & Robotics www.amazon.jobs Legal name: Amazon Robotics LLC. Also known as: amazon robotics (formerly kiva), quidsi, amazon Industry: Software Development Headquarters: North Reading, MA, United States LinkedIn: www.linkedin.com/company/amazon-fulfillment-technologies-robotics · 184,326 followers [...] ## Technology tso, typescript, unity 3d, xpress [...] ## Locations - Headquarters: "
+        }
+      ]
+    },
+    {
+      "asin": "B0BW272XCV",
+      "product_name": "Choosing Baratza Encore ESP: Six Things That Actually Matter",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Choosing Baratza Encore ESP: Six Things That Actually Matter",
+          "url": "https://www.honesttrove.com/2026/12/choosing-baratza-encore-esp-six-things.html",
+          "published": "2026-12-18T00:20:56.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "coffeehit.co.uk",
+          "title": "Baratza Encore ESP Grinder £154.95 | UK Dealer | Coffee Hit",
+          "url": "https://coffeehit.co.uk/products/baratza-encore-esp-coffee-grinder?aff=56",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Baratza Encore ESP Coffee Grinder ## Why Choose the Baratza Encore ESP? - 40 grind settings with a dedicated espresso range — settings 1–20 for espresso, 21–40 for filter, French press, and cold brew - 40mm conical steel burrs (M2) — precision-ground for consistent particle size and improved extraction clarity - Metal adjustment system — built to endure the rigours of daily espresso grinding with long-term precisio"
+        },
+        {
+          "domain": "brewpicker.com",
+          "title": "Baratza Encore vs Encore ESP: which to buy? | BrewPicker",
+          "url": "https://brewpicker.com/compare/baratza-encore-vs-baratza-encore-esp",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Baratza Encore vs Baratza Encore ESP Updated November 22, 2026 The biggest difference: the Baratza Encore ESP can grind fine enough for espresso, while the Baratza Encore is made for filter coffee and can't. Also, the Baratza Encore lists for $50 less. ### Baratza Encore Choose it if: Filter, pour-over, drip and French press drinkers who want a reliable, repairable entry-level burr grinder. [...] Skip it if: Espres"
+        },
+        {
+          "domain": "roastvista.com",
+          "title": "Baratza Encore ESP Review (2026): Worth $200?",
+          "url": "https://roastvista.com/baratza-encore-esp-review",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Quick Verdict Rating: 4.2 / 5 Bottom line: The Encore ESP fixes the original Encore’s biggest weakness — it can finally grind for espresso — while keeping the simple workflow and parts support that made the original a default recommendation. It is the best sub-$200 all-rounder for most home brewers, provided you accept plastic construction, about a gram of retention, and a grind range that suits medium and dark roa"
+        },
+        {
+          "domain": "roastaroma.com",
+          "title": "Baratza Encore vs Baratza Encore ESP (2026): Which Should You Buy? | RoastAroma",
+          "url": "https://roastaroma.com/gear/compare/baratza-encore-vs-baratza-encore-esp",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Baratza Encore vs Baratza Encore ESP Baratza Strong consensus Encore ESP US$199–200 · CA$275–280 A capable entry point for anyone who wants a single grinder that dials in espresso without demanding a second machine for filter work. Accept that the plastic body is lightweight, static man… Full record & live prices → The split ## Where they actually differ Encore Encore ESP Retention Encore leads, decisively ~0.5 g· "
+        },
+        {
+          "domain": "setistry.com",
+          "title": "Baratza Encore vs Encore ESP: The Differences | Setistry",
+          "url": "https://setistry.com/beginner-home-barista-setup/baratza-encore-vs-encore-esp",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The short answer Buy the Encore ESP if an espresso machine is on the counter, and the Encore if the brewer is a pour-over, a press or a drip machine. Both grind with 40 mm conical steel burrs, M3 on the Encore and M2 on the ESP, at the same motor speed. What differs is where the 40 steps sit: the ESP puts 20 of them in the espresso range, the Encore spreads its 40 from roughly 250 to 1200 microns, out to French pre"
+        },
+        {
+          "domain": "coffeechronicler.com",
+          "title": "Baratza Encore ESP review: Read THIS before buying",
+          "url": "https://coffeechronicler.com/baratza-encore-esp-review",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Despite its drawbacks, the Encore ESP offers several notable improvements: 7. Shims Included: For those who need to grind even finer, the ESP comes with shims that can be installed relatively easily. 8. Strong Support: In the US, you can rely on Baratza’s legendary customer support (however, on other continents I wouldn’t count on the same level of assistance from local distributors or vendors)."
+        }
+      ]
+    },
+    {
+      "asin": "B0BWPJDQB1",
+      "product_name": "Dr. Dennis Gross DRx SpectraLite EyeCare Max Pro LED Device for Buyers Comparing Targeted At-ho",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Dr. Dennis Gross DRx SpectraLite EyeCare Max Pro LED Device for Buyers Comparing Targeted At-ho",
+          "url": "https://www.honesttrove.com/2026/12/dr-dennis-gross-drx-spectralite-eyecare.html",
+          "published": "2026-12-03T03:24:54.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "drdennisgross.com",
+          "title": "DRx SpectraLite™ EyeCare Pro",
+          "url": "https://drdennisgross.com/pages/eyecare-max-pro-2023",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# DRx SpectraLite™ EyeCare Max Pro LED Device ## Promotions Dr Dennis Gross Meet Your Skin Goals. For Life.™ From clinic to counter, this professional-grade, FDA-cleared LED device for eyes cares for and visibly firms skin, reduces wrinkles and fine lines, and diminishes puffiness and dark circles. 96 targeted LED red lights care for your entire eye area and build natural skin elasticity to address crow's feet and El"
+        },
+        {
+          "domain": "www.harpersbazaar.com",
+          "title": "The 5 Best LED Eye Masks to Shop in 2026, According to Experts",
+          "url": "https://www.harpersbazaar.com/beauty/skin-care/a70930053/best-led-eye-masks",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The 5 Best LED Eye Masks, According to Experts #### Our Top Products * Best Overall: Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device​ * Best for Quick Treatments: CurrentBody Skin LED Eye Perfector​ * Best Eye Patches: Omnilux Eye Brightener​ [...] Whether you’re ready to dip your toe into at-home red light therapy or looking for an easy solution to rejuvenate the eye area in minutes, read on for ou"
+        },
+        {
+          "domain": "premiumbeautypicks.com",
+          "title": "Dr Dennis Gross SpectraLite vs CurrentBody (2026)",
+          "url": "https://premiumbeautypicks.com/dr-dennis-gross-spectralite-vs-currentbody",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Braun Series 9 PRO+ Electric Shaver 9660CCPS Dr Dennis Gross DRx SpectraLite EyeCare Max Pro LED Device Dr Dennis Gross DRx SpectraLite FaceWare Pro 3-Minute LED Device [...] # Buying Guide ## Targeted Treatment Areas Consider where you want to see improvement. The Dr Dennis Gross DRx SpectraLite LipWare Pro LED is a specialized device designed exclusively for the lip area, targeting fine lines and wrinkles with re"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Masque LED EyeCare Max Pro",
+          "url": "https://www.drdennisgross.com/on/demandware.static/-/Sites-ddg_us-Library/default/dw5456b9be/contentassetimages/2024/faq/DRx_SpectraLite_EyeCareMaxPro_INTL_MANUAL.pdf",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# anti-aging eye device. HELLO, BRIGHT EYES! Get ready to show off the look of rested, revived, youthful eyes…in just 3 minutes a day. DRx SpectraLite™ brings the latest professional light therapy to your home in a next-generation, hands-free, wearable design. Maximizing the full spectrum of anti-aging wavelengths, DRx SpectraLite™ features 96 LED lights to reduce wrinkles, crow’s feet, and elevens by stimulating nat"
+        },
+        {
+          "domain": "www.sephora.com",
+          "title": "DRx SpectraLite™ LED EyeCare Max Pro - Dr. Dennis Gross Skincare | Sephora",
+          "url": "https://www.sephora.com/product/dr-dennis-gross-skincare-drx-spectralite-tm-led-eyecare-max-pro-P503906",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Dr. Dennis Gross Skincare DRx SpectraLite™ LED EyeCare Max Pro Highly rated by customers for:, , $199.00or 4 payments of $49.75 with ## Highlights Good for: Loss of firmnessGood for: Anti-AgingGood for: Dark CirclesGood for: Uneven Texture ## About the Product Item2644011 Only at Sephora What it is:An FDA-cleared LED eye device that cares for and visibly firms skin, reduces the look of wrinkles and fine lines, and "
+        },
+        {
+          "domain": "www.sephora.com",
+          "title": "DRx SpectraLite™ LED EyeCare Max Pro - Dr. Dennis Gross Skincare | Sephora",
+          "url": "https://www.sephora.com/product/dr-dennis-gross-skincare-drx-spectralite-tm-led-eyecare-max-pro-P503906?country_switch=ca&lang=en",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Dr. Dennis Gross Skincare DRx SpectraLite™ LED EyeCare Max Pro Highly rated by customers for:, , $269.00or 4 payments of $67.25 with Only a few left ## Highlights ## About the Product Item2644011 Only at Sephora What it is:An FDA-cleared LED eye device that cares for and visibly firms skin, reduces the look of wrinkles and fine lines, and diminishes the appearance of puffiness and dark circles. [...] What Else You "
+        }
+      ]
+    },
+    {
+      "asin": "B0CC85MCC6",
+      "product_name": "6 Everyday Electronics for Home Offices: Honest Comparisons, No Sponsored Picks",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "6 Everyday Electronics for Home Offices: Honest Comparisons, No Sponsored Picks",
+          "url": "https://www.honesttrove.com/2026/11/6-everyday-electronics-for-home-offices.html",
+          "published": "2026-11-06T03:47:14.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.cherrypicksreviews.com",
+          "title": "The 29 Best Office Electronics Accessories of 2026 [Verified] - Cherry Picks",
+          "url": "https://www.cherrypicksreviews.com/office-electronics-accessories",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 29 Office Electronics Accessories on Amazon (Verified You can Buy) ## Amazon Basics Clear Thermal Laminating Plastic Paper Laminator Sheets - 11.5 x 9.0-Inch, 100-Pack, 3 mil #### Features Best for Dymo Letratag [...] ## KING JIM \"Tepura\" PRO system case SR9H (japan import) [...] ## Boobowl Hard Case for Phomemo M110/M110S Label Maker, Case Only | Seller | CPR Rank | Amazon Fulfilled | Prime | Free Shipping | |"
+        },
+        {
+          "domain": "redessvida.org",
+          "title": "Honest comparisons, side-by-side picks. - Redessvida",
+          "url": "https://redessvida.org/page/54",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Updated Welcome to Redessvida. We publish plain-language insights that help readers compare products and services without hype. This home section is the starting point for readers who want straightforward, decision-ready guidance across tech, privacy, and everyday gear. Our mission is to present reliable evaluations, side-by-side contrasts, and practical tips that translate to real-world use. We cover a broad spectru"
+        },
+        {
+          "domain": "pcgearwiki.com",
+          "title": "Laptop CPU Comparison: Best Picks for 2026",
+          "url": "https://pcgearwiki.com/laptop-cpu-comparison",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Laptop CPU Comparison: Buying Guide for 2026 ## HP OmniBook 3 17.3\" FHD Laptop, AMD Ryzen 3 View on Amazon.com The HP OmniBook 3 is a large-screen everyday laptop with a sharp FHD IPS display, fast 512GB SSD, long battery life, and useful AI-enhanced calling features. It is best suited for students, home users, office work, streaming, video calls, and casual multitasking rather than demanding gaming or professional"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Surge Protectors for Home Offices 2026",
+          "url": "https://www.youtube.com/watch?v=oOirz_xJo9o",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Surge Protectors for Home Offices 2026 Top 5 Best Surge Protectors for Home Offices 2026 CyberPower CSP600WSU Tripp Lite TLP1208TELTV Belkin BE112230-08 APC P11U2 APC P11VNT3 [...] ## Transcript This makes the CyberPower a practical choice for someone who wants a straightforward surge protector for a smaller home office setup. If your workstation has only a handful of essential devices and you want somet"
+        },
+        {
+          "domain": "sonusgear.alibaba.com",
+          "title": "How to Choose the Best Office Electronics for Your Workspace",
+          "url": "https://sonusgear.alibaba.com/buyingguides/office-electronics",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose the Best Office Electronics for Your Workspace ## Types and Variants Understanding the different types of office electronics helps buyers match products to their specific workflows. ### Printers (Inkjet vs. Laser) * Inkjet Printers: Ideal for color printing, photos, and small-volume output. They tend to be cheaper upfront but have higher per-page costs due to frequent ink replacement 4. * Laser Printe"
+        },
+        {
+          "domain": "jetsonhome.com",
+          "title": "Best Heat Pumps in 2026, Compared by Manufacturer | Jetson Home | Jetson Home",
+          "url": "https://jetsonhome.com/resources/best-heat-pumps",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Jetson Air \\ The intelligent heat pump that heats and cools. \\ \\ \\ A Jetson Air indoor unit beside its outdoor unit \\ Learn more Buy Jetson Water \\ The efficient water heater that pays you back. \\ \\ \\ A Jetson Water tank \\ Learn more Reserve Jetson Charge \\ Fast charging for every drive, right at home. \\ \\ \\ A Jetson Charge wall unit with its cable coiled on a wall holster \\ Learn more Reserve Jetson CareSwitchingLoc"
+        },
+        {
+          "domain": "www.electronics-brands.com",
+          "title": "🏆 Which Company Is Best in Electronics? 10 Top Brands - Electronics Brands",
+          "url": "https://www.electronics-brands.com/which-company-is-best-in-electronics",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 🏆 Which Company Is Best in Electronics? 10 Top Brands - Review TeamReview Team - December 2, 2026 - Brand vs Brand, Consumer Electronics, Electronics Brands Guides [...] ## Key Takeaways - Compare exact models—not just brand names. Check performance, warranty, software support, repair options, and regional availability. - Choose for your routine. Ecosystem convenience, compatibility, and customer support can matter"
+        },
+        {
+          "domain": "vzalcoinconline.com",
+          "title": "V. Zalco, Inc. — Consumer Electronics Retailer & Distributor | Brooklyn, NY",
+          "url": "https://vzalcoinconline.com",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Quality consumer electronics, backed by real support. What We Carry ## Eight categories of consumer electronics. From living-room televisions to professional stage equipment. Browse the categories below, then reach out with the brand, model or specification you're looking for. Flat-screen television in a modern living room ### TVs & Video Televisions, displays and video equipment for home and commercial use. Compac"
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
