@@ -11,6 +11,7 @@ import json
 import os
 import re
 import sys
+import time
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
@@ -24,6 +25,58 @@ from product_resolver import _load_cache, _normal_name, _trusted_item, title_mat
 from render import rebuild_index, render_html, save_article
 from safety import quality_gate
 from util import QUEUE_DIR, load_config, setup_logging, log
+
+
+def _extract_permitted_existing_hero(html: str, slug: str) -> str:
+    """Preserve only a rights-labelled illustration already present in the queue."""
+    figures = re.finditer(r"<figure\b([^>]*)>([\s\S]*?)</figure\s*>", str(html or ""), re.I)
+    for match in figures:
+        attrs, inner = match.group(1), match.group(2)
+        stockcake = (
+            re.search(r"""data-image-rights\s*=\s*["']StockCake CC0["']""", attrs, re.I)
+            and re.search(r"""data-image-license\s*=\s*["']CC0-1\.0["']""", attrs, re.I)
+        )
+        original = (
+            re.search(r"""data-image-rights\s*=\s*["']Original Honest Trove artwork["']""", attrs, re.I)
+            and re.search(r"""data-image-license\s*=\s*["']Original artwork["']""", attrs, re.I)
+        )
+        if stockcake:
+            if re.search(r"<a\b|data-image-attribution|img-credit", inner, re.I):
+                continue
+            images = re.findall(r"<img\b[^>]*>", inner, re.I)
+            if not images:
+                continue
+            valid_images = True
+            for image_tag in images:
+                src = re.search(r"""\\bsrc\\s*=\\s*["']([^"']+)["']""", image_tag, re.I)
+                if not src or not src.group(1).startswith("https://images.stockcake.com/"):
+                    valid_images = False
+                    break
+            if not valid_images:
+                continue
+            figure = match.group(0)
+            caption = "Illustrative image; this is not a photograph of the reviewed product."
+            if caption not in figure:
+                figure = figure.replace(
+                    "</figure>",
+                    "<figcaption>" + caption + "</figcaption></figure>",
+                )
+            return figure
+        if original and not re.search(r"<img\\b", inner, re.I) and re.search(r"<svg\\b[\\s\\S]*?</svg\\s*>", inner, re.I):
+            return match.group(0)
+    raise AIError(
+        "No preserved rights-verified illustrative hero image exists for "
+        + str(slug) + "; article was held instead of inserting an unrelated image."
+    )
+
+
+def _record_rebuild_attempt(meta: dict, reason: str) -> dict:
+    now = int(time.time())
+    updated = dict(meta)
+    updated["rebuild_attempts"] = int(updated.get("rebuild_attempts") or 0) + 1
+    updated["rebuild_last_attempt_at"] = now
+    updated["rebuild_last_reason"] = str(reason or "")[:240]
+    return updated
 
 
 def resolve_from_existing_data(item: dict, cache: dict, aff: Affiliate) -> dict | None:
@@ -338,6 +391,8 @@ def rebuild(limit: int = 8) -> dict:
 
     index = json.loads(index_path.read_text(encoding="utf-8"))
     candidates = []
+    now = int(time.time())
+    retry_cooldown_seconds = 7 * 24 * 60 * 60
     for listed in index.get("posts", []):
         slug = str(listed.get("slug") or "").strip()
         if not slug:
@@ -358,19 +413,38 @@ def rebuild(limit: int = 8) -> dict:
             and meta.get("publishable") is True
         ):
             continue
+        last_attempt = int(meta.get("rebuild_last_attempt_at") or 0)
+        if last_attempt and now - last_attempt < retry_cooldown_seconds:
+            continue
         resolved_items = resolved_items_for_meta(meta, cache, aff)
         if resolved_items:
             candidates.append((meta, resolved_items))
 
-    candidates = sorted(candidates, key=lambda pair: str(pair[0].get("slug")))[:max(1, min(int(limit), 16))]
+    candidates = sorted(
+        candidates,
+        key=lambda pair: (
+            int(pair[0].get("rebuild_attempts") or 0),
+            int(pair[0].get("rebuild_last_attempt_at") or 0),
+            str(pair[0].get("slug")),
+        ),
+    )[:max(1, min(int(limit), 16))]
     if not candidates:
-        raise SystemExit("No legacy articles with fully verified existing product data were found.")
+        summary = {
+            "eligible": 0, "rebuilt": 0, "skipped": 0,
+            "product_discovery_requests": 0, "blogger_posts_published": 0,
+            "results": [],
+        }
+        print(json.dumps(summary, ensure_ascii=False, indent=2))
+        return summary
 
     results = []
     for meta, resolved_items in candidates:
         slug = meta["slug"]
         try:
             topic = topic_from_meta(meta, resolved_items)
+            source_html_path = QUEUE_DIR / str(meta.get("html_file") or f"{slug}.html")
+            existing_html = source_html_path.read_text(encoding="utf-8") if source_html_path.exists() else ""
+            hero = _extract_permitted_existing_hero(existing_html, slug)
             if slug == "review-levoit-air-purifier-core-300-853749094376":
                 topic["tavily_research_notes"] = [
                     {
@@ -419,16 +493,24 @@ def rebuild(limit: int = 8) -> dict:
             if not article_ok:
                 raise AIError("article validation: " + "; ".join(article_problems[:8]))
 
-            # The fixed renderer creates only green, tracked Amazon product buttons.
-            # No images or product facts are fetched during this repair.
-            html = render_html(article, topic, cfg, aff, hero="")
+            # Preserve the queue's already rights-verified hero illustration;
+            # never swap in an unrelated generated or Amazon product image.
+            html = render_html(article, topic, cfg, aff, hero=hero)
             ok, reasons = quality_gate(
-                html, article, cfg, expected_product_count=len(topic["items"])
+                html,
+                article,
+                cfg,
+                expected_product_count=len(topic["items"]),
+                allowed_source_urls=[
+                    str(note.get("source_url") or "")
+                    for note in (topic.get("tavily_research_notes") or [])
+                    if isinstance(note, dict)
+                ],
             )
             if not ok:
                 raise AIError("quality gate: " + "; ".join(reasons[:6]))
 
-            save_article(article, topic, cfg, aff, hero="")
+            save_article(article, topic, cfg, aff, hero=hero)
             saved = json.loads((QUEUE_DIR / f"{slug}.json").read_text(encoding="utf-8"))
             if (
                 int(saved.get("layout_version") or 0) != 4
@@ -446,8 +528,17 @@ def rebuild(limit: int = 8) -> dict:
             })
             log.info("V4 REBUILT | %s | %s | %s words", slug, provider, saved.get("words", 0))
         except Exception as exc:  # one provider or article failure must not discard the other upgrades
-            results.append({"slug": slug, "status": "skipped", "reason": str(exc)[:240]})
-            log.warning("V4 REBUILD SKIPPED | %s | %s", slug, str(exc)[:240])
+            reason = str(exc)[:240]
+            current_path = QUEUE_DIR / f"{slug}.json"
+            try:
+                current_meta = json.loads(current_path.read_text(encoding="utf-8")) if current_path.exists() else meta
+            except (OSError, json.JSONDecodeError):
+                current_meta = meta
+            if current_meta.get("quality_status") != "READY" or current_meta.get("publishable") is not True:
+                attempted = _record_rebuild_attempt(current_meta, reason)
+                current_path.write_text(json.dumps(attempted, indent=2, ensure_ascii=False) + "\\n", encoding="utf-8")
+            results.append({"slug": slug, "status": "skipped", "reason": reason})
+            log.warning("V4 REBUILD SKIPPED | %s | %s", slug, reason)
 
     rebuild_index(cfg)
     summary = {
@@ -459,8 +550,9 @@ def rebuild(limit: int = 8) -> dict:
         "results": results,
     }
     print(json.dumps(summary, ensure_ascii=False, indent=2))
-    if summary["rebuilt"] == 0:
-        raise SystemExit("No articles passed the current AI and V4 quality gates.")
+    # A zero-rebuild run can still make useful progress by recording a retry
+    # cooldown for candidates that lacked source evidence. The workflow commits
+    # these queue metadata updates so the next batch moves to different articles.
     return summary
 
 
