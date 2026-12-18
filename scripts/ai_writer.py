@@ -45,8 +45,26 @@ TRUSTED_INDEPENDENT_DOMAINS = {
     "digitaltrends.com", "trustedreviews.com", "goodhousekeeping.com",
     "outdoorgearlab.com", "gearjunkie.com", "petmd.com", "akc.org",
     "reviewed.usatoday.com", "which.co.uk", "zdnet.com", "thespruce.com", "techgearlab.com",
+    "coffeegeek.com", "home-barista.com", "coffeereview.com", "dailycoffeenews.com",
+    "perfectdailygrind.com", "sprudge.com", "coffeechronicler.com", "roastycoffee.com",
+    "seriouseats.com", "epicurious.com", "gearpatrol.com", "popularmechanics.com",
+    "protoolreviews.com", "familyhandyman.com", "bobvila.com", "thisoldhouse.com",
+    "toolguyd.com", "byrdie.com", "allure.com", "healthline.com", "clevelandclinic.org",
+    "verywellhealth.com", "vcahospitals.com", "avma.org", "aaha.org", "rhs.org.uk",
+    "gardeningknowhow.com", "thespruceeats.com", "foodandwine.com", "tomshardware.com",
+    "ifixit.com", "umn.edu", "psu.edu", "oregonstate.edu",
 }
 GOVERNMENT_DOMAINS = {"fda.gov", "cpsc.gov", "ftc.gov", "energy.gov", "nist.gov"}
+GENERIC_PRODUCT_TOKENS = {
+    "the", "with", "for", "and", "series", "model", "home", "air", "purifier",
+    "coffee", "grinder", "espresso", "machine", "desk", "lamp", "water", "bottle",
+    "filter", "filters", "pet", "dog", "cat", "bowl", "slow", "feeder", "plant",
+    "cage", "garden", "cover", "protector", "soldering", "iron", "kit", "brush",
+    "hair", "dryer", "device", "beauty", "skin", "serum", "cream", "cleanser",
+    "moisturizer", "face", "body", "tool", "tools", "power", "bank", "charger",
+    "wireless", "smart", "portable", "electric", "pro", "plus", "mini", "classic",
+    "compact", "automatic", "new", "white", "black", "pink", "stainless", "steel",
+}
 
 
 
@@ -81,7 +99,11 @@ def attach_tavily_research(topic: dict) -> int:
     if not identities:
         return 0
 
-    query = "official manufacturer product page support documentation user manual exact model specifications compatibility setup " + " ; ".join(identities[:4])
+    query = (
+        "official manufacturer specifications and support manual; independent expert product review, "
+        "comparative testing, technical analysis and buyer guide for the exact product model: "
+        + " ; ".join(identities[:4])
+    )
     payload = {
         "query": query[:900],
         "search_depth": "basic",
@@ -163,7 +185,8 @@ def attach_tavily_research(topic: dict) -> int:
         identity_tokens = [
             re.sub(r"[^a-z0-9]", "", token.casefold())
             for token in re.findall(r"[A-Za-z][A-Za-z0-9&'-]{2,}", matched_identity)
-            if token.casefold() not in {"the", "with", "for", "and", "series", "model"}
+            if token.casefold() not in GENERIC_PRODUCT_TOKENS
+            and len(re.sub(r"[^a-z0-9]", "", token.casefold())) >= 3
         ]
         official_match = any(token and token in compact_host for token in identity_tokens)
         root_domain = ".".join(host.casefold().split(".")[-2:])
@@ -200,7 +223,12 @@ def attach_tavily_research(topic: dict) -> int:
             reverse=True,
         )
         topic["tavily_research_notes"] = notes[:4]
-        log.info("  Tavily research attached: %d matching non-marketplace source notes.", len(topic["tavily_research_notes"]))
+        source_hosts = sorted({str(note.get("source_domain") or "") for note in topic["tavily_research_notes"] if note.get("source_domain")})
+        log.info(
+            "  Tavily research attached: %d trusted notes from %s.",
+            len(topic["tavily_research_notes"]),
+            ", ".join(source_hosts) if source_hosts else "no trusted domains",
+        )
     return len(notes)
 
 
