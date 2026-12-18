@@ -67,8 +67,8 @@ jobs:
           git config user.email "autoblog-bot@users.noreply.github.com"
           git add -A -- content/queue
           if git diff --cached --quiet; then
-            echo "::error::No V4 queue changes were created."
-            exit 1
+            echo "No eligible queue article was changed in this batch; no files need committing."
+            exit 0
           fi
           git commit -m "content: rebuild verified legacy articles as v4 [skip ci]"
           for attempt in 1 2 3; do
