@@ -37,7 +37,7 @@
       "verified_product_title": "Moisturizer Hyaluronic Moisturizes Lightweight Sensitive",
       "parent_asin": "B0DMP9525R",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797581249,
+      "stock_checked_at": 1797581770,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -62,6 +62,6 @@
   "editorial_review_required": false,
   "review_required": false,
   "product_review_required": false,
-  "products_audited_at": 1797581272,
+  "products_audited_at": 1797581794,
   "stock_check_max_age_seconds": 86400
 }

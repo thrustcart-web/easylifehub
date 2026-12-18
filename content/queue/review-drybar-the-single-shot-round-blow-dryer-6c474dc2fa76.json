@@ -38,7 +38,7 @@
       "verified_product_title": "Drybar The Single Shot Round Blow-Dryer Brush",
       "parent_asin": "B0DWNBZ1K1",
       "availability_type": "OUT_OF_STOCK",
-      "stock_checked_at": 1797581259,
+      "stock_checked_at": 1797581780,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -64,6 +64,6 @@
     "added_at": "2026-12-14T17:31:25Z"
   },
   "product_review_required": true,
-  "products_audited_at": 1797581272,
+  "products_audited_at": 1797581794,
   "stock_check_max_age_seconds": 86400
 }

@@ -30,7 +30,7 @@
       "verified_product_title": "La Roche-Posay Toleriane Double Repair UV SPF 30 Face Moisturizer, 3.38oz | Daily face cream with glycerin, niacinamide and ceramide for all skin types. Oil free and fragrance free.",
       "parent_asin": "B0HJHPH2SW",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797581252,
+      "stock_checked_at": 1797581772,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -56,6 +56,6 @@
     "added_at": "2026-12-14T17:36:01Z"
   },
   "product_review_required": false,
-  "products_audited_at": 1797581272,
+  "products_audited_at": 1797581794,
   "stock_check_max_age_seconds": 86400
 }

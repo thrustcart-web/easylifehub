@@ -37,7 +37,7 @@
       "verified_product_title": "Baratza Encore ESP Coffee Grinder ZCG495BLK, Black | 40mm conical steel burrs produce uniform grounds for espresso and more with consistent performance and durability",
       "parent_asin": "B0C9XLS37T",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797581260,
+      "stock_checked_at": 1797581781,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -62,6 +62,6 @@
   "editorial_review_required": false,
   "review_required": false,
   "product_review_required": false,
-  "products_audited_at": 1797581272,
+  "products_audited_at": 1797581794,
   "stock_check_max_age_seconds": 86400
 }
