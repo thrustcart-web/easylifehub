@@ -557,7 +557,11 @@ def render_html(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: str
     for paragraph in intro:
         parts.append(f"<p>{paragraph}</p>")
 
-    # Always render the rights-labelled hero image created by images.hero_html().
+    summary_html = _decision_summary(article)
+    if summary_html:
+        parts.append(summary_html)
+
+    # Always render the rights-labelled illustrative image created by images.hero_html().
     # Commons attribution/license details or the original-SVG rights notice are
     # part of the figure itself and remain visible in the published post.
     if str(hero or "").strip():
@@ -584,6 +588,14 @@ def render_html(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: str
             or aff.tag not in tags
         ):
             raise ValueError(f"Product has an invalid Amazon detail-page URL: {item.get('name', '')}")
+
+    specs_html = _specs_table(article)
+    if specs_html:
+        parts.append(specs_html)
+
+    checklist_html = _buyer_checklist(article)
+    if checklist_html:
+        parts.append(checklist_html)
 
     renderable_sections = []
     for section in article.get("sections", []):
@@ -658,6 +670,10 @@ def render_html(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: str
     for paragraph in conclusion[:2]:
         parts.append(f"<p>{paragraph}</p>")
 
+    sources_html, allowed_source_urls = _research_sources_html(topic.get("tavily_research_notes") or [])
+    if sources_html:
+        parts.append(sources_html)
+
     # Related cluster links are injected by the Blogger publisher using LIVE
     # posts with matching cluster metadata. The empty placeholder keeps the
     # generation stage independent of Blogger URLs.
@@ -668,7 +684,7 @@ def render_html(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: str
     parts.append(_amazon_cta_block(items, aff))
 
     # Only renderer-generated green Amazon buttons may remain clickable.
-    return _keep_amazon_links_only("\n".join(parts), aff.tag)
+    return _keep_amazon_links_only("\n".join(parts), aff.tag, allowed_source_urls)
 def render_markdown(article: dict, topic: dict, aff: Affiliate) -> str:
     """Human-readable archive copy (also what you would review if you wanted to)."""
     lines = [
