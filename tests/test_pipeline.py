@@ -548,6 +548,9 @@ class TestMandatoryAffiliateLinkRule(unittest.TestCase):
             'View on Amazon</a></div>'
         )
         html, article, cfg = self._case(cta)
+        # This test isolates the CTA-count rule; the production 800-word
+        # threshold is enforced by the broader editorial-quality tests.
+        cfg["content"]["min_words"] = 501
         ok, reasons = safety.quality_gate(
             html, article, cfg, expected_product_count=1
         )
