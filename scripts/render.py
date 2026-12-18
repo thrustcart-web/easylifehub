@@ -252,7 +252,7 @@ def _trusted_for_cta(item: dict) -> bool:
     title = str(item.get("verified_product_title") or "")
     name = str(item.get("display_name") or item.get("name") or "").strip()
     status = str(item.get("availability_type") or "").upper()
-    # Creators API is an official Amazon stock source, alongside the guarded fallbacks.
+    # Creators API evidence is accepted only when its official IN_STOCK result is fresh (24h).
     source = str(item.get("stock_source") or "").lower()
     checked = int(item.get("stock_checked_at") or 0)
     import time as _time
