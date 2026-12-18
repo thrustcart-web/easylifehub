@@ -133,7 +133,7 @@
     "_comment": "Grouped category hub and category page publishing are enabled.",
     "enabled": true,
     "hub_path": "content/categories/index.html",
-    "page_title": "Browse All Categories",
+    "page_title": "Categories",
     "related_limit": 4,
     "show_chips_in_posts": false
   },
