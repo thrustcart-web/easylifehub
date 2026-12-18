@@ -20,8 +20,8 @@
       "verified_product_title": "Bamworld Plant Stand with Grow Light Plant Shelf for Mutiple Pots Large Plant Holder for Living Room Patio Boho Home Decor for Gardening Warm Light",
       "search_term": "plant pots for low light rooms",
       "url": "https://www.amazon.com/dp/B0DGXF9B8S?tag=hotr0e-20",
-      "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797502075,
+      "availability_type": "IN_STOCK_SCARCE",
+      "stock_checked_at": 1797578127,
       "parent_asin": "B0DB8S1W58",
       "stock_source": "creators_api"
     }
@@ -29,12 +29,12 @@
   "html_file": "review-plant-pots-ecc22dbb4c63.html",
   "layout_version": 4,
   "draft": false,
-  "product_links_verified": true,
-  "review_required": false,
-  "products_audited_at": 1797502083,
+  "product_links_verified": false,
+  "review_required": true,
+  "products_audited_at": 1797578135,
   "stock_check_max_age_seconds": 86400,
   "editorial_review_required": false,
-  "product_review_required": false,
+  "product_review_required": true,
   "hero_image": {
     "rights": "StockCake CC0",
     "license": "CC0-1.0",
