@@ -35,6 +35,7 @@ jobs:
           python3 tests/test_enhance_published.py
           python3 tests/test_quality_audit.py
           python3 tests/test_categories.py
+          python3 tests/test_rebuild_verified_queue.py
 
       - name: Validate the legacy affiliate audit helper and candidate data
         run: |
