@@ -301,7 +301,15 @@ def generate_one(cfg: dict, state: dict, topic: dict, mode: str = "auto") -> dic
 
     # ---- render + gate
     html = render_mod.render_html(article, topic, cfg, aff, hero)
-    ok, reasons = safety.quality_gate(html, article, article_cfg, expected_product_count=len(topic.get("items", [])))
+    ok, reasons = safety.quality_gate(
+        html, article, article_cfg,
+        expected_product_count=len(topic.get("items", [])),
+        allowed_source_urls=[
+            str(note.get("source_url") or "")
+            for note in (topic.get("tavily_research_notes") or [])
+            if isinstance(note, dict)
+        ],
+    )
     if not ok:
         log.error("  QUALITY GATE REJECTED %s: %s", topic["slug"], "; ".join(reasons[:4]))
         raise AIError("quality gate: " + "; ".join(reasons[:4]))
