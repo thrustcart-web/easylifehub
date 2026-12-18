@@ -752,6 +752,70 @@ def _tracked_amazon_product_asins(html: str, expected_tag: str) -> set[str]:
     return found
 
 
+def _content_quality_flags(article: dict, topic: dict, html: str, aff: Affiliate) -> list[str]:
+    """Pre-queue editorial gate; never bless content because an affiliate URL exists."""
+    flags: list[str] = []
+    notes = topic.get("tavily_research_notes") or []
+    sources = research_source_manifest(topic)
+    domains = {
+        str(source.get("source_domain") or "").lower()
+        for source in sources if source.get("source_url")
+    }
+    kinds = {str(source.get("source_type") or "") for source in sources}
+    if len(domains) < 2:
+        flags.append("fewer than two distinct research domains")
+    if not kinds.intersection({"official-manufacturer", "government-or-regulator"}):
+        flags.append("no manufacturer or government source")
+    if not kinds.intersection({"independent-reference", "government-or-regulator"}):
+        flags.append("no independent technical or government source")
+
+    citations = {int(value) for value in re.findall(r"\[(\d+)\]", html)}
+    if len(citations) < 2:
+        flags.append("fewer than two inline source citations")
+    if citations and max(citations) > min(4, len(sources)):
+        flags.append("citation references a source outside the visible source list")
+
+    if len(str(article.get("decision_summary") or "").split()) < 18:
+        flags.append("missing useful decision summary")
+    if len(article.get("checklist") or []) < 3:
+        flags.append("fewer than three practical buyer checks")
+    if len(article.get("specs") or []) < 2 or 'class="spec-table"' not in html:
+        flags.append("missing visible evidence-backed specification table")
+    if 'class="research-sources"' not in html:
+        flags.append("missing visible sources and further reading")
+    if "This is a research-based guide, not a hands-on product test." not in html:
+        flags.append("missing research-based / no-hands-on-testing disclosure")
+    if word_count(html) < 800:
+        flags.append("article is below the 800-word minimum")
+
+    items = topic.get("items") or []
+    now = int(time.time())
+    for item in items:
+        asin = str(item.get("asin") or "").upper()
+        url = str(aff.url_for(item) or "")
+        parsed = urlsplit(url)
+        tags = parse_qs(parsed.query).get("tag", [])
+        checked = int(item.get("stock_checked_at") or 0)
+        age = now - checked
+        status = str(item.get("availability_type") or "").upper()
+        if (
+            not re.fullmatch(r"[A-Z0-9]{10}", asin)
+            or parsed.hostname not in {"amazon.com", "www.amazon.com"}
+            or parsed.path != f"/dp/{asin}"
+            or aff.tag not in tags
+        ):
+            flags.append(f"{asin or 'product'} does not have an exact direct tagged Amazon product page")
+        if item.get("asin_verified") is not True:
+            flags.append(f"{asin or 'product'} ASIN is not independently verified")
+        if status not in {"IN_STOCK", "INSTOCK", "INSTOCKSCARCE"}:
+            flags.append(f"{asin or 'product'} is not explicitly in stock")
+        if checked <= 0 or age < 0 or age > 24 * 60 * 60:
+            flags.append(f"{asin or 'product'} stock evidence is missing or older than 24 hours")
+    if not items:
+        flags.append("no exact Amazon product is assigned")
+    return list(dict.fromkeys(flags))
+
+
 def save_article(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: str) -> Path:
     slug = topic["slug"]
     html = render_html(article, topic, cfg, aff, hero)
@@ -843,22 +907,17 @@ def save_article(article: dict, topic: dict, cfg: dict, aff: Affiliate, hero: st
             or str(article.get("_source") or "").lower() == "seed"
             or article.get("_editorial_approved") is True
         ),
-        "review_required": not (
-            (
-                str(article.get("_source") or "").lower().startswith("ai:")
-                or str(article.get("_source") or "").lower() == "seed"
-                or article.get("_editorial_approved") is True
-            )
-            and bool(topic.get("items"))
-            and all(
-                bool(i.get("asin_verified"))
-                and bool(aff.url_for(i))
-                and str(i.get("availability_type") or "").upper() in {"IN_STOCK", "INSTOCK", "INSTOCKSCARCE"}
-                and int(i.get("stock_checked_at") or 0) > 0
-                for i in topic.get("items", [])
-            )
+        "editorial_review_required": not (
+            str(article.get("_source") or "").lower().startswith("ai:")
+            or str(article.get("_source") or "").lower() == "seed"
+            or article.get("_editorial_approved") is True
         ),
     }
+    quality_flags = _content_quality_flags(article, topic, html, aff)
+    meta["quality_status"] = "REVIEW_REQUIRED" if quality_flags else "READY"
+    meta["quality_flags"] = quality_flags
+    meta["publishable"] = not quality_flags and not meta.get("editorial_review_required", False)
+    meta["review_required"] = bool(quality_flags or meta.get("editorial_review_required", False))
     (QUEUE_DIR / f"{slug}.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8")
 
     rebuild_index(cfg)
