@@ -3,14 +3,8 @@ name: editorial-drafts
 # Stock-independent guides are generated into a separate draft-only directory.
 # They are not added to the affiliate publishing queue.
 on:
-  push:
-    paths:
-      - 'data/editorial_topics.json'
-      - 'scripts/editorial_generator.py'
-      - 'tests/test_editorial_generator.py'
-      - '.github/workflows/editorial-drafts.yml'
-  schedule:
-    - cron: '0 6 * * *' # 08:00 Africa/Cairo
+  # Automatic topic generation is paused during the Honest Trove authority rebuild.
+  # Keep manual dispatch available only for a separately approved, controlled run.
   workflow_dispatch:
     inputs:
       count:

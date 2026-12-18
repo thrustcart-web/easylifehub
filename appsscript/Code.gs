@@ -138,6 +138,59 @@ function cfg(key, fallback) {
   return (v === null || v === '') ? (fallback || DEFAULTS[key] || '') : v;
 }
 
+/**
+ * HARD PAUSE: stop all scheduled publishing, queue refill, and automated
+ * content edits to existing Blogger posts. Safe to run once from Apps Script.
+ *
+ * This preserves every queue item, Blogger post, backup and progress property.
+ * To resume later, an owner must explicitly clear CONTENT_WRITES_PAUSED and
+ * set AUTOMATION_ENABLED=true before reinstalling the publishing triggers.
+ */
+function pauseAllContentAutomation() {
+  P.setProperty('AUTOMATION_ENABLED', 'false');
+  P.setProperty('CONTENT_WRITES_PAUSED', 'true');
+
+  var pausedHandlers = {
+    publishScheduled: true,
+    refillQueueIfLow: true,
+    auditAmazonProducts: true,
+    syncPublishedProductLinks: true,
+    applyPublishedArticleEnhancement: true,
+    applyPublishedArticleImageUpdate: true
+  };
+  var deleted = [];
+  ScriptApp.getProjectTriggers().forEach(function (trigger) {
+    var handler = trigger.getHandlerFunction();
+    if (pausedHandlers[handler]) {
+      ScriptApp.deleteTrigger(trigger);
+      deleted.push(handler);
+    }
+  });
+
+  var remaining = [];
+  ScriptApp.getProjectTriggers().forEach(function (trigger) {
+    var handler = trigger.getHandlerFunction();
+    if (pausedHandlers[handler]) remaining.push(handler);
+  });
+
+  Logger.log('CONTENT AUTOMATION HARD PAUSE COMPLETE');
+  Logger.log('AUTOMATION_ENABLED=false');
+  Logger.log('CONTENT_WRITES_PAUSED=true');
+  Logger.log('Deleted managed triggers: ' + (deleted.length ? deleted.join(', ') : 'none found'));
+  Logger.log('Remaining managed triggers: ' + (remaining.length ? remaining.join(', ') : 'none'));
+  Logger.log('No Blogger posts, queue records, or backups were changed.');
+
+  if (remaining.length) {
+    throw new Error('Some content automation triggers remain: ' + remaining.join(', '));
+  }
+  return {
+    automation_enabled: false,
+    content_writes_paused: true,
+    deleted_triggers: deleted,
+    remaining_managed_triggers: remaining
+  };
+}
+
 // Remove the obsolete manual spending toggle. SerpApi is the primary
 // product source; Apify is a separately guarded fallback and stock-audit source.
 function removeLegacyPaidLookupToggle_() {
@@ -1070,6 +1123,10 @@ function publishScheduled() {
 }
 
 function publishNext_(howMany) {
+  if (String(cfg('AUTOMATION_ENABLED', 'false')).toLowerCase() !== 'true') {
+    Logger.log('Publishing is HARD PAUSED: AUTOMATION_ENABLED is not true.');
+    return 0;
+  }
   var maxPerDay = Math.max(1, Math.min(12, Number(cfg('MAX_PER_DAY') || 12)));
   var alreadyToday = countPublishedToday_();
   if (alreadyToday >= maxPerDay) { Logger.log('Daily cap reached (' + alreadyToday + '/' + maxPerDay + ').'); return 0; }
@@ -1191,6 +1248,10 @@ function publishNext_(howMany) {
       Logger.log('Skipping duplicate article: matching title/body already exists in Blogger: ' + meta.title);
       continue;
     }
+    if (String(cfg('AUTOMATION_ENABLED', 'false')).toLowerCase() !== 'true') {
+      Logger.log('Publishing stopped immediately before Blogger insert: AUTOMATION_ENABLED is not true.');
+      return done;
+    }
     var labels = (meta.labels || []).filter(Boolean);
 
     html = sanitizePostHtml_(html, meta);
@@ -1264,7 +1325,9 @@ function installTrigger() {
     publishScheduled: true,
     refillQueueIfLow: true,
     auditAmazonProducts: true,
-    syncPublishedProductLinks: true
+    syncPublishedProductLinks: true,
+    applyPublishedArticleEnhancement: true,
+    applyPublishedArticleImageUpdate: true
   };
   var existing = ScriptApp.getProjectTriggers();
   if (String(cfg('AUTOMATION_ENABLED', 'false')).toLowerCase() !== 'true') {
@@ -1623,6 +1686,118 @@ function listBlogPostsByStatus_(status) {
     guard++;
   } while (pageToken && guard < 20);
   return posts;
+}
+
+/**
+ * EXPORT ONLY: back up the actual LIVE Blogger posts for the authority rebuild.
+ * No Blogger post is edited, deleted, unpublished, or republished.
+ * The hard pause is activated before the export starts.
+ */
+function exportLivePostsForAuthorityRebuild() {
+  pauseAllContentAutomation();
+
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(10000)) {
+    throw new Error('Could not obtain the script lock for the LIVE export. No Blogger content was changed.');
+  }
+  try {
+    var posts = listBlogPostsByStatus_('LIVE');
+    if (!posts.length) {
+      Logger.log('No LIVE Blogger posts were returned. No export files were created.');
+      return { total: 0, parts: 0 };
+    }
+
+    var batchId = 'ht-live-export-' +
+      Utilities.formatDate(new Date(), 'UTC', 'yyyyMMdd-HHmmss') + '-' +
+      Utilities.getUuid().replace(/-/g, '').slice(0, 8);
+    var partSize = 5;
+    var partPaths = [];
+    var postIndex = {};
+
+    for (var start = 0; start < posts.length; start += partSize) {
+      var partNumber = Math.floor(start / partSize) + 1;
+      var exportRows = posts.slice(start, start + partSize).map(function (post) {
+        var content = String(post.content || '');
+        var amazonLinks = enhancementAnchorHrefs_(content)
+          .filter(enhancementIsAmazonHref_)
+          .map(function (href) {
+            var normalized = String(href || '').replace(/&amp;/gi, '&');
+            var match = /\/([A-Z0-9]{10})(?:[/?#]|$)/i.exec(normalized);
+            return { href: normalized, asin: match ? match[1].toUpperCase() : '' };
+          });
+        var row = {
+          post_id: String(post.id || ''),
+          status: 'LIVE',
+          title: String(post.title || ''),
+          url: String(post.url || ''),
+          published: String(post.published || ''),
+          updated: String(post.updated || ''),
+          labels: (post.labels || []).map(function (label) { return String(label); }),
+          original_sha256: enhancementSha256_(content),
+          amazon_links: amazonLinks,
+          content: content
+        };
+        postIndex[row.post_id] = {
+          title: row.title,
+          url: row.url,
+          original_sha256: row.original_sha256,
+          amazon_asins: amazonLinks.map(function (link) { return link.asin; }).filter(Boolean)
+        };
+        return row;
+      });
+
+      var path = 'content/authority-rebuild/live-export/' +
+        batchId + '.part-' + ('000' + partNumber).slice(-3) + '.json';
+      enhancementGitHubPutJson_(path, {
+        schema_version: 1,
+        batch_id: batchId,
+        part: partNumber,
+        total_parts: Math.ceil(posts.length / partSize),
+        exported_at: new Date().toISOString(),
+        source: 'Blogger API LIVE posts',
+        posts: exportRows
+      }, 'backup: LIVE Blogger export for Honest Trove authority rebuild ' + batchId);
+      partPaths.push(path);
+      Utilities.sleep(250);
+      Logger.log('LIVE export part saved: ' + partNumber + ' | posts=' + exportRows.length);
+    }
+
+    var manifestPath = 'content/authority-rebuild/live-export/' + batchId + '.manifest.json';
+    var manifest = {
+      schema_version: 1,
+      batch_id: batchId,
+      exported_at: new Date().toISOString(),
+      scope: 'LIVE_ONLY',
+      total_posts: posts.length,
+      total_parts: partPaths.length,
+      part_paths: partPaths,
+      posts: postIndex,
+      safety: {
+        automation_enabled: false,
+        content_writes_paused: true,
+        blogger_posts_modified: false
+      }
+    };
+    enhancementGitHubPutJson_(manifestPath, manifest,
+      'backup: LIVE Blogger export manifest for Honest Trove authority rebuild ' + batchId);
+
+    P.setProperty('AUTHORITY_REBUILD_EXPORT_BATCH_ID', batchId);
+    P.setProperty('AUTHORITY_REBUILD_EXPORT_MANIFEST', manifestPath);
+    Logger.log('LIVE BLOGGER EXPORT COMPLETE');
+    Logger.log('Batch ID: ' + batchId);
+    Logger.log('LIVE posts exported: ' + posts.length);
+    Logger.log('Parts: ' + partPaths.length);
+    Logger.log('Manifest: ' + manifestPath);
+    Logger.log('Blogger posts changed: 0');
+    return {
+      batch_id: batchId,
+      total_posts: posts.length,
+      parts: partPaths.length,
+      manifest_path: manifestPath
+    };
+  } finally {
+    lock.releaseLock();
+  }
 }
 
 /**
@@ -2189,6 +2364,10 @@ function syncAffiliateDisclosures() {
  * any unmanaged Amazon link that is out of stock, stale, or duplicated.
  */
 function syncPublishedProductLinks() {
+  if (String(P.getProperty('CONTENT_WRITES_PAUSED') || 'false').toLowerCase() === 'true') {
+    Logger.log('Product-link sync is paused: CONTENT_WRITES_PAUSED is true.');
+    return;
+  }
   var lock = LockService.getScriptLock();
   if (!lock.tryLock(5000)) {
     Logger.log('Product-link sync skipped: another execution is running.');
@@ -2706,6 +2885,10 @@ function startPublishedArticleEnhancement() {
  * triggers continue automatically until all results have been checked.
  */
 function applyPublishedArticleEnhancement() {
+  if (String(P.getProperty('CONTENT_WRITES_PAUSED') || 'false').toLowerCase() === 'true') {
+    Logger.log('Published-article enhancement is paused: CONTENT_WRITES_PAUSED is true.');
+    return;
+  }
   var lock = LockService.getScriptLock();
   if (!lock.tryLock(5000)) {
     Logger.log('Enhancement apply skipped: another execution holds the script lock.');
@@ -3350,6 +3533,10 @@ function startPublishedArticleImageUpdate() {
  * posts per execution. Continuation triggers finish the full published archive.
  */
 function applyPublishedArticleImageUpdate() {
+  if (String(P.getProperty('CONTENT_WRITES_PAUSED') || 'false').toLowerCase() === 'true') {
+    Logger.log('Published-image update is paused: CONTENT_WRITES_PAUSED is true.');
+    return;
+  }
   var lock = LockService.getScriptLock();
   if (!lock.tryLock(5000)) {
     Logger.log('Image update batch skipped: another execution holds the script lock.');

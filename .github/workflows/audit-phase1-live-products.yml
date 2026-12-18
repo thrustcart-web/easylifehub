@@ -1,0 +1,52 @@
+name: audit-phase1-live-products
+
+# Read-only check of four existing LIVE article ASINs and possible replacements.
+# Does not edit Blogger, post HTML, Amazon links, or article images.
+on:
+  workflow_dispatch:
+    inputs:
+      credential_version:
+        description: "Amazon Creators API credential region/version (NA 3.1)"
+        required: true
+        type: choice
+        options:
+          - "3.1"
+          - "3.2"
+          - "3.3"
+        default: "3.1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: audit-phase1-live-products
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - name: Audit originals and search comparable in-stock candidates
+        env:
+          AMAZON_CREATORS_CLIENT_ID: ${{ secrets.AMAZON_CREATORS_CLIENT_ID }}
+          AMAZON_CREATORS_CLIENT_SECRET: ${{ secrets.AMAZON_CREATORS_CLIENT_SECRET }}
+          AMAZON_CREATORS_CREDENTIAL_VERSION: ${{ inputs.credential_version }}
+        run: |
+          python3 -m py_compile scripts/product_resolver.py scripts/audit_phase1_live_products.py
+          python3 scripts/audit_phase1_live_products.py
+      - name: Commit read-only API evidence report
+        run: |
+          git config user.name "honest-trove-bot"
+          git config user.email "honest-trove-bot@users.noreply.github.com"
+          git add reports/affiliate-repair/phase-1-creators-api-results.json
+          if git diff --cached --quiet; then
+            echo "No report changes to commit."
+          else
+            git commit -m "affiliate: add read-only phase 1 product stock audit [skip ci]"
+            git push
+          fi
