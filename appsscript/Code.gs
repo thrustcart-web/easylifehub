@@ -1835,6 +1835,7 @@ function refreshAmazonImageTag_(tag, image, fetchedAt) {
   var updated = amazonImageSetHtmlAttr_(tag, 'src', image.url);
   updated = amazonImageSetHtmlAttr_(updated, 'data-ht-amazon-image-fetched-at', fetchedAt);
   updated = amazonImageSetHtmlAttr_(updated, 'data-ht-amazon-image-expired', 'false');
+  updated = amazonImageSetHtmlAttr_(updated, 'style', 'display:block;max-width:100%;height:auto;');
   if (image.width) updated = amazonImageSetHtmlAttr_(updated, 'width', image.width);
   if (image.height) updated = amazonImageSetHtmlAttr_(updated, 'height', image.height);
   return updated;
@@ -1955,6 +1956,8 @@ function installAmazonProductImageRefreshTrigger() {
   if (!clientId || !clientSecret) {
     throw new Error('Add AMAZON_CREATORS_CLIENT_ID and AMAZON_CREATORS_CLIENT_SECRET to Script Properties first.');
   }
+  // Validate credentials before creating a recurring trigger.
+  amazonCreatorsToken_();
   P.setProperty('AMAZON_IMAGE_REFRESH_ENABLED', 'true');
   ScriptApp.getProjectTriggers().forEach(function (trigger) {
     if (trigger.getHandlerFunction() === 'refreshAmazonProductImages') ScriptApp.deleteTrigger(trigger);
@@ -1964,6 +1967,13 @@ function installAmazonProductImageRefreshTrigger() {
     .everyHours(AMAZON_IMAGE_REFRESH_INTERVAL_HOURS_)
     .create();
   var result = refreshAmazonProductImages();
+  if (result.api_error) {
+    ScriptApp.getProjectTriggers().forEach(function (trigger) {
+      if (trigger.getHandlerFunction() === 'refreshAmazonProductImages') ScriptApp.deleteTrigger(trigger);
+    });
+    P.setProperty('AMAZON_IMAGE_REFRESH_ENABLED', 'false');
+    throw new Error('Amazon image refresh was not installed because the first API refresh failed: ' + result.api_error);
+  }
   Logger.log('Amazon product-image refresh trigger installed: every ' + AMAZON_IMAGE_REFRESH_INTERVAL_HOURS_ + ' hours.');
   Logger.log('AUTOMATION_ENABLED remains ' + String(P.getProperty('AUTOMATION_ENABLED')));
   Logger.log('CONTENT_WRITES_PAUSED remains ' + String(P.getProperty('CONTENT_WRITES_PAUSED')));
