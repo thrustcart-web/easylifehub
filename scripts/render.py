@@ -259,7 +259,7 @@ def _trusted_for_cta(item: dict) -> bool:
         bool(re.fullmatch(r"[A-Z0-9]{10}", asin))
         and bool(title)
         and status in {"IN_STOCK", "INSTOCK", "INSTOCKSCARCE"}
-        and source in {"serpapi", "apify"}
+        and source in {"serpapi", "apify", "creators_api"}
         and checked > 0
         and 0 <= _time.time() - checked <= 24 * 60 * 60
     )
