@@ -1028,38 +1028,13 @@ function publishNext_(howMany) {
   );
   var preferManual = manualAlreadyToday < manualTargetForNext;
 
-  // Do not let an empty/unverified article stream block every other eligible post.
-  // Preserve the 4/day manual cap; the alternate stream is only a fallback.
-  var hasPreferredCandidate = posts.some(function (meta) {
-    return meta && meta.slug &&
-      isManualArticle_(meta) === preferManual &&
-      meta.review_required !== true &&
-      Number(meta.layout_version || 0) >= 4 &&
-      queuePostReady_(meta) &&
-      !isPublished_(meta.slug) &&
-      !isDraftedSlug_(meta.slug);
-  });
-  if (!hasPreferredCandidate) {
-    var fallbackIsManual = !preferManual;
-    var manualCapAllowsFallback = !fallbackIsManual || manualAlreadyToday < manualPerDay;
-    var hasFallbackCandidate = manualCapAllowsFallback && posts.some(function (meta) {
-      return meta && meta.slug &&
-        isManualArticle_(meta) === fallbackIsManual &&
-        meta.review_required !== true &&
-        Number(meta.layout_version || 0) >= 4 &&
-        queuePostReady_(meta) &&
-        !isPublished_(meta.slug) &&
-        !isDraftedSlug_(meta.slug);
-    });
-    if (hasFallbackCandidate) {
-      Logger.log(
-        'Required ' + (preferManual ? 'MANUAL' : 'REGULAR') +
-        ' stream has no eligible article; temporarily using ' +
-        (fallbackIsManual ? 'MANUAL' : 'REGULAR') + ' fallback.'
-      );
-      preferManual = fallbackIsManual;
-    }
-  }
+  // Decide the fallback stream now, but do not infer availability from metadata alone.
+  // A candidate is only truly eligible after the same stock, reservation, CTA-layout,
+  // duplicate-title and duplicate-content checks used by the publish loop below.
+  var fallbackIsManual = !preferManual;
+  var manualCapAllowsFallback = !fallbackIsManual || manualAlreadyToday < manualPerDay;
+  var publishPasses = [preferManual];
+  if (manualCapAllowsFallback) publishPasses.push(fallbackIsManual);
 
   Logger.log(
     'Daily mix: total=' + alreadyToday + '/' + maxPerDay +
@@ -1090,7 +1065,17 @@ function publishNext_(howMany) {
     if (key) existingTitleKeys[key] = true;
   });
   var done = 0;
-  for (var i = 0; i < posts.length && done < howMany; i++) {
+  for (var passIndex = 0; passIndex < publishPasses.length && done < howMany; passIndex++) {
+    var passManual = publishPasses[passIndex];
+    if (passIndex > 0) {
+      Logger.log(
+        'No post passed all checks in the preferred ' +
+        (preferManual ? 'MANUAL' : 'REGULAR') +
+        ' stream; trying ' + (passManual ? 'MANUAL' : 'REGULAR') +
+        ' fallback after stock, reservation, CTA-layout and duplicate checks.'
+      );
+    }
+    for (var i = 0; i < posts.length && done < howMany; i++) {
     var meta = posts[i];
     if (!meta || !meta.slug || isPublished_(meta.slug)) continue;
     if (isDraftedSlug_(meta.slug)) {
@@ -1101,7 +1086,7 @@ function publishNext_(howMany) {
       Logger.log('Skipping article pending editorial review: ' + meta.slug);
       continue;
     }
-    if (isManualArticle_(meta) !== preferManual && meta.publish_next !== true) {
+    if (isManualArticle_(meta) !== passManual && meta.publish_next !== true) {
       Logger.log('Skipping article to preserve the daily manual/regular mix: ' + meta.slug);
       continue;
     }
@@ -1169,6 +1154,7 @@ function publishNext_(howMany) {
     Logger.log('PUBLISHED (' + (manualArticle ? 'MANUAL' : 'REGULAR') + '): ' + meta.title + ' -> ' + post.url);
     notifyOnSuccess_(meta, post);
     if (done < howMany) Utilities.sleep(20000 + Math.floor(Math.random() * 40000));
+    }
   }
 
   if (done === 0) {
