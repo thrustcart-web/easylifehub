@@ -197,3 +197,15 @@ A repaired page is considered complete only when all applicable checks pass:
 - Original Blogger HTML backup and a post-update verification record.
 
 Passing a word-count check, adding an FAQ, or adding schema markup alone does not make a page authoritative.
+
+
+## 13. Search Console data-access check
+
+The connected Windsor.ai Search Console account currently exposes the property `sc-domain:easylifehub.top`, which is the former domain. A 90-day page/query performance pull could not be completed because the Windsor.ai Free plan is configured for one connected account while both Google Analytics 4 and Search Console accounts are connected.
+
+Before making final category, URL, or article-priority decisions:
+1. Make the current `honesttrove.com` Search Console property available (domain property or the exact verified URL-prefix property used by the site).
+2. Resolve the Windsor.ai account quota by disconnecting one unneeded source account or using a plan that supports both.
+3. Re-run Search Console page/query exports for the last 90 days, using the newest complete date available, and join those URLs to the LIVE Blogger inventory.
+
+Do not use old-domain Search Console metrics as if they were confirmed current-domain performance.
