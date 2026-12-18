@@ -156,7 +156,8 @@ function pauseAllContentAutomation() {
     auditAmazonProducts: true,
     syncPublishedProductLinks: true,
     applyPublishedArticleEnhancement: true,
-    applyPublishedArticleImageUpdate: true
+    applyPublishedArticleImageUpdate: true,
+    refreshAmazonProductImages: true
   };
   var deleted = [];
   ScriptApp.getProjectTriggers().forEach(function (trigger) {
@@ -1686,6 +1687,295 @@ function listBlogPostsByStatus_(status) {
     guard++;
   } while (pageToken && guard < 20);
   return posts;
+}
+
+
+/**
+ * Amazon Creators API image refresh.
+ *
+ * Product image links are Product Advertising Content. The Associates license
+ * permits storing an image link for up to 24 hours only. This worker refreshes
+ * marked Blogger images every 6 hours and hides expired image links if a refresh
+ * fails. It never stores downloaded image bytes or caches image URLs.
+ *
+ * Required Script Properties (copy values locally from GitHub Actions Secrets):
+ *   AMAZON_CREATORS_CLIENT_ID
+ *   AMAZON_CREATORS_CLIENT_SECRET
+ * Optional:
+ *   AMAZON_CREATORS_CREDENTIAL_VERSION = 3.1 (North America)
+ *   AMAZON_IMAGE_REFRESH_ENABLED = true (set by installer)
+ */
+var AMAZON_IMAGE_MAX_LINK_AGE_SECONDS_ = 23 * 60 * 60;
+var AMAZON_IMAGE_REFRESH_INTERVAL_HOURS_ = 6;
+var AMAZON_CREATORS_BATCH_SIZE_ = 10;
+
+function amazonCreatorsToken_() {
+  var clientId = String(P.getProperty('AMAZON_CREATORS_CLIENT_ID') || '').trim();
+  var clientSecret = String(P.getProperty('AMAZON_CREATORS_CLIENT_SECRET') || '').trim();
+  var version = String(P.getProperty('AMAZON_CREATORS_CREDENTIAL_VERSION') || '3.1').trim();
+  var endpoints = {
+    '3.1': 'https://api.amazon.com/auth/o2/token',
+    '3.2': 'https://api.amazon.co.uk/auth/o2/token',
+    '3.3': 'https://api.amazon.co.jp/auth/o2/token'
+  };
+  if (!clientId || !clientSecret) {
+    throw new Error('Add AMAZON_CREATORS_CLIENT_ID and AMAZON_CREATORS_CLIENT_SECRET to Apps Script Script Properties.');
+  }
+  if (!endpoints[version]) {
+    throw new Error('AMAZON_CREATORS_CREDENTIAL_VERSION must be 3.1, 3.2, or 3.3.');
+  }
+
+  var cached = CacheService.getScriptCache().get('AMAZON_CREATORS_ACCESS_TOKEN');
+  if (cached) return cached;
+
+  var response = UrlFetchApp.fetch(endpoints[version], {
+    method: 'post',
+    contentType: 'application/json',
+    payload: JSON.stringify({
+      grant_type: 'client_credentials',
+      client_id: clientId,
+      client_secret: clientSecret,
+      scope: 'creatorsapi::default'
+    }),
+    muteHttpExceptions: true
+  });
+  var code = response.getResponseCode();
+  var body = response.getContentText();
+  if (code < 200 || code >= 300) {
+    throw new Error('Amazon Creators API OAuth HTTP ' + code + ': ' + body.slice(0, 350));
+  }
+  var data = JSON.parse(body || '{}');
+  var token = String(data.access_token || '');
+  if (!token) throw new Error('Amazon Creators API OAuth returned no access token.');
+  var ttl = Math.max(60, Math.min(3500, Number(data.expires_in || 3600) - 60));
+  CacheService.getScriptCache().put('AMAZON_CREATORS_ACCESS_TOKEN', token, ttl);
+  return token;
+}
+
+function amazonCreatorsPrimaryImages_(asins) {
+  var unique = [];
+  var seen = {};
+  (asins || []).forEach(function (value) {
+    var asin = String(value || '').trim().toUpperCase();
+    if (/^[A-Z0-9]{10}$/.test(asin) && !seen[asin]) {
+      seen[asin] = true;
+      unique.push(asin);
+    }
+  });
+  if (!unique.length) return {};
+
+  var token = amazonCreatorsToken_();
+  var marketplace = String(P.getProperty('AMAZON_MARKETPLACE') || 'www.amazon.com').trim();
+  var partnerTag = String(P.getProperty('AMAZON_PARTNER_TAG') || AMAZON_ASSOCIATE_TAG_).trim();
+  var result = {};
+  for (var start = 0; start < unique.length; start += AMAZON_CREATORS_BATCH_SIZE_) {
+    var batch = unique.slice(start, start + AMAZON_CREATORS_BATCH_SIZE_);
+    var payload = {
+      itemIds: batch,
+      itemIdType: 'ASIN',
+      partnerTag: partnerTag,
+      marketplace: marketplace,
+      condition: 'New',
+      resources: ['images.primary.large', 'itemInfo.title']
+    };
+    var response = UrlFetchApp.fetch('https://creatorsapi.amazon/catalog/v1/getItems', {
+      method: 'post',
+      contentType: 'application/json',
+      headers: {
+        Authorization: 'Bearer ' + token,
+        Accept: 'application/json',
+        'x-marketplace': marketplace,
+        'User-Agent': 'HonestTroveAmazonImageRefresh/1.0'
+      },
+      payload: JSON.stringify(payload),
+      muteHttpExceptions: true
+    });
+    var code = response.getResponseCode();
+    var body = response.getContentText();
+    if (code < 200 || code >= 300) {
+      throw new Error('Amazon Creators API image GetItems HTTP ' + code + ': ' + body.slice(0, 350));
+    }
+    var data = JSON.parse(body || '{}');
+    var container = data.itemResults || data.itemsResult || {};
+    (container.items || []).forEach(function (item) {
+      var asin = String(item.asin || '').trim().toUpperCase();
+      var primary = item.images && item.images.primary && item.images.primary.large;
+      var imageUrl = primary && String(primary.url || '').trim();
+      if (!asin || batch.indexOf(asin) === -1 || !/^https:\/\//i.test(imageUrl || '')) return;
+      result[asin] = {
+        url: imageUrl,
+        width: Number(primary.width || 0),
+        height: Number(primary.height || 0),
+        title: String((item.itemInfo && item.itemInfo.title && item.itemInfo.title.displayValue) || '')
+      };
+    });
+    if (start + AMAZON_CREATORS_BATCH_SIZE_ < unique.length) Utilities.sleep(1100);
+  }
+  return result;
+}
+
+function amazonImageSetHtmlAttr_(tag, name, value) {
+  var escaped = String(value == null ? '' : value)
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/</g, '&lt;');
+  var re = new RegExp('\\\\s+' + name + '\\\\s*=\\\\s*(?:"[^"]*"|\\\\'[^\\\\']*\\\\'|[^\\\\s>]+)', 'i');
+  if (re.test(tag)) return tag.replace(re, ' ' + name + '="' + escaped + '"');
+  return tag.replace(/\\s*\\/?\\s*>$/, function (ending) {
+    return ' ' + name + '="' + escaped + '"' + ending;
+  });
+}
+
+function amazonImageFetchTime_(tag) {
+  var match = /\\bdata-ht-amazon-image-fetched-at=["'](\\d+)["']/i.exec(tag);
+  return match ? Number(match[1]) : 0;
+}
+
+function refreshAmazonImageTag_(tag, image, fetchedAt) {
+  var updated = amazonImageSetHtmlAttr_(tag, 'src', image.url);
+  updated = amazonImageSetHtmlAttr_(updated, 'data-ht-amazon-image-fetched-at', fetchedAt);
+  updated = amazonImageSetHtmlAttr_(updated, 'data-ht-amazon-image-expired', 'false');
+  if (image.width) updated = amazonImageSetHtmlAttr_(updated, 'width', image.width);
+  if (image.height) updated = amazonImageSetHtmlAttr_(updated, 'height', image.height);
+  return updated;
+}
+
+function hideExpiredAmazonImageTag_(tag) {
+  var updated = tag.replace(/\\s+src\\s*=\\s*(?:"[^"]*"|'[^']*'|[^\\s>]+)/i, '');
+  updated = amazonImageSetHtmlAttr_(updated, 'data-ht-amazon-image-expired', 'true');
+  updated = amazonImageSetHtmlAttr_(updated, 'alt', 'Amazon product image temporarily unavailable; use the product link for current details.');
+  return amazonImageSetHtmlAttr_(updated, 'style', 'display:none;');
+}
+
+/**
+ * Refreshes only img elements explicitly marked data-ht-amazon-image="true".
+ * Other editorial content, product links, titles, labels and canonical URLs
+ * are untouched. This narrow image refresh may run while publishing remains
+ * hard-paused; it does not publish or enhance articles.
+ */
+function refreshAmazonProductImages() {
+  if (String(P.getProperty('AMAZON_IMAGE_REFRESH_ENABLED') || '').toLowerCase() !== 'true') {
+    Logger.log('Amazon image refresh is disabled. No Blogger posts changed.');
+    return { enabled: false, posts_changed: 0 };
+  }
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(10000)) {
+    throw new Error('Amazon image refresh skipped: another script execution is active.');
+  }
+  try {
+    var posts = listBlogPostsByStatus_('LIVE');
+    var asinSet = {};
+    posts.forEach(function (post) {
+      var html = String(post.content || '');
+      var tags = html.match(/<img\\b[^>]*>/gi) || [];
+      tags.forEach(function (tag) {
+        if (!/\\bdata-ht-amazon-image=["']true["']/i.test(tag)) return;
+        var m = /\\bdata-amazon-image-asin=["']([A-Z0-9]{10})["']/i.exec(tag);
+        if (m) asinSet[m[1].toUpperCase()] = true;
+      });
+    });
+    var asins = Object.keys(asinSet);
+    if (!asins.length) {
+      Logger.log('No Amazon product image markers found. No Blogger posts changed.');
+      return { enabled: true, asins: 0, posts_changed: 0 };
+    }
+
+    var images = {};
+    var fetchError = '';
+    try {
+      images = amazonCreatorsPrimaryImages_(asins);
+    } catch (e) {
+      fetchError = String(e && e.message || e);
+      Logger.log('Amazon image refresh request failed: ' + fetchError.slice(0, 500));
+    }
+
+    var now = Math.floor(Date.now() / 1000);
+    var postsChanged = 0;
+    var imagesUpdated = 0;
+    var expiredImagesHidden = 0;
+
+    posts.forEach(function (post) {
+      var originalHtml = String(post.content || '');
+      var changedInPost = false;
+      var updatedHtml = originalHtml.replace(/<img\\b[^>]*>/gi, function (tag) {
+        if (!/\\bdata-ht-amazon-image=["']true["']/i.test(tag)) return tag;
+        var m = /\\bdata-amazon-image-asin=["']([A-Z0-9]{10})["']/i.exec(tag);
+        if (!m) return tag;
+        var asin = m[1].toUpperCase();
+        var image = images[asin];
+        if (image && image.url) {
+          imagesUpdated++;
+          changedInPost = true;
+          return refreshAmazonImageTag_(tag, image, now);
+        }
+        var previousFetch = amazonImageFetchTime_(tag);
+        if (previousFetch && now - previousFetch >= AMAZON_IMAGE_MAX_LINK_AGE_SECONDS_) {
+          expiredImagesHidden++;
+          changedInPost = true;
+          return hideExpiredAmazonImageTag_(tag);
+        }
+        return tag;
+      });
+
+      if (changedInPost && updatedHtml !== originalHtml) {
+        bloggerCall_('PUT', '/blogs/' + cfg('BLOG_ID') + '/posts/' + post.id, {
+          title: post.title,
+          content: updatedHtml,
+          labels: post.labels || []
+        });
+        postsChanged++;
+        Logger.log('Amazon product image refreshed/expired: ' + post.id + ' | ' + post.title);
+      }
+    });
+
+    Logger.log('AMAZON PRODUCT IMAGE REFRESH COMPLETE');
+    Logger.log('Unique ASINs: ' + asins.length);
+    Logger.log('Image URLs refreshed: ' + imagesUpdated);
+    Logger.log('Expired image URLs hidden: ' + expiredImagesHidden);
+    Logger.log('Blogger posts changed: ' + postsChanged);
+    Logger.log('Publishing remains paused: AUTOMATION_ENABLED=' + String(P.getProperty('AUTOMATION_ENABLED')));
+    if (fetchError) Logger.log('Image API warning: ' + fetchError.slice(0, 300));
+    return {
+      enabled: true,
+      asins: asins.length,
+      images_updated: imagesUpdated,
+      expired_images_hidden: expiredImagesHidden,
+      posts_changed: postsChanged,
+      api_error: fetchError ? fetchError.slice(0, 300) : ''
+    };
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+/** Install a six-hour image-link refresh trigger without re-enabling publishing. */
+function installAmazonProductImageRefreshTrigger() {
+  var clientId = String(P.getProperty('AMAZON_CREATORS_CLIENT_ID') || '').trim();
+  var clientSecret = String(P.getProperty('AMAZON_CREATORS_CLIENT_SECRET') || '').trim();
+  if (!clientId || !clientSecret) {
+    throw new Error('Add AMAZON_CREATORS_CLIENT_ID and AMAZON_CREATORS_CLIENT_SECRET to Script Properties first.');
+  }
+  P.setProperty('AMAZON_IMAGE_REFRESH_ENABLED', 'true');
+  ScriptApp.getProjectTriggers().forEach(function (trigger) {
+    if (trigger.getHandlerFunction() === 'refreshAmazonProductImages') ScriptApp.deleteTrigger(trigger);
+  });
+  ScriptApp.newTrigger('refreshAmazonProductImages')
+    .timeBased()
+    .everyHours(AMAZON_IMAGE_REFRESH_INTERVAL_HOURS_)
+    .create();
+  var result = refreshAmazonProductImages();
+  Logger.log('Amazon product-image refresh trigger installed: every ' + AMAZON_IMAGE_REFRESH_INTERVAL_HOURS_ + ' hours.');
+  Logger.log('AUTOMATION_ENABLED remains ' + String(P.getProperty('AUTOMATION_ENABLED')));
+  Logger.log('CONTENT_WRITES_PAUSED remains ' + String(P.getProperty('CONTENT_WRITES_PAUSED')));
+  return result;
+}
+
+function removeAmazonProductImageRefreshTrigger() {
+  ScriptApp.getProjectTriggers().forEach(function (trigger) {
+    if (trigger.getHandlerFunction() === 'refreshAmazonProductImages') ScriptApp.deleteTrigger(trigger);
+  });
+  P.setProperty('AMAZON_IMAGE_REFRESH_ENABLED', 'false');
+  Logger.log('Amazon product-image refresh trigger removed and disabled.');
 }
 
 /**
