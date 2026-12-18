@@ -459,12 +459,10 @@ def _research_sources_html(notes: list[dict]) -> tuple[str, set[str]]:
             continue
         safe_url = html_escape(url, quote=True)
         safe_title = html_escape(title)
-        safe_domain = html_escape(domain)
         row = (
             '<li><span class="source-number">[' + str(index) + ']</span> '
             '<a data-ht-source="1" data-ht-source-index="' + str(index) + '" href="' + safe_url + '" '
-            'target="_blank" rel="noopener noreferrer">' + safe_title + '</a> '
-            '<span class="source-domain">(' + safe_domain + ')</span></li>'
+            'target="_blank" rel="noopener noreferrer">' + safe_title + '</a></li>'
         )
         rows.append(row)
         urls.add(url)
