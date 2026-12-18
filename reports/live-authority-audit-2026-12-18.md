@@ -15,7 +15,7 @@
 | Amazon search-result links found | 0 |
 | Posts containing at least one external editorial/research link | 1 |
 | Posts with a technical/specification table | 0 |
-| Posts with an explicit research-method statement | 1 |
+| Posts mentioning a research-method/evaluation approach | 1 |
 | Posts with a buyer-checklist section | 4 |
 | Posts with a StockCake-hosted image | 104 |
 | Posts under 800 words | 77 |
@@ -26,9 +26,9 @@ The Amazon-link and pending-CTA counts overlap: some articles have one direct pr
 ## Main editorial problems
 
 1. **Purchase-path completeness:** 46 articles have no direct Amazon product-detail URL. Twenty-one of those have no ASIN in their HTML at all. The VEVOR shoe-dryer article contains a `link.amazon` host link but no extractable ten-character ASIN or direct `/dp/` product path; it needs exact destination resolution before being treated as compliant.
-2. **Evidence and citations:** only one of 104 articles contains external editorial/research links. Manufacturer documentation and independent technical sources are generally absent from the body. The content needs product-specific sourcing before unsupported specifications or safety claims are retained.
+2. **Evidence and citations:** only one of 104 articles contains external editorial/research links. Manufacturer documentation and independent technical sources are generally absent from the body. The content needs product-specific sourcing before unsupported specifications or safety claims are retained. The only post with external reference links is the TV Input Lag article (RTINGS, Sony and LG support); the other 103 had no external editorial/research links.
 3. **Images:** every exported article uses at least one StockCake-hosted image. These are generic/licensed illustrative assets, not proof that the pictured item is the reviewed product. Retain only when clearly labelled as illustrative; otherwise replace with a product-specific image that is permitted for the intended use.
-4. **Missing comparison structure:** no exported article has a technical/specification table. Research methodology and buyer checklists are rare. Add useful tables only when the product has verified specifications; do not pad articles to hit a word target.
+4. **Missing comparison structure:** no exported article has a technical/specification table. Research-method language and buyer checklists are rare. Add useful tables only when the product has verified specifications; do not pad articles to hit a word target.
 5. **Template-driven language:** several articles repeatedly tell readers to verify details that the article should establish from authoritative sources. Replace generic "check/verify" filler with sourced facts, clearly stated unknowns, and buyer-relevant consequences.
 6. **No Amazon search links:** none were detected in the 104 exported LIVE articles. Preserve this safeguard during every repair.
 
@@ -76,7 +76,7 @@ Do not insert these identifiers solely because they were previously supplied. Co
 - **Plant Cages** — post ID `6523526296835249385`: unsupported installation, material, cleaning and durability claims; generic gardening image; pending CTA.
 - **Soldering Iron** — post ID `6410013470489610152`: unsupported T-shirt/fabric-use positioning and safety claims; pending CTA.
 - **Slow Feeder Bowl** — post ID `1031460333761474722`: product identity/format mismatch against the identified Outward Hound Fun Feeder Slo Bowl, Drop, 8.8-inch, 2-cup product; pending CTA.
-- **Dr. Dennis Gross Advanced Retinol + Ferulic** — post ID `578343924159519`: product specifications and safety details require primary-source verification; CTA pending. (Confirm the ID against the export manifest before editing.)
+- **Dr. Dennis Gross Advanced Retinol + Ferulic** — post ID `5783439241591036712`: product specifications and safety details require primary-source verification; CTA pending.
 
 ## Rebuild rules
 
