@@ -558,7 +558,7 @@ def rebuild(limit: int = 8) -> dict:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--limit", type=int, default=8, help="maximum legacy articles to rebuild (hard cap: 16)")
+    parser.add_argument("--limit", type=int, default=3, help="maximum legacy articles to rebuild in this evidence-backed batch (hard cap: 16)")
     parser.add_argument("--verbose", action="store_true")
     args = parser.parse_args()
     setup_logging(args.verbose)
