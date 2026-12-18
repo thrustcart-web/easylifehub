@@ -2194,6 +2194,11 @@ function syncPublishedProductLinks() {
     return;
   }
   try {
+    try {
+      syncCategoryPage();
+    } catch (categoryError) {
+      Logger.log('CATEGORY PAGE SYNC FAILED (product-link sync continues): ' + String(categoryError).slice(0, 300));
+    }
     var index = fetchJson_(cfg('RAW_BASE') + '/' + cfg('QUEUE_DIR') + '/index.json');
     var audit;
     try {
@@ -2361,11 +2366,6 @@ function syncPublishedProductLinks() {
     P.setProperty('BLOG_EXTERNAL_ASINS', JSON.stringify(externalAsins));
     P.setProperty('BLOG_EXTERNAL_PARENT_ASINS', JSON.stringify(externalParents));
     P.setProperty('AMAZON_AUDIT_LAST_SYNC_MS', String(Date.now()));
-    try {
-      syncCategoryPage();
-    } catch (categoryError) {
-      Logger.log('CATEGORY PAGE SYNC FAILED (product-link sync continues): ' + String(categoryError).slice(0, 300));
-    }
     Logger.log(
       'Stock-safe product sync complete. Updated posts=' + updated +
       ', disabled links=' + blockedLinks + ', skipped=' + skipped
