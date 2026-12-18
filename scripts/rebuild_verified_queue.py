@@ -48,7 +48,7 @@ def _extract_permitted_existing_hero(html: str, slug: str) -> str:
                 continue
             valid_images = True
             for image_tag in images:
-                src = re.search(r"""\\bsrc\\s*=\\s*["']([^"']+)["']""", image_tag, re.I)
+                src = re.search(r"""\bsrc\s*=\\s*["']([^"']+)["']""", image_tag, re.I)
                 if not src or not src.group(1).startswith("https://images.stockcake.com/"):
                     valid_images = False
                     break
@@ -62,7 +62,7 @@ def _extract_permitted_existing_hero(html: str, slug: str) -> str:
                     "<figcaption>" + caption + "</figcaption></figure>",
                 )
             return figure
-        if original and not re.search(r"<img\\b", inner, re.I) and re.search(r"<svg\\b[\\s\\S]*?</svg\\s*>", inner, re.I):
+        if original and not re.search(r"<img\b", inner, re.I) and re.search(r"<svg\\b[\\s\\S]*?</svg\\s*>", inner, re.I):
             return match.group(0)
     raise AIError(
         "No preserved rights-verified illustrative hero image exists for "
