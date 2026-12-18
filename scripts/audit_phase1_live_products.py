@@ -13,13 +13,18 @@ import os
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib import request as urlrequest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from product_resolver import (  # noqa: E402
+    CREATORS_GET_ITEMS_URL,
     ProductResolutionError,
+    _creators_access_token,
+    _creators_catalog_json,
     _creators_get_items_by_asin,
+    _creators_partner_settings,
     _search_amazon_creators_api,
     title_matches,
 )
@@ -62,11 +67,78 @@ TARGETS = [
 ]
 
 
-def safe_item(item: dict | None, identity_hint: str) -> dict | None:
+def fetch_primary_images(asins: list[str]) -> dict[str, dict]:
+    """Fetch Amazon-hosted primary image links; return only ephemeral image URLs.
+
+    The resulting report is uploaded as a one-day artifact. Do not commit these
+    URLs to Git or store them in a permanent Blogger post without a refresh
+    process; Amazon permits storing an image link for up to 24 hours only.
+    """
+    unique = list(dict.fromkeys(
+        str(value or "").strip().upper()
+        for value in asins or []
+        if str(value or "").strip()
+    ))
+    if not unique:
+        return {}
+
+    token = _creators_access_token()
+    partner_tag, marketplace = _creators_partner_settings()
+    images: dict[str, dict] = {}
+
+    for offset in range(0, len(unique), 10):
+        batch = unique[offset:offset + 10]
+        payload = {
+            "itemIds": batch,
+            "itemIdType": "ASIN",
+            "partnerTag": partner_tag,
+            "marketplace": marketplace,
+            "condition": "New",
+            "resources": ["images.primary.large", "itemInfo.title"],
+        }
+        req = urlrequest.Request(
+            CREATORS_GET_ITEMS_URL,
+            data=json.dumps(payload).encode("utf-8"),
+            headers={
+                "Authorization": f"Bearer {token}",
+                "Content-Type": "application/json",
+                "Accept": "application/json",
+                "x-marketplace": marketplace,
+                "User-Agent": "HonestTroveProductResolver/5.0",
+            },
+            method="POST",
+        )
+        data = _creators_catalog_json(req, "Creators API GetItems Images")
+        container = data.get("itemResults")
+        if not isinstance(container, dict):
+            container = data.get("itemsResult")
+        if not isinstance(container, dict):
+            continue
+
+        for item in container.get("items") or []:
+            if not isinstance(item, dict):
+                continue
+            asin = str(item.get("asin") or "").strip().upper()
+            primary = ((item.get("images") or {}).get("primary") or {}).get("large") or {}
+            image_url = str(primary.get("url") or "").strip()
+            if not asin or asin not in batch or not image_url.startswith("https://"):
+                continue
+            images[asin] = {
+                "url": image_url,
+                "width": int(primary.get("width") or 0),
+                "height": int(primary.get("height") or 0),
+                "fetched_at": int(datetime.now(timezone.utc).timestamp()),
+                "source": "Amazon Creators API images.primary.large",
+                "max_link_age_hours": 24,
+            }
+    return images
+
+
+def safe_item(item: dict | None, identity_hint: str, image: dict | None = None) -> dict | None:
     if not isinstance(item, dict):
         return None
     title = str(item.get("title") or "").strip()
-    return {
+    row = {
         "asin": str(item.get("asin") or "").strip().upper(),
         "title": title,
         "availability_type": str(item.get("availability_type") or "UNKNOWN").upper(),
@@ -75,6 +147,9 @@ def safe_item(item: dict | None, identity_hint: str) -> dict | None:
         "identity_token_match": bool(title and title_matches(identity_hint, title)),
         "product_url": str(item.get("url") or ""),
     }
+    if image:
+        row["amazon_image"] = image
+    return row
 
 
 def main() -> int:
@@ -155,10 +230,48 @@ def main() -> int:
             f'replacement_status={row["replacement_status"]}'
         )
 
+    # Only request images for exact-identity, explicitly in-stock originals or
+    # exact-identity, in-stock replacement candidates. Never fetch images for
+    # an unavailable or mismatched ASIN.
+    image_asins = []
+    for row in results:
+        original = row["original"]
+        if (
+            original["availability_type"] in {"IN_STOCK", "INSTOCK", "INSTOCKSCARCE"}
+            and original["identity_token_match"]
+        ):
+            image_asins.append(original["asin"])
+        for candidate in row["replacement_candidates"]:
+            if (
+                candidate["availability_type"] in {"IN_STOCK", "INSTOCK", "INSTOCKSCARCE"}
+                and candidate["identity_token_match"]
+            ):
+                image_asins.append(candidate["asin"])
+
+    try:
+        image_map = fetch_primary_images(image_asins)
+    except ProductResolutionError as exc:
+        # Stock verification remains usable even when the optional image
+        # resource is unavailable. The report explicitly records missing images.
+        image_map = {}
+        print("CREATORS_API_IMAGES_WARNING:", str(exc)[:500])
+
+    for row in results:
+        target = next(item for item in TARGETS if item["post_id"] == row["post_id"])
+        original = row["original"]
+        if original.get("asin") in image_map:
+            original["amazon_image"] = image_map[original["asin"]]
+        for candidate in row["replacement_candidates"]:
+            if candidate.get("asin") in image_map:
+                candidate["amazon_image"] = image_map[candidate["asin"]]
+
     payload = {
         "schema_version": 1,
         "generated_at": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
-        "source": "Amazon Creators API GetItems + SearchItems",
+        "source": "Amazon Creators API GetItems + SearchItems + Images",
+        "image_link_policy": "Amazon image URLs are ephemeral Product Advertising Content links; maximum storage/use period is 24 hours. This report is retained as a GitHub Actions artifact for 1 day only.",
+        "image_asins_requested": image_asins,
+        "image_asins_returned": sorted(image_map),
         "scope": "read_only_phase1_four_articles",
         "blogger_posts_modified": 0,
         "affiliate_links_modified": 0,
@@ -170,6 +283,7 @@ def main() -> int:
     OUTPUT.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print("CREATORS_API_PHASE1_AUDIT: COMPLETE")
     print("Report:", OUTPUT.relative_to(ROOT))
+    print("Image links returned:", len(image_map), "of", len(image_asins), "(24-hour maximum)")
     print("No replacement was automatically approved or linked.")
     return 0
 
