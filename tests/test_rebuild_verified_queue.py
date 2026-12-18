@@ -54,7 +54,7 @@ class TestRebuildHelpers(unittest.TestCase):
         self.assertEqual(attempted["rebuild_attempts"], 2)
         self.assertGreaterEqual(attempted["rebuild_last_attempt_at"], int(time.time()) - 2)
         self.assertIn("insufficient trusted sources", attempted["rebuild_last_reason"])
-        self.assertNotIn("rebuild_attempts", meta)
+        self.assertEqual(meta["rebuild_attempts"], 1)  # helper must not mutate the input dict
 
 
 if __name__ == "__main__":
