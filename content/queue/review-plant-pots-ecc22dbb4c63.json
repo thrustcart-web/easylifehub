@@ -60,5 +60,8 @@
     "fewer than two inline research citations",
     "missing visible source list"
   ],
-  "publishable": false
-}
+  "publishable": false,
+  "rebuild_attempts": 1,
+  "rebuild_last_attempt_at": 1797609424,
+  "rebuild_last_reason": "No preserved rights-verified illustrative hero image exists for review-plant-pots-ecc22dbb4c63; article was held instead of inserting an unrelated image."
+}\n
