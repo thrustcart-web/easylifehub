@@ -1,7 +1,8 @@
 name: audit-phase1-live-products
 
 # Read-only check of four existing LIVE article ASINs and possible replacements.
-# Does not edit Blogger, post HTML, Amazon links, or article images.
+# Does not edit Blogger, post HTML, affiliate links, or article images.
+# The report contains Amazon Product Content and is retained as an artifact for 1 day only.
 on:
   workflow_dispatch:
     inputs:
@@ -16,7 +17,7 @@ on:
         default: "3.1"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: audit-phase1-live-products
@@ -39,14 +40,10 @@ jobs:
         run: |
           python3 -m py_compile scripts/product_resolver.py scripts/audit_phase1_live_products.py
           python3 scripts/audit_phase1_live_products.py
-      - name: Commit read-only API evidence report
-        run: |
-          git config user.name "honest-trove-bot"
-          git config user.email "honest-trove-bot@users.noreply.github.com"
-          git add reports/affiliate-repair/phase-1-creators-api-results.json
-          if git diff --cached --quiet; then
-            echo "No report changes to commit."
-          else
-            git commit -m "affiliate: add read-only phase 1 product stock audit [skip ci]"
-            git push
-          fi
+      - name: Keep the Amazon product audit report for 24 hours only
+        uses: actions/upload-artifact@v4
+        with:
+          name: honest-trove-phase1-product-audit
+          path: reports/affiliate-repair/phase-1-creators-api-results.json
+          if-no-files-found: error
+          retention-days: 1
