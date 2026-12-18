@@ -1409,7 +1409,8 @@ class TestLicensedImages(unittest.TestCase):
         self.assertIn('src="https://images.stockcake.com/', hero)
         self.assertIn('width="1024" height="1024"', hero)
         self.assertNotIn("<a ", hero)
-        self.assertNotIn("figcaption", hero)
+        self.assertIn("figcaption", hero)
+        self.assertIn("Illustrative image; this is not a photograph of the reviewed product.", hero)
         self.assertNotIn("img-credit", hero)
         self.assertNotIn("Attribution", hero)
 
