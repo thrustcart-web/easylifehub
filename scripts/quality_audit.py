@@ -28,8 +28,26 @@ TRUSTED_INDEPENDENT_DOMAINS = {
     "digitaltrends.com", "trustedreviews.com", "goodhousekeeping.com",
     "outdoorgearlab.com", "gearjunkie.com", "petmd.com", "akc.org",
     "reviewed.usatoday.com", "which.co.uk", "zdnet.com", "thespruce.com", "techgearlab.com",
+    "coffeegeek.com", "home-barista.com", "coffeereview.com", "dailycoffeenews.com",
+    "perfectdailygrind.com", "sprudge.com", "coffeechronicler.com", "roastycoffee.com",
+    "seriouseats.com", "epicurious.com", "gearpatrol.com", "popularmechanics.com",
+    "protoolreviews.com", "familyhandyman.com", "bobvila.com", "thisoldhouse.com",
+    "toolguyd.com", "byrdie.com", "allure.com", "healthline.com", "clevelandclinic.org",
+    "verywellhealth.com", "vcahospitals.com", "avma.org", "aaha.org", "rhs.org.uk",
+    "gardeningknowhow.com", "thespruceeats.com", "foodandwine.com", "tomshardware.com",
+    "ifixit.com", "umn.edu", "psu.edu", "oregonstate.edu",
 }
 GOVERNMENT_DOMAINS = {"fda.gov", "cpsc.gov", "ftc.gov", "energy.gov", "nist.gov"}
+GENERIC_PRODUCT_TOKENS = {
+    "the", "with", "for", "and", "series", "model", "home", "air", "purifier",
+    "coffee", "grinder", "espresso", "machine", "desk", "lamp", "water", "bottle",
+    "filter", "filters", "pet", "dog", "cat", "bowl", "slow", "feeder", "plant",
+    "cage", "garden", "cover", "protector", "soldering", "iron", "kit", "brush",
+    "hair", "dryer", "device", "beauty", "skin", "serum", "cream", "cleanser",
+    "moisturizer", "face", "body", "tool", "tools", "power", "bank", "charger",
+    "wireless", "smart", "portable", "electric", "pro", "plus", "mini", "classic",
+    "compact", "automatic", "new", "white", "black", "pink", "stainless", "steel",
+}
 
 
 def _text(value: object) -> str:
@@ -55,6 +73,8 @@ def _trusted_sources(meta: dict) -> tuple[list[dict], set[str], bool, bool]:
     product_tokens = {
         re.sub(r"[^a-z0-9]", "", token)
         for token in re.findall(r"[a-z][a-z0-9&'-]{2,}", product_identity)
+        if token not in GENERIC_PRODUCT_TOKENS
+        and len(re.sub(r"[^a-z0-9]", "", token)) >= 3
     }
 
     for note in notes:
