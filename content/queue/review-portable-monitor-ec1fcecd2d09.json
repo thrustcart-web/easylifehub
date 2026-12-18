@@ -49,6 +49,7 @@
   "quality_status": "REVIEW_REQUIRED",
   "quality_flags": [
     "queue item is marked as draft",
+    "existing editorial-review hold remains in place",
     "thin content: 642 words; minimum is 800",
     "missing decision summary",
     "missing practical buyer checklist",

@@ -66,6 +66,7 @@
   "stock_check_max_age_seconds": 86400,
   "quality_status": "REVIEW_REQUIRED",
   "quality_flags": [
+    "existing editorial-review hold remains in place",
     "missing decision summary",
     "missing practical buyer checklist",
     "missing visible specification table",

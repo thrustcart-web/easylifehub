@@ -160,6 +160,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -241,6 +242,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -351,6 +353,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -516,6 +519,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -830,6 +834,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 570 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -898,6 +903,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 539 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -981,6 +987,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 700 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -1086,6 +1093,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -1168,6 +1176,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 792 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -1244,6 +1253,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 789 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -1312,6 +1322,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 657 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -1394,6 +1405,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -1608,6 +1620,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 692 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -1719,6 +1732,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -1793,6 +1807,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -1868,6 +1883,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -1943,6 +1959,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -2018,6 +2035,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -2161,6 +2179,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 753 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -2219,6 +2238,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 796 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -2277,6 +2297,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -2334,6 +2355,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 585 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -2392,6 +2414,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 612 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -2502,6 +2525,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 680 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -2558,6 +2582,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 712 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -2616,6 +2641,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 773 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -2674,6 +2700,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 608 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -2790,6 +2817,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 690 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -2866,6 +2894,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -2941,6 +2970,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -3021,6 +3051,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 756 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -3079,6 +3110,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 787 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -3161,6 +3193,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -3218,6 +3251,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 676 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -3276,6 +3310,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 624 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -3334,6 +3369,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 658 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -3392,6 +3428,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 742 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -3468,6 +3505,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -3525,6 +3563,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 557 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -3583,6 +3622,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 707 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -3651,6 +3691,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 661 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -3719,6 +3760,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 583 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -3787,6 +3829,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 626 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -3855,6 +3898,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 608 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -3931,6 +3975,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -4035,6 +4080,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -4109,6 +4155,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -4166,6 +4213,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -4223,6 +4271,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 631 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -4395,6 +4444,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 626 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -4534,6 +4584,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 737 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -4679,6 +4730,7 @@
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
         "queue item is marked as draft",
+        "existing editorial-review hold remains in place",
         "thin content: 642 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -4798,6 +4850,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 647 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -4856,6 +4909,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 739 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -4914,6 +4968,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 766 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -4990,6 +5045,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -5065,6 +5121,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 582 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -5141,6 +5198,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 749 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -5199,6 +5257,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 530 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -5470,6 +5529,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 763 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -5591,6 +5651,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 575 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -5649,6 +5710,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 615 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -5707,6 +5769,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 629 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -5765,6 +5828,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 594 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -5823,6 +5887,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 748 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -5881,6 +5946,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 695 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -5957,6 +6023,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 772 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -6030,6 +6097,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 798 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -6106,6 +6174,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 768 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -6182,6 +6251,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 726 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -6258,6 +6328,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -6340,6 +6411,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -6422,6 +6494,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -6505,6 +6578,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -6580,6 +6654,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 794 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -6664,6 +6739,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -6739,6 +6815,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 778 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -6979,6 +7056,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -7074,6 +7152,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 795 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -7156,6 +7235,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 755 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -7243,6 +7323,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -7399,6 +7480,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -7480,6 +7562,7 @@
       "stock_check_max_age_seconds": 86400,
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "missing decision summary",
         "missing practical buyer checklist",
         "missing visible specification table",
@@ -7537,6 +7620,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 737 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -7868,6 +7952,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 794 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",
@@ -7926,6 +8011,7 @@
       },
       "quality_status": "REVIEW_REQUIRED",
       "quality_flags": [
+        "existing editorial-review hold remains in place",
         "thin content: 769 words; minimum is 800",
         "missing decision summary",
         "missing practical buyer checklist",

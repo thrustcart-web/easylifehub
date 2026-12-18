@@ -60,6 +60,7 @@
   "stock_check_max_age_seconds": 86400,
   "quality_status": "REVIEW_REQUIRED",
   "quality_flags": [
+    "existing editorial-review hold remains in place",
     "thin content: 582 words; minimum is 800",
     "missing decision summary",
     "missing practical buyer checklist",
