@@ -30,7 +30,7 @@
       "verified_product_title": "LYMA Laser, Cold Laser for Face & Targeted Areas of Concern, FDA-Cleared | Medical-grade cold laser skincare device targeting wrinkles, dark spots, skin tightening, skin texture, neck and jowls",
       "parent_asin": "B0DB3WWJD8",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797578300,
+      "stock_checked_at": 1797581263,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -56,6 +56,6 @@
     "added_at": "2026-12-14T17:34:01Z"
   },
   "product_review_required": false,
-  "products_audited_at": 1797578309,
+  "products_audited_at": 1797581272,
   "stock_check_max_age_seconds": 86400
 }

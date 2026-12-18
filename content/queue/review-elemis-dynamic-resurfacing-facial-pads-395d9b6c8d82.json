@@ -59,7 +59,7 @@
       "verified_product_title": "ELEMIS Dynamic Resurfacing Facial Pads, Gentle Textured Treatment, 60 Count | Daily exfoliating pads for face. Dual textured treatment for radiant skin as an alternative to harsh scrubs and retinoids.",
       "parent_asin": "B0CM6537L2",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797578290,
+      "stock_checked_at": 1797581253,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -85,6 +85,6 @@
     "added_at": "2026-12-14T17:31:27Z"
   },
   "product_review_required": false,
-  "products_audited_at": 1797578309,
+  "products_audited_at": 1797581272,
   "stock_check_max_age_seconds": 86400
 }

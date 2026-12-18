@@ -37,7 +37,7 @@
       "verified_product_title": "Breville Barista Pro BES878BSS",
       "parent_asin": "B0B3CWY62N",
       "availability_type": "IN_STOCK_SCARCE",
-      "stock_checked_at": 1797578293,
+      "stock_checked_at": 1797581255,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -62,6 +62,6 @@
   "editorial_review_required": false,
   "review_required": true,
   "product_review_required": true,
-  "products_audited_at": 1797578309,
+  "products_audited_at": 1797581272,
   "stock_check_max_age_seconds": 86400
 }
