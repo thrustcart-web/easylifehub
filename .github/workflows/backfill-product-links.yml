@@ -41,7 +41,7 @@ jobs:
 
       - name: Audit queued Amazon products (daily schedule or explicitly requested manual run)
         id: audit
-        if: ${{ github.event_name == 'schedule' || inputs.allow_paid_lookup == true }}
+        if: ${{ github.event_name == 'schedule' || github.event_name == 'push' || inputs.allow_paid_lookup == true }}
         env:
           TEST_API: ${{ secrets.TEST_API || secrets.APIFY_API_TOKEN }}
           PRODUCT_DISCOVERY_PROVIDER: ${{ vars.PRODUCT_DISCOVERY_PROVIDER || 'creators_api' }}
