@@ -70,5 +70,23 @@ jobs:
             echo "No product-link changes."
           else
             git commit -m "affiliate: audit stock and deduplicate Amazon product links [skip ci]"
-            git push
+            # Other automation or a manual catalogue update can advance main
+            # while the stock lookup is running. Rebase and retry rather than
+            # discard the audited queue HTML and product metadata.
+            for attempt in 1 2 3; do
+              echo "Push attempt $attempt/3: fetching and rebasing on latest main..."
+              git fetch origin main
+              if ! git rebase origin/main; then
+                echo "::error::Rebase conflict while saving the Amazon audit."
+                git rebase --abort || true
+                exit 1
+              fi
+              if git push origin HEAD:main; then
+                echo "Saved the Amazon stock audit and refreshed product CTAs."
+                exit 0
+              fi
+              echo "Push was rejected; retrying with the latest main."
+            done
+            echo "::error::Could not save the Amazon audit after three attempts."
+            exit 1
           fi
