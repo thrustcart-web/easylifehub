@@ -66,7 +66,7 @@
       "verified_product_title": "Philips 3200 LatteGo EP3241/54",
       "parent_asin": "B07VFY4MXM",
       "availability_type": "IN_STOCK_SCARCE",
-      "stock_checked_at": 1797581834,
+      "stock_checked_at": 1797582255,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -91,6 +91,6 @@
   "editorial_review_required": false,
   "review_required": true,
   "product_review_required": true,
-  "products_audited_at": 1797581853,
+  "products_audited_at": 1797582274,
   "stock_check_max_age_seconds": 86400
 }

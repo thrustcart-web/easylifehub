@@ -38,7 +38,7 @@
       "verified_product_title": "ELEMIS Superfood Facial Oil, Nourishing Antioxidant Serum, 15ml Travel size | Antioxidant-rich nourishing serum and radiance-enhancing lightweight skin elixir. Hydration booster with a botanical blend.",
       "parent_asin": "B0BT2SXJ7L",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797581831,
+      "stock_checked_at": 1797582252,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -63,6 +63,6 @@
   "editorial_review_required": false,
   "review_required": false,
   "product_review_required": false,
-  "products_audited_at": 1797581853,
+  "products_audited_at": 1797582274,
   "stock_check_max_age_seconds": 86400
 }

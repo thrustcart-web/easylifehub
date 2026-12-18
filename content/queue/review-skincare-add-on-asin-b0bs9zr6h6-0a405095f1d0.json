@@ -22,7 +22,7 @@
       "verified_product_title": "Skincare add-on ASIN B0BS9ZR6H6",
       "parent_asin": "B0BS9ZR6H6",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797581841,
+      "stock_checked_at": 1797582261,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -50,6 +50,6 @@
     "license": "CC0-1.0",
     "added_at": "2026-12-14T17:36:22Z"
   },
-  "products_audited_at": 1797581853,
+  "products_audited_at": 1797582274,
   "stock_check_max_age_seconds": 86400
 }
