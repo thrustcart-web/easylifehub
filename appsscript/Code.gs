@@ -138,6 +138,59 @@ function cfg(key, fallback) {
   return (v === null || v === '') ? (fallback || DEFAULTS[key] || '') : v;
 }
 
+/**
+ * HARD PAUSE: stop all scheduled publishing, queue refill, and automated
+ * content edits to existing Blogger posts. Safe to run once from Apps Script.
+ *
+ * This preserves every queue item, Blogger post, backup and progress property.
+ * To resume later, an owner must explicitly clear CONTENT_WRITES_PAUSED and
+ * set AUTOMATION_ENABLED=true before reinstalling the publishing triggers.
+ */
+function pauseAllContentAutomation() {
+  P.setProperty('AUTOMATION_ENABLED', 'false');
+  P.setProperty('CONTENT_WRITES_PAUSED', 'true');
+
+  var pausedHandlers = {
+    publishScheduled: true,
+    refillQueueIfLow: true,
+    auditAmazonProducts: true,
+    syncPublishedProductLinks: true,
+    applyPublishedArticleEnhancement: true,
+    applyPublishedArticleImageUpdate: true
+  };
+  var deleted = [];
+  ScriptApp.getProjectTriggers().forEach(function (trigger) {
+    var handler = trigger.getHandlerFunction();
+    if (pausedHandlers[handler]) {
+      ScriptApp.deleteTrigger(trigger);
+      deleted.push(handler);
+    }
+  });
+
+  var remaining = [];
+  ScriptApp.getProjectTriggers().forEach(function (trigger) {
+    var handler = trigger.getHandlerFunction();
+    if (pausedHandlers[handler]) remaining.push(handler);
+  });
+
+  Logger.log('CONTENT AUTOMATION HARD PAUSE COMPLETE');
+  Logger.log('AUTOMATION_ENABLED=false');
+  Logger.log('CONTENT_WRITES_PAUSED=true');
+  Logger.log('Deleted managed triggers: ' + (deleted.length ? deleted.join(', ') : 'none found'));
+  Logger.log('Remaining managed triggers: ' + (remaining.length ? remaining.join(', ') : 'none'));
+  Logger.log('No Blogger posts, queue records, or backups were changed.');
+
+  if (remaining.length) {
+    throw new Error('Some content automation triggers remain: ' + remaining.join(', '));
+  }
+  return {
+    automation_enabled: false,
+    content_writes_paused: true,
+    deleted_triggers: deleted,
+    remaining_managed_triggers: remaining
+  };
+}
+
 // Remove the obsolete manual spending toggle. SerpApi is the primary
 // product source; Apify is a separately guarded fallback and stock-audit source.
 function removeLegacyPaidLookupToggle_() {
@@ -1070,6 +1123,10 @@ function publishScheduled() {
 }
 
 function publishNext_(howMany) {
+  if (String(cfg('AUTOMATION_ENABLED', 'false')).toLowerCase() !== 'true') {
+    Logger.log('Publishing is HARD PAUSED: AUTOMATION_ENABLED is not true.');
+    return 0;
+  }
   var maxPerDay = Math.max(1, Math.min(12, Number(cfg('MAX_PER_DAY') || 12)));
   var alreadyToday = countPublishedToday_();
   if (alreadyToday >= maxPerDay) { Logger.log('Daily cap reached (' + alreadyToday + '/' + maxPerDay + ').'); return 0; }
@@ -1264,7 +1321,9 @@ function installTrigger() {
     publishScheduled: true,
     refillQueueIfLow: true,
     auditAmazonProducts: true,
-    syncPublishedProductLinks: true
+    syncPublishedProductLinks: true,
+    applyPublishedArticleEnhancement: true,
+    applyPublishedArticleImageUpdate: true
   };
   var existing = ScriptApp.getProjectTriggers();
   if (String(cfg('AUTOMATION_ENABLED', 'false')).toLowerCase() !== 'true') {
@@ -2189,6 +2248,10 @@ function syncAffiliateDisclosures() {
  * any unmanaged Amazon link that is out of stock, stale, or duplicated.
  */
 function syncPublishedProductLinks() {
+  if (String(P.getProperty('CONTENT_WRITES_PAUSED') || 'false').toLowerCase() === 'true') {
+    Logger.log('Product-link sync is paused: CONTENT_WRITES_PAUSED is true.');
+    return;
+  }
   var lock = LockService.getScriptLock();
   if (!lock.tryLock(5000)) {
     Logger.log('Product-link sync skipped: another execution is running.');
@@ -2706,6 +2769,10 @@ function startPublishedArticleEnhancement() {
  * triggers continue automatically until all results have been checked.
  */
 function applyPublishedArticleEnhancement() {
+  if (String(P.getProperty('CONTENT_WRITES_PAUSED') || 'false').toLowerCase() === 'true') {
+    Logger.log('Published-article enhancement is paused: CONTENT_WRITES_PAUSED is true.');
+    return;
+  }
   var lock = LockService.getScriptLock();
   if (!lock.tryLock(5000)) {
     Logger.log('Enhancement apply skipped: another execution holds the script lock.');
@@ -3350,6 +3417,10 @@ function startPublishedArticleImageUpdate() {
  * posts per execution. Continuation triggers finish the full published archive.
  */
 function applyPublishedArticleImageUpdate() {
+  if (String(P.getProperty('CONTENT_WRITES_PAUSED') || 'false').toLowerCase() === 'true') {
+    Logger.log('Published-image update is paused: CONTENT_WRITES_PAUSED is true.');
+    return;
+  }
   var lock = LockService.getScriptLock();
   if (!lock.tryLock(5000)) {
     Logger.log('Image update batch skipped: another execution holds the script lock.');
