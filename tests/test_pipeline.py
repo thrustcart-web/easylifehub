@@ -514,6 +514,9 @@ class TestMandatoryAffiliateLinkRule(unittest.TestCase):
             '<div data-pending-product-index="0">Amazon product link pending</div>'
         )
         html, article, cfg = self._case(pending)
+        # This test isolates the minimum affiliate-link rule; content length
+        # is covered by the dedicated editorial-quality tests.
+        cfg["content"]["min_words"] = 501
         ok, reasons = safety.quality_gate(
             html, article, cfg, expected_product_count=1
         )
@@ -1544,6 +1547,24 @@ class TestAIPath(unittest.TestCase):
             "keyword": "LEVOIT Core 300-P Air Purifier",
             "template": "review",
             "niche": "air quality",
+            "tavily_research_notes": [
+                {
+                    "matched_product": "LEVOIT Core 300-P Air Purifier",
+                    "source_title": "LEVOIT Core 300-P manufacturer specifications",
+                    "source_domain": "levoit.com",
+                    "source_url": "https://levoit.com/products/core300-p-air-purifier",
+                    "source_type": "official-manufacturer",
+                    "facts": "The manufacturer lists CADR 143 CFM, room-size figures of 1,066 square feet at 1 ACH and 222 square feet at 4.8 ACH, 120V 60Hz, 56W, and 8.7 x 8.7 x 14.2 inches."
+                },
+                {
+                    "matched_product": "LEVOIT Core 300-P Air Purifier",
+                    "source_title": "Levoit Core 300-P Review | Tested & Rated",
+                    "source_domain": "www.techgearlab.com",
+                    "source_url": "https://www.techgearlab.com/reviews/health-fitness/air-purifier/levoit-core-300-p",
+                    "source_type": "independent-reference",
+                    "facts": "Independent testing material lists True HEPA as No for the Core 300-P."
+                }
+            ],
             "items": [{
                 "name": "LEVOIT Core 300-P Air Purifier",
                 "display_name": "LEVOIT Core 300-P Air Purifier",
@@ -2014,7 +2035,7 @@ class TestAIPath(unittest.TestCase):
 
     def test_config_matches_requested_provider_and_word_order(self):
         cfg = fresh_cfg()
-        self.assertEqual(cfg["content"]["min_words"], 501)
+        self.assertEqual(cfg["content"]["min_words"], 800)
         self.assertEqual(cfg["ai"]["primary"], "groq")
         self.assertEqual(cfg["ai"]["fallbacks"], ["openrouter", "gemini"])
         self.assertEqual(cfg["product_discovery"]["provider"], "serpapi")
