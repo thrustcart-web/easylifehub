@@ -44,7 +44,7 @@ TRUSTED_INDEPENDENT_DOMAINS = {
     "techradar.com", "pcmag.com", "cnet.com", "theverge.com", "soundguys.com",
     "digitaltrends.com", "trustedreviews.com", "goodhousekeeping.com",
     "outdoorgearlab.com", "gearjunkie.com", "petmd.com", "akc.org",
-    "reviewed.usatoday.com", "which.co.uk", "zdnet.com", "thespruce.com",
+    "reviewed.usatoday.com", "which.co.uk", "zdnet.com", "thespruce.com", "techgearlab.com",
 }
 GOVERNMENT_DOMAINS = {"fda.gov", "cpsc.gov", "ftc.gov", "energy.gov", "nist.gov"}
 
@@ -67,9 +67,17 @@ def attach_tavily_research(topic: dict) -> int:
     for item in items:
         if not isinstance(item, dict):
             continue
-        identity = str(item.get("verified_product_title") or item.get("display_name") or item.get("name") or "").strip()
-        if identity and identity not in identities:
-            identities.append(identity)
+        # Search with the verified listing identity and the exact catalogue name
+        # separately; some official manuals use the brand/model but omit the
+        # full Amazon listing title.
+        for raw_identity in (
+            item.get("verified_product_title"),
+            item.get("display_name"),
+            item.get("name"),
+        ):
+            identity = str(raw_identity or "").strip()
+            if identity and identity.casefold() not in {value.casefold() for value in identities}:
+                identities.append(identity)
     if not identities:
         return 0
 
