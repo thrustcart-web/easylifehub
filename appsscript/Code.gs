@@ -1819,7 +1819,7 @@ function amazonImageSetHtmlAttr_(tag, name, value) {
     .replace(/&/g, '&amp;')
     .replace(/"/g, '&quot;')
     .replace(/</g, '&lt;');
-  var re = new RegExp('\\\\s+' + name + '\\\\s*=\\\\s*(?:"[^"]*"|\\\\'[^\\\\']*\\\\'|[^\\\\s>]+)', 'i');
+  var re = new RegExp("\\s+" + name + "\\s*=\\s*(?:"[^"]*"|'[^']*'|[^\\s>]+)", 'i');
   if (re.test(tag)) return tag.replace(re, ' ' + name + '="' + escaped + '"');
   return tag.replace(/\\s*\\/?\\s*>$/, function (ending) {
     return ' ' + name + '="' + escaped + '"' + ending;
