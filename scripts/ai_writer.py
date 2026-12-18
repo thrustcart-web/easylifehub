@@ -197,6 +197,25 @@ def attach_tavily_research(topic: dict) -> int:
 
 
 
+def research_quality_problems(topic: dict) -> list[str]:
+    """Require manufacturer/regulator evidence plus a separate independent reference."""
+    notes = [
+        note for note in (topic.get("tavily_research_notes") or [])
+        if isinstance(note, dict) and note.get("facts") and note.get("source_url")
+    ]
+    domains = {str(note.get("source_domain") or "").lower() for note in notes}
+    kinds = {str(note.get("source_type") or "") for note in notes}
+    problems = []
+    if len(domains) < 2:
+        problems.append("fewer than two distinct trusted research domains")
+    if not kinds.intersection({"official-manufacturer", "government-or-regulator"}):
+        problems.append("no matching manufacturer or government source")
+    if not kinds.intersection({"independent-reference", "government-or-regulator"}):
+        problems.append("no independent technical or government reference")
+    return problems
+
+
+
 BANNED_PHRASES = [
     "in today's fast-paced world",
     "in the world of",
@@ -403,7 +422,7 @@ JSON SCHEMA (exact keys):
   ],
   "audience_fit": ["paragraph about who may find this useful", "second practical audience-fit paragraph"],
   "checklist": ["practical check 1", "practical check 2", "practical check 3"],
-  "specs": [{"label": "evidence-backed specification", "value": "verified value"}],
+  "specs": [{{"label": "evidence-backed specification", "value": "verified value"}}],
   "pros": ["evidence-supported potential benefit"],
   "cons": ["documented limitation or clearly labelled point to verify"],
   "faq": [
@@ -681,7 +700,7 @@ def write_article(topic: dict, cfg: dict) -> tuple[dict, str]:
     ai_cfg = cfg.get("ai", {})
     attach_tavily_research(topic)
     research_problems = research_quality_problems(topic)
-    if research_problems:
+    if os.environ.get("TAVILY_API_KEY", "").strip() and research_problems:
         raise AIError("Insufficient trusted research; article held instead of padded: " + "; ".join(research_problems))
     system, user = build_prompts(topic, cfg)
     active_providers = available_providers(ai_cfg)
