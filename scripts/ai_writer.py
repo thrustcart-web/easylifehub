@@ -486,7 +486,7 @@ def build_prompts(topic: dict, cfg: dict) -> tuple[str, str]:
     research_notes = topic.get("tavily_research_notes") or []
     research_text = "\n".join(
         f"[{index}] Product: {note.get('matched_product', '')}; source type: {note.get('source_type', 'external reference')}; "
-        f"source: {note.get('source_title', '')} ({note.get('source_domain', '')}); "
+        f"source title: {note.get('source_title', '')}; "
         f"evidence excerpt: {note.get('facts', '')}"
         for index, note in enumerate(research_notes[:4], start=1)
     ) or "No trusted supplemental research was returned. Do not infer missing product-specific facts."
