@@ -244,6 +244,23 @@ def refresh_product_ctas(
             r'["\'])[^>]*>.*?</span\s*>', re.I | re.S
         )
         value = span_pattern.sub(lambda _: anchor if available else pending_span, value)
+
+    # Older audits removed the ASIN attribute and left only a generic,
+    # non-clickable renderer span. Match its visible CTA label to this exact
+    # item so a later official stock result can safely restore the right link.
+    legacy_span_pattern = re.compile(r'<span\b([^>]*)>([\s\S]*?)</span\s*>', re.I)
+    def replace_legacy_cta(match):
+        attrs, inner = match.groups()
+        class_match = re.search(r'\bclass\s*=\s*["\']([^"\']*)["\']', attrs, re.I)
+        classes = set((class_match.group(1) if class_match else "").split())
+        if "amazon-unavailable" not in classes:
+            return match.group(0)
+        visible = unescape(re.sub(r"<[^>]+>", " ", inner))
+        visible = " ".join(visible.split())
+        if visible.casefold() != label.casefold():
+            return match.group(0)
+        return anchor if available else pending_span
+    value = legacy_span_pattern.sub(replace_legacy_cta, value)
     return value
 
 
