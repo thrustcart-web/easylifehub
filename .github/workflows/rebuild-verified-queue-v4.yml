@@ -5,6 +5,15 @@ name: rebuild-verified-queue-v4
 # or invents replacement ASINs, and never publishes to Blogger.
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/rebuild_verified_queue.py"
+      - "scripts/ai_writer.py"
+      - "scripts/render.py"
+      - "scripts/review_framework.py"
+      - "scripts/quality_audit.py"
+      - ".github/workflows/rebuild-verified-queue-v4.yml"
   schedule:
     # Egypt local time: 03:40, 11:40 and 19:40.
     # Three articles per run keeps Tavily within the existing 3-call quota.
