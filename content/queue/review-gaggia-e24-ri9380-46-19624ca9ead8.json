@@ -66,7 +66,7 @@
       "verified_product_title": "Gaggia RI9380/46 E24 Espresso Machine, Brushed Stainless Steel",
       "parent_asin": "B0D852HCXT",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797578117,
+      "stock_checked_at": 1797578291,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -91,6 +91,6 @@
   "editorial_review_required": false,
   "review_required": false,
   "product_review_required": false,
-  "products_audited_at": 1797578135,
+  "products_audited_at": 1797578309,
   "stock_check_max_age_seconds": 86400
 }

@@ -66,7 +66,7 @@
       "verified_product_title": "Breville BES870XL Barista Express Espresso Machine, Brushed Stainless Steel | Craft café-quality espresso shots, lattes and cappuccinos at home with this manual coffee maker with built-in grinder",
       "parent_asin": "B0B3D2KYNS",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797578112,
+      "stock_checked_at": 1797578286,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -91,6 +91,6 @@
   "editorial_review_required": false,
   "review_required": false,
   "product_review_required": false,
-  "products_audited_at": 1797578135,
+  "products_audited_at": 1797578309,
   "stock_check_max_age_seconds": 86400
 }

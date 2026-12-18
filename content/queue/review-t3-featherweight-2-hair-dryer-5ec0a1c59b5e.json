@@ -30,7 +30,7 @@
       "verified_product_title": "T3 Featherweight 2 Hair Dryer",
       "parent_asin": "B0HGZYVS5P",
       "availability_type": "OUT_OF_STOCK",
-      "stock_checked_at": 1797578112,
+      "stock_checked_at": 1797578286,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -56,6 +56,6 @@
     "added_at": "2026-12-14T17:37:31Z"
   },
   "product_review_required": true,
-  "products_audited_at": 1797578135,
+  "products_audited_at": 1797578309,
   "stock_check_max_age_seconds": 86400
 }
