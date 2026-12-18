@@ -495,13 +495,13 @@ TOPIC DATA - this is the evidence currently available. Do not invent beyond it. 
 category-selection principles, but clearly distinguish those principles from facts about the named product.
 IMPORTANT: keyword, search_term, audience, and niche describe search intent only. They are NOT proof that
 the product supports that use case. Never turn an unusual query modifier into a product feature or suitability claim.
-If a verified Amazon listing title is supplied, use it only for facts literally present in that title. Do not infer
+If a verified Amazon listing title is supplied, treat its wording as the only confirmed product-specific listing evidence, and use it only for facts literally present in that title. Do not infer
 materials, dimensions, compatibility, performance, warranty, included accessories, safety, or test results.
 For product-specific claims, use only the numbered trusted research notes below and add inline [1], [2], etc.
 citations immediately after each supported statement:
 {chr(10).join(fields)}
 
-SUPPLEMENTAL VERIFIED RESEARCH NOTES (numbered excerpts; never proof of Amazon stock or availability):
+SUPPLEMENTAL VERIFIED RESEARCH NOTES (numbered excerpts; never proof of Amazon availability or stock):
 Use at least two distinct sources in the article. Do not cite a source for facts absent from its excerpt. If evidence
 is limited, say exactly what remains unverified and give a useful buyer check instead of filling gaps:
 {research_text}
