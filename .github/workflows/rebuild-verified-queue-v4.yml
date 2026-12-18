@@ -1,16 +1,21 @@
 name: rebuild-verified-queue-v4
 
-# Manual-only maintenance. Rewrites eligible queued articles using their
-# existing verified Amazon products. Does not call product discovery or Blogger.
+# Controlled maintenance batches. Rewrites eligible queued articles using their
+# existing verified Amazon products and independent research. Never discovers
+# or invents replacement ASINs, and never publishes to Blogger.
 
 on:
+  schedule:
+    # Egypt local time: 03:40, 11:40 and 19:40.
+    # Three articles per run keeps Tavily within the existing 3-call quota.
+    - cron: '40 1,9,17 * * *'
   workflow_dispatch:
     inputs:
       limit:
-        description: 'Maximum existing articles to rebuild (hard cap: 16)'
+        description: 'Maximum existing articles to rebuild in this run (recommended: 3)'
         required: false
         type: number
-        default: 16
+        default: 3
 
 permissions:
   contents: write
@@ -32,13 +37,19 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Rebuild eligible V3 articles as V4 from existing verified products
+      - name: Rebuild eligible legacy articles as evidence-backed V4 from existing verified products
         env:
-          # Use the confirmed free-model providers only for this queue repair.
+          # Use the configured Gemini writer plus the existing Tavily research subscription.
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          TAVILY_MAX_RESEARCH_CALLS_PER_RUN: '3'
         run: |
           LIMIT="${{ inputs.limit }}"
-          if [ -z "$LIMIT" ]; then LIMIT=16; fi
+          if [ -z "$LIMIT" ]; then LIMIT=3; fi
+          if [ "$LIMIT" -gt 3 ]; then
+            echo "::warning::This workflow is designed for at most three evidence-backed repairs per run; limiting batch to 3."
+            LIMIT=3
+          fi
           python3 scripts/rebuild_verified_queue.py --limit "$LIMIT" --verbose
 
       - name: Commit rebuilt queue
