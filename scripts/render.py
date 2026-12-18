@@ -88,8 +88,8 @@ def _anchor(heading: str, idx: int) -> str:
     return f"sec-{idx}-{slugify(heading, 40)}"
 
 
-def _keep_amazon_links_only(html: str, expected_tag: str = "") -> str:
-    """Allow renderer-owned Amazon CTAs and verified image-credit links only."""
+def _keep_amazon_links_only(html: str, expected_tag: str = "", allowed_source_urls: set[str] | None = None) -> str:
+    """Allow renderer-owned Amazon CTAs, exact cited sources and licensed image credits."""
     anchor_re = re.compile(r"<a\b([^>]*)>(.*?)</a\s*>", re.IGNORECASE | re.DOTALL)
     href_re = re.compile(
         r"""\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""",
@@ -107,6 +107,13 @@ def _keep_amazon_links_only(html: str, expected_tag: str = "") -> str:
             except ValueError:
                 attribution_host = ""
             if attribution_host in {"commons.wikimedia.org", "creativecommons.org"}:
+                return match.group(0)
+            return inner
+
+        is_source = re.search(r"""\bdata-ht-source\s*=\s*["']1["']""", attrs, re.I)
+        if is_source and href_match:
+            source_href = unescape(next((part for part in href_match.groups() if part is not None), "")).strip()
+            if source_href in (allowed_source_urls or set()):
                 return match.group(0)
             return inner
 
