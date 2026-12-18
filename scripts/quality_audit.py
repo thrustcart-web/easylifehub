@@ -74,13 +74,12 @@ def _trusted_sources(meta: dict) -> tuple[list[dict], set[str], bool, bool]:
         root = _root_domain(host)
         note_type = str(note.get("source_type") or "")
         is_gov = host.endswith(".gov") or root in GOVERNMENT_DOMAINS
-        is_official = note_type == "official-manufacturer" or is_gov
         compact_host = re.sub(r"[^a-z0-9]", "", host)
-        if not is_official:
-            is_official = any(token and token in compact_host for token in product_tokens)
+        # Do not trust source_type metadata by itself: an old generator could
+        # label an arbitrary blog as "independent". Trust the domain itself.
+        is_official = is_gov or any(token and token in compact_host for token in product_tokens)
         is_independent = (
-            note_type == "independent-reference"
-            or any(host == d or host.endswith("." + d) for d in TRUSTED_INDEPENDENT_DOMAINS)
+            any(host == d or host.endswith("." + d) for d in TRUSTED_INDEPENDENT_DOMAINS)
             or is_gov
         )
         if not (is_official or is_independent):
