@@ -178,7 +178,7 @@ def build_levoit_official_specs_article() -> dict:
     return {
         "title": "LEVOIT Core 300-P Air Purifier: Room Fit, Filtration, and Filter Care",
         "meta_description": "A practical guide to the LEVOIT Core 300-P, covering its three-stage filter, room coverage, controls, dimensions, and replacement-filter planning.",
-        "decision_summary": "The Core 300-P is a compact option for smaller rooms, but its frequent-air-cleaning reference is 222 square feet; buyers who require True HEPA filtration should verify the filter classification before choosing it.",
+        "decision_summary": "The Core 300-P is a compact option for smaller rooms; its frequent-cleaning reference is 222 square feet, and anyone requiring True HEPA filtration should verify the filter classification before purchase [1][2].",
         "intro": [
             "The LEVOIT Core 300-P is a compact, cylindrical air purifier designed for bedrooms, home offices, and other smaller rooms. Its straightforward layout combines a three-stage filter, three fan speeds, a sleep setting, and a timer in a unit that can sit beside a wall without taking up much floor space.",
             "The most useful way to assess this model is to start with the room it is expected to serve. LEVOIT lists a clean-air delivery rate of 143 cubic feet per minute and gives two room-size figures: 1,066 square feet for one air change per hour, or 222 square feet for 4.8 air changes per hour. Those figures describe different cleaning rates, so the smaller number is the more useful reference when frequent air circulation is the goal [1].",
@@ -203,7 +203,7 @@ def build_levoit_official_specs_article() -> dict:
                 "paragraphs": [
                     "LEVOIT describes the Core 300-P as a three-stage filtration system. The outer pre-filter is the first layer and is intended to catch larger material such as dust, lint, fibers, and hair. By handling larger particles first, it helps protect the filter layers behind it.",
                     "The central filter is the particle-focused stage. The product is supplied with an original three-stage filter installed, and LEVOIT identifies dust, smoke particles, pollen, and pet dander among the particles the system is designed to trap. The third stage uses activated carbon to help address smoke, fumes, volatile organic compounds, and household odours [1].",
-                    "Do not assume that three-stage filtration is the same as a True HEPA classification. An independent review lists the Core 300-P as not having a True HEPA filter [2]. Buyers who require a specifically certified HEPA filter should verify the exact replacement-filter classification and the current model documentation before buying.",
+                    "Do not assume that three-stage filtration is the same as a True HEPA classification. Independent testing material lists True HEPA as No for the Core 300-P [2]. Anyone requiring a specifically certified HEPA filter should verify the exact replacement-filter classification and current model documentation before purchase.",
                     "These layers perform different jobs, so filter choice matters. LEVOIT sells replacement filters for the Core 300-P series, including an original filter and options designed for particular household conditions. Check the exact model compatibility on the replacement filter packaging before ordering; a filter that fits a different purifier in the same brand family is not automatically interchangeable."
                 ],
                 "bullets": [
