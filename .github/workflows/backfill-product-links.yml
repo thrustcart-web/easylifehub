@@ -5,6 +5,10 @@ name: audit-amazon-products
 # and removes CTAs when a safe in-stock replacement cannot be verified.
 
 on:
+  # Re-run the official stock audit after the CTA trust rule changes so queued HTML is refreshed.
+  push:
+    paths:
+      - 'scripts/render.py'
   schedule:
     - cron: '25 3 * * *' # Daily at 05:25 Africa/Cairo
   workflow_dispatch:
