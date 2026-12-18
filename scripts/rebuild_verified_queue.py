@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from affiliate import Affiliate
-from ai_writer import AIError, build_prompts, normalise, validate
+from ai_writer import AIError, attach_tavily_research, build_prompts, normalise, research_quality_problems, validate
 from providers import generate_json
 from product_resolver import _load_cache, _normal_name, _trusted_item, title_matches
 from render import rebuild_index, render_html, save_article
@@ -363,9 +363,32 @@ def rebuild(limit: int = 8) -> dict:
         try:
             topic = topic_from_meta(meta, resolved_items)
             if slug == "review-levoit-air-purifier-core-300-853749094376":
+                topic["tavily_research_notes"] = [
+                    {
+                        "matched_product": "LEVOIT Core 300-P Air Purifier",
+                        "source_title": "LEVOIT Core 300-P manufacturer specifications",
+                        "source_domain": "levoit.com",
+                        "source_url": "https://levoit.com/products/core300-p-air-purifier",
+                        "source_type": "official-manufacturer",
+                        "facts": "The manufacturer lists CADR 143 CFM; room sizes 1,066 square feet at 1 ACH and 222 square feet at 4.8 ACH; three-stage filtration; 120V 60Hz; 56W; 8.7 x 8.7 x 14.2 inches; 7.9 pounds; noise 24–54.5 dB."
+                    },
+                    {
+                        "matched_product": "LEVOIT Core 300-P Air Purifier",
+                        "source_title": "Levoit Core 300-P Review | Tested & Rated",
+                        "source_domain": "www.techgearlab.com",
+                        "source_url": "https://www.techgearlab.com/reviews/health-fitness/air-purifier/levoit-core-300-p",
+                        "source_type": "independent-reference",
+                        "facts": "The independent review lists True HEPA as No for the Core 300-P and reports its own comparative testing of air cleaning performance, noise, ease of use and operating cost."
+                    }
+                ]
                 article = build_levoit_official_specs_article()
                 provider = "official_specs"
             else:
+                attach_tavily_research(topic)
+                if os.environ.get("TAVILY_API_KEY", "").strip():
+                    research_problems = research_quality_problems(topic)
+                    if research_problems:
+                        raise AIError("insufficient trusted sources for repair: " + "; ".join(research_problems))
                 article, provider = write_repair_article(topic, cfg)
             if not article.get("_source"):
                 article["_source"] = f"ai:{provider}"
