@@ -1248,6 +1248,10 @@ function publishNext_(howMany) {
       Logger.log('Skipping duplicate article: matching title/body already exists in Blogger: ' + meta.title);
       continue;
     }
+    if (String(cfg('AUTOMATION_ENABLED', 'false')).toLowerCase() !== 'true') {
+      Logger.log('Publishing stopped immediately before Blogger insert: AUTOMATION_ENABLED is not true.');
+      return done;
+    }
     var labels = (meta.labels || []).filter(Boolean);
 
     html = sanitizePostHtml_(html, meta);
@@ -1682,6 +1686,118 @@ function listBlogPostsByStatus_(status) {
     guard++;
   } while (pageToken && guard < 20);
   return posts;
+}
+
+/**
+ * EXPORT ONLY: back up the actual LIVE Blogger posts for the authority rebuild.
+ * No Blogger post is edited, deleted, unpublished, or republished.
+ * The hard pause is activated before the export starts.
+ */
+function exportLivePostsForAuthorityRebuild() {
+  pauseAllContentAutomation();
+
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(10000)) {
+    throw new Error('Could not obtain the script lock for the LIVE export. No Blogger content was changed.');
+  }
+  try {
+    var posts = listBlogPostsByStatus_('LIVE');
+    if (!posts.length) {
+      Logger.log('No LIVE Blogger posts were returned. No export files were created.');
+      return { total: 0, parts: 0 };
+    }
+
+    var batchId = 'ht-live-export-' +
+      Utilities.formatDate(new Date(), 'UTC', 'yyyyMMdd-HHmmss') + '-' +
+      Utilities.getUuid().replace(/-/g, '').slice(0, 8);
+    var partSize = 5;
+    var partPaths = [];
+    var postIndex = {};
+
+    for (var start = 0; start < posts.length; start += partSize) {
+      var partNumber = Math.floor(start / partSize) + 1;
+      var exportRows = posts.slice(start, start + partSize).map(function (post) {
+        var content = String(post.content || '');
+        var amazonLinks = enhancementAnchorHrefs_(content)
+          .filter(enhancementIsAmazonHref_)
+          .map(function (href) {
+            var normalized = String(href || '').replace(/&amp;/gi, '&');
+            var match = /\/([A-Z0-9]{10})(?:[/?#]|$)/i.exec(normalized);
+            return { href: normalized, asin: match ? match[1].toUpperCase() : '' };
+          });
+        var row = {
+          post_id: String(post.id || ''),
+          status: 'LIVE',
+          title: String(post.title || ''),
+          url: String(post.url || ''),
+          published: String(post.published || ''),
+          updated: String(post.updated || ''),
+          labels: (post.labels || []).map(function (label) { return String(label); }),
+          original_sha256: enhancementSha256_(content),
+          amazon_links: amazonLinks,
+          content: content
+        };
+        postIndex[row.post_id] = {
+          title: row.title,
+          url: row.url,
+          original_sha256: row.original_sha256,
+          amazon_asins: amazonLinks.map(function (link) { return link.asin; }).filter(Boolean)
+        };
+        return row;
+      });
+
+      var path = 'content/authority-rebuild/live-export/' +
+        batchId + '.part-' + ('000' + partNumber).slice(-3) + '.json';
+      enhancementGitHubPutJson_(path, {
+        schema_version: 1,
+        batch_id: batchId,
+        part: partNumber,
+        total_parts: Math.ceil(posts.length / partSize),
+        exported_at: new Date().toISOString(),
+        source: 'Blogger API LIVE posts',
+        posts: exportRows
+      }, 'backup: LIVE Blogger export for Honest Trove authority rebuild ' + batchId);
+      partPaths.push(path);
+      Utilities.sleep(250);
+      Logger.log('LIVE export part saved: ' + partNumber + ' | posts=' + exportRows.length);
+    }
+
+    var manifestPath = 'content/authority-rebuild/live-export/' + batchId + '.manifest.json';
+    var manifest = {
+      schema_version: 1,
+      batch_id: batchId,
+      exported_at: new Date().toISOString(),
+      scope: 'LIVE_ONLY',
+      total_posts: posts.length,
+      total_parts: partPaths.length,
+      part_paths: partPaths,
+      posts: postIndex,
+      safety: {
+        automation_enabled: false,
+        content_writes_paused: true,
+        blogger_posts_modified: false
+      }
+    };
+    enhancementGitHubPutJson_(manifestPath, manifest,
+      'backup: LIVE Blogger export manifest for Honest Trove authority rebuild ' + batchId);
+
+    P.setProperty('AUTHORITY_REBUILD_EXPORT_BATCH_ID', batchId);
+    P.setProperty('AUTHORITY_REBUILD_EXPORT_MANIFEST', manifestPath);
+    Logger.log('LIVE BLOGGER EXPORT COMPLETE');
+    Logger.log('Batch ID: ' + batchId);
+    Logger.log('LIVE posts exported: ' + posts.length);
+    Logger.log('Parts: ' + partPaths.length);
+    Logger.log('Manifest: ' + manifestPath);
+    Logger.log('Blogger posts changed: 0');
+    return {
+      batch_id: batchId,
+      total_posts: posts.length,
+      parts: partPaths.length,
+      manifest_path: manifestPath
+    };
+  } finally {
+    lock.releaseLock();
+  }
 }
 
 /**
