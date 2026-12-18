@@ -39,6 +39,15 @@ _TAVILY_AVAILABILITY_RE = re.compile(
 )
 _TAVILY_PRICE_RE = re.compile(r"(?<![\w.])(?:\$|USD\s?)\s?[\d,]+(?:\.\d{1,2})?", re.I)
 _TAVILY_MODEL_RE = re.compile(r"\b(?=[A-Z0-9-]{3,}\b)(?=[A-Z0-9-]*\d)[A-Z0-9-]+\b", re.I)
+TRUSTED_INDEPENDENT_DOMAINS = {
+    "rtings.com", "wirecutter.com", "consumerreports.org", "tomsguide.com",
+    "techradar.com", "pcmag.com", "cnet.com", "theverge.com", "soundguys.com",
+    "digitaltrends.com", "trustedreviews.com", "goodhousekeeping.com",
+    "outdoorgearlab.com", "gearjunkie.com", "petmd.com", "akc.org",
+    "reviewed.usatoday.com", "which.co.uk", "zdnet.com", "thespruce.com",
+}
+GOVERNMENT_DOMAINS = {"fda.gov", "cpsc.gov", "ftc.gov", "energy.gov", "nist.gov"}
+
 
 
 def attach_tavily_research(topic: dict) -> int:
@@ -71,7 +80,7 @@ def attach_tavily_research(topic: dict) -> int:
         "topic": "general",
         "max_results": 8,
         "include_answer": False,
-        "include_raw_content": False,
+        "include_raw_content": True,
         "include_images": False,
         "include_usage": False,
         "language": "en",
@@ -113,7 +122,9 @@ def attach_tavily_research(topic: dict) -> int:
             continue
 
         title = str(result.get("title") or "").strip()
-        snippet = re.sub(r"\s+", " ", str(result.get("content") or "")).strip()
+        raw_content = str(result.get("raw_content") or "")
+        source_text = raw_content if len(raw_content.strip()) >= 120 else str(result.get("content") or "")
+        snippet = re.sub(r"\s+", " ", source_text).strip()
         evidence_text = (title + " " + snippet).casefold()
         matched_identity = ""
         for identity in identities:
@@ -140,9 +151,24 @@ def attach_tavily_research(topic: dict) -> int:
         if not safe_excerpt:
             continue
         source_title = re.sub(r"\s+", " ", title).strip()[:220]
+        compact_host = re.sub(r"[^a-z0-9]", "", host.casefold())
+        identity_tokens = [
+            re.sub(r"[^a-z0-9]", "", token.casefold())
+            for token in re.findall(r"[A-Za-z][A-Za-z0-9&'-]{2,}", matched_identity)
+            if token.casefold() not in {"the", "with", "for", "and", "series", "model"}
+        ]
+        official_match = any(token and token in compact_host for token in identity_tokens)
+        root_domain = ".".join(host.casefold().split(".")[-2:])
+        is_government = host.casefold().endswith(".gov") or root_domain in GOVERNMENT_DOMAINS
+        is_independent = any(
+            host.casefold() == domain or host.casefold().endswith("." + domain)
+            for domain in TRUSTED_INDEPENDENT_DOMAINS
+        )
+        if not (official_match or is_government or is_independent):
+            continue
         source_type = (
-            "potential-official-or-support-source"
-            if re.search(r"\b(?:official|manufacturer|support|manual|documentation|product page)\b", title + " " + host, re.I)
+            "official-manufacturer" if official_match
+            else "government-or-regulator" if is_government
             else "independent-reference"
         )
         notes.append({
@@ -160,7 +186,7 @@ def attach_tavily_research(topic: dict) -> int:
     if notes:
         notes.sort(
             key=lambda note: (
-                note.get("source_type") == "potential-official-or-support-source",
+                note.get("source_type") in {"official-manufacturer", "government-or-regulator"},
                 note.get("source_score", 0),
             ),
             reverse=True,
@@ -217,16 +243,14 @@ def validate_topic_fidelity(article: dict, topic: dict) -> list[str]:
     items = topic.get("items") or []
     if not items:
         return []
-    source_parts = [
-        str(topic.get("title") or ""), str(topic.get("keyword") or ""),
-        str(topic.get("editorial_brief") or ""),
-    ]
+    # Search phrases express intent; they are not proof that the named product supports that use.
+    source_parts = []
     for item in items:
         if not isinstance(item, dict):
             continue
         for key in (
-            "name", "display_name", "verified_product_title", "feature", "audience",
-            "notes", "search_term", "specs",
+            "name", "display_name", "verified_product_title", "verified_specs",
+            "manufacturer_specs", "confirmed_facts", "notes",
         ):
             value = item.get(key)
             if value:
@@ -370,6 +394,7 @@ JSON SCHEMA (exact keys):
 {{
   "title": "the REQUIRED TITLE, verbatim",
   "meta_description": "string, 145-160 chars",
+  "decision_summary": "a concise, qualified answer to the buying question",
   "intro": ["opening paragraph 1", "opening paragraph 2", "opening paragraph 3"],
   "sections": [
     {{"heading": "product-specific heading, 4-12 words",
@@ -377,6 +402,8 @@ JSON SCHEMA (exact keys):
      "bullets": []}}
   ],
   "audience_fit": ["paragraph about who may find this useful", "second practical audience-fit paragraph"],
+  "checklist": ["practical check 1", "practical check 2", "practical check 3"],
+  "specs": [{"label": "evidence-backed specification", "value": "verified value"}],
   "pros": ["evidence-supported potential benefit"],
   "cons": ["documented limitation or clearly labelled point to verify"],
   "faq": [
@@ -387,8 +414,11 @@ JSON SCHEMA (exact keys):
 
 Notes:
 - The renderer always applies the same visual template to every article.
+- Return a direct decision summary that explains who the product may suit and its most important limitation.
 - Return exactly 3 introduction paragraphs.
-- Return 4-6 main feature, operation, design, setup or maintenance sections.
+- Return 4-6 substantial, non-repetitive main sections that answer separate buyer questions.
+- Include at least three concrete buyer checks and at least two supported specification rows; never invent missing values.
+- Cite at least two distinct source notes inline as [1] and [2] at the factual claims they support.
 - Do not add an audience section or verdict inside "sections".
 - Return exactly 2 paragraphs in "audience_fit" and 2 in "conclusion".
 - Return 3-5 distinct FAQs and concise pros/cons fields; use "points to verify" where a limitation is not confirmed.
@@ -428,11 +458,11 @@ def build_prompts(topic: dict, cfg: dict) -> tuple[str, str]:
     planned_title = topic.get("title", "")
     research_notes = topic.get("tavily_research_notes") or []
     research_text = "\n".join(
-        f"- Product: {note.get('matched_product', '')}; source type: {note.get('source_type', 'external reference')}; "
-        f"source title: {note.get('source_title', '')}; "
-        f"search excerpt: {note.get('facts', '')}"
-        for note in research_notes[:4]
-    ) or "No matching supplemental research was returned. Do not infer missing product-specific facts."
+        f"[{index}] Product: {note.get('matched_product', '')}; source type: {note.get('source_type', 'external reference')}; "
+        f"source: {note.get('source_title', '')} ({note.get('source_domain', '')}); "
+        f"evidence excerpt: {note.get('facts', '')}"
+        for index, note in enumerate(research_notes[:4], start=1)
+    ) or "No trusted supplemental research was returned. Do not infer missing product-specific facts."
     user = f"""{_template_brief(topic['template'], items, topic)}
 
 EDITORIAL STRATEGY (apply this brief to the article; it is a planning aid, not permission to invent facts):
@@ -444,10 +474,17 @@ REQUIRED TITLE (use verbatim as the "title" value): "{planned_title}"
 
 TOPIC DATA - this is the evidence currently available. Do not invent beyond it. You may explain general
 category-selection principles, but clearly distinguish those principles from facts about the named product.
-If a verified Amazon listing title is supplied, treat its wording as the only confirmed product-specific listing evidence; do not infer materials, dimensions, compatibility, performance, warranty, included accessories, safety, or test results from a name or category. If verified source notes are supplied, rely only on those notes for product-specific claims:
+IMPORTANT: keyword, search_term, audience, and niche describe search intent only. They are NOT proof that
+the product supports that use case. Never turn an unusual query modifier into a product feature or suitability claim.
+If a verified Amazon listing title is supplied, use it only for facts literally present in that title. Do not infer
+materials, dimensions, compatibility, performance, warranty, included accessories, safety, or test results.
+For product-specific claims, use only the numbered trusted research notes below and add inline [1], [2], etc.
+citations immediately after each supported statement:
 {chr(10).join(fields)}
 
-SUPPLEMENTAL TAVILY RESEARCH NOTES (search excerpts; never proof of Amazon availability and not a substitute for reading the complete source):
+SUPPLEMENTAL VERIFIED RESEARCH NOTES (numbered excerpts; never proof of Amazon stock or availability):
+Use at least two distinct sources in the article. Do not cite a source for facts absent from its excerpt. If evidence
+is limited, say exactly what remains unverified and give a useful buyer check instead of filling gaps:
 {research_text}
 Prioritise potential official/manufacturer/support material over independent references. Use only details clearly tied to the exact product/model. Treat an ambiguous excerpt as a reason to tell the reader what to verify, not as a product fact. Do not mention source URLs, prices, stock status, ratings, customer reviews, or unsupported details.
 
@@ -552,9 +589,11 @@ def normalise(raw, topic: dict) -> dict:
     return {
         "title": title,
         "meta_description": _clean_text(raw.get("meta_description"))[:320],
+        "decision_summary": _strip_markdown(_clean_text(raw.get("decision_summary") or ""))[:500],
         "intro": [_strip_markdown(_clean_text(p)) for p in _as_list(raw.get("intro"))],
         "sections": sections,
         "audience_fit": audience_fit[:2],
+        "checklist": [_strip_markdown(_clean_text(p))[:260] for p in _as_list(raw.get("checklist"))][:5],
         "specs": specs[:8],
         "pros": [_strip_markdown(_clean_text(p))[:160] for p in _as_list(raw.get("pros"))][:8],
         "cons": [_strip_markdown(_clean_text(p))[:160] for p in _as_list(raw.get("cons"))][:8],
@@ -622,6 +661,17 @@ def validate(article: dict, cfg: dict) -> tuple[bool, list[str]]:
         problems.append("FAQ answers must provide a useful, self-contained response")
     if not article.get("title") or len(article["title"]) < 15:
         problems.append("title missing or too short")
+    if len(str(article.get("decision_summary") or "").split()) < 18:
+        problems.append("decision summary is missing or too thin")
+    if len(article.get("checklist") or []) < 3:
+        problems.append("at least three practical buyer checks are required")
+    if len(article.get("specs") or []) < 2:
+        problems.append("at least two evidence-backed specification rows are required")
+    cited = {int(value) for value in re.findall(r"\[(\d+)\]", json.dumps(article, ensure_ascii=False))}
+    if len(cited) < 2:
+        problems.append("at least two inline source citations are required")
+    if cited and max(cited) > 4:
+        problems.append("citation points outside the four-source evidence set")
 
     return (not problems), problems
 
@@ -630,6 +680,9 @@ def write_article(topic: dict, cfg: dict) -> tuple[dict, str]:
     """AI-first writing with one pass through independent providers."""
     ai_cfg = cfg.get("ai", {})
     attach_tavily_research(topic)
+    research_problems = research_quality_problems(topic)
+    if research_problems:
+        raise AIError("Insufficient trusted research; article held instead of padded: " + "; ".join(research_problems))
     system, user = build_prompts(topic, cfg)
     active_providers = available_providers(ai_cfg)
     attempts = max(len(active_providers), 1)
