@@ -35,7 +35,20 @@ POST_CSS = """
 .hero{margin:0 0 1.4rem}
 .hero img{display:block;width:100%;height:auto;border-radius:14px}
 .hero-svg svg{display:block;width:100%;height:auto;border-radius:14px}
+.hero figcaption{font-size:.78rem;color:var(--mut);margin-top:.5rem}
 .img-credit{font-size:.72rem;color:var(--mut);margin-top:.4rem;text-align:right}
+.decision-summary{border:1px solid #cfe5d8;border-left:5px solid #2e8b27;border-radius:12px;background:#f5fbf7;padding:1rem 1.15rem;margin:1.2rem 0 1.5rem}
+.ds-label{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:#236b39;font-weight:800;margin-bottom:.4rem}
+.decision-summary p{font-size:1.05rem;font-weight:600;margin:0}
+.buyer-checklist{border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;margin:1.3rem 0;background:#fbfcfd}
+.buyer-checklist h2{font-size:1.1rem;margin:0 0 .6rem}
+.buyer-checklist ul{margin:0;padding-left:1.2rem}
+.research-sources{border-top:1px solid var(--line);margin:1.8rem 0 1.2rem;padding-top:1rem;font-size:.92rem}
+.research-sources h2{font-size:1.15rem;margin:0 0 .5rem}
+.research-sources ol{padding-left:1.25rem}
+.research-sources li{margin:.5rem 0}
+.source-number{font-weight:800;color:#236b39}
+.source-domain{color:var(--mut);font-size:.84rem}
 .toc{background:#f6f8fa;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin:0 0 1.6rem}
 .toc-title{font-size:.74rem;letter-spacing:.09em;text-transform:uppercase;color:var(--mut);font-weight:700;margin-bottom:.45rem}
 .toc ol{margin:0;padding-left:1.15rem}
