@@ -24,7 +24,7 @@ def test_image_uses_the_same_product_special_link_and_matching_asin():
     body_start = CODE.index("function amazonProductImageFigure_")
     body_end = CODE.index("function insertAmazonProductImageBeforeLink_", body_start)
     body = CODE[body_start:body_end]
-    assert "'<a href=\'" in body
+    assert "'<a href=\"" + safeHref in body
     assert "safeHref" in body
     assert "data-amazon-image-asin=" in body
     assert "data-ht-amazon-image-fetched-at=" in body
