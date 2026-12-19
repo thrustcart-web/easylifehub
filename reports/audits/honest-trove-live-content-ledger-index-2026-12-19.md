@@ -16,7 +16,7 @@
 - [Ledger part 2 — 35 articles](honest-trove-live-content-ledger-part-2-2026-12-19.json)
 - [Ledger part 3 — 34 articles](honest-trove-live-content-ledger-part-3-2026-12-19.json)
 
-Each record contains Blogger post ID, status, title, URL, timestamps, labels, approximate extracted word count, image count and image source/alt/rights metadata, recognized Amazon ASINs, number of Amazon links, external editorial URLs and heading text.
+Each record contains Blogger post ID, status, title, URL, timestamps, labels, approximate extracted word count, image count and image source/alt/rights metadata, recognized Amazon ASINs, number of Amazon links, external editorial URLs and heading text. Image-rights metadata is read from the enclosing figure element (not the nested img tag).
 
 ## Recomputed inventory signals
 
@@ -29,6 +29,7 @@ Each record contains Blogger post ID, status, title, URL, timestamps, labels, ap
 | Posts below 650 extracted words in this ledger's tokenizer | 24 |
 | Posts with no extracted image element | 0 |
 | Posts with at least one image missing alt text | 0 |
+| Editorial images with recorded license metadata in ledger | 105 / 105 |
 
 **Word-count note:** the original authority baseline reported 28 posts below 650 using its earlier extraction/counting method. This ledger applies a simpler plain-text tokenization after stripping HTML and reports 24. Word count is inherently extraction-method dependent and is not a quality target; the correct editorial action depends on usefulness and search intent, not a threshold.
 
@@ -50,3 +51,12 @@ This is a strong manual comparison candidate, not an automatic instruction to me
 - The ledger does not validate current product inventory, offer availability, seller, tag correctness or whether a product page still resolves.
 - The ledger does not classify image semantic relevance automatically beyond preserving source/alt text. Use the separate [hero-image defect register](../editorial-hero-image-defect-register-2026-12-19.md).
 - Do not use this static export to justify deletion, redirect, merging or product-link substitution without performance and link-history evidence.
+
+
+## Editorial image license metadata
+
+The corrected extraction found 105 editorial images across 104 posts:
+- 104 StockCake images have figure metadata marked `StockCake CC0` / `CC0-1.0`.
+- One additional VEVOR shoe-dryer illustration uses a Pexels photo. Its image description explicitly says it is contextual footwear imagery, not a photograph of the VEVOR dryer. The specific photo page identifies it as free; Pexels' current license permits free commercial website/blog use without required attribution. Source record: https://www.pexels.com/photo/shoes-on-windowsill-17867600/ and https://www.pexels.com/license/.
+
+This is a record of the license metadata and the platform's published license terms, not a blanket guarantee against third-party rights in every depicted object, brand or person. The 104 StockCake items have a rights marker recorded in the export, but should still retain the source IDs and a copy of the license terms in the asset register where possible.
