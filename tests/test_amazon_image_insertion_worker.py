@@ -49,6 +49,16 @@ def test_refresh_worker_keeps_amazon_image_link_under_24_hours():
     assert "No Amazon product image markers found. No Blogger posts changed." in CODE
 
 
+
+def test_amazon_credential_setup_page_is_preserved_in_source():
+    assert "function doGet(e)" in CODE
+    assert "e.parameter.page === 'amazon'" in CODE
+    assert "function amazonCredentialsSetupPage_()" in CODE
+    assert "function saveAmazonCreatorsCredentials(clientIdInput, clientSecretInput)" in CODE
+    assert "amazonCreatorsToken_();" in CODE
+    assert "Values were not logged" in CODE
+
+
 if __name__ == "__main__":
     tests = [
         test_worker_is_batched_and_only_scans_live_posts,
@@ -56,6 +66,7 @@ if __name__ == "__main__":
         test_image_uses_the_same_product_special_link_and_matching_asin,
         test_worker_does_not_resume_publishing_or_rewrite_article_text,
         test_refresh_worker_keeps_amazon_image_link_under_24_hours,
+        test_amazon_credential_setup_page_is_preserved_in_source,
     ]
     for test in tests:
         test()
