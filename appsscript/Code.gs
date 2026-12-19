@@ -3765,11 +3765,118 @@ function installDigestTrigger() {
 }
 
 
+
+/**
+ * Owner-only Amazon Creators API credential setup page.
+ * Deploy the web app as Execute as Me / Only myself.
+ * Credentials are validated before they are retained and are never logged.
+ */
+function amazonCredentialsSetupPage_() {
+  var html = \`<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Honest Trove - Amazon API Setup</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f4f6f8;padding:24px;color:#222}
+main{max-width:520px;margin:30px auto;background:white;padding:25px;border-radius:12px}
+input{box-sizing:border-box;width:100%;padding:13px;margin:9px 0 16px;border:1px solid #bbb;border-radius:7px;direction:ltr}
+button{background:#246b39;color:white;border:0;padding:13px 20px;border-radius:7px;cursor:pointer}
+button:disabled{opacity:.6}
+#result{white-space:pre-wrap;line-height:1.7;margin-top:16px}
+</style>
+</head>
+<body>
+<main>
+<h2>إعداد Amazon Creators API</h2>
+<p>أدخل بيانات الاعتماد هنا. لن تظهر قيمها في سجل التنفيذ.</p>
+<label>Client ID</label>
+<input id="clientId" type="password" autocomplete="off" spellcheck="false">
+<label>Client Secret</label>
+<input id="clientSecret" type="password" autocomplete="off" spellcheck="false">
+<button id="save" onclick="saveCredentials()">تحقق واحفظ</button>
+<div id="result" role="status"></div>
+</main>
+<script>
+function saveCredentials(){
+  var id=document.getElementById('clientId').value;
+  var secret=document.getElementById('clientSecret').value;
+  var button=document.getElementById('save');
+  var result=document.getElementById('result');
+  if(!id.trim() || !secret.trim()){
+    result.textContent='أدخل القيمتين أولاً.';
+    return;
+  }
+  button.disabled=true;
+  result.textContent='جارٍ التحقق من بيانات Amazon...';
+  google.script.run
+    .withSuccessHandler(function(r){
+      result.textContent=r.message||'انتهى الاختبار.';
+      result.style.color=r.ok?'#176b35':'#a12622';
+      if(r.ok){
+        document.getElementById('clientId').value='';
+        document.getElementById('clientSecret').value='';
+      }
+      button.disabled=false;
+    })
+    .withFailureHandler(function(e){
+      result.textContent='تعذر الحفظ: '+(e&&e.message?e.message:'خطأ غير معروف');
+      result.style.color='#a12622';
+      button.disabled=false;
+    })
+    .saveAmazonCreatorsCredentials(id,secret);
+}
+</script>
+</body>
+</html>\`;
+  return HtmlService.createHtmlOutput(html).setTitle('Honest Trove Amazon API Setup');
+}
+
+/** Validate Amazon credentials and store them without logging either secret. */
+function saveAmazonCreatorsCredentials(clientIdInput, clientSecretInput) {
+  var id = String(clientIdInput || '').trim();
+  var secret = String(clientSecretInput || '').trim();
+  if (!id || !secret) return {ok:false, message:'بيانات الاعتماد غير مكتملة.'};
+
+  var props = PropertiesService.getScriptProperties();
+  var oldId = props.getProperty('AMAZON_CREATORS_CLIENT_ID');
+  var oldSecret = props.getProperty('AMAZON_CREATORS_CLIENT_SECRET');
+
+  props.setProperties({
+    AMAZON_CREATORS_CLIENT_ID: id,
+    AMAZON_CREATORS_CLIENT_SECRET: secret
+  }, false);
+  CacheService.getScriptCache().remove('AMAZON_CREATORS_ACCESS_TOKEN');
+
+  try {
+    amazonCreatorsToken_();
+    Logger.log('Amazon Creators API credentials validated and saved. Values were not logged.');
+    return {ok:true, message:'تم التحقق من بيانات Amazon وحفظ الخاصيتين بنجاح.'};
+  } catch (err) {
+    if (oldId === null) props.deleteProperty('AMAZON_CREATORS_CLIENT_ID');
+    else props.setProperty('AMAZON_CREATORS_CLIENT_ID', oldId);
+
+    if (oldSecret === null) props.deleteProperty('AMAZON_CREATORS_CLIENT_SECRET');
+    else props.setProperty('AMAZON_CREATORS_CLIENT_SECRET', oldSecret);
+
+    CacheService.getScriptCache().remove('AMAZON_CREATORS_ACCESS_TOKEN');
+    return {
+      ok:false,
+      message:'لم يتم اعتماد بيانات الاعتماد. ' +
+        String(err && err.message || err).slice(0, 400)
+    };
+  }
+}
+
 /**
  * Temporary owner-only GitHub PAT setup page.
  * Deploy as Web App: Execute as Me; access Only myself. Remove after setup.
  */
-function doGet() {
+function doGet(e) {
+  if (e && e.parameter && e.parameter.page === 'amazon') {
+    return amazonCredentialsSetupPage_();
+  }
   var html = `<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
