@@ -76,6 +76,30 @@ def test_product_text_and_image_dimensions_are_not_persisted():
     assert "data-ht-amazon-image-fetched-at" in refresh
 
 
+
+def test_mobile_policy_pause_disables_refresh_and_future_image_insertion():
+    assert "function pauseAmazonProductImagesForMobilePolicyReview()" in CODE
+    assert "function getAmazonImagePolicyCleanupStatus()" in CODE
+    assert "AMAZON_IMAGE_CONTENT_POLICY_PAUSED" in CODE
+    assert "P.setProperty('AMAZON_IMAGE_REFRESH_ENABLED', 'false')" in CODE
+    assert "refreshAmazonProductImages: true" in CODE
+    assert "applyAmazonProductImageInsertionBatch: true" in CODE
+    assert "pending mobile-policy review or written approval" in CODE
+
+
+def test_policy_cleanup_removes_only_marked_amazon_images():
+    start = CODE.index("function removeMarkedAmazonProductImageMarkup_(html)")
+    end = CODE.index("function scheduleAmazonImagePolicyCleanupBatch_()", start)
+    body = CODE[start:end]
+    assert 'data-ht-amazon-image=["\']true["\']' in body
+    assert "return figure;" in body
+    assert "return '';" in body
+    assert "function applyAmazonImagePolicyCleanupBatch()" in CODE
+    assert "content: result.html" in CODE
+    assert "title: post.title" in CODE
+    assert "labels: post.labels || []" in CODE
+
+
 if __name__ == "__main__":
     tests = [
         test_worker_is_batched_and_only_scans_live_posts,
@@ -85,6 +109,8 @@ if __name__ == "__main__":
         test_refresh_worker_keeps_amazon_image_link_under_24_hours,
         test_amazon_credential_setup_page_is_preserved_in_source,
         test_product_text_and_image_dimensions_are_not_persisted,
+        test_mobile_policy_pause_disables_refresh_and_future_image_insertion,
+        test_policy_cleanup_removes_only_marked_amazon_images,
     ]
     for test in tests:
         test()

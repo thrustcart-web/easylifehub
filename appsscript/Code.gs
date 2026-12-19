@@ -1707,6 +1707,228 @@ function listBlogPostsByStatus_(status) {
  */
 var AMAZON_IMAGE_MAX_LINK_AGE_SECONDS_ = 23 * 60 * 60;
 var AMAZON_IMAGE_REFRESH_INTERVAL_HOURS_ = 6;
+
+
+/**
+ * Conservative compliance pause for Amazon Product Advertising Content
+ * while mobile-site eligibility is confirmed or written approval is obtained.
+ *
+ * This removes ONLY figures/images inserted by our Amazon image worker
+ * (data-ht-amazon-image="true"). It preserves editorial images, article text,
+ * existing CTA buttons and direct Special Links. Publishing stays paused.
+ */
+var AMAZON_IMAGE_CONTENT_POLICY_PAUSED_PROPERTY_ = 'AMAZON_IMAGE_CONTENT_POLICY_PAUSED';
+var AMAZON_IMAGE_POLICY_CLEANUP_STATE_PROPERTY_ = 'AMAZON_IMAGE_POLICY_CLEANUP_STATE';
+var AMAZON_IMAGE_POLICY_CLEANUP_BATCH_SIZE_ = 8;
+
+function removeMarkedAmazonProductImageMarkup_(html) {
+  var value = String(html || '');
+  var removed = 0;
+
+  value = value.replace(/<figure\b[^>]*>[\s\S]*?<\/figure\s*>/gi, function (figure) {
+    if (!/\bdata-ht-amazon-image=["']true["']/i.test(figure)) return figure;
+    removed++;
+    return '';
+  });
+
+  value = value.replace(/<a\b[^>]*>\s*<img\b(?=[^>]*\bdata-ht-amazon-image=["']true["'])[^>]*>\s*<\/a\s*>/gi, function () {
+    removed++;
+    return '';
+  });
+
+  value = value.replace(/<img\b(?=[^>]*\bdata-ht-amazon-image=["']true["'])[^>]*>/gi, function () {
+    removed++;
+    return '';
+  });
+
+  return { html: value, removed: removed };
+}
+
+function scheduleAmazonImagePolicyCleanupBatch_() {
+  ScriptApp.getProjectTriggers().forEach(function (trigger) {
+    if (trigger.getHandlerFunction() === 'applyAmazonImagePolicyCleanupBatch') {
+      ScriptApp.deleteTrigger(trigger);
+    }
+  });
+  ScriptApp.newTrigger('applyAmazonImagePolicyCleanupBatch')
+    .timeBased()
+    .after(60 * 1000)
+    .create();
+}
+
+/**
+ * Start a one-time, safe removal of marked Amazon product images from LIVE
+ * posts. Keeps the exact CTA/Special Link markup and non-Amazon editorial art.
+ * Also disables and removes the six-hour Amazon image refresh trigger.
+ */
+function pauseAmazonProductImagesForMobilePolicyReview() {
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(10000)) {
+    throw new Error('Amazon image policy pause skipped: another execution is active.');
+  }
+  try {
+    P.setProperty(AMAZON_IMAGE_CONTENT_POLICY_PAUSED_PROPERTY_, 'true');
+    P.setProperty('AMAZON_IMAGE_REFRESH_ENABLED', 'false');
+
+    var pausedHandlers = {
+      refreshAmazonProductImages: true,
+      applyAmazonProductImageInsertionBatch: true
+    };
+    ScriptApp.getProjectTriggers().forEach(function (trigger) {
+      if (pausedHandlers[trigger.getHandlerFunction()]) ScriptApp.deleteTrigger(trigger);
+    });
+
+    var currentRaw = P.getProperty(AMAZON_IMAGE_POLICY_CLEANUP_STATE_PROPERTY_) || '';
+    if (currentRaw) {
+      var current = JSON.parse(currentRaw);
+      if (current.status === 'RUNNING') {
+        Logger.log('Amazon image policy cleanup is already running; its continuation trigger is preserved.');
+        return current;
+      }
+    }
+    ScriptApp.getProjectTriggers().forEach(function (trigger) {
+      if (trigger.getHandlerFunction() === 'applyAmazonImagePolicyCleanupBatch') {
+        ScriptApp.deleteTrigger(trigger);
+      }
+    });
+
+    var posts = listBlogPostsByStatus_('LIVE');
+    var postIds = posts.filter(function (post) {
+      return /\bdata-ht-amazon-image=["']true["']/i.test(String(post.content || ''));
+    }).map(function (post) { return String(post.id); });
+
+    var state = {
+      status: postIds.length ? 'RUNNING' : 'COMPLETE',
+      postIds: postIds,
+      cursor: 0,
+      totalPosts: postIds.length,
+      postsProcessed: 0,
+      postsChanged: 0,
+      markedImagesRemoved: 0,
+      startedAt: new Date().toISOString(),
+      amazonImageContentPaused: true,
+      publishingEnabled: String(P.getProperty('AUTOMATION_ENABLED')) === 'true',
+      contentWritesPaused: String(P.getProperty('CONTENT_WRITES_PAUSED')) === 'true'
+    };
+    if (!postIds.length) state.completedAt = new Date().toISOString();
+    P.setProperty(AMAZON_IMAGE_POLICY_CLEANUP_STATE_PROPERTY_, JSON.stringify(state));
+
+    Logger.log('AMAZON PRODUCT ADVERTISING IMAGE CONTENT PAUSED');
+    Logger.log('Six-hour refresh trigger removed; future insertion is blocked.');
+    Logger.log('Eligible LIVE posts with marked Amazon images: ' + postIds.length);
+    Logger.log('Publishing remains disabled: AUTOMATION_ENABLED=' + String(P.getProperty('AUTOMATION_ENABLED')));
+    Logger.log('General content pause remains: CONTENT_WRITES_PAUSED=' + String(P.getProperty('CONTENT_WRITES_PAUSED')));
+
+    if (!postIds.length) {
+      Logger.log('No marked Amazon images found. No Blogger posts changed.');
+      return state;
+    }
+
+    scheduleAmazonImagePolicyCleanupBatch_();
+    Logger.log('First cleanup batch is scheduled to start in about one minute.');
+    return state;
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+/** Remove marked Amazon image figures in bounded batches; preserve all other HTML. */
+function applyAmazonImagePolicyCleanupBatch() {
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(10000)) {
+    throw new Error('Amazon image policy cleanup batch skipped: another execution is active.');
+  }
+  var state = null;
+  try {
+    var raw = P.getProperty(AMAZON_IMAGE_POLICY_CLEANUP_STATE_PROPERTY_) || '';
+    if (!raw) throw new Error('No Amazon image policy cleanup job exists.');
+    state = JSON.parse(raw);
+    if (state.status !== 'RUNNING') return state;
+
+    var start = Number(state.cursor || 0);
+    var end = Math.min(start + AMAZON_IMAGE_POLICY_CLEANUP_BATCH_SIZE_, state.postIds.length);
+    var changed = 0;
+    var removed = 0;
+    var processed = 0;
+
+    for (var i = start; i < end; i++) {
+      var postId = String(state.postIds[i]);
+      var post = bloggerCall_('GET', '/blogs/' + cfg('BLOG_ID') + '/posts/' + postId);
+      var original = String(post.content || '');
+      var result = removeMarkedAmazonProductImageMarkup_(original);
+      processed++;
+
+      if (result.removed > 0 && result.html !== original) {
+        bloggerCall_('PUT', '/blogs/' + cfg('BLOG_ID') + '/posts/' + post.id, {
+          title: post.title,
+          content: result.html,
+          labels: post.labels || []
+        });
+        changed++;
+        removed += result.removed;
+        Logger.log('Removed marked Amazon product image markup: ' + post.id + ' | images=' + result.removed);
+      }
+    }
+
+    state.cursor = end;
+    state.postsProcessed = Number(state.postsProcessed || 0) + processed;
+    state.postsChanged = Number(state.postsChanged || 0) + changed;
+    state.markedImagesRemoved = Number(state.markedImagesRemoved || 0) + removed;
+    state.lastBatchAt = new Date().toISOString();
+
+    if (state.cursor >= state.totalPosts) {
+      state.status = 'COMPLETE';
+      state.completedAt = new Date().toISOString();
+      delete state.postIds;
+      ScriptApp.getProjectTriggers().forEach(function (trigger) {
+        if (trigger.getHandlerFunction() === 'applyAmazonImagePolicyCleanupBatch') {
+          ScriptApp.deleteTrigger(trigger);
+        }
+      });
+      Logger.log('AMAZON IMAGE POLICY CLEANUP COMPLETE');
+    } else {
+      scheduleAmazonImagePolicyCleanupBatch_();
+      Logger.log('Amazon image policy cleanup progress: ' + state.cursor + '/' + state.totalPosts);
+    }
+
+    P.setProperty(AMAZON_IMAGE_POLICY_CLEANUP_STATE_PROPERTY_, JSON.stringify(state));
+    Logger.log('Posts changed in batch: ' + changed);
+    Logger.log('Marked Amazon image figures removed in batch: ' + removed);
+    Logger.log('Amazon image content remains paused: true');
+    Logger.log('Publishing remains disabled: AUTOMATION_ENABLED=' + String(P.getProperty('AUTOMATION_ENABLED')));
+    Logger.log('General content pause remains: CONTENT_WRITES_PAUSED=' + String(P.getProperty('CONTENT_WRITES_PAUSED')));
+    return state;
+
+  } catch (err) {
+    if (state) {
+      state.status = 'ERROR';
+      state.lastError = String(err && err.message || err).slice(0, 700);
+      state.failedAt = new Date().toISOString();
+      P.setProperty(AMAZON_IMAGE_POLICY_CLEANUP_STATE_PROPERTY_, JSON.stringify(state));
+    }
+    ScriptApp.getProjectTriggers().forEach(function (trigger) {
+      if (trigger.getHandlerFunction() === 'applyAmazonImagePolicyCleanupBatch') {
+        ScriptApp.deleteTrigger(trigger);
+      }
+    });
+    throw err;
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function getAmazonImagePolicyCleanupStatus() {
+  var raw = P.getProperty(AMAZON_IMAGE_POLICY_CLEANUP_STATE_PROPERTY_) || '';
+  if (!raw) {
+    Logger.log('No Amazon image policy cleanup job has been started.');
+    return { status: 'NOT_STARTED' };
+  }
+  var state = JSON.parse(raw);
+  delete state.postIds;
+  Logger.log('AMAZON IMAGE POLICY CLEANUP STATUS: ' + JSON.stringify(state));
+  return state;
+}
+
 var AMAZON_CREATORS_BATCH_SIZE_ = 10;
 
 function amazonCreatorsToken_() {
@@ -1862,6 +2084,10 @@ function hideExpiredAmazonImageTag_(tag) {
  * hard-paused; it does not publish or enhance articles.
  */
 function refreshAmazonProductImages() {
+  if (String(P.getProperty(AMAZON_IMAGE_CONTENT_POLICY_PAUSED_PROPERTY_) || '').toLowerCase() === 'true') {
+    Logger.log('Amazon Product Advertising images are paused for mobile-policy review. No API calls or Blogger changes.');
+    return { enabled: false, policy_paused: true, posts_changed: 0 };
+  }
   if (String(P.getProperty('AMAZON_IMAGE_REFRESH_ENABLED') || '').toLowerCase() !== 'true') {
     Logger.log('Amazon image refresh is disabled. No Blogger posts changed.');
     return { enabled: false, posts_changed: 0 };
@@ -2078,6 +2304,9 @@ function scheduleAmazonProductImageInsertionBatch_() {
  * hotr0e-20 /dp/ links are eligible. The existing content pause remains intact.
  */
 function startAmazonProductImageInsertion() {
+  if (String(P.getProperty(AMAZON_IMAGE_CONTENT_POLICY_PAUSED_PROPERTY_) || '').toLowerCase() === 'true') {
+    throw new Error('Amazon Product Advertising images are paused pending mobile-policy review or written approval.');
+  }
   if (String(P.getProperty('AMAZON_IMAGE_REFRESH_ENABLED') || '').toLowerCase() !== 'true') {
     throw new Error('Amazon image refresh is not enabled. Install the six-hour refresh trigger first.');
   }
@@ -2274,6 +2503,9 @@ function getAmazonProductImageInsertionStatus() {
 
 /** Install a six-hour image-link refresh trigger without re-enabling publishing. */
 function installAmazonProductImageRefreshTrigger() {
+  if (String(P.getProperty(AMAZON_IMAGE_CONTENT_POLICY_PAUSED_PROPERTY_) || '').toLowerCase() === 'true') {
+    throw new Error('Amazon Product Advertising images remain paused pending mobile-policy review or written approval.');
+  }
   var clientId = String(P.getProperty('AMAZON_CREATORS_CLIENT_ID') || '').trim();
   var clientSecret = String(P.getProperty('AMAZON_CREATORS_CLIENT_SECRET') || '').trim();
   if (!clientId || !clientSecret) {
