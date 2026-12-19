@@ -59,6 +59,23 @@ def test_amazon_credential_setup_page_is_preserved_in_source():
     assert "Values were not logged" in CODE
 
 
+
+def test_product_text_and_image_dimensions_are_not_persisted():
+    start = CODE.index("function amazonProductImageFigure_")
+    end = CODE.index("function insertAmazonProductImageBeforeLink_", start)
+    figure = CODE[start:end]
+    assert "image.title" not in figure
+    assert "Amazon product image for ASIN " in figure
+    assert "width=\"" not in figure
+    assert "height=\"" not in figure
+
+    refresh_start = CODE.index("function refreshAmazonImageTag_")
+    refresh_end = CODE.index("function hideExpiredAmazonImageTag_", refresh_start)
+    refresh = CODE[refresh_start:refresh_end]
+    assert "image.title" not in refresh
+    assert "data-ht-amazon-image-fetched-at" in refresh
+
+
 if __name__ == "__main__":
     tests = [
         test_worker_is_batched_and_only_scans_live_posts,
@@ -67,6 +84,7 @@ if __name__ == "__main__":
         test_worker_does_not_resume_publishing_or_rewrite_article_text,
         test_refresh_worker_keeps_amazon_image_link_under_24_hours,
         test_amazon_credential_setup_page_is_preserved_in_source,
+        test_product_text_and_image_dimensions_are_not_persisted,
     ]
     for test in tests:
         test()

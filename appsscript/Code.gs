@@ -1831,16 +1831,23 @@ function amazonImageFetchTime_(tag) {
   return match ? Number(match[1]) : 0;
 }
 
+function amazonImageRemoveHtmlAttr_(tag, name) {
+  var pattern = '\\s+' + name + '\\s*=\\s*(?:"[^"]*"|\\x27[^\\x27]*\\x27|[^\\s>]+)';
+  return String(tag || '').replace(new RegExp(pattern, 'ig'), '');
+}
+
 function refreshAmazonImageTag_(tag, image, fetchedAt) {
   var updated = amazonImageSetHtmlAttr_(tag, 'src', image.url);
   updated = amazonImageSetHtmlAttr_(updated, 'data-ht-amazon-image-fetched-at', fetchedAt);
   updated = amazonImageSetHtmlAttr_(updated, 'data-ht-amazon-image-expired', 'false');
+  var asinMatch = /data-amazon-image-asin=["']([A-Z0-9]{10})["']/i.exec(updated);
+  updated = amazonImageSetHtmlAttr_(updated, 'alt', 'Amazon product image for ASIN ' + String(asinMatch ? asinMatch[1] : ''));
   updated = amazonImageSetHtmlAttr_(updated, 'style', 'display:block;max-width:100%;height:auto;');
-  if (image.width) updated = amazonImageSetHtmlAttr_(updated, 'width', image.width);
-  if (image.height) updated = amazonImageSetHtmlAttr_(updated, 'height', image.height);
+  // Do not persist Creators API product titles or image dimensions in Blogger HTML.
+  updated = amazonImageRemoveHtmlAttr_(updated, 'width');
+  updated = amazonImageRemoveHtmlAttr_(updated, 'height');
   return updated;
 }
-
 function hideExpiredAmazonImageTag_(tag) {
   var updated = tag.replace(/\s+src\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/i, '');
   updated = amazonImageSetHtmlAttr_(updated, 'data-ht-amazon-image-expired', 'true');
@@ -2004,28 +2011,23 @@ function amazonImageEscapeAttribute_(value) {
 }
 
 function amazonProductImageFigure_(asin, href, image, fetchedAt) {
-  if (!image || !/^https:\/\//i.test(String(image.url || ''))) return '';
+  if (!image || String(image.url || '').indexOf('https://') !== 0) return '';
   var safeAsin = String(asin || '').toUpperCase();
   if (!/^[A-Z0-9]{10}$/.test(safeAsin)) return '';
-  var title = String(image.title || ('Amazon product ' + safeAsin));
-  var safeTitle = amazonImageEscapeAttribute_(title);
   var safeHref = amazonImageEscapeAttribute_(href);
   var safeUrl = amazonImageEscapeAttribute_(image.url);
-  var width = Number(image.width || 0);
-  var height = Number(image.height || 0);
-  var dimensions = (width > 0 ? ' width="' + width + '"' : '') +
-    (height > 0 ? ' height="' + height + '"' : '');
+  // Do not persist the Product Advertising Content title or image dimensions.
+  var safeAlt = 'Amazon product image for ASIN ' + safeAsin;
   return '<figure class="ht-amazon-product-image" style="margin:18px auto;text-align:center;">' +
     '<a href="' + safeHref + '" target="_blank" rel="nofollow sponsored noopener" ' +
-    'aria-label="View ' + safeTitle + ' on Amazon">' +
+    'aria-label="View the linked product on Amazon">' +
     '<img data-ht-amazon-image="true" data-amazon-image-asin="' + safeAsin + '"' +
     ' data-ht-amazon-image-fetched-at="' + Number(fetchedAt) + '"' +
     ' data-ht-amazon-image-expired="false" src="' + safeUrl + '"' +
-    ' alt="' + safeTitle + '" loading="lazy" decoding="async"' + dimensions +
+    ' alt="' + safeAlt + '" loading="lazy" decoding="async"' +
     ' style="display:block;max-width:100%;max-height:360px;width:auto;height:auto;margin:0 auto;">' +
-    '</a></figure>\n';
+    '</a></figure>' + '\n';
 }
-
 function insertAmazonProductImageBeforeLink_(html, asin, href, image, fetchedAt) {
   var source = String(html || '');
   if (amazonImageMarkedProducts_(source)[asin]) return source;
