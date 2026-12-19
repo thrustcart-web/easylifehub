@@ -86,3 +86,16 @@ The Amazon-marked image cleanup is confirmed complete by the Apps Script executi
 - Correct Search Console and Analytics property coverage.
 - Reversible URL consolidation supported by query and backlink evidence.
 - An understandable automation and asset-transfer register for a future buyer.
+
+
+## Complete structured inventory ledger (added 2026-12-19)
+
+The 104-post LIVE export has now been parsed into three searchable JSON ledger parts (35 + 35 + 34 records), plus an index:
+- `reports/audits/honest-trove-live-content-ledger-index-2026-12-19.md`
+- `reports/audits/honest-trove-live-content-ledger-part-1-2026-12-19.json`
+- `reports/audits/honest-trove-live-content-ledger-part-2-2026-12-19.json`
+- `reports/audits/honest-trove-live-content-ledger-part-3-2026-12-19.json`
+
+Recomputed from this ledger: 58/104 posts carry recognized direct ASINs; 46 do not; 102 lack external editorial URLs; 24 fall below 650 extracted words under this ledger's tokenizer; all 104 have an extracted image element and alt text. The earlier baseline's 28 under-650 figure used a different extraction method; the index records this discrepancy transparently. Word count is not a quality target.
+
+The ledger confirms one repeated ASIN across multiple posts: `B0G4Q5285V` appears on both ALASTIN HA IMMERSE URLs. This is a review candidate, not an automatic merge decision.
