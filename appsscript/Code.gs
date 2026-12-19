@@ -1772,8 +1772,7 @@ function pauseAmazonProductImagesForMobilePolicyReview() {
 
     var pausedHandlers = {
       refreshAmazonProductImages: true,
-      applyAmazonProductImageInsertionBatch: true,
-      applyAmazonImagePolicyCleanupBatch: true
+      applyAmazonProductImageInsertionBatch: true
     };
     ScriptApp.getProjectTriggers().forEach(function (trigger) {
       if (pausedHandlers[trigger.getHandlerFunction()]) ScriptApp.deleteTrigger(trigger);
@@ -1783,9 +1782,15 @@ function pauseAmazonProductImagesForMobilePolicyReview() {
     if (currentRaw) {
       var current = JSON.parse(currentRaw);
       if (current.status === 'RUNNING') {
-        throw new Error('Amazon image policy cleanup is already running. Use getAmazonImagePolicyCleanupStatus().');
+        Logger.log('Amazon image policy cleanup is already running; its continuation trigger is preserved.');
+        return current;
       }
     }
+    ScriptApp.getProjectTriggers().forEach(function (trigger) {
+      if (trigger.getHandlerFunction() === 'applyAmazonImagePolicyCleanupBatch') {
+        ScriptApp.deleteTrigger(trigger);
+      }
+    });
 
     var posts = listBlogPostsByStatus_('LIVE');
     var postIds = posts.filter(function (post) {
