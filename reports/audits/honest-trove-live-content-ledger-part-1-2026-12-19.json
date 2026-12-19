@@ -392,9 +392,11 @@
         {
           "src": "https://images.pexels.com/photos/17867600/pexels-photo-17867600/free-photo-of-shoes-on-windowsill.jpeg?auto=compress&dpr=1&h=750&w=1260",
           "alt": "White sneakers drying on a windowsill, an illustrative image of footwear drying and not a photograph of the VEVOR shoe dryer",
-          "rights": "",
-          "license": "",
-          "stockcake_id": ""
+          "rights": "Pexels License",
+          "license": "Pexels License — free commercial use; attribution not required",
+          "stockcake_id": "",
+          "rights_source": "https://www.pexels.com/license/",
+          "source_page": "https://www.pexels.com/photo/shoes-on-windowsill-17867600/"
         }
       ],
       "amazon_asins": [],
