@@ -1820,7 +1820,8 @@ function pauseAmazonProductImagesForMobilePolicyReview() {
     }
 
     scheduleAmazonImagePolicyCleanupBatch_();
-    return applyAmazonImagePolicyCleanupBatch();
+    Logger.log('First cleanup batch is scheduled to start in about one minute.');
+    return state;
   } finally {
     lock.releaseLock();
   }
