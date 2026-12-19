@@ -1949,6 +1949,328 @@ function refreshAmazonProductImages() {
   }
 }
 
+
+
+/**
+ * One-time, image-only backfill for existing LIVE posts.
+ *
+ * It derives ASINs only from the site's own direct, tagged Amazon /dp/ links,
+ * retrieves the matching primary image from Creators API, and inserts a
+ * clickable image using the same exact Special Link. It does not create or
+ * replace product links, publish posts, or alter article text.
+ *
+ * Work is chunked into small one-minute batches to stay below Apps Script
+ * execution limits. The existing six-hour refresh worker then refreshes the
+ * marked image URLs before Amazon's 24-hour link limit.
+ */
+var AMAZON_IMAGE_INSERTION_BATCH_SIZE_ = 8;
+var AMAZON_IMAGE_INSERTION_STATE_PROPERTY_ = 'AMAZON_IMAGE_INSERTION_STATE';
+
+function amazonImageLinkedProducts_(html) {
+  var found = {};
+  var anchors = String(html || '').match(/<a\b[^>]*>/gi) || [];
+  anchors.forEach(function (anchor) {
+    var match = /\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(anchor);
+    if (!match) return;
+    var href = String(match[1] || match[2] || match[3] || '')
+      .replace(/&amp;/gi, '&')
+      .replace(/&#0*38;/gi, '&')
+      .trim();
+    var product = href.match(/^https?:\/\/(?:www\.)?amazon\.com\/dp\/([A-Z0-9]{10})(?:[/?#]|$)/i);
+    if (!product || !/[?&]tag=hotr0e-20(?:[&#]|$)/i.test(href)) return;
+    var asin = product[1].toUpperCase();
+    if (!found[asin]) found[asin] = href;
+  });
+  return found;
+}
+
+function amazonImageMarkedProducts_(html) {
+  var found = {};
+  var tags = String(html || '').match(/<img\b[^>]*>/gi) || [];
+  tags.forEach(function (tag) {
+    if (!/\bdata-ht-amazon-image=["']true["']/i.test(tag)) return;
+    var match = /\bdata-amazon-image-asin=["']([A-Z0-9]{10})["']/i.exec(tag);
+    if (match) found[match[1].toUpperCase()] = true;
+  });
+  return found;
+}
+
+function amazonImageEscapeAttribute_(value) {
+  return String(value == null ? '' : value)
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+function amazonProductImageFigure_(asin, href, image, fetchedAt) {
+  if (!image || !/^https:\/\//i.test(String(image.url || ''))) return '';
+  var safeAsin = String(asin || '').toUpperCase();
+  if (!/^[A-Z0-9]{10}$/.test(safeAsin)) return '';
+  var title = String(image.title || ('Amazon product ' + safeAsin));
+  var safeTitle = amazonImageEscapeAttribute_(title);
+  var safeHref = amazonImageEscapeAttribute_(href);
+  var safeUrl = amazonImageEscapeAttribute_(image.url);
+  var width = Number(image.width || 0);
+  var height = Number(image.height || 0);
+  var dimensions = (width > 0 ? ' width="' + width + '"' : '') +
+    (height > 0 ? ' height="' + height + '"' : '');
+  return '<figure class="ht-amazon-product-image" style="margin:18px auto;text-align:center;">' +
+    '<a href="' + safeHref + '" target="_blank" rel="nofollow sponsored noopener" ' +
+    'aria-label="View ' + safeTitle + ' on Amazon">' +
+    '<img data-ht-amazon-image="true" data-amazon-image-asin="' + safeAsin + '"' +
+    ' data-ht-amazon-image-fetched-at="' + Number(fetchedAt) + '"' +
+    ' data-ht-amazon-image-expired="false" src="' + safeUrl + '"' +
+    ' alt="' + safeTitle + '" loading="lazy" decoding="async"' + dimensions +
+    ' style="display:block;max-width:100%;max-height:360px;width:auto;height:auto;margin:0 auto;">' +
+    '</a></figure>\n';
+}
+
+function insertAmazonProductImageBeforeLink_(html, asin, href, image, fetchedAt) {
+  var source = String(html || '');
+  if (amazonImageMarkedProducts_(source)[asin]) return source;
+  var markup = amazonProductImageFigure_(asin, href, image, fetchedAt);
+  if (!markup) return source;
+
+  var output = '';
+  var cursor = 0;
+  var inserted = false;
+  var re = /<a\b[^>]*>/gi;
+  var match;
+  while ((match = re.exec(source)) !== null) {
+    output += source.slice(cursor, match.index);
+    var tag = match[0];
+    if (!inserted) {
+      var hrefMatch = /\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(tag);
+      var currentHref = String(hrefMatch && (hrefMatch[1] || hrefMatch[2] || hrefMatch[3]) || '')
+        .replace(/&amp;/gi, '&')
+        .replace(/&#0*38;/gi, '&');
+      var currentProduct = currentHref.match(/^https?:\/\/(?:www\.)?amazon\.com\/dp\/([A-Z0-9]{10})(?:[/?#]|$)/i);
+      if (currentProduct && currentProduct[1].toUpperCase() === asin &&
+          /[?&]tag=hotr0e-20(?:[&#]|$)/i.test(currentHref)) {
+        output += markup;
+        inserted = true;
+      }
+    }
+    output += tag;
+    cursor = re.lastIndex;
+  }
+  output += source.slice(cursor);
+  return inserted ? output : source;
+}
+
+function scheduleAmazonProductImageInsertionBatch_() {
+  ScriptApp.getProjectTriggers().forEach(function (trigger) {
+    if (trigger.getHandlerFunction() === 'applyAmazonProductImageInsertionBatch') {
+      ScriptApp.deleteTrigger(trigger);
+    }
+  });
+  ScriptApp.newTrigger('applyAmazonProductImageInsertionBatch')
+    .timeBased()
+    .after(60 * 1000)
+    .create();
+}
+
+/**
+ * Start the one-time image insertion job. Only LIVE posts with direct
+ * hotr0e-20 /dp/ links are eligible. The existing content pause remains intact.
+ */
+function startAmazonProductImageInsertion() {
+  if (String(P.getProperty('AMAZON_IMAGE_REFRESH_ENABLED') || '').toLowerCase() !== 'true') {
+    throw new Error('Amazon image refresh is not enabled. Install the six-hour refresh trigger first.');
+  }
+  var existingRaw = P.getProperty(AMAZON_IMAGE_INSERTION_STATE_PROPERTY_) || '';
+  if (existingRaw) {
+    var existing = JSON.parse(existingRaw);
+    if (existing.status === 'RUNNING') {
+      throw new Error('Amazon product image insertion is already running. Use getAmazonProductImageInsertionStatus().');
+    }
+    if (existing.status === 'ERROR') {
+      throw new Error('A previous insertion job stopped with an error. Inspect status, then use resumeAmazonProductImageInsertion().');
+    }
+  }
+
+  amazonCreatorsToken_();
+  var posts = listBlogPostsByStatus_('LIVE');
+  var postIds = [];
+  posts.forEach(function (post) {
+    var html = String(post.content || '');
+    var linked = amazonImageLinkedProducts_(html);
+    var marked = amazonImageMarkedProducts_(html);
+    var needsImage = Object.keys(linked).some(function (asin) { return !marked[asin]; });
+    if (needsImage && post.id) postIds.push(String(post.id));
+  });
+
+  var state = {
+    status: postIds.length ? 'RUNNING' : 'COMPLETE',
+    postIds: postIds,
+    cursor: 0,
+    totalPosts: postIds.length,
+    postsProcessed: 0,
+    postsChanged: 0,
+    imagesAdded: 0,
+    productsWithoutImage: 0,
+    startedAt: new Date().toISOString(),
+    contentWritesPaused: String(P.getProperty('CONTENT_WRITES_PAUSED')) === 'true',
+    publishingEnabled: String(P.getProperty('AUTOMATION_ENABLED')) === 'true'
+  };
+  if (!postIds.length) state.completedAt = new Date().toISOString();
+  P.setProperty(AMAZON_IMAGE_INSERTION_STATE_PROPERTY_, JSON.stringify(state));
+
+  Logger.log('AMAZON IMAGE INSERTION STARTED');
+  Logger.log('Eligible LIVE posts: ' + postIds.length);
+  Logger.log('Publishing remains ' + (state.publishingEnabled ? 'enabled' : 'disabled') +
+    '; CONTENT_WRITES_PAUSED=' + String(state.contentWritesPaused));
+
+  if (!postIds.length) {
+    Logger.log('No eligible unmarked Amazon product links found. No Blogger posts changed.');
+    return state;
+  }
+
+  scheduleAmazonProductImageInsertionBatch_();
+  return applyAmazonProductImageInsertionBatch();
+}
+
+/** Process one bounded batch; a one-minute trigger continues until complete. */
+function applyAmazonProductImageInsertionBatch() {
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(10000)) throw new Error('Amazon image insertion batch skipped: another execution is active.');
+  var state = null;
+  try {
+    var raw = P.getProperty(AMAZON_IMAGE_INSERTION_STATE_PROPERTY_) || '';
+    if (!raw) throw new Error('No Amazon image insertion job exists. Run startAmazonProductImageInsertion() first.');
+    state = JSON.parse(raw);
+    if (state.status !== 'RUNNING') {
+      Logger.log('Amazon image insertion is not running. Status=' + state.status);
+      return state;
+    }
+
+    var start = Number(state.cursor || 0);
+    var end = Math.min(start + AMAZON_IMAGE_INSERTION_BATCH_SIZE_, state.postIds.length);
+    var rows = [];
+    var requestedAsins = {};
+    for (var i = start; i < end; i++) {
+      var postId = String(state.postIds[i]);
+      var post = bloggerCall_('GET', '/blogs/' + cfg('BLOG_ID') + '/posts/' + postId);
+      var html = String(post.content || '');
+      var linked = amazonImageLinkedProducts_(html);
+      var marked = amazonImageMarkedProducts_(html);
+      var missing = Object.keys(linked).filter(function (asin) { return !marked[asin]; });
+      missing.forEach(function (asin) { requestedAsins[asin] = true; });
+      rows.push({post:post, html:html, linked:linked, missing:missing});
+    }
+
+    var asins = Object.keys(requestedAsins);
+    var images = asins.length ? amazonCreatorsPrimaryImages_(asins) : {};
+    var fetchedAt = Math.floor(Date.now() / 1000);
+    var changedThisBatch = 0;
+    var imagesThisBatch = 0;
+    var noImageThisBatch = 0;
+
+    rows.forEach(function (row) {
+      var updated = row.html;
+      row.missing.forEach(function (asin) {
+        var image = images[asin];
+        if (!image || !image.url) {
+          noImageThisBatch++;
+          return;
+        }
+        var next = insertAmazonProductImageBeforeLink_(
+          updated, asin, row.linked[asin], image, fetchedAt
+        );
+        if (next !== updated) {
+          updated = next;
+          imagesThisBatch++;
+        }
+      });
+
+      if (updated !== row.html) {
+        bloggerCall_('PUT', '/blogs/' + cfg('BLOG_ID') + '/posts/' + row.post.id, {
+          title: row.post.title,
+          content: updated,
+          labels: row.post.labels || []
+        });
+        changedThisBatch++;
+        Logger.log('Amazon product image inserted: ' + row.post.id + ' | ' + row.post.title);
+      }
+    });
+
+    state.cursor = end;
+    state.postsProcessed = Number(state.postsProcessed || 0) + rows.length;
+    state.postsChanged = Number(state.postsChanged || 0) + changedThisBatch;
+    state.imagesAdded = Number(state.imagesAdded || 0) + imagesThisBatch;
+    state.productsWithoutImage = Number(state.productsWithoutImage || 0) + noImageThisBatch;
+    state.lastBatchAt = new Date().toISOString();
+
+    if (state.cursor >= state.totalPosts) {
+      state.status = 'COMPLETE';
+      state.completedAt = new Date().toISOString();
+      delete state.postIds;
+      scheduleAmazonProductImageInsertionBatch_();
+      ScriptApp.getProjectTriggers().forEach(function (trigger) {
+        if (trigger.getHandlerFunction() === 'applyAmazonProductImageInsertionBatch') {
+          ScriptApp.deleteTrigger(trigger);
+        }
+      });
+      Logger.log('AMAZON IMAGE INSERTION COMPLETE');
+    } else {
+      scheduleAmazonProductImageInsertionBatch_();
+      Logger.log('Amazon image insertion progress: ' + state.cursor + '/' + state.totalPosts);
+    }
+
+    P.setProperty(AMAZON_IMAGE_INSERTION_STATE_PROPERTY_, JSON.stringify(state));
+    Logger.log('Posts changed this batch: ' + changedThisBatch);
+    Logger.log('Images added this batch: ' + imagesThisBatch);
+    Logger.log('Products without returned image this batch: ' + noImageThisBatch);
+    Logger.log('Publishing remains paused: AUTOMATION_ENABLED=' + String(P.getProperty('AUTOMATION_ENABLED')));
+    Logger.log('Content writes pause remains: CONTENT_WRITES_PAUSED=' + String(P.getProperty('CONTENT_WRITES_PAUSED')));
+    return state;
+
+  } catch (err) {
+    if (state) {
+      state.status = 'ERROR';
+      state.lastError = String(err && err.message || err).slice(0, 700);
+      state.failedAt = new Date().toISOString();
+      P.setProperty(AMAZON_IMAGE_INSERTION_STATE_PROPERTY_, JSON.stringify(state));
+    }
+    ScriptApp.getProjectTriggers().forEach(function (trigger) {
+      if (trigger.getHandlerFunction() === 'applyAmazonProductImageInsertionBatch') {
+        ScriptApp.deleteTrigger(trigger);
+      }
+    });
+    throw err;
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function resumeAmazonProductImageInsertion() {
+  var raw = P.getProperty(AMAZON_IMAGE_INSERTION_STATE_PROPERTY_) || '';
+  if (!raw) throw new Error('No saved Amazon image insertion job exists.');
+  var state = JSON.parse(raw);
+  if (state.status !== 'ERROR') {
+    throw new Error('Only a job in ERROR status can be resumed. Current status=' + state.status);
+  }
+  state.status = 'RUNNING';
+  delete state.lastError;
+  delete state.failedAt;
+  P.setProperty(AMAZON_IMAGE_INSERTION_STATE_PROPERTY_, JSON.stringify(state));
+  scheduleAmazonProductImageInsertionBatch_();
+  return applyAmazonProductImageInsertionBatch();
+}
+
+function getAmazonProductImageInsertionStatus() {
+  var raw = P.getProperty(AMAZON_IMAGE_INSERTION_STATE_PROPERTY_) || '';
+  if (!raw) {
+    Logger.log('No Amazon product image insertion job has been started.');
+    return {status:'NOT_STARTED'};
+  }
+  var state = JSON.parse(raw);
+  delete state.postIds;
+  Logger.log('AMAZON PRODUCT IMAGE INSERTION STATUS: ' + JSON.stringify(state));
+  return state;
+}
+
 /** Install a six-hour image-link refresh trigger without re-enabling publishing. */
 function installAmazonProductImageRefreshTrigger() {
   var clientId = String(P.getProperty('AMAZON_CREATORS_CLIENT_ID') || '').trim();
