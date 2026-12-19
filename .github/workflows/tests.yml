@@ -25,6 +25,7 @@ jobs:
         run: |
           python3 tests/test_pipeline.py
           python3 tests/test_creators_api.py
+          python3 tests/test_amazon_image_insertion_worker.py
           python3 tests/test_backfill_product_links.py
           python3 tests/test_serper_discovery.py
           python3 tests/test_serpapi_key_failover.py
