@@ -99,3 +99,22 @@ The 104-post LIVE export has now been parsed into three searchable JSON ledger p
 Recomputed from this ledger: 58/104 posts carry recognized direct ASINs; 46 do not; 102 lack external editorial URLs; 24 fall below 650 extracted words under this ledger's tokenizer; all 104 have an extracted image element and alt text. The earlier baseline's 28 under-650 figure used a different extraction method; the index records this discrepancy transparently. Word count is not a quality target.
 
 The ledger confirms one repeated ASIN across multiple posts: `B0G4Q5285V` appears on both ALASTIN HA IMMERSE URLs. This is a review candidate, not an automatic merge decision.
+
+
+## Complete 104-post ledger and image licensing review — corrected
+
+All 104 LIVE posts are now indexed into a structured ledger (35 + 35 + 34 records). The extraction was corrected to read rights/license attributes from the enclosing `figure` element rather than the nested `img`.
+
+- Ledger index: `reports/audits/honest-trove-live-content-ledger-index-2026-12-19.md`
+- 3 JSON parts are in the same `reports/audits/` directory.
+- Total extracted images: 105.
+- 104 StockCake hero images carry `StockCake CC0` / `CC0-1.0` markers in the exported figure markup.
+- One VEVOR contextual footwear image is hosted on Pexels; its exact photo page and the current Pexels commercial-use/no-attribution license are recorded in ledger part 1.
+- This records source/license statements; it does not resolve editorial relevance. Several CC0 images remain clearly mismatched and still need replacement.
+
+Current public license statements reviewed:
+- StockCake license: https://stockcake.com/info/license
+- Pexels license: https://www.pexels.com/license/
+- Exact Pexels photo: https://www.pexels.com/photo/shoes-on-windowsill-17867600/
+
+The only repeated direct ASIN across different articles in the structured ledger is `B0G4Q5285V`, used by both ALASTIN HA IMMERSE pages. This remains a candidate for a content/query/backlink comparison, not an automatic merge.
