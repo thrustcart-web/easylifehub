@@ -96,3 +96,42 @@ Before using analytics to decide the content plan:
 - Google, Search spam policies including scaled content abuse: https://developers.google.com/search/docs/essentials/spam-policies
 - Google, AI search optimization guidance: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
 - Amazon Associates policies and IP License (updated 2026-04-14): https://affiliate-program.amazon.com/help/operating/policies
+
+
+## 2026-12-19 follow-up — Amazon image policy cleanup completed
+
+The conservative cleanup was executed in Apps Script after deployment of the policy-cleanup worker. Final execution status reported:
+
+- `status=COMPLETE`
+- `cursor=58`, `totalPosts=58`
+- `postsProcessed=58`, `postsChanged=58`
+- `markedImagesRemoved=78`
+- `amazonImageContentPaused=true`
+- `publishingEnabled=false`
+- `contentWritesPaused=true`
+
+This confirms the marked Amazon Product Advertising images were removed from the 58 posts processed by the cleanup worker. It does **not** establish that every non-marked editorial image is suitable, and it does not independently verify Amazon's written approval/exception position. The Amazon image refresh/insertion system remains paused. The remaining editorial-image audit is a separate workstream.
+
+## Editorial-image sample findings (from the 2026-12-18 LIVE export)
+
+The sampled hero-image audit found clearly mismatched subjects in multiple posts, including:
+
+- Baratza Encore ESP — fantasy woodland enchantress.
+- Dr. Dennis Gross SpectraLite LED device — traffic light.
+- Murad Retinal Resculpt Neck & Decollete serum — cervical spine illustration.
+- VEVOR shoe dryer — classic-car blueprint.
+- DERMAFLASH DERMAPORE+ — anatomical ear close-up.
+- Ninja Creami NC301 — cartoon ninja character.
+- LEVOIT Core 300-P air purifier — Sistine Chapel ceiling.
+- Resistance-band guides — cross-country runners rather than resistance bands.
+- Anker 737 power bank guide — airplane interior.
+- TV input-lag guide — illuminated computer keyboard rather than a TV/gaming display.
+
+These are confirmed examples, not a final count of all image mismatches. Do not replace a mismatched hero with an image that falsely appears to be the real product. Use relevant contextual editorial imagery or properly licensed, verified product imagery after policy review.
+
+## Immediate execution guardrails
+
+- No new Blogger post edits, redirects, merges, unpublishing, or mass image swaps are authorized by this static audit alone.
+- Preserve all existing article URLs while reviewing overlap. Use live Search Console performance, backlinks and internal-link value before merging or redirecting.
+- Keep publishing and content writes paused until the content/link/image gates are passed.
+- A product page missing a recognized ASIN in the export is an audit lead, not proof that no valid product link exists. Never generate an ASIN to fill the gap.
