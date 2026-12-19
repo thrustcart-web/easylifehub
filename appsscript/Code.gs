@@ -3772,7 +3772,7 @@ function installDigestTrigger() {
  * Credentials are validated before they are retained and are never logged.
  */
 function amazonCredentialsSetupPage_() {
-  var html = \`<!doctype html>
+  var html = `<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -3829,7 +3829,7 @@ function saveCredentials(){
 }
 </script>
 </body>
-</html>\`;
+</html>`;
   return HtmlService.createHtmlOutput(html).setTitle('Honest Trove Amazon API Setup');
 }
 
