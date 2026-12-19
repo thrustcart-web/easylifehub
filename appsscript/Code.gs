@@ -2206,7 +2206,6 @@ function applyAmazonProductImageInsertionBatch() {
       state.status = 'COMPLETE';
       state.completedAt = new Date().toISOString();
       delete state.postIds;
-      scheduleAmazonProductImageInsertionBatch_();
       ScriptApp.getProjectTriggers().forEach(function (trigger) {
         if (trigger.getHandlerFunction() === 'applyAmazonProductImageInsertionBatch') {
           ScriptApp.deleteTrigger(trigger);
