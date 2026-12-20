@@ -38,7 +38,7 @@
       "verified_product_title": "Sunday Riley Superstars Kit, 2.0 Fl Oz",
       "parent_asin": "B08D7GZTWF",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797672421,
+      "stock_checked_at": 1797759275,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -63,7 +63,7 @@
   "editorial_review_required": true,
   "review_required": true,
   "product_review_required": false,
-  "products_audited_at": 1797672488,
+  "products_audited_at": 1797759324,
   "stock_check_max_age_seconds": 86400,
   "quality_status": "REVIEW_REQUIRED",
   "quality_flags": [

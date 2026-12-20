@@ -30,7 +30,7 @@
       "verified_product_title": "Sunday Riley High Dose Retinoid Serum",
       "parent_asin": "B08MDDJ8MB",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797672419,
+      "stock_checked_at": 1797759273,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -56,7 +56,7 @@
     "added_at": "2026-12-14T17:37:05Z"
   },
   "product_review_required": false,
-  "products_audited_at": 1797672488,
+  "products_audited_at": 1797759324,
   "stock_check_max_age_seconds": 86400,
   "quality_status": "REVIEW_REQUIRED",
   "quality_flags": [

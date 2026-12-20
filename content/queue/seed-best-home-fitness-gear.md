@@ -52,7 +52,7 @@ Balancing weight, durability, and intended use remains the most effective strate
 - Trekking Poles: https://www.amazon.com/dp/B088P9Z562?tag=hotr0e-20
 - Sleeping Bag: https://www.amazon.com/dp/B0756TV6XG?tag=hotr0e-20
 - Compass: https://www.amazon.com/dp/B097NKDLZY?tag=hotr0e-20
-- Gym Bag: https://www.amazon.com/dp/B09QKXMNRR?tag=hotr0e-20
+- Gym Bag: https://www.amazon.com/dp/B0FPD47VTT?tag=hotr0e-20
 - Hammock Underquilt: https://www.amazon.com/dp/B08938G2DS?tag=hotr0e-20
 
 Disclosure: This post contains affiliate links. If you buy through them we may earn a commission at no extra cost to you. We only recommend products we would genuinely consider buying.

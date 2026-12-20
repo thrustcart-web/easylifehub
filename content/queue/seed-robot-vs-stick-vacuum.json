@@ -21,7 +21,7 @@
       "search_term": "Roborock Q5 Pro Robot Vacuum and Mop Combo",
       "url": "https://www.amazon.com/dp/B0F334DN9J?tag=hotr0e-20",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797672430,
+      "stock_checked_at": 1797759284,
       "parent_asin": "B0HRFFV6MW",
       "stock_source": "creators_api"
     },
@@ -33,7 +33,7 @@
       "search_term": "Shark PowerDetect Clean and Empty Cordless Stick Vacuum IP3251",
       "url": "https://www.amazon.com/dp/B0DW237ZLB?tag=hotr0e-20",
       "availability_type": "IN_STOCK",
-      "stock_checked_at": 1797672429,
+      "stock_checked_at": 1797759283,
       "parent_asin": "B0HLBX3JSY",
       "stock_source": "creators_api"
     }
@@ -43,7 +43,7 @@
   "draft": false,
   "product_links_verified": true,
   "review_required": true,
-  "products_audited_at": 1797672488,
+  "products_audited_at": 1797759324,
   "stock_check_max_age_seconds": 86400,
   "editorial_review_required": true,
   "product_review_required": false,
