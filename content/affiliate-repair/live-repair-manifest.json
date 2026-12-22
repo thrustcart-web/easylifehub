@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generated_at": "2026-12-22T11:06:22.490Z",
+ "generated_at": "2026-12-22T11:08:08.997Z",
  "stock_valid_hours": 24,
- "source": "Apify audit run for original 11 entries plus three user-supplied Amazon product pages manually verified on 2026-12-13; fresh Apify legacy candidate audit at 2026-12-13T23:15:45Z; refreshed stale stock evidence for 7 existing products at 2026-12-13T23:25:26Z; nine user-supplied Amazon product pages added/refreshed at 2026-12-13T23:47:52.000Z; VADOO crossbody product added after user's In Stock confirmation at 2026-12-14T01:26:34.000Z; user-confirmed Bagstellar tote added as a secondary product for the existing comparison at 2026-12-14T01:34:15.000Z; final ten article products and two comparison products manually confirmed in stock at 2026-12-14T02:03:09.000Z; stock refreshed via Creators API 2026-12-22T11:06:22.490Z",
+ "source": "Apify audit run for original 11 entries plus three user-supplied Amazon product pages manually verified on 2026-12-13; fresh Apify legacy candidate audit at 2026-12-13T23:15:45Z; refreshed stale stock evidence for 7 existing products at 2026-12-13T23:25:26Z; nine user-supplied Amazon product pages added/refreshed at 2026-12-13T23:47:52.000Z; VADOO crossbody product added after user's In Stock confirmation at 2026-12-14T01:26:34.000Z; user-confirmed Bagstellar tote added as a secondary product for the existing comparison at 2026-12-14T01:34:15.000Z; final ten article products and two comparison products manually confirmed in stock at 2026-12-14T02:03:09.000Z; stock refreshed via Creators API 2026-12-22T11:06:22.490Z; stock refreshed via Creators API 2026-12-22T11:08:08.997Z",
  "rule": "Primary products use exact product-title identity and fresh explicit IN_STOCK evidence. User-supplied Amazon page entries require manual_verified=true, unique ASIN/parent ASIN and 24-hour freshness; secondary_products add one distinct product to an article only when its designated primary comparison ASIN is already linked. Never use search URLs.",
  "products": [
   {
@@ -13,11 +13,11 @@
    "verified_product_title": "3 Pack Legal Pads?8.5\" x 11\"Note Pad?Wide Ruled Pad?30 Sheets Per?White?",
    "observed_amazon_title": "3 Pack Legal Pads?8.5\" x 11\"Note Pad?Wide Ruled Pad?30 Sheets Per?White?",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0FR8Q9PSG",
-   "stock_evidence": "Creators API availability: IN_STOCK,IN_STOCK"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK,IN_STOCK"
   },
   {
    "post_title": "Video Doorbell Buying Guide: The Details Listings Leave Out",
@@ -27,12 +27,12 @@
    "verified_product_title": "Ring Battery Doorbell 2K (newest model) Retinal 2K with wide-angle video, up to 6x Enhanced Zoom, Two-Way Talk, and Built-In Battery, 2-pack Matte Mocha",
    "observed_amazon_title": "Ring Battery Doorbell 2K (newest model) Retinal 2K with wide-angle video, up to 6x Enhanced Zoom, Two-Way Talk, and Built-In Battery, 2-pack Matte Mocha",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0GT5WZ7HN",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK",
    "editorial_note": "This is a 2-pack. The article must clearly say 2-pack and must not imply the listed product is a single doorbell."
   },
   {
@@ -43,11 +43,11 @@
    "verified_product_title": "Stud Finder for Beginners: How to Find Wall Studs, Fix False Readings, and Mount Items with Confidence",
    "observed_amazon_title": "Stud Finder for Beginners: How to Find Wall Studs, Fix False Readings, and Mount Items with Confidence",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0HQCDLJP9",
-   "stock_evidence": "Creators API availability: IN_STOCK"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK"
   },
   {
    "post_title": "Resistance Bands Explained: What You Are Really Paying For",
@@ -57,11 +57,11 @@
    "verified_product_title": "Fit Simplify Resistance Loop Exercise Bands with Instruction Guide and Carry Bag, Set of 5",
    "observed_amazon_title": "Fit Simplify Resistance Loop Exercise Bands with Instruction Guide and Carry Bag, Set of 5",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0DXTY57D2",
-   "stock_evidence": "Creators API availability: IN_STOCK"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK"
   },
   {
    "post_title": "Foldable Daypack for Wedding Trips: Five Things Listings Skip",
@@ -71,12 +71,12 @@
    "verified_product_title": "G4Free 20L Small Packable Lightweight Hiking Backpack for Women Men",
    "observed_amazon_title": "G4Free 20L Small Packable Lightweight Hiking Backpack for Women Men",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0GKMLNP3L",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK",
    "editorial_note": "Replace the previously unresolved G4Free candidate with this user-supplied 20L model. Confirm dimensions and folded size in the article."
   },
   {
@@ -87,11 +87,11 @@
    "verified_product_title": "MNN 15.6\" 1080P Portable Monitor IPS USB-C HDMI Gaming Screen for Laptop",
    "observed_amazon_title": "MNN 15.6\" 1080P Portable Monitor IPS USB-C HDMI Gaming Screen for Laptop",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0B9NNWXVP",
-   "stock_evidence": "Creators API availability: IN_STOCK"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK"
   },
   {
    "post_title": "Plant Pots Review: What I Would Check Before Buying",
@@ -101,11 +101,11 @@
    "verified_product_title": "3 Pack 10 inch Plant Pots with Drainage Holes & Saucer",
    "observed_amazon_title": "3 Pack 10 inch Plant Pots with Drainage Holes & Saucer",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0BHSX8PYZ",
-   "stock_evidence": "Creators API availability: IN_STOCK"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK"
   },
   {
    "post_title": "Choosing Ninja Creami NC301: Six Things That Actually Matter",
@@ -115,12 +115,12 @@
    "verified_product_title": "Ninja? CREAMi? 7-in-1 Ice Cream Maker, Ice Cream, Gelato and more, NC301",
    "observed_amazon_title": "Ninja? CREAMi? 7-in-1 Ice Cream Maker, Ice Cream, Gelato and more, NC301",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B08QXB9BH5",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK",
    "editorial_note": "Exact NC301 model; keep article-specific details aligned to this model."
   },
   {
@@ -131,11 +131,11 @@
    "verified_product_title": "HIC Kitchen Mortar and Pestle Set, Solid Carrara Marble, 3.8-Inch, Spice Herb Grinder, Pill Crusher, Nut Butter Maker",
    "observed_amazon_title": "HIC Kitchen Mortar and Pestle Set, Solid Carrara Marble, 3.8-Inch, Spice Herb Grinder, Pill Crusher, Nut Butter Maker",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0084O4LIG",
-   "stock_evidence": "Creators API availability: IN_STOCK"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK"
   },
   {
    "post_title": "Litter Scoop: Judging Sifting Ease Against Real Use",
@@ -145,11 +145,11 @@
    "verified_product_title": "Cat Litter Scoop - Stainless Steel Metal Cat Litter Scoop-Kitty Metal Scooper-Sturdy Mesh Scooper - Mesh Shovel-Easy to Clean - Suitable for Cat Litter Box - Light Black",
    "observed_amazon_title": "Cat Litter Scoop - Stainless Steel Metal Cat Litter Scoop-Kitty Metal Scooper-Sturdy Mesh Scooper - Mesh Shovel-Easy to Clean - Suitable for Cat Litter Box - Light Black",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0DGXS5SKL",
-   "stock_evidence": "Creators API availability: IN_STOCK"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK"
   },
   {
    "post_title": "Before You Buy Anker 737 Power Bank 24K: The Honest Version",
@@ -160,10 +160,10 @@
    "observed_amazon_title": "Anker 737 Power Bank 140W 24000mAh 3 Port Laptop Charger Smart Display",
    "identity_mode": "brand_model",
    "identity_phrase": "Anker 737 Power Bank",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
-   "stock_evidence": "Creators API availability: IN_STOCK"
+   "stock_checked_at": 1797937688,
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK"
   },
   {
    "post_title": "LEVOIT Core 300-P Air Purifier: Room Fit, Filtration, and Filter Care",
@@ -173,11 +173,11 @@
    "verified_product_title": "Levoit Air Purifier for Home Pets Hair Allergies in Bedroom Quiet Purifiers Covers Up to 1073 ft?, 3-in-1 Filter with HEPA Sleep Mode, Remove Dust Pollen Smoke Pet Odor, AHAM VERIFIDE, Core300-P, Black",
    "observed_amazon_title": "Levoit Air Purifier for Home Pets Hair Allergies in Bedroom Quiet Purifiers Covers Up to 1073 ft?, 3-in-1 Filter with HEPA Sleep Mode, Remove Dust Pollen Smoke Pet Odor, AHAM VERIFIDE, Core300-P, Black",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK,IN_STOCK"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK,IN_STOCK"
   },
   {
    "post_title": "Dashboard Cover for Chevy Cavalier 1995?2005: Fit and Material Checks",
@@ -187,11 +187,11 @@
    "verified_product_title": "Yiz Dash Cover Mat for Chevy Chevrolet Cavalier 1995-2005 (Dark Gray) Y46 Custom Dashboard Cover Pad Carpet",
    "observed_amazon_title": "Yiz Dash Cover Mat for Chevy Chevrolet Cavalier 1995-2005 (Dark Gray) Y46 Custom Dashboard Cover Pad Carpet",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK_SCARCE"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK_SCARCE"
   },
   {
    "post_title": "Car Seat for Apartment Living: Which Specs Actually Change Anything",
@@ -201,11 +201,11 @@
    "verified_product_title": "Maxi-Cosi Pria All-in-One Convertible Car Seat - Sea Shadow | Rear-Facing 5-40 lb, Forward-Facing 30-65 lb & Belt-Positioning Seat 40-100 lb; QuikFit Headrest and Harness System",
    "observed_amazon_title": "Maxi-Cosi Pria All-in-One Convertible Car Seat - Sea Shadow | Rear-Facing 5-40 lb, Forward-Facing 30-65 lb & Belt-Positioning Seat 40-100 lb; QuikFit Headrest and Harness System",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK"
   },
   {
    "post_title": "Spice Rack Review: What I Would Check Before Buying",
@@ -215,11 +215,11 @@
    "verified_product_title": "VEVOR Spice Rack Organizer for Cabinet 23x16 in Spice Seasoning Organizer",
    "observed_amazon_title": "VEVOR Spice Rack Organizer for Cabinet 23x16 in Spice Seasoning Organizer",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0F1SZ8Z1G",
-   "stock_evidence": "Creators API availability: IN_STOCK"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK"
   },
   {
    "post_title": "Everyday Electronics: 3 Candidates Judged on the Same Criteria",
@@ -229,11 +229,11 @@
    "verified_product_title": "Logitech M185 Compact Ambidextrous 2.4 GHz Wireless Mouse - Swift Grey",
    "observed_amazon_title": "Logitech M185 Compact Ambidextrous 2.4 GHz Wireless Mouse - Swift Grey",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B004YAVF8I",
-   "stock_evidence": "Creators API availability: IN_STOCK"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK"
   },
   {
    "post_title": "3 Coffee Gear Options Worth Your Money (and the Ones to Skip)",
@@ -243,11 +243,11 @@
    "verified_product_title": "De'Longhi Classic Signature Espresso Machine, Adjustable Milk Frother",
    "observed_amazon_title": "De'Longhi Classic Signature Espresso Machine, Adjustable Milk Frother",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0DQWC47JN",
-   "stock_evidence": "Creators API availability: IN_STOCK"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK"
   },
   {
    "post_title": "The 3 Laundry & Storage Worth Your Money (and 2 to Avoid)",
@@ -257,11 +257,11 @@
    "verified_product_title": "ARM & HAMMER Power Sheets Laundry Detergent, Fragrance Free, 60 Count",
    "observed_amazon_title": "ARM & HAMMER Power Sheets Laundry Detergent, Fragrance Free, 60 Count",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0DYCBT63D",
-   "stock_evidence": "Creators API availability: IN_STOCK,IN_STOCK"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK,IN_STOCK"
   },
   {
    "post_title": "Decorative Bowl for Dried Flowers: Five Things Listings Skip",
@@ -271,11 +271,11 @@
    "verified_product_title": "Decorative Bowl MANGO WOOD Decorative Bowls for Home Decor - Organic Modern Home Decor Bowl Key Bowl, Candy Bowl, Smudge Bowl (10\" X 10\" X 2.5'')",
    "observed_amazon_title": "Decorative Bowl MANGO WOOD Decorative Bowls for Home Decor - Organic Modern Home Decor Bowl Key Bowl, Candy Bowl, Smudge Bowl (10\" X 10\" X 2.5'')",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0DVC6M36R",
-   "stock_evidence": "Creators API availability: IN_STOCK_SCARCE"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK_SCARCE"
   },
   {
    "post_title": "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
@@ -285,11 +285,11 @@
    "verified_product_title": "Jackery Explorer 300 Portable Power Station,292Wh",
    "observed_amazon_title": "Jackery Explorer 300 Portable Power Station,292Wh",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B082TMBYR6",
-   "stock_evidence": "Creators API availability: IN_STOCK"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK"
   },
   {
    "post_title": "Runner Rug vs Area Rug: Choosing the Right Shape for Your Space",
@@ -299,11 +299,11 @@
    "verified_product_title": "Rugshop Traditional Medallion Washable Non-Slip Runner Rug, 2'x10' Brown",
    "observed_amazon_title": "Rugshop Traditional Medallion Washable Non-Slip Runner Rug, 2'x10' Brown",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0HGPRSSGT",
-   "stock_evidence": "Creators API availability: IN_STOCK_SCARCE"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK_SCARCE"
   },
   {
    "post_title": "Choosing Between Electrostatic Duster and Duster with Extension: A Practical Comparison",
@@ -313,11 +313,11 @@
    "verified_product_title": "LAANPOLE 26FT High Reach Duster Cleaning Kit with Extension Pole, High Ceiling Fan Cleaner Duster Tool for Fan Blades, Window Washing Kit with Microfiber Feather Duster & Window Squeegee",
    "observed_amazon_title": "LAANPOLE 26FT High Reach Duster Cleaning Kit with Extension Pole, High Ceiling Fan Cleaner Duster Tool for Fan Blades, Window Washing Kit with Microfiber Feather Duster & Window Squeegee",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0F1Y2QZSR",
-   "stock_evidence": "Creators API availability: IN_STOCK_SCARCE"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK_SCARCE"
   },
   {
    "post_title": "Sleep Gear Buying Guide: 3 Picks Ranked by Real Criteria",
@@ -327,11 +327,11 @@
    "verified_product_title": "Cooling Comforter Duvet Insert Queen Size, Hypoallergenic 100% Viscose Derived from Bamboo Shell & Fill - All Season Quilted Down Alternative - Breathable Comforter for Hot Sleepers - White 88\"x88\"",
    "observed_amazon_title": "Cooling Comforter Duvet Insert Queen Size, Hypoallergenic 100% Viscose Derived from Bamboo Shell & Fill - All Season Quilted Down Alternative - Breathable Comforter for Hot Sleepers - White 88\"x88\"",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0HFN3GNBJ",
-   "stock_evidence": "Creators API availability: IN_STOCK_SCARCE"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK_SCARCE"
   },
   {
    "post_title": "5 Home Office Essentials for a More Functional Workspace",
@@ -341,11 +341,11 @@
    "verified_product_title": "Pamray 40 Inch L Shaped Computer Desk with Reversible Side Storage Shelves, Small Corner Desk for Small Space Home Office, Writing Study Table PC Desk for Bedroom, Black",
    "observed_amazon_title": "Pamray 40 Inch L Shaped Computer Desk with Reversible Side Storage Shelves, Small Corner Desk for Small Space Home Office, Writing Study Table PC Desk for Bedroom, Black",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0FVXMDM4L",
-   "stock_evidence": "Creators API availability: IN_STOCK,IN_STOCK"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK,IN_STOCK"
   },
   {
    "post_title": "4 Everyday Electronics Picks Reviewed Against the Criteria That Matter",
@@ -355,11 +355,11 @@
    "verified_product_title": "TOZO A1 Wireless Earbuds Bluetooth 5.3 Light Weight in Ear Headphones",
    "observed_amazon_title": "TOZO A1 Wireless Earbuds Bluetooth 5.3 Light Weight in Ear Headphones",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B09FT58QQP",
-   "stock_evidence": "Creators API availability: IN_STOCK,IN_STOCK"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK,IN_STOCK"
   },
   {
    "post_title": "6 Everyday Electronics for Home Offices: Honest Comparisons, No Sponsored Picks",
@@ -369,11 +369,11 @@
    "verified_product_title": "ASUS ProArt PA34VCNV 34 Inch 1440p Ultrawide Professional Monitor for Mac",
    "observed_amazon_title": "ASUS ProArt PA34VCNV 34 Inch 1440p Ultrawide Professional Monitor for Mac",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0CC85MCC6",
-   "stock_evidence": "Creators API availability: IN_STOCK"
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK"
   },
   {
    "post_title": "Best Budget Tech for Students: 3 Options We Would Actually Buy",
@@ -383,12 +383,12 @@
    "verified_product_title": "8500LL High Bright & Now with Netflix-Smart Outdoor Projector with WiFi and Bluetooth, Native 1080P 4K Supported Portable Movie Projector, Auto Focus & 6D Keystone, 360? Stand for Bedroom & Camping",
    "observed_amazon_title": "8500LL High Bright & Now with Netflix-Smart Outdoor Projector with WiFi and Bluetooth, Native 1080P 4K Supported Portable Movie Projector, Auto Focus & 6D Keystone, 360? Stand for Bedroom & Camping",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0HMW2GMZ3",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK,IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK,IN_STOCK",
    "editorial_note": "Describe resolution as native 1080P with 4K support, not native 4K. Verify the price/feature trade-off before positioning as a student budget pick."
   },
   {
@@ -399,12 +399,12 @@
    "verified_product_title": "Premium Waterproof Mattress Protector Queen Size, Noiseless Deep Pocket Breathable Bed Cover 3D Air Fabric Cooling Mattress Pad, Soft Washable, Fits 8-21 inch Mattress, Viscose Made from Bamboo, White",
    "observed_amazon_title": "Premium Waterproof Mattress Protector Queen Size, Noiseless Deep Pocket Breathable Bed Cover 3D Air Fabric Cooling Mattress Pad, Soft Washable, Fits 8-21 inch Mattress, Viscose Made from Bamboo, White",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0B2WM5CJP",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK",
    "editorial_note": "Queen size waterproof protector. Avoid medical, back-pain relief, or therapeutic claims."
   },
   {
@@ -415,12 +415,12 @@
    "verified_product_title": "Veken Coffee Canister with Window, 39OZ Large Airtight Stainless Steel Jars",
    "observed_amazon_title": "Veken Coffee Canister with Window, 39OZ Large Airtight Stainless Steel Jars",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0DZ1SQZYB",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK",
    "editorial_note": "39oz canister with viewing window; ensure storage capacity and construction are described accurately."
   },
   {
@@ -431,12 +431,12 @@
    "verified_product_title": "Dr Dennis Gross FaceWare Pro LED Face Mask, Red Light Mask",
    "observed_amazon_title": "Dr Dennis Gross FaceWare Pro LED Face Mask, Red Light Mask",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0H3XHRCXT",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK",
    "editorial_note": "Keep claims limited to supported LED features and manufacturer instructions; do not promise skin or medical outcomes."
   },
   {
@@ -447,12 +447,12 @@
    "verified_product_title": "Dr Dennis Gross DRx SpectraLite EyeCare Max Pro LED Device",
    "observed_amazon_title": "Dr Dennis Gross DRx SpectraLite EyeCare Max Pro LED Device",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0BWPJDQB1",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK,IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK,IN_STOCK",
    "editorial_note": "Keep claims limited to supported device features and manufacturer instructions; do not promise medical outcomes."
   },
   {
@@ -463,12 +463,12 @@
    "verified_product_title": "Dr. Dennis Gross Advanced Retinol and Ferulic Texture Renewal Serum",
    "observed_amazon_title": "Dr. Dennis Gross Advanced Retinol and Ferulic Texture Renewal Serum",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B09BG1H16X",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK,IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK,IN_STOCK",
    "editorial_note": "Use ingredient and usage claims only when supported by the product page; avoid treatment guarantees."
   },
   {
@@ -479,12 +479,12 @@
    "verified_product_title": "VADOO Sling Bag, Crossbody Bag with Zipper Lock, RFID Blocking & Water Resistant for Men and Women",
    "observed_amazon_title": "VADOO Sling Bag, Crossbody Bag with Zipper Lock, RFID Blocking & Water Resistant for Men and Women",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0FB3XNQ4J",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK",
    "editorial_note": "Crossbody/sling option for the comparison. The comparison article still needs a distinct tote-bag product to represent the other side fairly."
   },
   {
@@ -497,7 +497,7 @@
    "identity_mode": "exact_title",
    "availability_type": "UNAVAILABLE",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0DWH3R4MG",
    "manual_verified": true,
    "stock_evidence": "Creators API availability: OUT_OF_STOCK",
@@ -511,12 +511,12 @@
    "verified_product_title": "ELABEST X100 Ergonomic Mesh Office Chair with Footrest, 5D Flip-Up Arms and Adjustable 3D Lumbar Support",
    "observed_amazon_title": "ELABEST X100 Ergonomic Mesh Office Chair with Footrest, 5D Flip-Up Arms and Adjustable 3D Lumbar Support",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0DPHLWNBG",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK",
    "editorial_note": "Use only product-specific claims supported by the listing."
   },
   {
@@ -527,12 +527,12 @@
    "verified_product_title": "Kemaier 5-Piece Stainless Steel Garden Tool Set with Hand Cultivator, Transplant Trowel, Trowel and Weeding Tools",
    "observed_amazon_title": "Kemaier 5-Piece Stainless Steel Garden Tool Set with Hand Cultivator, Transplant Trowel, Trowel and Weeding Tools",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0D299XNWB",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK",
    "editorial_note": "Use only product-specific claims supported by the listing."
   },
   {
@@ -543,12 +543,12 @@
    "verified_product_title": "Univivi No Drill Under Desk Cable Management Tray, 36-Inch Cord Organizer for Table",
    "observed_amazon_title": "Univivi No Drill Under Desk Cable Management Tray, 36-Inch Cord Organizer for Table",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0DK13ZHNJ",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK",
    "editorial_note": "Use only product-specific claims supported by the listing."
   },
   {
@@ -559,12 +559,12 @@
    "verified_product_title": "EMEET C60E 4K Webcam for Streaming and Gaming, PDAF Autofocus",
    "observed_amazon_title": "EMEET C60E 4K Webcam for Streaming and Gaming, PDAF Autofocus",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0FXM34ZJ9",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK",
    "editorial_note": "Use only product-specific claims supported by the listing."
   },
   {
@@ -575,12 +575,12 @@
    "verified_product_title": "WHATAFIT Resistance Bands with Handles, Exercise Bands Set with Door Anchor, Five 48-Inch Tubes, Ankle Straps and Carry Bag",
    "observed_amazon_title": "WHATAFIT Resistance Bands with Handles, Exercise Bands Set with Door Anchor, Five 48-Inch Tubes, Ankle Straps and Carry Bag",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B07DWSPQQY",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK",
    "editorial_note": "Use only product-specific claims supported by the listing."
   },
   {
@@ -591,12 +591,12 @@
    "verified_product_title": "Land Guard 2 Pack 4?2?1ft Galvanized Raised Garden Bed Outdoor, Heavy Duty Bottomless Metal Raised Planter Box",
    "observed_amazon_title": "Land Guard 2 Pack 4?2?1ft Galvanized Raised Garden Bed Outdoor, Heavy Duty Bottomless Metal Raised Planter Box",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0GQRTC4RL",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK,IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK,IN_STOCK",
    "editorial_note": "Use only product-specific claims supported by the listing."
   },
   {
@@ -607,12 +607,12 @@
    "verified_product_title": "Osprey Ultralight Collapsible Stuff Pack, Lightweight Packable Travel Backpack, 18L",
    "observed_amazon_title": "Osprey Ultralight Collapsible Stuff Pack, Lightweight Packable Travel Backpack, 18L",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0BKQH39BJ",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK",
    "editorial_note": "Use only product-specific claims supported by the listing."
   },
   {
@@ -623,12 +623,12 @@
    "verified_product_title": "KENT CR8 Clothes Brush, 100% Natural Black and White Boar Bristle, for Cashmere, Wool and Silk",
    "observed_amazon_title": "KENT CR8 Clothes Brush, 100% Natural Black and White Boar Bristle, for Cashmere, Wool and Silk",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0037AMY6S",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK",
    "editorial_note": "Use only product-specific claims supported by the listing."
   },
   {
@@ -639,12 +639,12 @@
    "verified_product_title": "Fiskars Forged Steel Bypass Pruning Shears, 1-Inch Cut Capacity Garden Clippers",
    "observed_amazon_title": "Fiskars Forged Steel Bypass Pruning Shears, 1-Inch Cut Capacity Garden Clippers",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B01MYXBH5T",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK",
    "editorial_note": "Use only product-specific claims supported by the listing."
   }
  ],
@@ -657,12 +657,12 @@
    "verified_product_title": "Bagstellar Corduroy Tote Bag",
    "observed_amazon_title": "Bagstellar Corduroy Tote Bag",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0FKH85DPY",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK",
    "existing_comparison_asin": "B0FB3XNQ4J",
    "editorial_note": "Second product in the Tote vs Crossbody comparison. Add a single separate CTA for this tote while retaining the existing VADOO crossbody link."
   },
@@ -674,12 +674,12 @@
    "verified_product_title": "WHATAFIT Resistance Bands Set with Handles, Ankle Straps and Door Anchor, 300 lb Stackable Resistance",
    "observed_amazon_title": "WHATAFIT Resistance Bands Set with Handles, Ankle Straps and Door Anchor, 300 lb Stackable Resistance",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B07V7B2VJB",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK",
    "existing_comparison_asin": "B07DWSPQQY",
    "cta_label": "View 300 lb Resistance Band Set on Amazon",
    "editorial_note": "Heavier WHATAFIT option rated up to 300 lb; compare with the 150 lb set and clearly explain the larger resistance range."
@@ -692,12 +692,12 @@
    "verified_product_title": "GorillaLine Max Retractable Clothesline Indoor Outdoor, 13.9 ft, Holds up to 40 lb",
    "observed_amazon_title": "GorillaLine Max Retractable Clothesline Indoor Outdoor, 13.9 ft, Holds up to 40 lb",
    "identity_mode": "exact_title",
-   "availability_type": "UNAVAILABLE",
+   "availability_type": "IN_STOCK",
    "stock_source": "creators_api",
-   "stock_checked_at": 1797937582,
+   "stock_checked_at": 1797937688,
    "parent_asin": "B0CRR811N5",
    "manual_verified": true,
-   "stock_evidence": "Creators API availability: IN_STOCK",
+   "stock_evidence": "Creators API getItems US availability: IN_STOCK",
    "existing_comparison_asin": "B0037AMY6S",
    "cta_label": "View Retractable Clothesline on Amazon",
    "editorial_note": "Retractable indoor/outdoor wall-mounted clothesline. Compare installation, available drying length and load limit with the Kent garment brush; the article title frames two different garment-care/laundry options."
