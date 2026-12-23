@@ -49,7 +49,7 @@
     "missing visible specification table",
     "missing research-based / no-hands-on-testing transparency note",
     "hero image is not labelled as illustrative",
-    "B00008CM6F: product is not explicitly in stock (IN_STOCK_SCARCE)",
+    "B00008CM6F: product is not explicitly in stock (AVAILABLE_DATE)",
     "product_links_verified is not true",
     "https://www.amazon.com/dp/B00008CM6F?tag=hotr0e-20: expected exactly two clickable CTA buttons; found 0",
     "article contains a non-clickable or pending Amazon purchase placeholder",
