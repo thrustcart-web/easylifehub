@@ -101,7 +101,7 @@
     "missing research-based / no-hands-on-testing transparency note",
     "hero image is not labelled as illustrative",
     "B097NKDLZY: product is not explicitly in stock (OUT_OF_STOCK)",
-    "B0FPD47VTT: product is not explicitly in stock (AVAILABLE_DATE)",
+    "B0FPD47VTT: product is not explicitly in stock (OUT_OF_STOCK)",
     "product_links_verified is not true",
     "https://www.amazon.com/dp/B097NKDLZY?tag=hotr0e-20: expected exactly two clickable CTA buttons; found 0",
     "https://www.amazon.com/dp/B0FPD47VTT?tag=hotr0e-20: expected exactly two clickable CTA buttons; found 0",
