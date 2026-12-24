@@ -20,8 +20,8 @@
       "verified_product_title": "Land Guard 12×4×1ft Galvanized Raised Garden Bed Kit for Vegetables 2 Pack, Galvanized Super Large Metal Planter Raised Garden Boxes Outdoor (Gray)",
       "search_term": "Land Guard 4x2 Galvanized Raised Garden Bed Kit",
       "url": "https://www.amazon.com/dp/B0DX1L1SNL?tag=hotr0e-20",
-      "availability_type": "IN_STOCK_SCARCE",
-      "stock_checked_at": 1798021757,
+      "availability_type": "IN_STOCK",
+      "stock_checked_at": 1798108947,
       "parent_asin": "B0HHN67D4G",
       "stock_source": "creators_api"
     }
@@ -29,12 +29,12 @@
   "html_file": "review-raised-garden-bed-d615608d706c.html",
   "layout_version": 4,
   "draft": false,
-  "product_links_verified": false,
+  "product_links_verified": true,
   "review_required": true,
-  "products_audited_at": 1798021768,
+  "products_audited_at": 1798108961,
   "stock_check_max_age_seconds": 86400,
   "editorial_review_required": true,
-  "product_review_required": true,
+  "product_review_required": false,
   "hero_image": {
     "rights": "StockCake CC0",
     "license": "CC0-1.0",

@@ -22,7 +22,7 @@
       "verified_product_title": "NuFACE Hydrating Aqua Gel Activator (10 fl oz)",
       "parent_asin": "B0HKNZ57KT",
       "availability_type": "OUT_OF_STOCK",
-      "stock_checked_at": 1798021754,
+      "stock_checked_at": 1798108944,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -48,7 +48,7 @@
     "added_at": "2026-12-14T17:34:48Z"
   },
   "product_review_required": true,
-  "products_audited_at": 1798021768,
+  "products_audited_at": 1798108961,
   "stock_check_max_age_seconds": 86400,
   "quality_status": "REVIEW_REQUIRED",
   "quality_flags": [
