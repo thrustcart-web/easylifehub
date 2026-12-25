@@ -37,7 +37,7 @@
       "verified_product_title": "DF54 Single Dose",
       "parent_asin": "B0D965M7BL",
       "availability_type": "OUT_OF_STOCK",
-      "stock_checked_at": 1798108946,
+      "stock_checked_at": 1798195754,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -62,7 +62,7 @@
   "editorial_review_required": true,
   "review_required": true,
   "product_review_required": true,
-  "products_audited_at": 1798108961,
+  "products_audited_at": 1798195768,
   "stock_check_max_age_seconds": 86400,
   "quality_status": "REVIEW_REQUIRED",
   "quality_flags": [

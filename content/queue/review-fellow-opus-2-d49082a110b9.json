@@ -37,7 +37,7 @@
       "verified_product_title": "Fellow Opus 2",
       "parent_asin": "B0HDTTVW4G",
       "availability_type": "AVAILABLE_DATE",
-      "stock_checked_at": 1798108949,
+      "stock_checked_at": 1798195757,
       "stock_source": "creators_api",
       "price_usd": null,
       "price_checked_at": 0,
@@ -62,7 +62,7 @@
   "editorial_review_required": true,
   "review_required": true,
   "product_review_required": true,
-  "products_audited_at": 1798108961,
+  "products_audited_at": 1798195768,
   "stock_check_max_age_seconds": 86400,
   "quality_status": "REVIEW_REQUIRED",
   "quality_flags": [
