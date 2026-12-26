@@ -1,0 +1,1470 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2026-12-26",
+  "created_at": "2026-12-26T10:18:44.604445+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 102,
+  "unique_products_found": 124,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 0,
+  "external_out_of_stock_signals": 0,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B0BWPJDQB1",
+      "product_name": "Dr. Dennis Gross DRx SpectraLite EyeCare Max Pro LED Device for Buyers Comparing Targeted At-ho",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Dr. Dennis Gross DRx SpectraLite EyeCare Max Pro LED Device for Buyers Comparing Targeted At-ho",
+          "url": "https://www.honesttrove.com/2026/12/dr-dennis-gross-drx-spectralite-eyecare.html",
+          "published": "2026-12-03T03:24:54.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.ebay.com",
+          "title": "25+ Dr Dennis Gross Spectralite for sale | Updated Dec 2026",
+          "url": "https://www.ebay.com/shop/dr-dennis-gross-drx-spectralite-faceware-pro?_nkw=dr+dennis+gross+drx+spectralite+faceware+pro",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Dr Dennis Gross Spectralite ## Results - Dr. Dennis Gross SpectraLite LED Face Mask Read Description Opens in a new window or tabNew other (see details)$80.99$89.99Buy It NowFree deliveryLocated in United StatesLast one22 sold98% positive (2K) - Dr Dennis Gross DRx SpectraLite EyeCare Max Pro LED Eye Device$98.99$109.99Buy It NowFree deliveryLocated in United StatesFree returns99.4% positive (44.1K) [...] - Dr. Den"
+        },
+        {
+          "domain": "www.sephora.com",
+          "title": "DRx SpectraLite™ LED EyeCare Max Pro - Dr. Dennis Gross Skincare | Sephora",
+          "url": "https://www.sephora.com/product/dr-dennis-gross-skincare-drx-spectralite-tm-led-eyecare-max-pro-P503906",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Dr. Dennis Gross Skincare DRx SpectraLite™ LED EyeCare Max Pro Highly rated by customers for:, , $199.00or 4 payments of $49.75 with ## Highlights Good for: Loss of firmnessGood for: Anti-AgingGood for: Dark CirclesGood for: Uneven Texture ## About the Product Item2644011 Only at Sephora What it is:An FDA-cleared LED eye device that cares for and visibly firms skin, reduces the look of wrinkles and fine lines, and "
+        },
+        {
+          "domain": "bit.ly",
+          "title": "Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device | Dermstore",
+          "url": "https://bit.ly/4rGRKos",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device In stock | Usually dispatched within 24 hours Image 1: Clinical proof- 97% showed visible improvement in fine lines, wrinkles and skin tone after 10 weeks. Image 2: Easy to use and hands free also full, 360 degree eye coverage. Image 3, equipped with 96 red LED lights to reduce wrinkles and lines. Image 4, How LED Works- 4 types of light clinically pro"
+        },
+        {
+          "domain": "howl.link",
+          "title": "Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device | Dermstore",
+          "url": "https://howl.link/psqmwmutjqjrj",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_OUT_OF_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr Dennis Gross Skincare DRx SpectraLite EyeCare Max Pro Device Sold out Image 1: Clinical proof- 97% showed visible improvement in fine lines, wrinkles and skin tone after 10 weeks. Image 2: Easy to use and hands free also full, 360 degree eye coverage. Image 3, equipped with 96 red LED lights to reduce wrinkles and lines. Image 4, How LED Works- 4 types of light clinically proven to reduce fine lines and wrinkles"
+        },
+        {
+          "domain": "drdennisgross.com",
+          "title": "DRx SpectraLite™ EyeCare Pro",
+          "url": "https://drdennisgross.com/pages/eyecare-max-pro-2023",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# DRx SpectraLite™ EyeCare Max Pro LED Device ## Promotions Dr Dennis Gross Meet Your Skin Goals. For Life.™ From clinic to counter, this professional-grade, FDA-cleared LED device for eyes cares for and visibly firms skin, reduces wrinkles and fine lines, and diminishes puffiness and dark circles. 96 targeted LED red lights care for your entire eye area and build natural skin elasticity to address crow's feet and El"
+        }
+      ]
+    },
+    {
+      "asin": "B0CC85MCC6",
+      "product_name": "6 Everyday Electronics for Home Offices: Honest Comparisons, No Sponsored Picks",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "6 Everyday Electronics for Home Offices: Honest Comparisons, No Sponsored Picks",
+          "url": "https://www.honesttrove.com/2026/11/6-everyday-electronics-for-home-offices.html",
+          "published": "2026-11-06T03:47:14.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "m.target.com",
+          "title": "Samsung : Computers & Office Equipment : Target",
+          "url": "http://m.target.com/c/computers-office-electronics/samsung/-/N-5xtfcZ5y4wr",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Samsung : Home Office Electronics Creating an efficient and comfortable home office environment is more important than ever. Whether you’re working from home full-time or just need a space for occasional tasks, the right home office electronics can make a world of difference in your productivity, comfort, and overall work experience. From powerful computers to ergonomic accessories, choosing the right tools can hel"
+        },
+        {
+          "domain": "www.pcmag.com",
+          "title": "WFH 101: The Best Home Office Devices We've Tested for 2026",
+          "url": "https://www.pcmag.com/picks/must-have-devices-for-your-home-office",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# WFH 101: The Best Home Office Devices We've Tested for 2026 / PCMag * - [x] PCs & Hardware * Laptops * Desktop Computers * Tablets * Monitors * Hard Drives * SSDs * Network Attached Storage * Wi-Fi Routers * Wi-Fi Range Extenders * Wi-Fi Mesh Networking Systems * Printers * 3D Printers * Scanners * Webcams * Computer Mice * Keyboards * Graphics Cards * Processors * Motherboards * PC Cases [...] * - [x] Mobile * Mob"
+        },
+        {
+          "domain": "www.oneday-global.com",
+          "title": "Top Consumer Electronic Products for Home and Office | Oneday Electronics",
+          "url": "https://www.oneday-global.com/a-top-consumer-electronic-products-for-home-and-office.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top Consumer Electronic Products For Home And Office 2026-09-14 Oneday Electronics 36 Are you looking to elevate your home and office setup? In today’s fast-paced digital world, the right consumer electronics can make all the difference, enhancing productivity, comfort, and connectivity. From cutting-edge gadgets that streamline your work processes to innovative devices that transform your living space, the options"
+        },
+        {
+          "domain": "techzory.com",
+          "title": "Best Refurbished Laptops on eBay in 2026: 5 Picks",
+          "url": "https://techzory.com/best-refurbished-laptops-on-ebay-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Refurbished Laptops on eBay in 2026: Dell, Lenovo, HP, Surface & MacBook Compared ## How We Selected These Refurbished Laptops * Processor and memory: Suitability for office applications, browsing, multitasking, and everyday productivity. * Storage capacity: Preference for SSD-based configurations offering practical space for applications and documents. * Display and portability: Screen size, resolution, touch"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Surge Protectors for Home Offices 2026",
+          "url": "https://www.youtube.com/watch?v=oOirz_xJo9o",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Surge Protectors for Home Offices 2026 Top 5 Best Surge Protectors for Home Offices 2026 Looking for the best surge protector for your home office? In this video, we compare 5 popular surge protectors designed for home-office setups, including desktop computers, monitors, printers, routers, speakers, chargers, and other essential electronics. [...] ## Transcript This makes the CyberPower a practical choi"
+        },
+        {
+          "domain": "ukshortlists.co.uk",
+          "title": "Best 27-inch Monitors for Home Office Productivity in the UK (2026) | UK Shortlists",
+          "url": "https://ukshortlists.co.uk/shortlists/27-inch-monitors-for-home-office-productivity-uk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best 27-inch Monitors for Home Office Productivity in the UK (2026) ## Compare all four options ### BenQ GW2790 27-inch Eye-Care Monitor Trade-off:1080p at 27-inch can look less sharp than QHD/4K alternatives. Check price on Amazon Product details Pick 2 - Best overall ### Dell S2722QC 27-inch 4K USB-C Monitor At a glance:4K desk work with USB-C video and charging Trade-off:The published maximum refresh rate is 60H"
+        },
+        {
+          "domain": "www.electronics-brands.com",
+          "title": "🏆 Which Company Is Best in Electronics? 10 Top Brands - Electronics Brands",
+          "url": "https://www.electronics-brands.com/which-company-is-best-in-electronics",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 🏆 Which Company Is Best in Electronics? 10 Top Brands ## Key Takeaways - Compare exact models—not just brand names. Check performance, warranty, software support, repair options, and regional availability. - Choose for your routine. Ecosystem convenience, compatibility, and customer support can matter as much as headline specifications. - 👉 Shop by category: Samsung electronics | Apple electronics | Sony electronic"
+        },
+        {
+          "domain": "thedeskbrief.com",
+          "title": "Best Walking Pad in Canada: 6 Honest Picks for 2026",
+          "url": "https://thedeskbrief.com/best-walking-pad",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Walking Pad Comparison | Model | Best for | Speed | Capacity | Dimensions | Price | Noise evidence | Folds? | Product details | |---|---|---|---|---|---|---|---|---| | UREVO Smart | Best app value | 0.6 to 4 mph | 265 lb | 42.1 x 19.3 x 4.2 in | Check current price | No reliable independent figure | No | See card below | | Goplus Walking Pad | Best simple controls | 0.5 to 4 mph | 340 lb | 43 x 19 x 4.7 in | C"
+        }
+      ]
+    },
+    {
+      "asin": "B0CDF3MQKG",
+      "product_name": "DERMAFLASH DERMAPORE+ : Features, Limits & Stone vs. Blush",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "DERMAFLASH DERMAPORE+ Review: Features, Limits & Stone vs. Blush",
+          "url": "https://www.honesttrove.com/2026/12/best-dermaflash-dermapore-ultrasonic-2.html",
+          "published": "2026-12-06T14:04:14.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "dermaflash.com",
+          "title": "https://dermaflash.com/products/dermaporeplus?srsltid=AfmBOoo_JXAirJJYosx9WZk0vpQr5110RZCWr2YBnxsZSHqnUo3KKP7C",
+          "url": "https://dermaflash.com/products/dermaporeplus",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "800-381-6257 Mon-Fri | 9 AM - 5:30 PM (ET) * * * * * * Shop ShopImage 33 DERMAFLASH LUXE+ Sonic Dermaplaning + Peach Fuzz Removal Set Image 35: DERMAPORE+ pore extractor device shown next to DERMAPORE+ PREP MIST DERMAPORE+ Ultrasonic Pore Extractor + Skincare Infuser Image 37 SKINCARE Boost + Extend Sonic Device Results Image 39 REPLENISHMENT EDGE KITS Subscribe + Save Image 41 Gift Sets Bundle + Save Shop All Image "
+        },
+        {
+          "domain": "facialadviser.com",
+          "title": "Dermaflash Dermapore Review: Real Buyer Verdict (2026) | Facial Adviser",
+          "url": "https://facialadviser.com/dermaflash-dermapore-skin-care-device-ultimate-ultrasonic-pore-extractor-review",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dermaflash Dermapore Review: What Buyers Actually Experience (2026) The Dermaflash Dermapore (now sold as the Dermapore+) is an ultrasonic pore extractor and serum infuser that uses high-frequency vibrations to dislodge sebum, dead skin cells, and debris from pores. Editorial coverage from WhoWhatWear and Bustle has positioned it as a professional-extraction alternative, and the brand cites a 97% pore-size reductio"
+        },
+        {
+          "domain": "www.redlighttherapydigest.com",
+          "title": "8 Best Ultrasonic Skin Scrubbers of 2026 for Deep Exfoliation",
+          "url": "https://www.redlighttherapydigest.com/best-ultrasonic-skin-scrubbers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Our Choices for the Best Ultrasonic Skin Scrubber of 2026 ## 2. DERMAFLASH Dermapore + Features: Custom curved stainless steel spatula, 2 modes: extract and infuse, 35Hz, next gen ionic technology, use with Prep Mist formula Price: $109.00 RatingRead Reviews Shop Now The DERMAPORE+ Ultrasonic Pore Extractor, your ultimate solution for flawless skin. Engineered to deep clean your pores and enhance skin care absorpti"
+        },
+        {
+          "domain": "www.dermaflash.com",
+          "title": "DERMAPORE+ Deep Cleaning Device – Dermaflash",
+          "url": "https://www.dermaflash.com/dermapore.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Get 15% Off This Product Stats DERMAPORE+ in Stone and PREP MIST Model using DERMAPORE+ in Stone on his cheek DERMPORE+ device in Stone with silver “hold here” strip DERMPORE+ device in Stone, cap, PREP MIST and charging cable DERMAPORE+ pore extractor device in Blush Model using DERMAPORE+ in Blush on her cheek Stats DERMAPORE+ in Blush and PREP MIST Model using DERMAPORE+ in Blush on his nose DERMPORE+ device in "
+        },
+        {
+          "domain": "www.dermstore.com",
+          "title": "DERMAFLASH DERMAPORE+ Pore Extractor and Serum Infuser - Stone | Dermstore",
+          "url": "https://www.dermstore.com/p/dermaflash-dermapore-pore-extractor-and-serum-infuser-stone/14864933?rctxt=default",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "DERMAFLASH # DERMAFLASH DERMAPORE+ Pore Extractor and Serum Infuser - Stone $109.00 Or 4 payments of $27.25 with sezzle In stock Image 1 - Image shows a person using a skin device near their nose, with text overlaying results like INSTANT RESULTS, BEST SELLER, 100% said skin felt cleaner + smoother, 97% had a significant reduction in pore size, 97% had less oily skin, and a yellow burst with UNCLOG YOUR PORES. [...] "
+        },
+        {
+          "domain": "www.ulta.com",
+          "title": "DERMAFLASH - Blush DERMAPORE+ Ultrasonic Pore Extractor & Serum Infuser | Ulta Beauty",
+          "url": "https://www.ulta.com/p/dermapore-ultrasonic-pore-extractor-serum-infuser-pimprod2039799?sku=2612165&view=pdp&amVia=rec&pr_rd_page=2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Summary ## Highlights Now with boosted Ultrasonic and Ionic Technology, the next-gen DERMAPORE+ from DERMAFLASH is a 2-in-1 device that gently extracts stubborn clogged pores and deeply infuses your favorite skincare. Easily remove dirt, oil and blackheads - leaving your pores looking smaller and tighter instantly. [...] #### Features - Ultasonic vibrations at 35k HZ/min unclog pores with minimal pressure and zero "
+        }
+      ]
+    },
+    {
+      "asin": "B0CDF3T3JS",
+      "product_name": "DERMAFLASH DERMAPORE+ : Features, Limits & Stone vs. Blush",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "DERMAFLASH DERMAPORE+ Review: Features, Limits & Stone vs. Blush",
+          "url": "https://www.honesttrove.com/2026/12/best-dermaflash-dermapore-ultrasonic-2.html",
+          "published": "2026-12-06T14:04:14.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.ulta.com",
+          "title": "DERMAFLASH - Blush DERMAPORE+ Ultrasonic Pore Extractor & Serum Infuser | Ulta Beauty",
+          "url": "https://www.ulta.com/p/dermapore-ultrasonic-pore-extractor-serum-infuser-pimprod2039799?sku=2612165&view=pdp&amVia=rec&pr_rd_page=2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Summary ## Highlights Now with boosted Ultrasonic and Ionic Technology, the next-gen DERMAPORE+ from DERMAFLASH is a 2-in-1 device that gently extracts stubborn clogged pores and deeply infuses your favorite skincare. Easily remove dirt, oil and blackheads - leaving your pores looking smaller and tighter instantly. [...] #### Features - Ultasonic vibrations at 35k HZ/min unclog pores with minimal pressure and zero "
+        },
+        {
+          "domain": "dermaflash.com",
+          "title": "https://dermaflash.com/products/dermaporeplus?srsltid=AfmBOoo_JXAirJJYosx9WZk0vpQr5110RZCWr2YBnxsZSHqnUo3KKP7C",
+          "url": "https://dermaflash.com/products/dermaporeplus",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "800-381-6257 Mon-Fri | 9 AM - 5:30 PM (ET) * * * * * * Shop ShopImage 33 DERMAFLASH LUXE+ Sonic Dermaplaning + Peach Fuzz Removal Set Image 35: DERMAPORE+ pore extractor device shown next to DERMAPORE+ PREP MIST DERMAPORE+ Ultrasonic Pore Extractor + Skincare Infuser Image 37 SKINCARE Boost + Extend Sonic Device Results Image 39 REPLENISHMENT EDGE KITS Subscribe + Save Image 41 Gift Sets Bundle + Save Shop All Image "
+        },
+        {
+          "domain": "www.dermaflash.com",
+          "title": "DERMAPORE+ Deep Cleaning Device – Dermaflash",
+          "url": "https://www.dermaflash.com/dermapore.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Get 15% Off This Product Stats DERMAPORE+ in Stone and PREP MIST Model using DERMAPORE+ in Stone on his cheek DERMPORE+ device in Stone with silver “hold here” strip DERMPORE+ device in Stone, cap, PREP MIST and charging cable DERMAPORE+ pore extractor device in Blush Model using DERMAPORE+ in Blush on her cheek Stats DERMAPORE+ in Blush and PREP MIST Model using DERMAPORE+ in Blush on his nose DERMPORE+ device in "
+        },
+        {
+          "domain": "www.redlighttherapydigest.com",
+          "title": "8 Best Ultrasonic Skin Scrubbers of 2026 for Deep Exfoliation",
+          "url": "https://www.redlighttherapydigest.com/best-ultrasonic-skin-scrubbers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Our Choices for the Best Ultrasonic Skin Scrubber of 2026 ## 2. DERMAFLASH Dermapore + Features: Custom curved stainless steel spatula, 2 modes: extract and infuse, 35Hz, next gen ionic technology, use with Prep Mist formula Price: $109.00 RatingRead Reviews Shop Now The DERMAPORE+ Ultrasonic Pore Extractor, your ultimate solution for flawless skin. Engineered to deep clean your pores and enhance skin care absorpti"
+        },
+        {
+          "domain": "www.dermstore.com",
+          "title": "DERMAFLASH DERMAPORE+ Pore Extractor and Serum Infuser - Stone | Dermstore",
+          "url": "https://www.dermstore.com/p/dermaflash-dermapore-pore-extractor-and-serum-infuser-stone/14864933?rctxt=default",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# DERMAFLASH DERMAPORE+ Pore Extractor and Serum Infuser - Stone - High-frequency Ultrasonic Waves unclog pores with minimal pressure and zero irritation - Ionic Technology draws out impurities from deep within pores, plus improves skincare absorption - 2 modes: Extract and Infuse - Use with Prep Mist to optimize your results - For all ages, skin tones and types–even sensitive skin [...] NEXT-GEN ULTRASONIC TECHNOLOG"
+        }
+      ]
+    },
+    {
+      "asin": "B0CDW6J1W8",
+      "product_name": "Blender vs Personal Blender: Deciding Between Two Good Options",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Blender vs Personal Blender: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/blender-vs-personal-blender-deciding.html",
+          "published": "2026-11-13T03:42:40.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "factsyourself.com",
+          "title": "Personal Blender vs Full-Size Blender: Which Should You Buy? (2026) | FactsYourself",
+          "url": "https://factsyourself.com/guides/personal-blender-vs-full-size-blender-which-should-you-buy-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Personal Blender vs Full-Size Blender: Which Should You Buy? (2026) A personal blender is the better buy if you mostly make one smoothie at a time; a full-size blender is better for families, frozen drinks, soups and nut butters. Personal blenders cost $38 to $165 in our data and blend straight into a cup you carry out the door. Full-size models cost about $86 to $380 and handle bigger batches and thicker mixes. He"
+        },
+        {
+          "domain": "www.blendforbalance.com",
+          "title": "Blender Price Comparison: How to Choose Between High-Speed and Personal Blenders for Health-Conscious Millennials and Gen Z – Blend for Balance",
+          "url": "https://www.blendforbalance.com/articles/blender-price-comparison-millennials-gen-z",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Understanding Blender Types: High-Speed vs. Personal Blenders ## Key Takeaway They usually have more features, like multiple speed settings and pre-programmed options. Personal blenders, on the other hand, are designed for quick, single-serving blends. They often come with travel cups, making them perfect for smoothies on the go. If you’re blending for a crowd, go for a high-speed model. If you’re just making a qui"
+        },
+        {
+          "domain": "www.hgmelectronic.com",
+          "title": "Personal blender vs full-size blender: which one do you need?",
+          "url": "https://www.hgmelectronic.com/personal-blender-vs-full-size-blender-which-one-do-you-need",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Personal blender vs full-size blender: which one do you need? Release time: 2026-11-23 Author: HGM ### Article overview This article compares personal blenders and full-size blenders across eight critical dimensions — performance metrics, durability, cost, user complaints, scene fit, and maintenance — using 2026 test data and verified user feedback. Read sequentially for a full purchase decision framework, or jump "
+        },
+        {
+          "domain": "juliasmex.com",
+          "title": "Personal Blender vs Full Size Blender: Which to Buy?",
+          "url": "https://juliasmex.com/personal-blender-vs-full-size-blender",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Quick verdict: single-serve or family blender? For most households that cook, a full-size blender is the better first blender: it handles salsas, soups, horchata, frozen drinks and big batches, and many can still make one smoothie. Choose a personal blender if you mostly make one or two smoothies or shakes at a time, want to drink from the cup you blended in, or have very little counter space. If you want both, a f"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "2026 Review: Top Personal Blenders Compared",
+          "url": "https://www.youtube.com/watch?v=e1ZiEMkZLQQ",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 2026 Review: Top Personal Blenders Compared - Author: Kitchen Essentials - Channel: - Subscribers: 29 - Likes: 0 - Published: 2026-12-16 - View count: 3 views - Chapters: Introduction, 5 Ninja Professional Plus DUO Blender, 4 Ninja BlendBOSS Personal Blender, 3 Ninja Kitchen System Pro, 2 Ninja® Kitchen System, 1 Vitamix 5200 Professional-Grade Blender, Final Verdict [...] ## Transcript Skip it if you're looking fo"
+        },
+        {
+          "domain": "www.americastestkitchen.com",
+          "title": "The Best Personal Blenders of 2026 | America's Test Kitchen",
+          "url": "https://www.americastestkitchen.com/equipment_reviews/1642-personal-blenders",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "It operates just as simply as our top choice and is nearly as powerful, making super-smooth blends and purées. And if you’d like a less expensive option, try the Nutribullet Personal Blender. While it’s less powerful than our other choices, it still makes excellent, if slightly coarser-textured, drinks and sauces. [...] We love our winning full-size blenders, but personal blenders have lots of perks. They’re about ha"
+        },
+        {
+          "domain": "yld-home.com",
+          "title": "Private Label vs OEM vs ODM hand blender: Best Ultimate 2026",
+          "url": "https://yld-home.com/private-label-vs-oem-vs-odm-hand-blender",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "This guide explains all three models in plain language, compares them side by side, breaks down the hand blender private label OEM ODM UK cost picture, and gives you a decision framework you can use today. Whether you are a London startup or an established retailer, choosing the right sourcing model is the single most important brand decision you will make this year, and this article is designed to make it an easy on"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "5 Best Blenders Under $200 in 2026 — Which Is Worth Buying?",
+          "url": "https://www.youtube.com/watch?v=-IXTbpA3Q-s",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# 5 Best Blenders Under $200 in 2026 — Which Is Worth Buying? ## Transcript Ninja's total crushing blade assembly is designed for ice and frozen ingredients, while the personal cup blade assembly serves a different blending setup. The trade-off is size. This system takes more counter and cabinet space than a compact personal blender, and its multiple containers mean more parts to handle and clean. Peak wattage alone "
+        }
+      ]
+    },
+    {
+      "asin": "B0CF586TH4",
+      "product_name": "3 Home Decor Picks Reviewed Against the Criteria That Matter",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "3 Home Decor Picks Reviewed Against the Criteria That Matter",
+          "url": "https://www.honesttrove.com/2026/11/3-home-decor-picks-reviewed-against.html",
+          "published": "2026-11-17T05:42:37.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "betterhouse.com.co",
+          "title": "Home Depot alternatives for home decor: Best picks 2026 – Betterhouse",
+          "url": "https://betterhouse.com.co/blogs/news/home-depot-alternatives-for-home-decor",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Home Depot is a strong choice when your decorating list also includes paint, lighting, or hardware. When you only need bedding, towels, and finishing touches, a home-focused shopping trip makes more sense. The best Home Depot alternative in 2026 is Betterhouse for everyday home textiles and accents; IKEA for furniture you can plan around a room. [...] - Betterhouse leads these Home Depot alternatives for home decor f"
+        },
+        {
+          "domain": "www.talkofthehouse.com",
+          "title": "20 Best Home Decor Stores (December 2026) Expert Picks",
+          "url": "https://www.talkofthehouse.com/best-home-decor-stores",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "This is my complete roundup of the 20 best home decor stores and specific products you should consider in 2026. I have focused on items that offer real value, timeless style, and the kind of quality that lasts beyond a single season. ## Top 3 Picks for Best Home Decor Stores (December 2026) Before diving into the complete list, here are my three absolute favorite finds that represent the best across different categor"
+        },
+        {
+          "domain": "www.reviewed.com",
+          "title": "Home decor gifts at The Home Depot: 7 picks to wrap now - Reviewed",
+          "url": "https://www.reviewed.com/deals/features/home-decor-gifts-home-depot-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Home decor gifts from The Home Depot start at $17 The Home Depot’s Home lineup has unique choices they’ve probably never seen before, including frames, mirrors, throws, and faux greenery, with holiday savings attached. We hand-picked our favorites below, and most cost less than $50. Once your homebody is covered, our Christmas gift guide can handle the rest of your holiday shopping list. [...] ## Home decor gifts f"
+        },
+        {
+          "domain": "iheartmyhome.com",
+          "title": "Expert Home Decor & Furniture Picks",
+          "url": "https://iheartmyhome.com",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# GarveeHome Boucle Barrel Accent Chair A boucle barrel chair brings soft, sculptural texture that makes a corner feel designed rather than furnished. #ad · disclosure · Price as of November 17, 2026 Home decor · furniture · home goods Renovator-tested picks you can trust — honest pros and cons, real trade-offs, and the one to buy first. No hype, no fake reviews, no invented prices. The #1 choice from our most popula"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "5 Smart Cozy Home Decor Picks for 2026",
+          "url": "https://www.youtube.com/watch?v=Gt9SMm_F7Dk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 5 Smart Cozy Home Decor Picks for 2026 Looking to enhance your living space with cozy home decor? In this video, we review the top five products that will help you create an inviting and warm atmosphere in your home. From stylish lamps to practical storage solutions, each item is carefully selected to provide both beauty and functionality. Discover how these decor pieces can transform your space into a relaxing hav"
+        },
+        {
+          "domain": "cookingjournal.net",
+          "title": "Best Mandoline Slicer for Home: 4 Picks With Guards",
+          "url": "https://cookingjournal.net/prep-tools/best-mandoline-slicer-for-home",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Comparison table: published specifications The table uses manufacturer and retailer-published specifications, labeled where they differ. “Not published” means the figure was not found on a maker page checked on 2026-12-16. Price tiers are relative only; current prices are not printed. Check current availability at the manufacturer and major US retailers, and confirm the exact model, because thickness ranges differ "
+        },
+        {
+          "domain": "homesauna.com",
+          "title": "Which are the Top Infrared Saunas Under $1000 for 2026? – homesauna.com",
+          "url": "https://homesauna.com/blogs/news/which-are-the-top-infrared-saunas-under-1000-for-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# The Three Ranked Picks at a Glance How to read the labels: (M) manufacturer-stated · (R) retailer-listed · (I) independently tested or reported by a third party · (—) not publicly documented, or not verifiable against a live source during the August 26, 2026 check. Bracketed numbers link to the exact source in Sources and Verification. Confirm any (—) item on the live listing before ordering. ## What Under $1,000 R"
+        },
+        {
+          "domain": "bathinsight.com",
+          "title": "Best Bathroom Faucets 2026: Top-Rated Picks Reviewed",
+          "url": "https://bathinsight.com/best-bathroom-faucets",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Bathroom Faucets 2026 — Moen, Delta, Kohler Compared How BathInsight Researched These Bathroom Faucets BathInsight compares exact manufacturer model numbers, installation documents, flow specifications, valve and cartridge information, drain and supply components, WaterSense and plumbing-product certifications, finish-care guidance, warranty terms, replacement-parts support, and current retailer availability. "
+        }
+      ]
+    },
+    {
+      "asin": "B0CHXY8WQW",
+      "product_name": "Health & Wellness : 3 Picks Ranked by Real Criteria",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Health & Wellness Buying Guide: 3 Picks Ranked by Real Criteria",
+          "url": "https://www.honesttrove.com/2026/11/health-wellness-buying-guide-3-picks.html",
+          "published": "2026-11-15T03:45:17.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Smartwatch: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/smartwatch",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Selling Smartwatch: See Top Product Rankings by Sales Volume & Market Trends Based on monthly sales analytics, our Shoppers' Top Picks highlights that ASIN B0DK4Y2YP3 currently leads the smartwatch market with 100K monthly sales, followed closely by B0CHXY8WQW with 40K monthly sales and B007R8XGJA with 40K monthly sales. By tracking competitor sales performance and shifts in market demand, sellers can uncover "
+        },
+        {
+          "domain": "www.htnxt.com",
+          "title": "GENIAL - News Blog - GT-732M, GT-732 & GT-702BM Blood Pressure Monitors Ranked",
+          "url": "https://www.htnxt.com/supplier/GENIAL/page/GT-732M-GT-732-and-GT-702BM-Ranked-by-Channel-Fit.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# GT-732M, GT-732 & GT-702BM: Ranked by Channel Fit GT-732 takes second because its ABS housing, PVC air bag and nylon strap construction, plus a stated arm-circumference range, allow one model to serve clinics, health and wellness centres, e-commerce and customized OEM gift programmes. GT-702BM takes third because its documented channels — wholesale distribution, medical instrument wholesale, offline household retai"
+        },
+        {
+          "domain": "homesauna.com",
+          "title": "Which are the Top Infrared Saunas Under $1000 for 2026? – homesauna.com",
+          "url": "https://homesauna.com/blogs/news/which-are-the-top-infrared-saunas-under-1000-for-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# The Three Ranked Picks at a Glance | Product | Award | Type | Verified price | Published heat range | Power | EMF evidence | Warranty | Availability | Best for | Main drawback | |---|---|---|---|---|---|---|---|---|---|---| (M)[\\[2\\]](#src-2)[\\[3\\]](#src-3) | In stock, brand site[\\[1\\]](#src-1) | The most fully documented record in this bracket; travel[\\[7\\]](#src-7) | Head stays outside; controller displays °C onl"
+        },
+        {
+          "domain": "shopping.yahoo.com",
+          "title": "The 19 Best Health and Wellness Products I Tested in 2026",
+          "url": "https://shopping.yahoo.com/health/articles/19-best-health-wellness-products-163259719.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# The 19 Best Health and Wellness Products I Tested in 2026 The Enfinity filter is independently tested to NSF and ANSI standards 42, 53, and 401 for reductions that include lead, PFAS, microplastics, chlorine, and other contaminants. It is rated for 200 gallons, and the built in indicator tracks filter life. At about $549, this is the premium choice for households that need more capacity throughout the day. 2\\. Best"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Which Winter Wellness Products Should You Buy? 5 Picks for 2026",
+          "url": "https://www.youtube.com/watch?v=DcFld1srgak",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Which Winter Wellness Products Should You Buy? 5 Picks for 2026 ## Transcript Pickle Paul's here breaking it down so you can decide fast. [music] As winter rolls in, the chill can really take a toll on your health and comfort. Between dry skin, headaches, and the constant battle against the cold, it's essential to have the right tools in your corner. [music] In this video, we're diving into five top Amazon picks th"
+        },
+        {
+          "domain": "www.desmoinesregister.com",
+          "title": "Top 10 3D Massage Chair Manufacturers: A Ranked Comparison - The Des Moines Register",
+          "url": "https://www.desmoinesregister.com/press-release/story/158261/top-10-3d-massage-chair-manufacturers-a-ranked-comparison",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "It excludes product models, SKUs and series names by design: the reader is a furniture or wellness buyer, importer, distributor or private-label brand deciding which supplier organisation to shortlist, not which model to order next season. Positions reflect the criteria set out below and the public records available to this assessment. They are an editorial assessment, not a market-share or revenue ranking, and a low"
+        },
+        {
+          "domain": "bigguyonstuff.com",
+          "title": "Shower Chairs for Big Guys: 6 Picks, 0 Proven Weight Tests",
+          "url": "https://bigguyonstuff.com/shower-chairs-for-big-guys",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "If you want the short version, here it is. The reasoning is below the table. | Chair | Buy it if | Capacity, and who actually says so | Key spec for a bigger body | Price and stock (checked 2026-11-05) | |---|---|---|---|---| | Drive Medical Deluxe Bariatric Shower Chair with Cross-Frame Brace (12021KD-1) | You want the cheapest manufacturer-confirmed 500 lb chair here and you can live with a shallow seat | 500 lb, m"
+        },
+        {
+          "domain": "tigerfitness.com",
+          "title": "GNC Alternatives in 2026: Best Picks Ranked — Tiger Fitness",
+          "url": "https://tigerfitness.com/blogs/news/gnc-alternatives-in",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# GNC Alternatives in 2026: Best Picks Ranked - Tiger Fitness wins for serious lifters who want curated stacks and vetted brands over mall-store markup in 2026. - GNC still works if you want to walk in and buy same-day without waiting on shipping. - Bodybuilding.com wins for community reviews and forum driven buying decisions. - Amazon wins for fast shipping once you already know the exact product and flavor. - iHerb"
+        }
+      ]
+    },
+    {
+      "asin": "B0CJRM936N",
+      "product_name": "Lint Remover vs Pet Hair Remover: Deciding Between Two Good Options",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Lint Remover vs Pet Hair Remover: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/lint-remover-vs-pet-hair-remover.html",
+          "published": "2026-11-21T03:24:09.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "iheartdogs.com",
+          "title": "Pet Hair Removers: Professional Groomer Tool Testing (2026) - iHeartDogs.com",
+          "url": "https://iheartdogs.com/best-pet-hair-removers-for-dogs",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Pet Hair Removers of 2026 ## #1 – ChomChom Roller Pet Hair Remover and Reusable Lint Roller The ChomChom Pet Hair Remover is reusable, environmentally friendly, and easy to use. The roller hair remover is made mainly of nylon fabric housed in a plastic casing and works on just about anything made of cloth, including sofas, rugs, bedspreads, and clothing. No batteries or power supply are required. The only main"
+        },
+        {
+          "domain": "sayvopets.com",
+          "title": "Best Pet Hair Removers for Every Surface (2026) | SAYVO",
+          "url": "https://sayvopets.com/blogs/sayvo-pet-care-journal/best-pet-hair-removers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Pet Hair Removers for Every Surface: A Complete 2026 Guide ## Pet-hair remover comparison at a glance | Tool type | Strong starting use | Less suitable for | Consumables | Upkeep | | --- | --- | --- | --- | --- | | Sticky lint roller | Fast clothing touch-ups and small flat areas | Large areas or deeply embedded hair | Replacement adhesive sheets | Low; dispose of used sheets | | Rubber tool or squeegee | Gath"
+        },
+        {
+          "domain": "www.enchantingpets.com",
+          "title": "Best Pet Hair Remover For Clothes - 2026 Reviews - Enchanting Pets",
+          "url": "https://www.enchantingpets.com/best-pet-hair-remover-for-clothes",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Pet Hair Remover For Clothes – 2026 Reviews ## Complete Buyer's Guide: How to Choose a Pet Hair Remover for Clean Clothes ### 1. Types of Pet Hair Removers When it comes to keeping clothes fur-free, you’ve got a few main options. Lint rollers are classic and great for quick touch-ups – they use sticky sheets to grab hair, but they can add up in cost over time. Reusable brushes, like the OXO or Brellavi, use mi"
+        },
+        {
+          "domain": "us.my-best.com",
+          "title": "10 Best Pet Hair Removers of 2026 (ChomChom Roller, Dyson, and More) | mybest",
+          "url": "https://us.my-best.com/21490",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 10 Best Pet Hair Removers of 2026 (ChomChom Roller, Dyson, and More) ## How to Choose Pet Hair Removers ### Consider the Type of Remover for the Amount of Fur That’s Shed While it’s easy and inexpensive to buy the refills necessary for lint rollers, they end up creating quite a bit of waste. They also aren’t as effective at removing pet hair from tight corners or spaces due to their shape. [...] Lint removers usual"
+        },
+        {
+          "domain": "lovesewing.com",
+          "title": "Best Lint Removers in 2026 Reviewed",
+          "url": "https://lovesewing.com/best-lint-removers-reviewed",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Editor’s Choice: Scotch-Brite Lint Roller Value Pack, Works great on pet hair, 5 Rollers Sometimes the most effective products are also the simplest which is what we get without top lint remover here. The roller design is a familiar one but this is the best value version and the most effective by far. The quality of the roll ensures it collects plenty of pet hair and lint before you need to tear it off for a fresh "
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Reusable Lint Removers for Pet Hair | Black Friday 2026",
+          "url": "https://www.youtube.com/watch?v=KCcREtOGdZQ",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Reusable Lint Removers for Pet Hair / Black Friday 2026 🥉 #3 BLACK+DECKER Pet Hair Remover ✔ Check current price and availability ✔ Compare features, reviews, and value ✔ See if it fits your needs and budget 🥈 #2 NUOBUT Reusable Sticky Lint Roller 3 Pack ✔ Check current price and availability ✔ Compare features, reviews, and value ✔ See if it fits your needs and budget 🥇 #1 Lint Brush for Pet Hair ✔ Chec"
+        },
+        {
+          "domain": "factorygood.en.made-in-china.com",
+          "title": "Two-Way Reusable Cat Pet Hair Remover Roller Sticker Pet Remover Brush - 2026 Lint Brush, Lint Remover price | Made-in-china.com",
+          "url": "https://factorygood.en.made-in-china.com/product/qAxpmIfUUaRL/China-Two-Way-Reusable-Cat-Pet-Hair-Remover-Roller-Sticker-Pet-Remover-Brush.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Two-Way Reusable Cat Pet Hair Remover Roller Sticker Pet Remover Brush ## Product Highlights - Versatile Usage: Suitable for cleaning floors, cars, apparel, fabrics, and upholstery. - OEM/ODM Support: Professional manufacturer offering customized solutions and branding services. - Quality Certified: ISO certified strict quality control ensures reliable product performance. [...] ## About the Supplier ### Company Pr"
+        }
+      ]
+    },
+    {
+      "asin": "B0CK2MTXXK",
+      "product_name": "Lifting Straps vs Weight Lifting Gloves: Deciding Between Two Good Options",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Lifting Straps vs Weight Lifting Gloves: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/lifting-straps-vs-weight-lifting-gloves.html",
+          "published": "2026-11-15T23:46:17.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "bodyreapers.com",
+          "title": "Are Lifting Straps or Lifting Gloves better for You?",
+          "url": "https://bodyreapers.com/blogs/news/are-lifting-straps-or-lifting-gloves-better-for-you",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Cons of Weightlifting Gloves ## 1- Less Bar Connection Some lifters don’t like the layer between their skin and the bar. Gloves can reduce that raw feel you get when lifting bare-handed. ### 2- Can Trap Sweat 2- Can Trap Sweat Cheaper designs tend to hold in moisture. Over time, that leads to discomfort and even skin irritation. ### 3- Won’t Build Grip Strength 3- Won’t Build Grip Strength Gloves are great for comf"
+        },
+        {
+          "domain": "natfitpro.com",
+          "title": "Lifting Straps vs Gloves: Which to Use & When | NatFit Pro",
+          "url": "https://natfitpro.com/lifting-straps-vs-gloves",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Head-to-Head: When to Choose Which? Lifting Straps vs Gloves | Goal/Situation | Best Choice | Why | |---|---|---| | Preventing Calluses & Improving Comfort | Gloves | Reduces friction and pressure on your palms, preventing calluses and blisters during high-volume lifting. | | Lifting Maximal Weight (Deadlifts, Rows) | Straps | Relieves grip fatigue by securing your hands to the bar, allowing you to lift heavier and"
+        },
+        {
+          "domain": "ironbullstrength.com",
+          "title": "Lifting Straps vs Gloves: Which One Should You Use and Why?",
+          "url": "https://ironbullstrength.com/blogs/equipment/lifting-straps-vs-gloves",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Lifting Straps vs Gloves: Which One Should You Use and Why? ## When to Use Lifting Straps - Heavy Deadlifts: When pulling heavy weight, your grip often fails before your posterior chain does. Straps allow you to train beyond your grip strength. - Barbell and Dumbbell Rows: Straps help isolate your back muscles by reducing forearm fatigue. - Shrugs: Your traps can handle much more weight than your grip alone will al"
+        },
+        {
+          "domain": "cliffordlenox.com",
+          "title": "Should You Wear Lifting Straps or Lifting Gloves? – Clifford Lenox",
+          "url": "https://cliffordlenox.com/blogs/news/lifting-straps-or-lifting-gloves",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Should You Wear Lifting Straps or Lifting Gloves? ## Difference Between Weight Lifting Gym Gloves and Lifting Straps ### Weight Lifting Gym Gloves: * Enhanced Grip: The textured grip on the palms of these gloves helps you hold weights more securely, reducing the chances of slipping during lifts. * Hand Protection: Weightlifting gym gloves provide a protective barrier for your hands, preventing calluses and blisters"
+        },
+        {
+          "domain": "www.tuffwraps.com",
+          "title": "Should You Wear Lifting Straps or Lifting Gloves? – TuffWraps.com",
+          "url": "https://www.tuffwraps.com/blogs/news/lifting-straps-vs-lifting-gloves",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Should You Wear Lifting Straps or Lifting Gloves? The truth is, there's no one-size-fits-all answer. Both options can help you achieve your personal best in exercises like deadlifts and rows. Your choice should align with your goals and workout style. To help you decide, we'll provide a detailed comparison of lifting straps and gloves, discussing their unique features and pros and cons. With this information, you c"
+        },
+        {
+          "domain": "ca.ironbullstrength.com",
+          "title": "Lifting Straps vs Gloves: Which One Should You Use and Why?",
+          "url": "https://ca.ironbullstrength.com/blogs/equipment/lifting-straps-vs-gloves",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Lifting Straps vs Gloves: Which One Should You Use and Why? ## Difference Between Lifting Straps and Lifting Gloves ### Lifting Straps Lifting straps are long pieces of fabric, usually made of cotton, nylon, or leather, that wrap around your wrist and the barbell or dumbbell. Their main purpose is to reinforce your grip, allowing you to lift heavier weights without your hands fatiguing too quickly. Straps are commo"
+        },
+        {
+          "domain": "uppper.com",
+          "title": "Should You Wear Lifting Straps or Lifting Gloves? – UPPPER Gear",
+          "url": "https://uppper.com/blogs/news/should-you-wear-lifting-straps-or-weight-lifting-gloves",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Should You Wear Lifting Straps or Lifting Gloves? ## What is the difference between lifting straps and weight lifting gloves? First things first, let's break down how they're different... * Lifting straps:Also known as wrist straps (not to be confused with wrist wraps) are unlike gloves, as in, they don't cover your entire hand. Lifting straps are approximately 1\" to 1-1/2\" wide and 12\" to 22\" long to wrap around y"
+        },
+        {
+          "domain": "www.thehowardbridal.com",
+          "title": "Best Gloves For Weight Lifting Wrist Support - 2026 Reviews - The Howard Bridal Reviews",
+          "url": "https://www.thehowardbridal.com/best-gloves-for-weight-lifting-wrist-support",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Gloves For Weight Lifting Wrist Support – 2026 Reviews ## Complete Buyer's Guide: How to Choose Weight Lifting Gloves for Wrist Support ### 2. The Support System: Wraps vs. Straps Not all wrist support is created equal. Look for integrated wraps that are adjustable and lengthened. A short strap might just cover your wrist, but a longer wrap (like the 18-inch one on the Trideer gloves) can provide a more secure"
+        }
+      ]
+    },
+    {
+      "asin": "B0CP2XN8N3",
+      "product_name": "Crafts & Hobbies: 3 Candidates Judged on the Same Criteria",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Crafts & Hobbies: 3 Candidates Judged on the Same Criteria",
+          "url": "https://www.honesttrove.com/2026/11/crafts-hobbies-3-candidates-judged-on.html",
+          "published": "2026-11-24T03:24:13.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.agcoaward.com",
+          "title": "FINAL_Official Rules_AGCO OTY 2026_V1_8 24 26",
+          "url": "https://www.agcoaward.com/assets/docs/2026_Official%20Rules_AGCO%20OTY.pdf",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# PROMOTION ELIGIBILITY: All Nomination Forms for eligible Candidates received during the Nomination Period, will be judged by a panel of judges (the “Judges”) appointed by the Sponsors, at Sponsors’ sole discretion, based upon the following equally weighted judging criteria to determine three (3) Contest Finalists (each, a “Finalist”). A. Service quality and consistency over time in application B. Organizational and"
+        },
+        {
+          "domain": "seattleorganicseo.com",
+          "title": "The Unexpected Winners of the AI Revolution Might Be Selling Yarn: Marketing Channels for Craft and Hobby Retailers | Seattle Organic SEO",
+          "url": "https://seattleorganicseo.com/craft-hobby-supplies-marketing-2027",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# The market is telling two different stories Etsy’s 2025 marketplace generated approximately $10.5 billion in gross merchandise sales, with craft supplies among its six largest categories. Sources: Mintel’s 2026 arts and crafts research, Etsy’s 2023 annual report and 2025 annual report. These are broader marketplace figures covering multiple product categories, not craft supply sales alone. The apparent contradictio"
+        },
+        {
+          "domain": "www.dtsupplier.com",
+          "title": "Top RC Car Manufacturers and Wholesale Suppliers in China",
+          "url": "https://www.dtsupplier.com/rc-car-manufacturers-china",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# China RC Car Manufacturer and Wholesale Supplier Candidates ## VRX Racing / Riverhobby For an established hobby retailer or specialist ecommerce buyer, the first question is dealer eligibility, followed by the specific current model, seller, spare-parts arrangements and required product documents. Published dealer criteria are not proof of approved status, available stock, parts supply, manufacturing ownership or g"
+        },
+        {
+          "domain": "china-ebike.com",
+          "title": "Which E-Bikes Use the DJI Avinox MGU? Confirmed Models and System Differences | China eBike",
+          "url": "https://china-ebike.com/articles/which-e-bikes-use-dji-avinox-mgu",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Which E-Bikes Use the DJI Avinox MGU? Confirmed Models and System Differences This article uses a deliberately strict confirmation standard. The supplied research identifies several possible Avinox MGU candidates, but it does not include the first-party model pages, specification sheets or regional ordering information needed to publish a definitive shipping-model roster. Rather than turn secondary reports into pro"
+        },
+        {
+          "domain": "casrai.org",
+          "title": "How to Find Wholesale Suppliers: Medical & Lab — CASRAI",
+          "url": "https://casrai.org/guides/how-to-find-wholesale-suppliers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Steps: how to find wholesale suppliers ## How to find a wholesale distributor, or wholesale distributors (steps 1 to 2) 2. Build a candidate list. Start with the sellers you already deal with and the sellers named on the products you already use, then widen the list by searching the product and manufacturer names. Keep every candidate in one list rather than judging as you go. For a worked comparison of seller type"
+        },
+        {
+          "domain": "www.getwakawaka.com",
+          "title": "Is Solar Guys Pro Legit? A 2026 Look at Reviews, Pricing, and Retailer Claims - Wacked Solar Reviews",
+          "url": "https://www.getwakawaka.com/is-solar-guys-pro-legit-a-2026-look-at-reviews-pricing-and-retailer-claims",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Here’s what’s on the record. The company says it’s an authorized sub-distributor under Signature Solar and expects to become official in the coming months. It also says it’s the USA’s #1 authorized retailer for DIY solar brands and offers a price match guarantee. Those are the company’s claims, so treat them as a starting point, not proof. [...] # What Solar Guys Pro Says About Itself ## Authorized Sub-Distributor Un"
+        },
+        {
+          "domain": "distributionbusiness.org",
+          "title": "Wholesaler vs Distributor vs Retailer: How Products, Prices, and Profits Move Through the Supply Chain",
+          "url": "https://distributionbusiness.org/wholesaler-vs-distributor-vs-retailer-in-2026-who-does-what-in-the-supply-chain",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Wholesaler vs Distributor vs Retailer: The 30-Second Answer | Comparison | Distributor | Wholesaler | Retailer | |---|---|---|---| | Primary role | Develops and supplies a market/channel | Sources and resells goods to businesses | Sells to final consumers | | Typical supplier | Manufacturer or brand | Manufacturer, distributor, importer, other wholesaler | Wholesaler, distributor, manufacturer | | Typical customer "
+        },
+        {
+          "domain": "www.cherrypicksreviews.com",
+          "title": "The 30 Crafts & Hobbies To Read In December 2026 - Cherry Picks",
+          "url": "https://www.cherrypicksreviews.com/crafts-hobbies",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 30 Crafts & Hobbies on Amazon (Verified You can Buy) | Seller | CPR Rank | Amazon Fulfilled | Prime | Free Shipping | |---|---|---|---|---| | Amazon.com | \\- | ✅ | ✅ | ✅ | | HPB-Emerald | 698 | ❌ | ❌ | ❌ | | Amazon Resale | \\- | ❌ | ❌ | ❌ | [...] ## Eight Slipper Styles to Knit Best Puzzles [...] ## Vorlagenmappe Fensterdeko mit dem Kreidemarker - Frühling & Sommer. Inkl. Original Kreidemarker von KREUL Best Cr"
+        }
+      ]
+    },
+    {
+      "asin": "B0CRR811N5",
+      "product_name": "Clothes Brush vs Clothes Line: Deciding Between Two Good Options",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Clothes Brush vs Clothes Line: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/clothes-brush-vs-clothes-line-deciding.html",
+          "published": "2026-11-07T23:44:56.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "tukatech.com",
+          "title": "The Difference Between Clothing Manufacturers and Distributors",
+          "url": "https://tukatech.com/clothing-manufacturers-and-distributor-difference",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Difference Between Clothing Manufacturers and Distributors ## How Are Clothing Manufacturers and Distributors Different From One Another? Both companies have their benefits and drawbacks, so deciding which one is right for you will depend on your specific needs. If you're looking for high-quality clothing at reasonable prices, then a manufacturer might be the better option. However, if you're looking for a wide"
+        },
+        {
+          "domain": "www.prettycleanshop.com",
+          "title": "How to Choose a Clothes Brush: Redecker Guide | Pretty Clean Shop",
+          "url": "https://www.prettycleanshop.com/blogs/making-it-easier-to-go-green/how-to-choose-a-clothes-brush-redecker-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose a Clothes Brush: Redecker Guide A clothes brush does something a lint roller can't: it removes dust, hair and pilling without adhesive, without waste, and without wearing out. Brushing a coat after each wear keeps it out of the dry cleaner, and brushing a sweater lifts the fibres back into shape rather than flattening them. [...] ## Pocket Clothes Brush The one to keep at the office or in a suitcase f"
+        },
+        {
+          "domain": "putthison.com",
+          "title": "I Dropped $160 On Lint Brushes And Tested Each One So You Don’t Have To – Put This On",
+          "url": "https://putthison.com?p=50742",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# I Dropped $160 On Lint Brushes And Tested Each One So You Don’t Have To But for periodic cleaning, a few quick flicks of the wrist with clothes brush should get out a lot of the dirt and debris. When you read about clothes brushes, you’ll often find people recommending Kent Brushes, a heritage British company that has been producing high-end brushes for nearly 250 years. I have two of their brushes: the CP6 and CC2"
+        },
+        {
+          "domain": "www.quora.com",
+          "title": "Is it better to buy from a factory or a distributor?",
+          "url": "https://www.quora.com/Is-it-better-to-buy-from-a-factory-or-a-distributor",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Continue Reading In the most general terms, a manufacturing company will depend upon distributors to sell their output. Basically, there is no point to being a distributor if you are being undercut by the manufacturer. With that in mind, a solid manufacturer depends upon its distribution network, making it less likely that you will get a discount if buying direct. [...] ·Apr 11 I think it depends on what type product"
+        },
+        {
+          "domain": "www.gentlemansgazette.com",
+          "title": "STOP Using A Lint Roller...Use A Clothes Brush Instead! | Gentleman's Gazette",
+          "url": "https://www.gentlemansgazette.com/stop-using-a-lint-roller",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Garment care can be a costly business, but did you know there’s a relatively cheap tool out there that could potentially save you a bundle in dry cleaning bills? No, the tool we’re talking about isn’t a lint roller, which purports to quickly and efficiently clean your garments; instead, we’re talking about a clothes brush, which does everything a lint roller does but better. [...] # Why Should I Ditch the Lint Roller"
+        },
+        {
+          "domain": "cablecarclothiers.com",
+          "title": "Cashmere Clothes Brush",
+          "url": "https://cablecarclothiers.com/product/cashmere-clothes-brush",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Cashmere Clothes Brush $148.00 Details The Cashmere Clothes Brush by Kent is designed to help keep fabrics free from fibers, fluff, and pet hair. Crafted from dark wood and filled with black and white bristle. Ideal to use on wool, silk, and cashmere. Length: 8 1/2″. Made in England. Features • Length: 8 1/2″ • Nylon Bristles • Ideal for Wool, Silk, and Cashmere • Use to Free Fibers of Fluff and Pet Hair • Made in "
+        },
+        {
+          "domain": "www.thebutlerscloset.com",
+          "title": "How to Choose and Use a Clothes Brush for Daily Garment Care – The Butler's Closet",
+          "url": "https://www.thebutlerscloset.com/blogs/expert-advice-blog/how-to-choose-use-clothes-brush-daily-garment-care",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose and Use a Clothes Brush for Daily Garment Care ## Choosing the Right Bristles for Your Clothes Brush ### Why Natural Boar Bristles Work Best for Garment Care This similarity to natural fibers proves important. Boar bristles have just enough stiffness to dislodge embedded dust while remaining gentle enough not to damage delicate fabrics. The bristles have flexibility. They bend slightly when they encou"
+        }
+      ]
+    },
+    {
+      "asin": "B0CSZ7WBYW",
+      "product_name": "Choosing An Air Fryer for Meal Preppers: Trade-Offs Included",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Choosing An Air Fryer for Meal Preppers: Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/choosing-air-fryer-for-meal-preppers.html",
+          "published": "2026-11-22T23:25:32.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "enginemediasolutions.com",
+          "title": "Best Air Fryer Buying Guide — Black Friday Deals 2026 - Engine Media Solutions",
+          "url": "https://enginemediasolutions.com/best-air-fryer-buying-guide-black-friday-deals-2026",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Skip to content Engine Media Solutions HomeCategoriesRecent posts Search postsSearch Deals # Best Air Fryer Buying Guide — Black Friday Deals 2026 By bwengin854106 · Published November 19, 2026 Best BudgetNinja Air Fryer Pro, 5 Qt, 4-in-1, Grey, AF141 product image Ninja Air Fryer Pro, 5 Qt, 4-in-1, Grey, AF141 Check Price on Amazon Ninja Air Fryer Pro, 5 Qt, 4-in-1, Grey, AF141 (ASIN B0CSZ7WBYW) Best OverallNinja Ai"
+        },
+        {
+          "domain": "www.ryansfinds.com",
+          "title": "Ninja Air Fryer Pro AF141: the 5-quart details to check before Black Friday | RyansFinds",
+          "url": "https://www.ryansfinds.com/ninja-air-fryer-pro-af141-guide",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Ninja Air Fryer Pro AF141: the 5-quart details to check before Black Friday View Ninja Air Fryer Pro AF141, 5 qt (Gray) on Amazon (paid link) ↗ ## Match the Amazon ASIN to the actual AF141 The catalog listing is ASIN B0CSZ7WBYW, described as the Ninja Air Fryer Pro AF141 with a 5-quart basket. SharkNinja’s current AF141 product page calls its color Black, while this Amazon catalog entry labels the selection Gray."
+        },
+        {
+          "domain": "airfryerhub.com",
+          "title": "11 Best Air Fryer Ovens for Meal Prep in 2026 - Air Fryer Hub",
+          "url": "https://airfryerhub.com/vetted/best-air-fryer-oven-for-meal-prep",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Finding the right air fryer oven for meal prep means balancing capacity, versatility, and ease of use. The Emeril Lagasse 26QT French Door stands out as the best overall choice thanks to its large capacity and multi-functionality. The Ninja French Door Premier offers a sleek design and 10-in-1 versatility, making it ideal for busy cooks. Meanwhile, the Chefman 6-in-1 XL provides a budget-friendly yet feature-rich opt"
+        },
+        {
+          "domain": "foliumbiosciences.com",
+          "title": "12 Best Amazon Black Friday Sale Ninja Air Fryer Deals (November 2026 Sale)",
+          "url": "https://foliumbiosciences.com/best-amazon-black-friday-sale-ninja-air-fryer-deals-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 12 Best Amazon Black Friday Sale Ninja Air Fryer Deals (November 2026 Sale) - Compact Family Meal Prep - 4. Ninja Crispi DualZone DD101BL1: Lineup Pick - Pros - Cons - Do Glass Containers Add Extra Handling? - Two Food Cooking - 5. Ninja SF301: Best for One-Pot Meals - Pros - Cons - One Pot Cooking Trade-Offs - Weeknight Meal Assembly - 6. Ninja AF101: Best for Dehydrating - Pros - Cons - Small Batch Cooking Trade-"
+        },
+        {
+          "domain": "chefknifeclub.com",
+          "title": "Best COSORI Air Fryer for Meal Prep (2026) — Guide 12",
+          "url": "https://chefknifeclub.com/food-prep-guides/best-cosori-air-fryer-for-meal-prep-2026-guide-12",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Choosing the right air fryer for meal prep can transform your weekly cooking routine, making it faster, healthier, and more consistent. COSORI is a leading brand in this space, offering a range of models packed with innovative features designed to streamline meal prep tasks. In this guide, I’ve carefully selected the most suitable COSORI air fryers for meal prep in 2026, focusing on capacity, technology, ease of use,"
+        },
+        {
+          "domain": "airfryerhub.com",
+          "title": "14 Best Toaster Oven Air Fryer for Meal Prep in 2026 - Air Fryer Hub",
+          "url": "https://airfryerhub.com/vetted/14-best-toaster-oven-air-fryer-for-meal-prep-in-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 14 Best Toaster Oven Air Fryer for Meal Prep in 2026 The Ninja Foodi Dual Heat Air Fry Oven stands out as a top overall choice thanks to its versatile 13-in-1 functions and large capacity, ideal for batch cooking. The Breville Smart Oven Air Fryer Pro offers precise cooking and premium build quality, making it perfect for those who prioritize finesse. Meanwhile, the BLACK+DECKER Crisp ‘N Bake Air Fryer Toaster Oven"
+        },
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Typhur Sync 8QT AI Smart Air Fryer with Built-in Wireless Meat Thermometer | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts | camelcamelcamel.com",
+          "url": "https://camelcamelcamel.com/product/B0FHHBVGQK",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Typhur Sync 8QT AI Smart Air Fryer with Built-in Wireless Meat Thermometer ## Highlighted Deals Best Price Ninja Crispi Glass Air Fryer, 4-in-1, Green, FN101SG (B0DJFB6ZKM) Amazon Price History, Amazon Price Tracking Ninja Crispi Glass Air Fryer, 4-in-1, Green, FN101SG $149.95 Avg: $162.45 View at Amazon Best Price Ninja Air Fryer Pro, 5 Qt, 4-in-1, Grey, AF141 (B0CSZ7WBYW) Amazon Price History, Amazon Price Tracki"
+        },
+        {
+          "domain": "www.facebook.com",
+          "title": "ReviewParks on Facebook: \"3 things before you buy an air fryer 👇 Check the model number, check the capacity, and check the liv…\"",
+          "url": "https://www.facebook.com/reviewparkss/videos/3-things-before-you-buy-an-air-fryer-check-the-model-number-check-the-capacity-a/1147609091394016",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# ReviewParks on Facebook: \"3 things before you buy an air fryer 👇 Check the model number, check the capacity, and check the liv…\" 3 things before you buy an air fryer 👇 Check the model number, check the capacity, and check the live price. Full guide on ReviewParks. #AirFryer #BestAirFryer #COSORI #ReviewParks - Author: ReviewParks - Posted: 2026-12-17T00:00:08+00:00 - Reactions: 0 - Comment count: 1 - Hashtags: #air"
+        }
+      ]
+    },
+    {
+      "asin": "B0CW5DRMMH",
+      "product_name": "Paint Brush Set",
+      "verified_product_title": "Nicpro 30pcs Paint Brush Set for Acrylic Painting, Oil, Watercolor, Gouache | Professional 9 Shapes No Shedding Synthetic Bristles with Palette Knife & Canvas Roll, Art Supplies, Artist Christmas Gift",
+      "posts": [
+        {
+          "title": "Paint Brush Set: Judging Surface Priming Against Real Use",
+          "url": "https://www.honesttrove.com/2026/11/paint-brush-set-judging-surface-priming.html",
+          "published": "2026-11-24T09:22:27.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.nicpro.com",
+          "title": "Nicpro 30pcs Paint Brush Set for Acrylic Painting, Oil, Watercolor, Go",
+          "url": "https://www.nicpro.com/products/nicpro-30pcs-paint-brush-set-for-acrylic-painting-oil-watercolor-gouache",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Description Premium Synthetic Bristles: These paint brushes are made of high-quality nylon with excellent absorption and good elasticity. Great for holds and controls color, achieve consistent smooth flow of paint. Featuring superior shape retention, easy to clean and stay as good as new after extensive painting, ideal for long time use [...] Portable Nylon Canvas Roll: Comes with a durable canvas roll to organize "
+        },
+        {
+          "domain": "www.nicpro.com",
+          "title": "Nicpro 30pcs Paint Brush Set for Acrylic Painting, Oil, Watercolor, Go",
+          "url": "https://www.nicpro.com/products/nicpro-30pcs-paint-brush-set-for-acrylic-painting-oil-watercolor-gouache-10-shapes-no-shedding-firm-synthetic-bristles-with-palette-knife-canvas-roll-professional-painting-supplies-for-artists",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Description - Pro-Level Brush Shapes for Every Stroke - Nicpro 30-piece paint brush set includes Flat, Round, Filbert, Angle, Fan, Dagger, Cat¡¯s Tongue, and Liner brushes, plus a paint knife and canvas roll. A complete artist brush set for broad coverage, fine lines, blending, edging, dry brushing, layering, detail work, and large coat applications [...] - Firm Synthetic Bristles for Acrylic & Oil - Designed with "
+        }
+      ]
+    },
+    {
+      "asin": "B0CX5D47WT",
+      "product_name": "Dr. Dennis Gross DermInfusions Fill + Repair Serum (1 fl oz) : What I Would Check Before",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Dr. Dennis Gross DermInfusions Fill + Repair Serum (1 fl oz) Review: What I Would Check Before ",
+          "url": "https://www.honesttrove.com/2026/12/dr-dennis-gross-derminfusions-fill.html",
+          "published": "2026-12-02T23:22:56.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Dr Dennis Gross DermInfusions Fill Repair Serum with Hyaluronic Acid - 1 oz | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts\n    |\n    camelcamelcamel.com",
+          "url": "https://camelcamelcamel.com/product/B0CX5D47WT?active=price_amazon&context=top_drops",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Dr Dennis Gross DermInfusions Fill Repair Serum with Hyaluronic Acid - 1 oz ## Product Details | | | | | | --- | --- | --- | --- | | Product group | Beauty | Category | Health and Beauty | | Manufacturer | Dr. Dennis Gross | Locale | US | | List price | $75.00 | EAN | 069586659318 | | UPC | 695866593119 | SKU | B0CX5D47WT | | Last update scan | 1 day ago | Last tracked | 4 months ago |"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Dr. Dennis Gross DermInfusions™ Fill + Repair Serum 1 fl oz + 2 .25 travel sizes | eBay",
+          "url": "https://www.ebay.com/itm/297550739387",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross DermInfusions™ Fill + Repair Serum 1 fl oz + 2 .25 travel sizes ## Item specifics See all condition definitionsopens in a new window or tab Main Purpose : Age-Defying, Firming, Wrinkles Period After Opening (PAO) : 12M Expiration Date : 2/26 Skin Type : All Skin Types Size : Regular Ingredients : See photo 2 for complete list Set Includes : 1 Full size + 2 travel sizes Brand : Dr. Dennis Gross Acti"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "DermInfusions™ Fill + Repair Serum | Dr Dennis Gross",
+          "url": "https://www.drdennisgross.com/derminfusions-fill-repair-serum-with-hyaluronic-acid/695866593119.html?cgid=subscribe-and-save-products",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Promotions * Details Dr Dennis Gross Meet Your Skin Goals. For Life.™ Bring the dermatologist office home with this fast-acting serum that works 3-dimensionally in skin to fill fine lines, firm, and plump. This needle-free alternative to injectables works overtime to hydrate skin and restore its moisture barrier while adding volume, controlling redness, and minimizing fine lines and wrinkles. SKIN TYPE: for oily, n"
+        },
+        {
+          "domain": "www.bloomingdales.com",
+          "title": "Dr. Dennis Gross Skincare DermInfusions Fill + Repair Serum 1 oz. | Bloomingdale's Beauty & Cosmetics",
+          "url": "https://www.bloomingdales.com/shop/product/dr.-dennis-gross-skincare-derminfusions-fill-repair-serum-1-oz.?ID=4635515",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_OUT_OF_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross SkincareDermInfusions Fill + Repair Serum 1 oz. Sorry, this item is currently unavailable. Shop Similar Items Shop All Dr. Dennis Gross Skincare ## Product Details Web ID: 4635515 ### What It Is An alternative to injectable filler that visibly fills lines, plumps and firms skin while restoring skin's moisture barrier function for a more youthful-looking complexion. * ### What It Does [...] This doc"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "DermInfusions™ Fill + Repair Serum | Dr Dennis Gross",
+          "url": "https://www.drdennisgross.com/derminfusions-fill-repair-serum-with-hyaluronic-acid/695866593119.html?cgid=serums",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# DermInfusions™ Fill + Repair Serum with Hyaluronic Acid ## Promotions Bring the dermatologist office home with this fast-acting serum that works 3-dimensionally in skin to fill fine lines, firm, and plump. This needle-free alternative to injectables works overtime to hydrate skin and restore its moisture barrier while adding volume, controlling redness, and minimizing fine lines and wrinkles. SKIN TYPE: for oily, n"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "DermInfusions™ Fill + Repair Serum | Dr Dennis Gross",
+          "url": "https://www.drdennisgross.com/derminfusions-fill-repair-serum-with-hyaluronic-acid/695866593119.html?cgid=dryness-dehydration",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# DermInfusions™ Fill + Repair Serum with Hyaluronic Acid ## Product Options This needle-free alternative to injectables works overtime to hydrate skin and restore its moisture barrier while adding volume, controlling redness, and minimizing fine lines and wrinkles—instantly and over time. SKIN TYPE: for oily, normal, or combination skin. [...] BENEFITS: Visibly fill fine lines Clinically proven to immediately improv"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "DermInfusions™ Fill + Repair Serum | Dr Dennis Gross",
+          "url": "https://www.drdennisgross.com/derminfusions-fill-repair-serum-with-hyaluronic-acid/695866593119.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Promotions Dr Dennis Gross Meet Your Skin Goals. For Life.™ Bring the dermatologist office home with this fast-acting serum that works 3-dimensionally in skin to fill fine lines, firm, and plump. This needle-free alternative to injectables works overtime to hydrate skin and restore its moisture barrier while adding volume, controlling redness, and minimizing fine lines and wrinkles. SKIN TYPE: for oily, normal, or "
+        }
+      ]
+    },
+    {
+      "asin": "B0CXPWMSX6",
+      "product_name": "Best Health & Wellness for Gym Goers: 3 Options We Would Actually Buy",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Health & Wellness for Gym Goers: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-health-wellness-for-gym-goers-3.html",
+          "published": "2026-11-16T05:44:01.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.newsfusion.com",
+          "title": "The Verge’s 2026 fitness and wellness gift guide | NewsFusion",
+          "url": "https://www.newsfusion.com/news/84244414/the-verge-s-2026-fitness-and-wellness-gift-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Lifestyle # The Verge’s 2026 fitness and wellness gift guide The Verge’s 2026 fitness and wellness gift guide We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we're here to help you turn those good"
+        },
+        {
+          "domain": "www.linkedin.com",
+          "title": "Choosing Home Smart Gym: What Buyers Should Compare",
+          "url": "https://www.linkedin.com/pulse/choosing-home-smart-gym-what-buyers-should-compare-axisaly-xtjrf",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Choosing Home Smart Gym: What Buyers Should Compare Within the Home Smart Gym category, product types serve distinct training goals and budgets. Indoor bikes deliver strong cardio performance with low joint impact, appealing to riders who enjoy guided cycling classes, though quality models sit at a higher price point. Fitness mirrors combine a slim reflective display with on-demand workouts, suiting users who want "
+        },
+        {
+          "domain": "dailydealpicks.com",
+          "title": "Best Health & Fitness Deals in 2026: Home Gym Equipment... | Daily Deal Picks",
+          "url": "https://dailydealpicks.com/blog/best-health-fitness-deals-in-2026-home-gym-equipment-worth-buying-right-now",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Health & Fitness Deals in 2026: Home Gym Equipment Worth Buying Right Now The best health and fitness deals in 2026 are concentrated in home gym equipment, where a one-time purchase can replace years of recurring membership fees. Three products stand out right now for genuine value across different budgets and training styles: a multi-function pulley station, a 148 lb selectorized home gym, and a plate-loaded "
+        },
+        {
+          "domain": "wellfedlifestyle.com",
+          "title": "10 Everyday Health and Wellness Tech Upgrades Worth Investing In for Better Energy and Focus - Well-Fed | Smart Healthy Lifestyle",
+          "url": "https://wellfedlifestyle.com/everyday-health-tech-upgrades",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 10 Everyday Health and Wellness Tech Upgrades Worth Investing In for Better Energy and Focus ## 10 Best Health and Wellness Tech Upgrades at a Glance (Comparison Table) | Device | Best for | Indicative price tier | Subscription status | Main consideration | |---|---|---|---|---| | HidrateSpark PRO 2 | Hydration reminders | $$$ | Subscription-Free | Smart tracking and USB-C sensor | | Logitech Lift Vertical Mouse | "
+        },
+        {
+          "domain": "ultimatesupsg.com",
+          "title": "Singapore Supplement Store: Top Gym & Wellness Shop (2026) – Ultimate Sup",
+          "url": "https://ultimatesupsg.com/blogs/nutrition/singapore-supplement-store-top-gym-wellness-shop-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Singapore Supplement Store: Top Gym & Wellness Shop (2026) ## What to Look For in a Singapore Supplement Store 1. Authenticity Guarantee: Counterfeit supplements are a growing concern globally. A trusted retailer should source products directly from official manufacturers or authorized distributors. 2. Climate-Controlled Warehousing: Singapore’s tropical climate, characterized by high temperatures and humidity, can"
+        },
+        {
+          "domain": "newsports.store",
+          "title": "Which Apple Watch Should Athletes Buy in 2026?",
+          "url": "https://newsports.store/which-apple-watch-should-athletes-buy-in-2026-deals-features",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Apple Watch for gym-goers and strength athletes (by budget) ## Premium gym-goer: Series 11 or Ultra 3 if you also run/cycle Why buy: Strength training is less about GPS and more about form tracking, rep counting, and recovery metrics. Series 11’s improved motion sensors and watchOS 26’s workout modes give detailed strength data—Ultra 3 is overkill unless you also need its battery and ruggedness for outdoor tra"
+        },
+        {
+          "domain": "www.active.com",
+          "title": "15 Best Gifts for Fitness Enthusiasts in 2026… | ACTIVE.com",
+          "url": "https://www.active.com/fitness/articles/2026-best-gifts-for-fitness-enthusiasts",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "2026 Holiday Gift Guide Quick answer: The best gifts for fitness enthusiasts in 2026 match how someone actually likes to work out. Our picks range from hydration, workout headphones, wearable weights, and recovery tools to the Garmin CIRQA Smart Band, GORUCK weighted vest, RitFit dumbbells, strength equipment, and the premium Concept2 SkiErg. [...] For this year's ACTIVE.com fitness gift guide, we've selected 15 prod"
+        },
+        {
+          "domain": "knowledgelib.io",
+          "title": "Best Headphones for Working Out and Gym (2026) | knowledgelib.io",
+          "url": "https://knowledgelib.io/consumer-electronics/audio/headphones-working-out/2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Best Headphones for Working Out and Gym (2026) ## Best Headphones for Working Out and Gym in the US — December 2026 We earn a commission if you buy through links on this page. It never changes our picks. | Pick | Role | Price | US availability | Channel | Status | |---|---|---|---|---|---| | JLab Go Sport+ | Best budget | $23.99 (as of 12/22/2026 06:20 UTC - Details) | In stock (as of 12/22/2026 06:20 UTC - Details"
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
