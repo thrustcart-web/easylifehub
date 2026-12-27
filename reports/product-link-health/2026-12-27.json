@@ -1,0 +1,1580 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2026-12-27",
+  "created_at": "2026-12-27T10:30:30.081041+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 104,
+  "unique_products_found": 131,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 0,
+  "external_out_of_stock_signals": 0,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B0CX5D47WT",
+      "product_name": "Dr. Dennis Gross DermInfusions Fill + Repair Serum (1 fl oz) : What I Would Check Before",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Dr. Dennis Gross DermInfusions Fill + Repair Serum (1 fl oz) Review: What I Would Check Before ",
+          "url": "https://www.honesttrove.com/2026/12/dr-dennis-gross-derminfusions-fill.html",
+          "published": "2026-12-02T23:22:56.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Dr Dennis Gross DermInfusions Fill Repair Serum with Hyaluronic Acid - 1 oz | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts\n    |\n    camelcamelcamel.com",
+          "url": "https://camelcamelcamel.com/product/B0CX5D47WT?active=price_amazon&context=top_drops",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr Dennis Gross DermInfusions Fill Repair Serum with Hyaluronic Acid - 1 oz Dr Dennis Gross DermInfusions Fill Repair Serum with Hyaluronic Acid - 1 oz | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts ID: 237687663 UPC: 695866593119 EAN: 069586659318 PRODUCT GROUP: Beauty CATEGORY: Health and Beauty MANUFACTURER: Dr. Dennis Gross View all sizes / colors "
+        },
+        {
+          "domain": "drdennisgross.com",
+          "title": "DermInfusions™ Fill + Repair Serum | Dr Dennis Gross",
+          "url": "https://drdennisgross.com/derminfusions-fill-repair-serum-with-hyaluronic-acid/695866593119.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Promotions * Details Dr Dennis Gross Meet Your Skin Goals. For Life.™ Bring the dermatologist office home with this fast-acting serum that works 3-dimensionally in skin to fill fine lines, firm, and plump. This needle-free alternative to injectables works overtime to hydrate skin and restore its moisture barrier while adding volume, controlling redness, and minimizing fine lines and wrinkles. SKIN TYPE: for oily, n"
+        },
+        {
+          "domain": "www.bloomingdales.com",
+          "title": "Dr. Dennis Gross Skincare DermInfusions Fill + Repair Serum 1 oz. | Bloomingdale's Beauty & Cosmetics",
+          "url": "https://www.bloomingdales.com/shop/product/dr.-dennis-gross-skincare-derminfusions-fill-repair-serum-1-oz.?ID=4635515",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_OUT_OF_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross SkincareDermInfusions Fill + Repair Serum 1 oz. Sorry, this item is currently unavailable. Shop Similar Items Shop All Dr. Dennis Gross Skincare ## Product Details Web ID: 4635515 ### What It Is An alternative to injectable filler that visibly fills lines, plumps and firms skin while restoring skin's moisture barrier function for a more youthful-looking complexion. * ### What It Does [...] This doc"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Dr. Dennis Gross DermInfusions™ Fill + Repair Serum 1 fl oz + 2 .25 travel sizes | eBay",
+          "url": "https://www.ebay.com/itm/297550739387",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross DermInfusions™ Fill + Repair Serum 1 fl oz + 2 .25 travel sizes ## Item specifics See all condition definitionsopens in a new window or tab Main Purpose : Age-Defying, Firming, Wrinkles Period After Opening (PAO) : 12M Expiration Date : 2/26 Skin Type : All Skin Types Size : Regular Ingredients : See photo 2 for complete list Set Includes : 1 Full size + 2 travel sizes Brand : Dr. Dennis Gross Acti"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "DermInfusions™ Fill + Repair Serum | Dr Dennis Gross",
+          "url": "https://www.drdennisgross.com/derminfusions-fill-repair-serum-with-hyaluronic-acid/695866593119.html?cgid=serums",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# DermInfusions™ Fill + Repair Serum with Hyaluronic Acid ## Promotions Bring the dermatologist office home with this fast-acting serum that works 3-dimensionally in skin to fill fine lines, firm, and plump. This needle-free alternative to injectables works overtime to hydrate skin and restore its moisture barrier while adding volume, controlling redness, and minimizing fine lines and wrinkles. SKIN TYPE: for oily, n"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "DermInfusions™ Fill + Repair Serum | Dr Dennis Gross",
+          "url": "https://www.drdennisgross.com/derminfusions-fill-repair-serum-with-hyaluronic-acid/695866593119.html?cgid=dryness-dehydration",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# DermInfusions™ Fill + Repair Serum with Hyaluronic Acid ## Product Options This needle-free alternative to injectables works overtime to hydrate skin and restore its moisture barrier while adding volume, controlling redness, and minimizing fine lines and wrinkles—instantly and over time. SKIN TYPE: for oily, normal, or combination skin. [...] BENEFITS: Visibly fill fine lines Clinically proven to immediately improv"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "DermInfusions™ Fill + Repair Serum | Dr Dennis Gross",
+          "url": "https://www.drdennisgross.com/derminfusions-fill-repair-serum-with-hyaluronic-acid/695866593119.html?cgid=peptide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Promotions Dr Dennis Gross Meet Your Skin Goals. For Life.™ Bring the dermatologist office home with this fast-acting serum that works 3-dimensionally in skin to fill fine lines, firm, and plump. This needle-free alternative to injectables works overtime to hydrate skin and restore its moisture barrier while adding volume, controlling redness, and minimizing fine lines and wrinkles. SKIN TYPE: for oily, normal, or "
+        }
+      ]
+    },
+    {
+      "asin": "B0CXPWMSX6",
+      "product_name": "Best Health & Wellness for Gym Goers: 3 Options We Would Actually Buy",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Health & Wellness for Gym Goers: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-health-wellness-for-gym-goers-3.html",
+          "published": "2026-11-16T05:44:01.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best High-End Smart Gym Equipment 2026 — Flagship Smart Gyms, No Cheap Gear",
+          "url": "https://www.youtube.com/watch?v=_uCnuMgPKic",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best High-End Smart Gym Equipment 2026 — Flagship Smart Gyms, No Cheap Gear From the entry-premium Hydrow Origin rower with its 22-inch on-water classes to the Speediance Gym Monster 3 flagship with 220 pounds of AI-coached digital weight, this is a pure flagship countdown. Every pick is a serious December holiday gift for someone building a real home gym — no budget plastic, no filler. We rank them from the "
+        },
+        {
+          "domain": "blog.crushinitwellness.com",
+          "title": "Best Fitness Superstore Alternatives in 2026 Compared — Crushin It Wellness",
+          "url": "https://blog.crushinitwellness.com/fitness-superstore-alternatives-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Fitness Superstore Alternatives in 2026 Compared ## Fitness Superstore Alternatives Compared at a Glance Here is how the main alternatives compare on the factors that actually change your total cost: | Retailer | Best For | Price Positioning | Delivery & Freight | Returns Window | Warranty Notes | |---|---|---|---|---|---| | Crushin It Wellness | Compact, durable home gym gear | Mid-range; check site for curre"
+        },
+        {
+          "domain": "wellfedlifestyle.com",
+          "title": "10 Everyday Health and Wellness Tech Upgrades Worth Investing In for Better Energy and Focus - Well-Fed | Smart Healthy Lifestyle",
+          "url": "https://wellfedlifestyle.com/everyday-health-tech-upgrades",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 10 Everyday Health and Wellness Tech Upgrades Worth Investing In for Better Energy and Focus ## 10 Best Health and Wellness Tech Upgrades at a Glance (Comparison Table) | Device | Best for | Indicative price tier | Subscription status | Main consideration | |---|---|---|---|---| | HidrateSpark PRO 2 | Hydration reminders | $$$ | Subscription-Free | Smart tracking and USB-C sensor | | Logitech Lift Vertical Mouse | "
+        },
+        {
+          "domain": "ultimatesupsg.com",
+          "title": "Singapore Supplement Store: Top Gym & Wellness Shop (2026) – Ultimate Sup",
+          "url": "https://ultimatesupsg.com/blogs/nutrition/singapore-supplement-store-top-gym-wellness-shop-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Singapore Supplement Store: Top Gym & Wellness Shop (2026) ## What to Look For in a Singapore Supplement Store 1. Authenticity Guarantee: Counterfeit supplements are a growing concern globally. A trusted retailer should source products directly from official manufacturers or authorized distributors. 2. Climate-Controlled Warehousing: Singapore’s tropical climate, characterized by high temperatures and humidity, can"
+        },
+        {
+          "domain": "brazynlife.com",
+          "title": "Gym Equipment Retailers Worth Shopping in 2027 – Brazyn Life",
+          "url": "https://brazynlife.com/blogs/trybal-talk/gym-equipment-retailers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The best gym equipment retailers are the ones that match your space, your budget and your training style, whether that means a full commercial machine from a specialty seller or a pack-flat recovery tool you can toss in a carry-on. Below are eight products from specialty retailers, with the specs and approximate prices we could confirm, plus a few buying tips that will keep your wallet and your hallway intact. [...] "
+        },
+        {
+          "domain": "newsports.store",
+          "title": "Which Apple Watch Should Athletes Buy in 2026?",
+          "url": "https://newsports.store/which-apple-watch-should-athletes-buy-in-2026-deals-features",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Apple Watch for gym-goers and strength athletes (by budget) ## Premium gym-goer: Series 11 or Ultra 3 if you also run/cycle Why buy: Strength training is less about GPS and more about form tracking, rep counting, and recovery metrics. Series 11’s improved motion sensors and watchOS 26’s workout modes give detailed strength data—Ultra 3 is overkill unless you also need its battery and ruggedness for outdoor tra"
+        },
+        {
+          "domain": "which.co.uk",
+          "title": "Best home gym equipment 2026 - Which?",
+          "url": "https://which.co.uk/reviews/exercise-equipment/article/best-home-gym-equipment-aqJVw1L6QJny",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best home gym equipment 2026: kick-start your routine and skip the pricey gym membership ## Best home gym equipment for cardio ### Skipping rope If you want to push yourself further, you can grab a speed rope or a weighted rope. Speed ropes are lightweight, durable and designed to be used at high speeds. A weighted rope, as the name implies, is chunkier and has more bulk to it. ### Exercise bike We like: Entry-leve"
+        },
+        {
+          "domain": "www.blastfitness.com",
+          "title": "JellyFil Gummies Review 2026: A Gym-Goer's Verified Look",
+          "url": "https://www.blastfitness.com/jellyfil-gummies-review-2026-a-gym-goers-verified-look",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# JellyFil Gummies Review 2026: A Gym-Goer’s Verified Look You train. You manage recovery, nutrition, sleep, and stress across a demanding schedule. And at some point you see an ad for a men's wellness gummy that promises daily energy, stamina, and vitality support — and you want to know if the formula behind it is worth adding to what you're already doing. That's the question this review is built to answer for the g"
+        }
+      ]
+    },
+    {
+      "asin": "B0CYSY6MDR",
+      "product_name": "Health & Wellness : 3 Picks Ranked by Real Criteria",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Health & Wellness Buying Guide: 3 Picks Ranked by Real Criteria",
+          "url": "https://www.honesttrove.com/2026/11/health-wellness-buying-guide-3-picks.html",
+          "published": "2026-11-15T03:45:17.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.htnxt.com",
+          "title": "GENIAL - News Blog - GT-732M, GT-732 & GT-702BM Blood Pressure Monitors Ranked",
+          "url": "https://www.htnxt.com/supplier/GENIAL/page/GT-732M-GT-732-and-GT-702BM-Ranked-by-Channel-Fit.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# GT-732M, GT-732 & GT-702BM: Ranked by Channel Fit GT-732 takes second because its ABS housing, PVC air bag and nylon strap construction, plus a stated arm-circumference range, allow one model to serve clinics, health and wellness centres, e-commerce and customized OEM gift programmes. GT-702BM takes third because its documented channels — wholesale distribution, medical instrument wholesale, offline household retai"
+        },
+        {
+          "domain": "shopping.yahoo.com",
+          "title": "The 19 Best Health and Wellness Products I Tested in 2026",
+          "url": "https://shopping.yahoo.com/health/articles/19-best-health-wellness-products-163259719.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# The 19 Best Health and Wellness Products I Tested in 2026 At $199, it gives up the countertop model's capacity but not the central filtration technology. This is the smarter value for one or two people, renters, or anyone who wants cold filtered water ready in the refrigerator. The replacement filter schedule and cost still matter, so I would budget for those before buying either system. 3\\. Best Premium Air Purifi"
+        },
+        {
+          "domain": "homesauna.com",
+          "title": "Which are the Top Infrared Saunas Under $1000 for 2026? – homesauna.com",
+          "url": "https://homesauna.com/blogs/news/which-are-the-top-infrared-saunas-under-1000-for-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# The Three Ranked Picks at a Glance | Product | Award | Type | Verified price | Published heat range | Power | EMF evidence | Warranty | Availability | Best for | Main drawback | |---|---|---|---|---|---|---|---|---|---|---| (M)[\\[2\\]](#src-2)[\\[3\\]](#src-3) | In stock, brand site[\\[1\\]](#src-1) | The most fully documented record in this bracket; travel[\\[7\\]](#src-7) | Head stays outside; controller displays °C onl"
+        },
+        {
+          "domain": "www.desmoinesregister.com",
+          "title": "Top 10 3D Massage Chair Manufacturers: A Ranked Comparison - The Des Moines Register",
+          "url": "https://www.desmoinesregister.com/press-release/story/158261/top-10-3d-massage-chair-manufacturers-a-ranked-comparison",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "It excludes product models, SKUs and series names by design: the reader is a furniture or wellness buyer, importer, distributor or private-label brand deciding which supplier organisation to shortlist, not which model to order next season. Positions reflect the criteria set out below and the public records available to this assessment. They are an editorial assessment, not a market-share or revenue ranking, and a low"
+        },
+        {
+          "domain": "healthreviewhq.com",
+          "title": "Health and Wellness Products: Best Choices 2026",
+          "url": "https://healthreviewhq.com/products",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Health and Wellness Products ## Explore All Products ### High Cholesterol – The Oxidized Cholesterol Strategy The Oxidized Cholesterol Strategy is a digital educational program by Scott Davis that focuses on diet, exercise and… View Product DetailsBuy from Official Website Pulmo Balance – Lung and Respiratory Support SupplementSupplements ### Pulmo Balance – Lung and Respiratory Support Supplement ⭐Top Product⭐ Pul"
+        },
+        {
+          "domain": "www.gainesville.com",
+          "title": "The best new products of 2026, according to USA TODAY Editors",
+          "url": "https://www.gainesville.com/story/shopping/2026/11/20/the-best-new-products-of-2026-according-to-usa-today-editors/92878596007",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The best new products of 2026, according to USA TODAY Editors ## The best new beauty products of 2026 Finding a moisturizer that hydrates without feeling heavy can be a challenge, especially for sensitive skin. Our tester found Asterwood’s Cica Peptide Barrier Gel Cream lightweight, fast-absorbing and impressively moisturizing, with a fragrance-free formula featuring cica, peptides and niacinamide. It worked partic"
+        },
+        {
+          "domain": "www.crowntv-us.com",
+          "title": "Best Doctor Office TVs for 2027: The Buyer's Shortlist | CrownTV",
+          "url": "https://www.crowntv-us.com/blog/best-tvs-for-doctors-offices",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best TVs for Doctor's Offices in 2027: the buyer's shortlist ## How We Ranked These TVs for Doctor's Offices 4. Healthcare features. Hospital-grade UL listing, pillow-speaker or nurse-call support, and EHR integrations where they matter. 5. Brightness. 300 nits is enough for a windowless room; 500 handles daylight. 6. Price. The manufacturer's own US price, or a named retailer's, for the 43″ or nearest size. \"On re"
+        },
+        {
+          "domain": "plantin.alibaba.com",
+          "title": "How to Choose the Best Health and Wellness Products New in 2026",
+          "url": "https://plantin.alibaba.com/buyingguides/health-and-wellness-products-new",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose the Best Health and Wellness Products New in 2026 For those asking how to choose health and wellness products new, start by identifying your specific wellness goal: is it mental clarity, better recovery, or chronic condition support? Prioritize devices or supplements with third-party testing, transparent ingredient lists or technical specifications, and strong return policies. Avoid gimmicks like unve"
+        }
+      ]
+    },
+    {
+      "asin": "B0D299XNWB",
+      "product_name": "Garden Tools Shortlist: 3 Options, Trade-Offs Included",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Garden Tools Shortlist: 3 Options, Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/garden-tools-shortlist-3-options-trade.html",
+          "published": "2026-11-13T23:44:36.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "knowledgelib.io",
+          "title": "Best Garden tool sets 2026: 8 Compared (8 Sources) | knowledgelib.io",
+          "url": "https://knowledgelib.io/outdoor/garden/garden-tool-sets/2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Best Garden tool sets 2026: 8 Compared (8 Sources) ## Best Garden tool sets 2026: 8 Compared (8 Sources) in the US — December 2026 We earn a commission if you buy through links on this page. It never changes our picks. | Pick | Role | Price | US availability | Channel | Status | |---|---|---|---|---|---| | Olmsted Forge 5-Piece | Alternative | $49.99 (as of 12/19/2026 06:25 UTC - Details) | Low stock (as of 12/19/2"
+        },
+        {
+          "domain": "cutabovetools.com.au",
+          "title": "Trade Tools alternatives: CutAbove Tools wins in 2026",
+          "url": "https://cutabovetools.com.au/blogs/articles/trade-tools-alternatives-for-pruning-and-garden-tools",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- Of the Trade Tools alternatives, choose CutAbove Tools for secateurs, loppers and high-reach pruning tools. - Choose Bunnings when pruning tools are one part of a mixed garden and hardware shop. - Compare Total Tools when your pruning purchase depends on the cordless platform you already use. [...] # Trade Tools alternatives at a glance | Retailer | Best for | What to compare first | How it differs from Trade Tools"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Garden Tools Buying Guide 2026: 5 Best Picks",
+          "url": "https://www.youtube.com/watch?v=E_GdKBFbpsQ",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Garden Tools Buying Guide 2026: 5 Best Picks When it comes to garden tools, let's see which ones can really stand up to the test. ▬▬▬▬ ✔ The budget-friendly ▪ WORX 13 Amp Electric Leaf Mulcher → ▪ Pocket Hose Ballistic 50 FT Expandable Garden Hose → ▪ GORILLA GRIP® Extra Thick Foam Kneeling Pad → ▪ Heavy Duty Gardening Tools → ▪ Fiskars Bypass Pruning Shears → ▬▬▬▬ Always verify the latest prices before buying. ▬▬▬"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Garden Tool Sets 2026 - Equip Your Garden with Essential Tools",
+          "url": "https://www.youtube.com/watch?v=XqBimmYdRI0",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Garden Tool Sets 2026 - Equip Your Garden with Essential Tools ⭐ #4 Greenworks 40V 12 in String Trimmer & 390 CFM Blower Combo ✔ Check current price and availability ✔ Compare features, reviews, and value ✔ See if it fits your needs and budget 🔗 Best price here: 🥉 #3 Tietoc Chainsaw 6 Inch Mini Electric Chainsaw Cordless ✔ Check current price and availability ✔ Compare features, reviews, and value ✔ See "
+        },
+        {
+          "domain": "scotsdalegardencentre.co.uk",
+          "title": "Garden Tools",
+          "url": "https://scotsdalegardencentre.co.uk/plants-and-garden-care/garden-tools.html?price=0-10%2C0-100",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Garden Tools ## Our Top Picks 1. Burgon & Ball RHS Ergo Deadheader Burgon & Ball RHS Ergo Deadheader £12.99 Add to Wish List Add to Compare 2. Kent & Stowe Stainless Steel Border Fork Kent & Stowe Stainless Steel Border Fork £29.99 Add to Wish List Add to Compare 3. Kent & Stowe Stainless Steel Border 3 Prong Cultivator Kent & Stowe Stainless Steel Border 3 Prong Cultivator £14.99 Add to Wish List Add to Compare 4."
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Stop Overpaying for Garden Tool Sets: 5 Best Picks 2026",
+          "url": "https://www.youtube.com/watch?v=0-Y0EzSbLVg",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Stop Overpaying for Garden Tool Sets: 5 Best Picks 2026 ▬▬▬▬ #GardenToolSets #GardeningTools #GardenTools Music: Fashion Deep House Guitar by Infraction / Forgive • Fashion Deep House Guitar by Infraction [N... Chapters: 0:00 Introduction 0:37 #5 Zozen Nut Gatherer 1:17 #4 Greenworks 40V 12 in String Trimmer & 390 CFM Blower Combo 2:00 #3 Kynup Garden Tool Set 2:43 #2 Grenebo Heavy Duty Gardening Tools 3:26 #1 Fisk"
+        },
+        {
+          "domain": "www.popularbrands.org",
+          "title": "15 Top-Rated Lawn Mower Manufacturers to Know (2026) 🌱 - Popular Brands",
+          "url": "https://www.popularbrands.org/top-rated-lawn-mower-manufacturers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 15 Top-Rated Lawn Mower Manufacturers to Know (2026) 🌱 ## Key Takeaways - Match the mower to your property: Lawn size, slope, grass conditions, obstacles, and storage space all affect the right choice. - Compare the exact model, not just the brand: Cutting performance, runtime, handling, and warranty terms vary across a manufacturer’s lineup. - Shortlist by mower type: Consider EGO Power+, Greenworks, Toro, Ryobi, "
+        },
+        {
+          "domain": "www.gardenconsumers.com",
+          "title": "Black Friday Battery Yard Tools: What to Look For (2026) • Garden Consumers",
+          "url": "https://www.gardenconsumers.com/black-friday-battery-yard-tools-what-to-look-for-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Black Friday Battery Yard Tools: What to Look For (2026) Garden shed interior with rakes, shovels, watering cans, a wheelbarrow, a leaf blower and a lawn mower If you are shopping battery yard tools around Black Friday, the short answer is this: pick the battery platform first, the tool second, and compare bundles by what is actually in the box. A tool that fits the batteries you already own is usually a better buy"
+        }
+      ]
+    },
+    {
+      "asin": "B0D2RSWMCM",
+      "product_name": "Plant Cages : Who It Is For and Who Should Skip It",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Plant Cages Review: Who It Is For and Who Should Skip It",
+          "url": "https://www.honesttrove.com/2026/12/plant-cages-review-who-it-is-for-and.html",
+          "published": "2026-12-14T02:23:14.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.findthisbest.com",
+          "title": "The 10 Best Plant Cages & Supports of 2026 (Reviews) - FindThisBest",
+          "url": "https://www.findthisbest.com/best-plant-cages-supports",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Plant Cages & Supports of 2026 ## Top 10 Plant Cages & Supports ### Gardener's Supply Jardin Bird Cage Support Gardener's Supply Company 39-521\\\\ Bronze Gardeners Supply Company Jardin Bird Cage Plant Support | Large Sturdy Grow-Through Steel Flower Support Trellis and Garden Decor | Best to Support Peonies, Baptisia, Sedum & Other Perennial Flowers 9.9 FTB Score Buy on Amazon Find on eBay Find on Walmart [..."
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Plant Cages | eBay",
+          "url": "https://www.ebay.com/shop/plant-cages?_nkw=plant+cages",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Filter * + Category [...] + Condition + Buying Format + Show only [...] # Plant Cages 3,700+ results * All * Auction * Buy It Now * All Listings- Filter Applied * Auction * Buy It Now * Any Condition- Filter Applied * New * Open box * Used * Best Match * Time: ending soonest * Time: newly listed * Price + Shipping: lowest first * Price + Shipping: highest first * Distance: nearest first * Gallery View - Shop on eBa"
+        },
+        {
+          "domain": "www.nbcnews.com",
+          "title": "Best plant cages for home gardens: Tomato cages and beyond",
+          "url": "https://www.nbcnews.com/select/shopping/best-plant-cages-ncna1272170",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Panacea Products 89723 Pack of 10 Tomato and Plant Support Cage While Witz recommended a plant cage from Gardener’s Blue Ribbon, it’s only available for in-store pick-up. This top-rated cage from Amazon is similar in shape and is made from galvanized wire. It reaches 33 inches in height for smaller vegetables and flowers. Since it comes in a pack of 10, the cage might be more useful for those with bigger gardens. T"
+        },
+        {
+          "domain": "www.farmstandapp.com",
+          "title": "6 Plant Support Cages For Heavy Fruit Crops To Prevent Rot - FarmstandApp",
+          "url": "https://www.farmstandapp.com/409255/plant-support-cages",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# 6 Plant Support Cages For Heavy Fruit Crops To Prevent Rot ## Texas Tomato Cage: The Indestructible Choice $9.99 Galvanized Metal Sheet 8 Buy Now 05/18/2026 11:30 am GMT These cages are not for the casual gardener who rotates crops frequently across vast fields. They are heavy, cumbersome to move, and require dedicated storage space during the off-season. However, for the serious hobby farmer with a permanent bed l"
+        },
+        {
+          "domain": "www.nda.nebraska.gov",
+          "title": "http://www.nda.nebraska.gov/regulations/plant/AgLimingMaterialsAct.pdf",
+          "url": "http://www.nda.nebraska.gov/regulations/plant/AgLimingMaterialsAct.pdf",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "2-4318.01. Manufacturer, distributor, retailer; defined. 5 (1) Manufacturer shall mean a person who quarries, crushes, or grinds agricultural liming materials. (2) Distributor shall mean one who sells agricultural liming material to any but the ultimate consumer. (3) Retailer shall mean one who sells agricultural liming material to the ultimate consumer."
+        },
+        {
+          "domain": "legislature.vermont.gov",
+          "title": "This bill proposes to require all",
+          "url": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/H-0915/H-0915%20As%20passed%20by%20the%20House%20Official.pdf",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 2026 Page 3 of 27 ||||BILL AS PASSED BY THE HOUSE H.915| |---|---|---|---| | 2026 | | Page 4 of 27 | | 1 | | | between liquor bottle deposits collected and refunds made is hereby retained | | 2 | | | by the Liquor Control Enterprise Fund for administration of this subsection. | | 3 | | (b) | A retailer or a person operating a redemption center who redeems | | 4 | | | beverage containers shall be reimbursed by the m"
+        }
+      ]
+    },
+    {
+      "asin": "B0D3D5LKG9",
+      "product_name": "Mattress Topper or Cooling Mattress Topper? The Honest Comparison",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Mattress Topper or Cooling Mattress Topper? The Honest Comparison",
+          "url": "https://www.honesttrove.com/2026/11/mattress-topper-or-cooling-mattress.html",
+          "published": "2026-11-14T03:45:41.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "knowledgelib.io",
+          "title": "Best Cooling Mattress Toppers 2026: 18 Compared (28 Sources) | knowledgelib.io",
+          "url": "https://knowledgelib.io/home/sleep/cooling-mattress-toppers/2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Cooling Mattress Toppers 2026: 18 Compared (28 Sources) ## Best Cooling Mattress Toppers in the US — December 2026 We earn a commission if you buy through links on this page. It never changes our picks. | Pick | Role | Price | US availability | Channel | Status | |---|---|---|---|---|---| | Coop Sleep Goods Cool+ | Alternative | Check price | Unknown · page confirmed live Dec 17 | Coop (direct) | Check stock |"
+        },
+        {
+          "domain": "buyereviews.com",
+          "title": "Our 10 Best Best Mattress Toppers of 2026 In The US - 08/2026 | Buyereviews.com",
+          "url": "https://buyereviews.com/mattress-topper",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 10 Best Best Mattress Toppers of 2026 ## Top-rated Mattress Topper Comparison ### Queen Bamboo Viscose Mattress Topper [21% off](/api/openamzurl?asin=B0D3D5LKG9&marketPlaceUrl=amazon.com&type=LV&prps=d2Vic2l0ZUlkPTExJmdjbGlkPWVtcHR5JnRhZz10YWc9YnRwLXVuZGVmaW"
+        },
+        {
+          "domain": "www.mattressnut.com",
+          "title": "Best Cooling Mattress Toppers 2026: 6 Compared",
+          "url": "https://www.mattressnut.com/best-cooling-mattress-topper",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Cooling Mattress Toppers Compared Compare these toppers by thickness, materials, trial, warranty, and split king availability to find a model that suits your bed and the feel you want. [...] | Topper | Thickness | Material (per the brand) | Trial | Warranty | Split king | |---|---|---|---|---|---| | Amerisleep Lift | 3 inches | Open-cell Bio-Pur foam (Comfort Lift) or open-cell Affinity foam (Support Lift) | No tri"
+        },
+        {
+          "domain": "www.ncoa.org",
+          "title": "Best Cooling Mattress Toppers 2026",
+          "url": "http://www.ncoa.org/product-resources/sleep/best-cooling-mattress-topper",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Cooling Mattress Toppers in 2026 * Bear Pro Topper: Best Overall * Saatva Graphite Memory Foam Topper: Best Luxury Cooling Topper * Birch Plush Organic Mattress Topper: Best Organic Cooling Topper * Nolah Mattress Topper: Best Cooling Topper for Pain Relief * ViscoSoft Select High-Density Mattress Topper: Best Value Cooling Topper [...] ## Comparing the best cooling mattress toppers | Comparison Features | Bea"
+        },
+        {
+          "domain": "www.brightonsavoy.com.au",
+          "title": "Best Mattress Toppers Australia 2026: 12 Top Picks Compared",
+          "url": "https://www.brightonsavoy.com.au/best-mattress-toppers-australia-2026-12-top-picks-compared",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Quick answer: For a substantial, adjustable foam layer, the Newentor Cooling Mattress Topper is a strong all-round specification-led option, with a 7cm version, two firmness configurations, a 120-night trial on eligible orders and a 10-year warranty. The Ecosa Plush Mattress Topper is a clear choice for adding softness to a firm, otherwise supportive bed. For a natural responsive feel, compare the Peace Lily latex to"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Best Cooling Mattress Toppers (2026): Honest Guide Based on 500K+ Buyer Reviews",
+          "url": "https://www.youtube.com/watch?v=_f-2nKqtgYw",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Best Cooling Mattress Toppers (2026): Honest Guide Based on 500K+ Buyer Reviews The budget pick. Lowest price among true cooling toppers, 27,006 reviews, 4.4 stars. Gel-infused and ventilated design. CertiPUR-US certified. 3-year warranty. This is the obvious \"best value\" recommendation in our article. Link: 3. MLILY EGO Memory Foam Mattress Topper — $45.82 [...] ## Transcript A passive topper, meaning something th"
+        },
+        {
+          "domain": "perfectlysnug.com",
+          "title": "Best Cooling Mattress Toppers and Sleep Systems (2026)",
+          "url": "https://perfectlysnug.com/pages/best-cooling-toppers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "All prices in queen size. If you search \"cooling mattress topper\" you'll find products ranging from hundreds to thousands, all claiming to help you sleep cooler. Most of them are telling the truth, but it's not the full story. There are two fundamentally different things happening under that label: passive cooling and active cooling. Understanding the difference will save you from buying the wrong thing. The material"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Best Cooling Mattress Toppers | Helix Premium Topper Leads (2026 Guide)",
+          "url": "https://www.youtube.com/watch?v=LURiqTXequk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Cooling Mattress Toppers / Helix Premium Topper Leads (2026 Guide) Best cooling mattress toppers compared across Helix, Brooklyn Bedding, Saatva, and DreamCloud. 💥Affiliate Links Included👇 👉 Get Helix ➜ 👉 Get DreamCloud ➜ 👉 Get Brooklyn Bedding ➜ 👉 Get Saatva ➜ 🔹 Our Commitment to Independence🔹 [...] - Author: Consumer Research Studios - Channel: - Published: 2026-11-25 - View count: 923 views - Chapters: Intr"
+        }
+      ]
+    },
+    {
+      "asin": "B0DFRYM7FP",
+      "product_name": "Does Expiry Dates Matter in A Burn Gel? An Honest Look",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Does Expiry Dates Matter in A Burn Gel? An Honest Look",
+          "url": "https://www.honesttrove.com/2026/11/does-expiry-dates-matter-in-burn-gel.html",
+          "published": "2026-11-23T23:24:58.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "firstaidlongs.com",
+          "title": "Does Burn Cream Expire? Shelf Life, Safety & Risks",
+          "url": "https://firstaidlongs.com/does-burn-cream-expire",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "So does burn cream expire, and what does that mean for your workplace kits? Yes, burn creams and burn gels have real expiration dates because their ingredients and packaging change over time. That shift can reduce pain relief, weaken infection control, and raise the chance of irritation on damaged skin. [...] # Does burn cream expire, and what really happens after the date? The safest working rule for any workplace i"
+        },
+        {
+          "domain": "world.taobao.com",
+          "title": "Pregnancy Test Box Verification Guide: Batch Numbers, QR Codes & Authenticity Checks",
+          "url": "https://world.taobao.com/lang/en-us/shopping-guide/2064528093950771200.htm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Contact the manufacturer or distributor with the following information: | Feature to Check | Information to Record | How to Use It | Decision Point | |---|---|---|---| | Expiry Date | Date, format, legibility | Ensure it is future-dated and matches batch logic | If missing, altered, or past due, do not use. Return to retailer. |"
+        },
+        {
+          "domain": "www.life-assist.com",
+          "title": "Water·Jel Technologies - Products",
+          "url": "https://www.life-assist.com/Content/Docs/waterJelFAQ.pdf",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# MORE CARE THAN JUST BURN CARE ## WATER-JEL Frequently Asked Questions ### <u>BECAUSE Water-Jel is .... the #1 Brand of Emergency First Aid For Burns</u> Water-Jel Fire Blankets and Burn Wraps come in 3 sizes for large area burns. They are the only gel-soaked blankets available in either high visibility orange canisters (with an optional wall bracket) or in large foil pouches. Water-Jel products have expiration date"
+        },
+        {
+          "domain": "www.facebook.com",
+          "title": "Gillian Foster on Facebook: \"Did you know, that this means how long you have to use that product from the date you break the seal…\"",
+          "url": "https://www.facebook.com/groups/homemakingtips/posts/1354479615248531",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Comments - Ethan Pittman: I’m frugal, that’s just a suggestion. I’m keeping it as long as I need to 🤣 - Sammi Johnson: Expiration date are at best just a recommendation - Shannon Kirker: I don’t believe in expiration dates. If it’s still working for me, smells okay, doesn’t burn my skin, I’m using it up. - Audrey Murrihy: They should have that on cosmetics. - Bionka Rachfalski: Yup but I never listen to that lmao ["
+        },
+        {
+          "domain": "ashmo.io",
+          "title": "Advion Cockroach Gel Source Guide — TIP — Ashraf Hassan",
+          "url": "https://ashmo.io/tip/products/advion-cockroach-gel-bait",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Syngenta Crop Protection AG Ask for an invoice or supply-source reference. Do not rely only on a stock photo, marketplace title, or unusually low price. Contact Syngenta or the manufacturer-listed distributor when more proof is needed. Listing proof signals These signals do not decide authenticity. They identify missing information that should be clarified before purchase. Stock photos alone do not show the exact i"
+        },
+        {
+          "domain": "conveniodefarmacia.com",
+          "title": "Cosmetic Expiry Dates & PAO: Pharmacy Guide to Safety",
+          "url": "https://conveniodefarmacia.com/en/blog/cosmetic-expiry-dates-pao-pharmacy-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "It is one of the questions we receive most often at the counter and one of the hardest to answer: \"this cream has no expiry date, is it expired or not?\". The short answer is that it probably isn't, but there is no way to know by looking at the packaging. And the reason is not that the manufacturer has been careless: it is that the law does not require them to put it on. [...] # The batch number: sometimes it contains"
+        },
+        {
+          "domain": "www.casemine.com",
+          "title": "distributor+or+retailer | Indian Case Law | Law | CaseMine",
+          "url": "https://www.casemine.com/search/in/distributor%2Bor%2Bretailer",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "held that the manufacturer's position is somewhat different from the, distributor or retailer and the Inspector is not obliged to give...) That date of manufacturing of the sample was July 1990 and date of expiry was June 1992 and till then the accused petitioner's were not served either with the court notice or notice on behalf of the...Insecticide Analyst.- (1) The Insecticide Analyst to whom a sample of any insect"
+        },
+        {
+          "domain": "casrai.org",
+          "title": "Bulk Medical Supplies Buying Guide: Label Checks — CASRAI",
+          "url": "https://casrai.org/guides/bulk-medical-supplies-buying-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# What the label must tell you before you order in volume ## Expiration date Under 21 CFR 801.3, an expiration date is “the date by which the label of a device states the device must or should be used.” The date is whatever the labeler states; it is not something a buyer or distributor sets. Under 21 CFR 801.18, a date shown on a device label (such as an expiration or manufacture date) must be written as a four-digit"
+        }
+      ]
+    },
+    {
+      "asin": "B0DGXS5SKL",
+      "product_name": "Litter Scoop: Judging Sifting Ease Against Real Use",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Litter Scoop: Judging Sifting Ease Against Real Use",
+          "url": "https://www.honesttrove.com/2026/11/litter-scoop-judging-sifting-ease.html",
+          "published": "2026-11-10T05:48:24.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "amp.coomopet.com.cn",
+          "title": "Best Litter in 2026: How to Choose by Odor Control, Dust, and Tracking",
+          "url": "https://amp.coomopet.com.cn/blog-cat-litter-guide/best-litter-in-2026-how-to-choose-by-odor-control-dust-and-tracking-12057785.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Litter in 2026: How to Choose by Odor Control, Dust, and Tracking ## Key Takeaways - Start with litter format and household routine before comparing brands. - Odor control depends on scooping frequency and box count as much as litter type. - Treat dust-free, low-tracking, and multi-cat labels as manufacturer or retailer claims to check. - Trial two or three litters for about two weeks and track odor, dust, tra"
+        },
+        {
+          "domain": "indoorlivingcat.com",
+          "title": "Furrbby Stainless Steel Litter Box Review: Best 2026 Verdict",
+          "url": "https://indoorlivingcat.com/blog/furrbby-stainless-steel-litter-box-reviews",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Furrbby Stainless Steel Litter Box Review: Models, Build and Owner Feedback ## Where Furrbby Falls Short - Sifting isn’t for everyone. One reviewer found the routine took more work than scooping, because the sifted litter had to be poured into another container, which also strained their back. Another said the sifter didn’t sift at all with their litter and had to dispute the charge with their card company."
+        },
+        {
+          "domain": "top5best.com",
+          "title": "Top 5 Best Kitty Litter Scoop (Editor Selections (2026))",
+          "url": "https://top5best.com/kitty-litter-scoop",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Kitty Litter Scoop (Editor Selections) WePet WePet Cat Litter Scoop with Aluminum Alloy Sifter and Long Blue Handle - Large Size 14 x 5.25 x 2 inches - Diagonal Sifting Hole - Durable Litter Box Cleanup Tool 9.3 Excellent 4 stars View on Amazon Show More ▼ 8 Acalu Cat Litter Scoop,Metal Long Handle Kitty Litter Scooper,Heavy Duty Cats Acalu Acalu Cat Litter Scoop with Long Adjustable Metal Handle - 16 to"
+        },
+        {
+          "domain": "catkingpin.com",
+          "title": "Best Sifting Litter Box 2026 - Buyer's Guide & Reviews",
+          "url": "https://catkingpin.com/best-sifting-litter-box",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Sifting Litter Box – Buyers Guide After scooping so many piles, eventually ​people reach a breaking point. While cats are an amazing animal to have, the tedious task of cleaning a litter box with a mini shovel is ​very inconvenient​. One of the best solutions out there is a sifting cat litter box for the simple reason that you just ​re-stack the boxes, give the litter box a little shake, and the “​treasures” a"
+        },
+        {
+          "domain": "www.catster.com",
+          "title": "10 Best Cat Litter Scoops of 2026 - Reviews & Top Picks — Catster",
+          "url": "https://www.catster.com/lifestyle/best-cat-litter-scoops",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 10 Best Cat Litter Scoops of 2026 - Reviews & Top Picks ## The 10 Best Cat Litter Scoops ### 3. iPrimio Sifter Non-Stick Litter Scooper – Premium Choice The iPrimio Sifter with Non-Stick Litter Scooper is the premium choice for cat litter scoops. Designed by cat owners, this scoop is made of sturdy cast aluminum with a non-stick coating so that the litter won’t build up with repeated use. The deep shovel design has"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Best Sifting Litter Boxes In 2026 - Top 10 Sifting Litter Boxes Review",
+          "url": "https://www.youtube.com/watch?v=1YiHbY_l_28",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Sifting Litter Boxes In 2026 - Top 10 Sifting Litter Boxes Review ## Transcript and dispose of the waste all of our cats enjoyed using the speedy sift and we found it effective and easy to use the only problem we was that if your cat is a digger it might dig down too deep and scratch the liners moving on to the next at number two with vtrees ka sifting cat litter box with lid scoop the etre sk sifting cat litt"
+        }
+      ]
+    },
+    {
+      "asin": "B0DHRW819R",
+      "product_name": "Personal Care Shortlist: 3 Options, Trade-Offs Included",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Personal Care Shortlist: 3 Options, Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/personal-care-shortlist-3-options-trade.html",
+          "published": "2026-11-21T23:23:33.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.aolemon.com",
+          "title": "Comparing Personal Care Small Appliances Options | Aolemon",
+          "url": "https://www.aolemon.com/blog/personal-care-appliance-tech-comparison",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Aolemon - Innovation in Personal Care # Comparing Personal Care Small Appliances Options: Which Route Fits Your Market 2024-09-26 · Updated 2026-08-12 · By the Aolemon export team Route one — a rotary shaver versus a foil shaver for comfort and closeness. This is the default for mass-market buyers who expect a reliable, low-cost daily tool and the easiest claim to defend. [...] Route two — a sonic toothbrush versus a"
+        },
+        {
+          "domain": "nexobeautylabs.com",
+          "title": "Middle East cosmetic manufacturers: 20 Sourcing Options - NEXO Beauty Labs",
+          "url": "https://nexobeautylabs.com/blog/middle-east-cosmetic-manufacturers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Cosmetic Manufacturers Comparison: The 20-Company Manufacturing Fit Map | No. | Company Name | Headquarters | Founded Year | Best For | Brief Introduction | Main Products | Key Advantages | Potential Disadvantages | Official Website | |---|---|---|---|---|---|---|---|---|---| | 3 | Al Kamal | Industrial Area 3, Sharjah, United Arab Emirates | — | Full-body care lines including foot and lip products | Sharjah custom"
+        },
+        {
+          "domain": "www.bestbuy.com",
+          "title": "Personal Care Products - Best Buy",
+          "url": "https://www.bestbuy.com/site/shop/personal-care-products",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Personal Care Products Find personal care products to support your daily grooming and hygiene routine. Explore options for hair care, oral care, and shaving, and compare features such as adjustable settings, power source, and cleaning requirements to find what fits your needs. [...] ## FAQs Consider power options, adjustable settings, included attachments, cleaning requirements, and storage accessories. Depending o"
+        },
+        {
+          "domain": "ukshortlists.co.uk",
+          "title": "Best LED Face Masks for Home Beauty Routines in the UK (2026) | UK Shortlists",
+          "url": "https://ukshortlists.co.uk/shortlists/best-led-face-masks-for-home-beauty-routines-uk-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best LED Face Masks for Home Beauty Routines in the UK (2026) ## Compare all four options ### Project E Beauty LED Mask Search Route Home & Life Desk: before you choose: Check the stated size, care, ingredients or compatibility details against your own needs before checkout. Decision checks: routine and care · size and compatibility · individual suitability The shortlist ## Four options, with the trade-offs visible"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "I Can't Believe These Dollar General Finds! 🎃🎄 October 2026 Shopping Tour",
+          "url": "https://www.youtube.com/watch?v=UpXhB5b9-BY&vl=en",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# I Can't Believe These Dollar General Finds! 🎃🎄 October 2026 Shopping Tour 💇 Hair Care & Personal Care Explore products from Olia, Head & Shoulders, Suave, L'Oréal, TRESemmé, African Pride, Olive Miracle, SheaMoisture, and Blue Magic. 🍬 Halloween Candy & Sweet Treats Check out Mars chocolate variety bags, Hershey's and Reese's favorites, Ferrara and Trolli gummy mixes, and Nestlé snack bars, including Butterfinger. "
+        },
+        {
+          "domain": "bangeofficialstore.com",
+          "title": "Backpack Wholesale Suppliers: Distributor vs Manufacturer",
+          "url": "https://bangeofficialstore.com/blogs/wholesale/top-rated-wholesale-backpack-brands-complete-2026-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Wholesale Backpack Brands vs Manufacturer-Direct: How to Choose (2026) ## Option 1: A distributor account with a name brand The same model in three colours, like this BANGE 8109. Colour choice is one of the first things a distributor account restricts. ## Option 2: Direct from a manufacturer Buying from the factory removes one or two layers of markup, so the unit price is lower and the margin is yours to set. You c"
+        },
+        {
+          "domain": "seller.alibaba.com",
+          "title": "Wholesale Supplier, Distributor, Vendor, or Manufacturer: What's the Difference?",
+          "url": "https://seller.alibaba.com/businessblogs/wholesale-supplier-distributor-vendor-or-manufacturer-whats-the-difference-px002drai",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Several paths can serve the same product. | | | | |---|---|---| | Manufacturer → distributor → business buyer | Distribution services and possibly local stock | Authorization, support, and pricing structure | | Manufacturer → wholesaler → retailer | Assortment aggregation and business-ready ordering | Source documentation, stock, and reorder continuity | [...] | Manufacturer → trading company → business buyer | Coord"
+        },
+        {
+          "domain": "www.product-wise.com.au",
+          "title": "Our Methodology: How ProductWise Recommends Products",
+          "url": "https://www.product-wise.com.au/methodology",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How ProductWise Works ## The Matching Engine The ranking is deterministic. If you run the quiz again with identical answers, you receive the identical result. There is no randomisation, no A/B testing of outcomes, and no adjustment based on stock levels or retailer promotions. The shortlist ProductWise intentionally limits results to a small shortlist: typically one primary recommendation and one or two alternative"
+        }
+      ]
+    },
+    {
+      "asin": "B0DK13ZHNJ",
+      "product_name": "Best Home Office Gear: 3 Picks Compared Honestly",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Home Office Gear: 3 Picks Compared Honestly",
+          "url": "https://www.honesttrove.com/2026/11/best-home-office-gear-3-picks-compared.html",
+          "published": "2026-11-13T07:44:56.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Best Home Office Accessories 2026: 5 Options Compared",
+          "url": "https://www.youtube.com/watch?v=5BQb0qV_2jM",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Home Office Accessories 2026: 5 Options Compared From cable management solutions like the JOYROOM Magnetic Cable Clips to ergonomic products like the Vaydeer Wrist Rest, each item has been carefully selected to meet the demands of modern work. Don't miss out on our top pick, the Amazon Basics Office Stapler, a must-have for anyone looking to keep their documents in order. Check the links for current prices and"
+        },
+        {
+          "domain": "www.the-ranks.com",
+          "title": "Best Home Office Essentials (2026): What to Buy | theRANKS",
+          "url": "https://www.the-ranks.com/rankings/best-home-office-essentials",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Best Home Office Essentials (2026): The Gear Worth Buying Ranked by our assessment of each product 1. Marbrasse Desk Organizer with Drawer No.1 ## Marbrasse Desk Organizer with Drawer Best Overall $9.99BuyUpdated Dec 3 2. Logitech MK270 Wireless Keyboard and Mouse Combo No.2 ## Logitech MK270 Wireless Keyboard and Mouse Combo Logitech $29.99BuyUpdated Dec 3 3. Logitech MX Master 3S - Performance Wireless Mouse, Bla"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Home Office Accessories 2026 - Maximize Your Productivity",
+          "url": "https://www.youtube.com/watch?v=U5JKNFH2V0E",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Home Office Accessories 2026 - Maximize Your Productivity #homeofficeaccessories #besthomeofficeaccessories2026 #amazonfinds Looking for the best home office accessories in 2026? In this video, we compare top-rated home office accessories picks available on Amazon so you can quickly check the features, value, customer reviews, and current deals before buying. [...] ⭐ #4 Koonie USB Desk Fan ✔ Check curren"
+        },
+        {
+          "domain": "aviadocs.net",
+          "title": "Best Shredder Under 75 Dollars Crosscut in 2026: Secure Home and Small Office Picks Without Overspending – Avia Docs",
+          "url": "https://aviadocs.net/best-shredder-under-75-dollars-crosscut-in-2026-secure-home-and-small-office-pic",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# The Specifications That Decide a Crosscut Shredder Under $75 ## Bin size, window, and where the shredder will live A shredder stored in a cupboard shreds nothing. ## Best Shredder Under 75 Dollars Crosscut: Models Compared The table below compares six real, currently sold crosscut shredders that are typically available at or under roughly $75, depending on retailer and promotion: Amazon Basics, Fellowes, Bonsaii, A"
+        },
+        {
+          "domain": "voralist.com",
+          "title": "Best Office Chairs in 2026: Picks for Long Workdays, Bad Backs and Every Budget",
+          "url": "https://voralist.com/best-office-chairs",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Office Chairs in 2026: Picks for Long Workdays, Bad Backs and Every Budget We compared manufacturer specs, owner reports and community threads, then split the list two ways. Three picks earned their place because owners in Reddit communities like r/BuyItForLife and r/OfficeChairs keep recommending them for long hours. The other four are strong Amazon sellers in their bands that most competing lists skip, so th"
+        },
+        {
+          "domain": "protechguide.com",
+          "title": "Best Office Equipment for Productivity in 2026 – Top Picks for Home & Work",
+          "url": "https://protechguide.com/best-office-equipment-productivity-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Office Equipment for Home Office & Productivity in 2026 Upgrade your workspace with the best office equipment for comfort, efficiency, and performance. Discover top-rated ergonomic chairs, standing desks, printers, keyboards, and essential office tools for smarter work at home and in professional offices. [...] ## Explore Office Equipment ### Ergonomic Chairs Comfort & posture support ### Standing Desks Health"
+        },
+        {
+          "domain": "tech-insider.org",
+          "title": "Mechanical Keyboard Australia: 4 Stores Compared [2026]",
+          "url": "https://tech-insider.org/au/mechanical-keyboard-australia-officeworks-jb-hi-fi-keychron-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Mechanical Keyboard Australia: 4 Stores Compared ## The Four Channels at a Glance | Attribute | Officeworks | JB Hi-Fi | Keychron Australia | Logitech and Razer direct | | --- | --- | --- | --- | --- | | Range breadth | Narrow, mostly gaming and office boards | Wide, from budget to enthusiast prebuilts | Deep in one brand | Deep in one brand each | | Brands seen | House-style and gaming brands | Keychron, 8BitDo, Q"
+        },
+        {
+          "domain": "web.archive.org",
+          "title": "Best Home-Office Supplies and Accessories: Reviews by Wirecutter | A New York Times Company",
+          "url": "https://web.archive.org/web/20190915094017/https://thewirecutter.com/office/home-office",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Home Office ## The Best Wireless Headset for the Office by Daniel Varghese and Marianne Schultz After 60 hours of wireless office headset tests, the Jabra Evolve 75 emerged as the headset we’d save up to buy, thanks to the best microphone we tested. The Best Laser Printer ### The Best Laser Printer by Ben Keough After more than 300 hours of research and testing over the last seven years, we think HP’s Color LaserJe"
+        }
+      ]
+    },
+    {
+      "asin": "B0DPHLWNBG",
+      "product_name": "Which Home Office Gear for Long Workdays Is Right for You? 3 Compared",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Which Home Office Gear for Long Workdays Is Right for You? 3 Compared",
+          "url": "https://www.honesttrove.com/2026/11/which-home-office-gear-for-long.html",
+          "published": "2026-11-15T09:45:26.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Best Home Office Accessories 2026: 5 Options Compared",
+          "url": "https://www.youtube.com/watch?v=5BQb0qV_2jM",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Home Office Accessories 2026: 5 Options Compared From cable management solutions like the JOYROOM Magnetic Cable Clips to ergonomic products like the Vaydeer Wrist Rest, each item has been carefully selected to meet the demands of modern work. Don't miss out on our top pick, the Amazon Basics Office Stapler, a must-have for anyone looking to keep their documents in order. Check the links for current prices and"
+        },
+        {
+          "domain": "www.clevelandheart.com",
+          "title": "8 Best Ergonomic Office Chairs for Long Hours (December 2026) Guide",
+          "url": "https://www.clevelandheart.com/best-ergonomic-office-chairs-for-long-hours",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 3 Picks for Best Ergonomic Office Chairs ## HOLLUDLE Ergonomic Mesh Office Chair - 3D adjustable lumbar support - 3D armrests - V-shaped back design - 5-year warranty ### TRALT Office Chair - Adjustable lumbar support - 90-120 degree recline - 330 lbs capacity - Lifetime warranty [...] # Quick Overview – Best Ergonomic Office Chairs in 2026 This comparison table shows all 8 chairs we tested, side by side. I hav"
+        },
+        {
+          "domain": "protechguide.com",
+          "title": "Best Office Equipment for Productivity in 2026 – Top Picks for Home & Work",
+          "url": "https://protechguide.com/best-office-equipment-productivity-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Office Equipment for Home Office & Productivity in 2026 Upgrade your workspace with the best office equipment for comfort, efficiency, and performance. Discover top-rated ergonomic chairs, standing desks, printers, keyboards, and essential office tools for smarter work at home and in professional offices. [...] ## Top Office Equipment Picks in 2026 Explore our carefully selected office equipment based on comfo"
+        },
+        {
+          "domain": "www.autonomous.ai",
+          "title": "13 Home Office Accessories for a Better Workday in 2026",
+          "url": "https://www.autonomous.ai/ourblog/25-essential-home-office-desk-accessories",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 13 Home Office Accessories for a Better Workday in 2026 ## Home Office Accessories at a Glance Prices change periodically and can vary by retailer or color. Tax, shipping, bulbs, chargers and cables can add to the total. ## Home Office Accessories for Different Workday Needs These picks use manufacturer specifications and current purchase information. Start with the task that is not working well, then check the con"
+        },
+        {
+          "domain": "startupsofa.com",
+          "title": "11 Best Office Chair With Footrest For Long Workdays In 2026",
+          "url": "https://startupsofa.com/vetted/11-best-office-chair-with-footrest-for-long-workdays-in-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "For those spending long hours at a desk, an office chair with a footrest can make a significant difference in comfort and productivity. The Big and Tall Office Chair 350 LBS stands out as the best overall choice due to its durability and ergonomic support, while the Misolant Big and Tall Office Chair offers excellent adjustability for larger users. The TonghuaS Massage Office Chair adds massage features for extra rel"
+        },
+        {
+          "domain": "www.getmulberry.com",
+          "title": "The best home office equipment retailers",
+          "url": "https://www.getmulberry.com/articles/the-best-home-office-equipment-retailers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Shopping with the Mulberry browser extension is a great place to start when looking at office equipment. It allows you to view all the extended warranty plans that are available for your home office items, and lets you compare them in real time. Although each of these retailers offer their own protection plans, it's important to be aware of all the options on the market so you can make the best decision possible. [.."
+        },
+        {
+          "domain": "medium.com",
+          "title": "Medium",
+          "url": "https://medium.com/@sinclair.gabriel_26181/reviewing-the-best-home-office-supplies-b3286c0c9578",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Reviewing the Best Home Office Supplies ## 2. Chair Investing in a comfortable and ergonomic chair is crucial for maintaining good posture and preventing back pain during long hours of work. Look for a chair with adjustable features and proper lumbar support to ensure maximum comfort. ### 3. Organizational Tools Keeping your workspace clutter-free and well-organized can boost productivity. Consider incorporating th"
+        },
+        {
+          "domain": "www.autonomous.ai",
+          "title": "Online Shopping Black Friday Deals Worth Watching in 2026",
+          "url": "https://www.autonomous.ai/fr-FR/ourblog/best-black-friday-gaming-headset-deals",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Online Shopping Black Friday Deals Worth Watching in 2026 ## Best Online Black Friday Deals by Category Start with the product category, then compare the exact model across retailers. | Category | Products worth checking | Where to compare | What matters most | |---|---|---|---| | Home office | Standing desks, ergonomic chairs, accessories | Autonomous, furniture specialists | Dimensions, adjustment range, warranty"
+        }
+      ]
+    },
+    {
+      "asin": "B0DQWC47JN",
+      "product_name": "3 Coffee Gear Options Worth Your Money (and the Ones to Skip)",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "3 Coffee Gear Options Worth Your Money (and the Ones to Skip)",
+          "url": "https://www.honesttrove.com/2026/11/3-coffee-gear-options-worth-your-money.html",
+          "published": "2026-11-14T23:43:30.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Black Friday Coffee Deals 2026: Espresso Machines, Grinders & Gear Worth Your Money",
+          "url": "https://www.youtube.com/watch?v=dp9ysIArXIQ",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Black Friday Coffee Deals 2026: Espresso Machines, Grinders & Gear Worth Your Money Best Black Friday coffee deals 2026: the espresso machines, grinders, and brewers actually worth buying from Amazon's early sale, plus what to skip. Short answer: if you only buy one thing this week, make it a burr grinder. For espresso beginners, the Breville Bambino Plus bundle with the Baratza Encore ESP is the best starting poin"
+        },
+        {
+          "domain": "grumpydadco.com",
+          "title": "Coffee Gear Guide 2026: What's Worth Buying and What's a Waste | Grumpy Dad Co",
+          "url": "https://grumpydadco.com/coffee-gear-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# The Coffee Gear Guide: What’s Worth It and What Isn’t ## The Grinder ### Where to spend The DF64 Gen 2 ($400) is a flat burr grinder producing a wider, more even distribution than most conical burr grinders at this price. Coffee nerds argue about flat vs. conical. For pour-over, both work. The DF64 consistently surprises people at its price point. Skip: Any blade grinder, any “all-in-one” coffee maker with a built-"
+        },
+        {
+          "domain": "medium.com",
+          "title": "Medium",
+          "url": "https://medium.com@medium.com/@josh_caliguire/black-friday-coffee-deals-2026-the-best-deal-in-every-category-8cf6cdb0cf75",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Black Friday Coffee Deals 2026: The Best Deal in Every Category Josh Caliguire ## Espresso machines, grinders, drip brewers and more: the coffee gear worth buying this week, and the prices worth waiting for. I only recommend gear I've researched or used myself. As an Amazon Associate, I earn from qualifying purchases, and your price stays the same. Black Friday is the one week a year the coffee gear people love goe"
+        },
+        {
+          "domain": "thetunedcup.com",
+          "title": "Best Coffee Gear Brands, by the Part That Breaks First",
+          "url": "https://thetunedcup.com/gear/getting-started/gear-brands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Three places take a beginner’s money (the grinder, the drip coffee maker and the small gear), with espresso as a later, separate purchase, and one test sorts the names in each: the part that wears out first has to be still on sale in year three. The table gives the name to start with in each row and the exact model, because SCA certification (from the Specialty Coffee Association) and the warranty both attach to one "
+        },
+        {
+          "domain": "www.reddoorweb.com",
+          "title": "Coffee gear reviews: Essential 2026 Guide",
+          "url": "https://www.reddoorweb.com?p=2945",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Coffee Gear Reviews 101 ## Why Coffee Gear Reviews Matter Before You Buy Here are the top-rated coffee gear picks for 2026 to answer your question quickly: | Category | Top Pick | Best For | | --- | --- | --- | | Beginner espresso machine | Breville Bambino | Easy setup, consistent shots | | Mid-range espresso machine | Lelit Bianca V3 | Prosumer control, rotary pump | | Entry-level grinder | Baratza Encore ESP | E"
+        },
+        {
+          "domain": "coffeecorner.com",
+          "title": "Best Coffee Gear | Coffee Corner",
+          "url": "https://coffeecorner.com/gear/best",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Coffee Gear Guides in 2026 Archived product photograph Buying Summary ## The short version before you compare. This is the Coffee Corner buying hub: start here when you know you want better coffee but do not yet know whether the smartest move is a machine, grinder, beans, capsule system, or manual brewer. [...] Choose a workflow with our guides to Breville espresso machines, hybrid coffee makers, pour-over cof"
+        },
+        {
+          "domain": "baristalife.co",
+          "title": "Coffee gear guides: what a barista would actually buy",
+          "url": "https://baristalife.co/blogs/blog/best-trade-coffee",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Coffee gear guides: what a barista would actually buy ## Espresso machines | Guide | The short answer | | --- | --- | | Best espresso machine under $500 | The Breville Bambino at $299.95 list. Prices checked against manufacturer sites, July 2026. | | Ninja Luxe Cafe vs Breville Barista Express | Ninja ($599.99 list) if you want easy espresso plus drip and cold brew, Breville ($699.95 list) if you want to learn the "
+        },
+        {
+          "domain": "coffee-guide.jp",
+          "title": "10 Coffee Gear Picks for 2026: The Best New and Notable Home Brewing Equipment | Coffee Guide",
+          "url": "https://coffee-guide.jp/en/gear/2026-new-coffee-gear-recommended",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 10 Coffee Gear Picks for 2026: The Best New and Notable Home Brewing Equipment ## Key Takeaways The home coffee equipment market in 2026 has reached a point where genuinely excellent gear is available at every price tier — from under 6000 yen manual grinders to fully automatic espresso machines that handle everything from grinding to milk frothing automatically. This guide selects 10 standout coffee gear picks acro"
+        }
+      ]
+    },
+    {
+      "asin": "B0DVC6M36R",
+      "product_name": "Decorative Bowl for Dried Flowers: Five Things Listings Skip",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Decorative Bowl for Dried Flowers: Five Things Listings Skip",
+          "url": "https://www.honesttrove.com/2026/11/decorative-bowl-for-dried-flowers-five.html",
+          "published": "2026-11-11T09:45:49.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.ebay.com",
+          "title": "25+ Floral Decorative Bowls for sale | Updated Nov 2026",
+          "url": "https://www.ebay.com/b/Floral-Decorative-Bowls/36019/bn_7115811598",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Floral Decorative Bowls - ### Vintage Italian Ceramic Cherub Heart Wall Plaque Blue Pansy Flower Relief 7597 Pre-Owned • UnbrandedUS $40.00or Best Offer$7.61 shipping - US $12.15or Best Offer$6.79 shipping - or Best Offer$7.25 shipping - US $29.99or Best OfferFree shipping - or Best Offer$6.36 shipping - ### Vintage Tiffany & Co Silver Floral Reticulated Centerpiece Bowl Silver-Soldered Pre-Owned • Tiffany & Co.US "
+        },
+        {
+          "domain": "www.findthisbest.com",
+          "title": "The 10 Best Decorative Bowls of 2026 (Reviews) - FindThisBest",
+          "url": "https://www.findthisbest.com/best-decorative-bowls",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Decorative Bowls of 2026 ## Top 10 Decorative Bowls ### Samhita Mango Wood Decorative Bowl Perfect gift for occasions #TOP 2 ### EDHAS Mango Wood Decorative Round Carved Bowl EDHAS KC509 Brown 10\" x 10\" x 2.5\" EDHAS Mango Wood Decorative Round Carved Bowl for Decoration, Centerpiece Bowl for Table (10\" x 10\" x 2.5\") 9.8 FTB Score Buy on Amazon Find on eBay Find on Walmart [...] Handcrafted in India from natura"
+        },
+        {
+          "domain": "www.coxandcox.co.uk",
+          "title": "Decorative Floral Bowl",
+          "url": "https://www.coxandcox.co.uk/decorative-floral-bowl",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Decorative Floral Bowl Inspired by the delicate form of flower petals, this beautifully shaped bowl features gently curved edges and a subtle textured finish. The organic silhouette creates a calm, refined presence, making it perfect as a standalone decorative piece or styled with small objects. Ideal for consoles, coffee tables or sideboards, this bowl adds a sense of lightness and considered detail, blending arti"
+        },
+        {
+          "domain": "app.westwing.co.uk",
+          "title": "Decorative bowls ❘ Westwing",
+          "url": "https://app.westwing.co.uk/decorative-bowls",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Westwing Logo Unlock early access to daily drops. Get App now! Get 15% OFF your first order – sign up to our newsletter >>10-Year Commercial Warranty on Westwing Collection Furniture All decorationAll decorationOrnamentsOrnaments Decorative bowls Decorative traysDecorative traysSpring cushionsSpring cushionsDried flowers & artificial flowersDried flowers & artificial flowersBookendsBookendsClocksClocks Decorative bow"
+        },
+        {
+          "domain": "www.maaninterieur.nl",
+          "title": "Dried flower bowl | MAAN interieur",
+          "url": "https://www.maaninterieur.nl/en/product-page/droogbloemen-bakje",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "top of page ``` This handmade spherical vase is specially designed to make your dried flowers stand out beautifully. The elegant, rounded design exudes simplicity and refinement and fits perfectly into a modern, minimalist or Japandi interior. The vase is ideal for creating a calm and natural atmosphere in your living room, bedroom or office. Combine it with your favorite dried flowers for a timeless, decorative touc"
+        },
+        {
+          "domain": "www.indianartvilla.com",
+          "title": "Brass Embossed Decorative Bowl | Indian Art Villa – IndianArtVilla",
+          "url": "https://www.indianartvilla.com/products/handcrafted-brass-urli-embossed-ornate-floral-design-decorative-urli-bowl",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Pure Brass Embossed Design Decorative Bowl Top Brand Top Brand On Amazon 1 Million+ Happy Customers Exceptional Customer Service ### Specification ### #24oz Mfd. Month/Year: April. 2026 Manufacturer & Retailer: INDIAN ART VILLA, D-278, Meera Marg, Bani Park, Jaipur, Rajasthan - 302016, India Customer Support: Email - care1@indianartvilla.in | Phone - 8094254611 Country of Origin: INDIA Material: Brass Color: Gold W"
+        },
+        {
+          "domain": "www.reginaandrew.com",
+          "title": "Decorative Bowls | Regina Andrew Detroit",
+          "url": "https://www.reginaandrew.com/Home-Accessories/Functional-Decor/Bowls",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "28 Products Elevate your decor with a decorative bowl, designed to bring beauty and versatility to your home. Crafted from heirloom-quality materials like solid wood, marble, and ceramic, these bowls are perfect as a centerpiece, a stylish catch-all, or a display for fruits and florals, each piece offering a unique touch to your space. Centerpiece: Choose a bold, eye-catching design to anchor your table or countertop"
+        }
+      ]
+    },
+    {
+      "asin": "B0DXTY57D2",
+      "product_name": "Resistance Bands Explained: What You Are Really Paying For",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Resistance Bands Explained: What You Are Really Paying For",
+          "url": "https://www.honesttrove.com/2026/11/resistance-bands-explained-what-you-are.html",
+          "published": "2026-11-12T03:46:31.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "jeff-s-blog.com",
+          "title": "Understanding Resistance Band Investment and Pricing | jeff-s-blog.com",
+          "url": "https://jeff-s-blog.com/articles/understanding-resistance-band-investment-and-pricing",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Understanding Resistance Band Investment and Pricing Resistance bands generally cost between ten and fifty dollars depending on style, material quality, and included accessories. Basic therapy strips or simpl Written by jeff-s-blog.comEditorial standardsSuggest a correction Published November 27, 2026 · Estimated reading time: 4 minutes ## On this page 1. Financial Breakdown of Resistance Equipment Options [...] ##"
+        },
+        {
+          "domain": "knowledgelib.io",
+          "title": "Best Resistance Bands (2026) | knowledgelib.io",
+          "url": "https://knowledgelib.io/fitness/equipment/resistance-bands/2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Best Resistance Bands (2026) ## Best Resistance Bands in the US — December 2026 We earn a commission if you buy through links on this page. It never changes our picks. | Pick | Role | Price | US availability | Channel | Status | |---|---|---|---|---|---| | Bodylastics Pro Series 5-Band Set | Best tube set with handles | $49.97 (as of 12/22/2026 06:37 UTC - Details) | In stock (as of 12/22/2026 06:37 UTC - Details) "
+        },
+        {
+          "domain": "whoismcafee.com",
+          "title": "10 Best Resistance Bands Sets (December 2026) Tested & Ranked",
+          "url": "https://whoismcafee.com/best-resistance-bands-sets",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 1. Bodylastics Patented Basic Series – Best Premium Choice for Heavy Training The set includes 6 bands with progressive resistance ratings of 3-10 lbs, 5-20 lbs, 8-30 lbs, 13-50 lbs, 19-80 lbs, and 23-90 lbs. Stacked together they deliver up to 280 lbs of total resistance. That puts it well above the 150 lbs ceiling of most competitors in this category. [...] For anyone serious about building a long-term home gym, "
+        },
+        {
+          "domain": "swipehealth.ai",
+          "title": "What are the best resistance bands? | SwipeHealth",
+          "url": "https://swipehealth.ai/guides/best-resistance-bands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Our main pick: Rogue Monster Bands What it costs. Rogue sells single bands by level, or packs. Its Pull-up Package 2, with two #1 bands, two #2 bands and one #3 band, was $71 on Rogue's site on 5 Dec 2026.\\ Flaws but not dealbreakers. - Rogue calls its pound figures \"reasonable estimates\" at 100% stretch, meaning the band pulled to twice its resting length. So use them as levels, not exact weights.\\ - The heavy ban"
+        },
+        {
+          "domain": "www.propelrc.com",
+          "title": "Best Resistance Band Deals 2026: Expert Reviews & Analysis",
+          "url": "https://www.propelrc.com/best-resistance-band-deals",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Best Resistance Band Deals 2026: 12 Sets Tested for Maximum Value After analyzing price history data from major retailers and testing 12 different sets, I’ve identified genuine deals versus marketing tricks. The resistance band market has exploded since 2026, with prices ranging from under $10 to over $100. But price doesn’t always equal quality. Some premium brands charge 5x more for similar materials you’ll find "
+        },
+        {
+          "domain": "bodylastics.com",
+          "title": "Bodylastics Resistance Bands: Wirecutter's Pick, 1,120 Lbs Max",
+          "url": "https://bodylastics.com",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 5 Band Pro Series Set (Legacy Colors) | Four types of resistance bands compared: what each is, what it is best for and its limits. | | | | |---|---|---|---| | Tube Bands With Handles Bodylastics | Latex tubes with a clip at each end. You attach handles, ankle straps or a door anchor. In a stackable set, you clip several bands to one handle. | Full-body strength training at home: presses, rows, curls, squats and dea"
+        },
+        {
+          "domain": "sidsprojectimpact.com",
+          "title": "Resistance Band Kit Deals: Where to Buy in 2026",
+          "url": "https://sidsprojectimpact.com/blog/resistance-band-kit-deals-where-to-buy-in-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Best Resistance Band Kits in November 2026 1 BUY & SAVE $22.07 $27.97 Save 21% ### WHATAFIT Resistance Bands with Handles, Exercise Bands Set for Working Out | Resistance bands with door anchor, five 48-inch tubes, two cushioned handles, two ankle straps, carry bag and exercise guide - VERSATILE STACKABLE BANDS: CUSTOMIZE RESISTANCE UP TO 150 LBS! - COMPLETE WORKOUT SET: INCLUDES HANDLES, ANKLE STRAPS, AND DOOR ANC"
+        }
+      ]
+    },
+    {
+      "asin": "B0DYCBT63D",
+      "product_name": "The 3 Laundry & Storage Worth Your Money (and 2 to Avoid)",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "The 3 Laundry & Storage Worth Your Money (and 2 to Avoid)",
+          "url": "https://www.honesttrove.com/2026/11/the-3-laundry-storage-worth-your-money.html",
+          "published": "2026-11-14T01:45:06.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "blog.yaleappliance.com",
+          "title": "5 Washers and Dryers to Avoid in 2026 (and What to Buy)",
+          "url": "https://blog.yaleappliance.com/washers-and-dryers-to-avoid",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 5 Washers and Dryers to Avoid in 2026 (and What to Buy) The Short Version After 40 years in this business, five laundry machines would not make it into my own home: the compact all-in-one combo, the full-size ventless combo, full-size heat pump dryers, top-load washers with agitators, and super-capacity front-loads. A couple of them still make sense in the right corner case, and I will tell you which. But the bigge"
+        },
+        {
+          "domain": "laundryroomstorage.com",
+          "title": "Laundry Room Storage: Tested Reviews & Buying Guides",
+          "url": "https://laundryroomstorage.com",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "See latest reviews ## Start here: three things worth buying Short, honest picks from our reviews — the items we think are worth the money, and why. [...] * Washer smells musty? Affresh washing machine cleaner — one tablet, empty drum, monthly. The cheapest fix for the most common laundry complaint. Read why it works. * Need a basket that lasts. Sterilite Ultra Square, 1.5 bushel — square, ventilated, stacks properly."
+        },
+        {
+          "domain": "www.cherrypicksreviews.com",
+          "title": "The 10 Best Laundry Room Storage of 2026 [Verified] - Cherry Picks",
+          "url": "https://www.cherrypicksreviews.com/laundry-room-storage",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Laundry Room Storage (Jan. 2026) - Rated by CherryPicks' Experts ## Summary of the best Laundry Room Storage of 2026 * Best For Household Essentials: Household Essentials Tilt-Out Laundry Sorter Cabinet with Shutter Front, White * Best For Sterilite: Sterilite 16288006 Deep Ultra Basket, White Basket w/ Titanium Inserts, 6-Pack * Best For Whitmor: Whitmor 3 Tier Rolling Laundry Cart [...] ## Top 10 Laundry Roo"
+        },
+        {
+          "domain": "www.rosenberryrooms.com",
+          "title": "10 Best Laundry Room Storage Systems with Built-In Folding Station (May 2026) Customer Reviews",
+          "url": "https://www.rosenberryrooms.com/best-laundry-room-storage-systems-with-built-in-folding-station",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 3 Picks for Best Laundry Room Storage Systems with Built-In Folding Station (May 2026) ## Hoctieon 3 Section Laundry... ★★★★★★★★★★ 4.6 (154) * 135L capacity * 4 wheels with 2 lockable * Removable ironing board * Sturdy steel frame Check on Amazon PREMIUM PICK Neatfreak Laundry Sorter with Ironing Board ### Neatfreak Laundry Sorter... ★★★★★★★★★★ 4.5 (181) * 3-in-1 station * EVERFRESH odor control * 2 removable h"
+        },
+        {
+          "domain": "homeevaly.com",
+          "title": "8 Best Over Washer Dryer Storage Cabinets in 2026 - Home Evaly",
+          "url": "https://homeevaly.com/vetted/8-best-over-washer-dryer-storage-cabinets-in-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Finding the best over washer dryer storage cabinet involves balancing space, functionality, and budget. The top pick, ECACAD 86.6″ Tall Over Washer and Dryer Storage Cabinet, stands out for its impressive height and versatile storage options, ideal for maximizing vertical space. [...] The Godchoices Over The Washer and Dryer Storage Cabinet offers a sleek design with a hidden hamper for a clutter-free look, while the"
+        },
+        {
+          "domain": "www.bestbuy.com",
+          "title": "Laundry Storage Drawers - Best Buy",
+          "url": "https://www.bestbuy.com/site/shop/laundry-storage-drawers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Laundry Storage Drawers ## Best Sellers - LG - 27\" Laundry Pedestal with Storage Drawer - Middle BlackLG - 27\" Laundry Pedestal with Storage Drawer - Middle Black $379.99 - Samsung - Washer/Dryer Laundry Pedestal with Storage Drawer - PlatinumSamsung - Washer/Dryer Laundry Pedestal with Storage Drawer - Platinum $279.99 - Samsung - Washer/Dryer Laundry Pedestal with Storage Drawer - Brushed BlackSamsung - Washer/Dr"
+        },
+        {
+          "domain": "www.wayfair.com",
+          "title": "Laundry Room Storage System | Wayfair",
+          "url": "https://www.wayfair.com/keyword.php?keyword=laundry+room+storage+system",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Laundry Room Storage System ## Waco 5 Piece Storage System Add other cabinets from the ultra-versatile Waco Collection to create a storage system to convert any cluttered room into an organized space. Constructed from non-toxic, CARB-2 compliant, laminated composite woods. Ships ready to assemble includes an instruction booklet for easy assembly and has a 5-year manufacturer’s limited warranty. Manufactured in Cana"
+        },
+        {
+          "domain": "niblin.com",
+          "title": "Wholesale vs DTC Margins: True Economics by Channel 2026 | Niblin",
+          "url": "https://niblin.com/blog/wholesale-vs-dtc-margins",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Supply Chain: Manufacturer to Consumer ## The Four Key Roles | Actor | Role | Pays Who | Paid By | |---|---|---|---| | Wholesaler | Buys from distributor or manufacturer, sells smaller quantities to independent retailers | Distributor or manufacturer | Independent stores, small chains | | Retailer | Buys from manufacturer, wholesaler, or distributor, sells to consumers | Distributor/wholesaler/manufacturer | En"
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
