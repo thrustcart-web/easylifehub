@@ -1,0 +1,1426 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2026-12-30",
+  "created_at": "2026-12-30T10:56:39.188719+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 104,
+  "unique_products_found": 131,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 0,
+  "external_out_of_stock_signals": 0,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B0H4H9TRD7",
+      "product_name": "View Knee Brace on Amazon",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Health & Wellness for Gym Goers: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-health-wellness-for-gym-goers-3.html",
+          "published": "2026-11-16T05:44:01.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.accio.com",
+          "title": "Knee Brace Medical Supply: Top Picks 2026",
+          "url": "https://www.accio.com/plp/knee-brace-medical-supply",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# knee brace medical supply ## All products - Adjustable Breathable Knee Orthotics Comfortable Knee Fixation Brace for Rehabilitation Brace2/2 Matches allAdjustable Breathable Knee Orthotics Comfortable Knee Fixation Brace for Rehabilitation Brace$8.45-12.68Min. order: 1 piece188 soldAnping Shiheng Medical Instruments Co., Ltd.Manufacturer7 yrsCN4.5/5.025% Reorder rate157 Interested customers [...] - High Quality Ope"
+        },
+        {
+          "domain": "www.tokopedia.com",
+          "title": "Jual Knee Brace Adjustable Murah & Terbaik - Harga Terbaru Desember 2026",
+          "url": "https://www.tokopedia.com/find/knee-brace-adjustable",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- Tokopedia - # Knee Brace Adjustable [...] 250+ terjual Knee Brace AOLIKES 7906 Knee Pain Adjustable Side Stabilizer Supports Rp121.400 Hemat s.d 8% Pakai Bonus 5.0 Aolikes JakartaJakarta Utara product-imageshop badge 2 terjual Deker Kneepad Lutut Adjustable Knee Support Brace Pelindung Kebugaran Rp98.995 Hemat s.d 8% Pakai Bonus 5.0 Bigstore-WBekasi product-imageshop badge 24 terjual Knee Brace Decker Lutut Adjusta"
+        },
+        {
+          "domain": "www.tokopedia.com",
+          "title": "Jual Knee Brace Orthopedic Murah & Terbaik - Harga Terbaru Desember 2026",
+          "url": "https://www.tokopedia.com/find/knee-brace-orthopedic",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- Tokopedia - # Knee Brace Orthopedic [...] ##### Filter Olahraga Aksesoris Olahraga Menampilkan 262 produk untuk \"knee brace orthopedic\"(1 - 60dari262) Urutkan: 30+ terjual Orthopedic Hinged ROM Adjustable Sports Knee Guard Brace Support Lutut Rp1.199.000 Bisa COD 4.8 Ayung SportindoMalang product-imageshop badge 3 terjual Knee Brace Osteoarthritis Penyangga Lutut OA Brace Post Op Hinged ROM Orthopedic Support Deker"
+        },
+        {
+          "domain": "www.tenspros.com",
+          "title": "Knee Braces | TENS Pros",
+          "url": "https://www.tenspros.com/knee-braces.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Knee Item In Cart Roscoe Medical Knee Brace - Universal Size, Open Patella Roscoe Medical Knee Brace - Universal Size, Open Patella $8.95 In Stock (1) Ships Free Item In Cart STRENGTHBRACE Universal Hinged Knee Brace STRENGTHBRACE Universal Hinged Knee Brace $99.95$69.95 Sale In Stock (1) Item In Cart STRENGTHBRACE Universal Knee Compression Sleeve STRENGTHBRACE Universal Knee Compression Sleeve $39.95$27.95 Sale M"
+        },
+        {
+          "domain": "www.advacarepharma.com",
+          "title": "Knee Brace – Manufacturer | AdvaCare Pharma",
+          "url": "https://www.advacarepharma.com/en/medical-devices/knee-brace",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "There are 0 items in your list. Add your first item Choose Site Language EspañolFrançais \\Packaging color may differ according to distribution region. # Knee Brace StayGuard™ Skin & Wound Care A Knee Brace is a supportive device worn around the knee joint to provide stability, protection, and alleviate pain or discomfort associated with knee injuries or conditions. This joint stabilizer is manufactured by AdvaCare P"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "Amazon",
+          "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Website: www.amazon.com Legal name: Amazon.com, Inc. Also known as: amazon drive Industry: Software Development Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,756,388 followers Description: Amazon is a company that provides news, stores and shopping, aws, devices, entertainment, artificial intelligence, workplace, sustainability, community, and international n"
+        }
+      ]
+    },
+    {
+      "asin": "B0H4YWPW8L",
+      "product_name": "Best Cat Water Fountains: Quiet Pumps, Filter Costs, and Cleaning Reality",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Cat Water Fountains: Quiet Pumps, Filter Costs, and Cleaning Reality",
+          "url": "https://www.honesttrove.com/2026/12/best-cat-water-fountains-quiet-pumps.html",
+          "published": "2026-12-26T22:13:49.137-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.dognotebook.com",
+          "title": "8 Best Quiet Cat Water Fountains (December 2026) Unbiased reviews",
+          "url": "https://www.dognotebook.com/best-quiet-cat-water-fountains",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "This guide covers the best quiet cat water fountains you can buy in 2026, with honest pros and cons, real decibel data where available, and a buying guide that explains what separates a truly silent pet water fountain from a noisy one. If you’re starting from scratch, our general best cat water fountains roundup is a useful primer. [...] # Top 3 Quiet Cat Water Fountains in 2026 ## Veken Stainless Steel Cat Water Fou"
+        },
+        {
+          "domain": "meowinggoods.com",
+          "title": "Best Cat Water Fountains 2026: Top 5 Tested for Quiet, Clean Hydration | Meowing Goods",
+          "url": "https://meowinggoods.com/reviews/best/best-cat-water-fountains-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Cat Water Fountains 2026: Top 5 Tested for Quiet, Clean Hydration ## Our Testing Methodology We tested 10 fountains over 45 days measuring noise level (decibels at 3 feet), filter longevity (days until taste/odor degradation), cleaning difficulty (time and effort per weekly cleaning), and cat preference with 5 cats. Each fountain was scored on cat preference and water intake increase (30%), noise and pump qual"
+        },
+        {
+          "domain": "pettrackerlab.com",
+          "title": "Best Cat Water Fountains 2026: Compared for Hygiene, Quiet & Picky Cats",
+          "url": "https://pettrackerlab.com/best/best-cat-water-fountain",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Quick Answer: For most cats, the PETLIBRO Stainless Steel Cat Water Fountain (101 oz / 3 L) is the best fountain of 2026 — a hygienic stainless top, near-silent operation, and triple-stage filtration for around $28. If your cat is picky about drinking, the Catit Flower Fountain is the model most cats try first; for a smart pick the PETKIT Eversweet Max 2 tracks water intake in an app; and the Pioneer Pet Raindrop is "
+        },
+        {
+          "domain": "petlylab.com",
+          "title": "Why Cat Water Fountains Fail: 130,000 Reviews Analyzed",
+          "url": "https://petlylab.com/cat-water-fountain-reviews-what-fails",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "By PetlyLab · Data collected November 2026 · How We Review Shopping for a cat water fountain is strange. Every product page promises “whisper quiet,” “easy to clean,” and “vet recommended.” Every roundup ranks a different winner. And yet the same complaints show up again and again in owner reviews — pumps dying at month five, pink slime that returns a week after scrubbing, and a $20 fountain that quietly costs $70 a "
+        },
+        {
+          "domain": "petpalhq.com",
+          "title": "Best Quiet Cat Water Fountains (2026) | PetPalHQ",
+          "url": "https://petpalhq.com/guides/best-quiet-cat-water-fountains-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Best Quiet Cat Water Fountains (2026) ## Our Picks ### Catit PIXI Stainless Steel UV-C Drinking Fountain - •Stainless steel top resists biofilm and chin-acne triggers - •UV-C sanitation runs on a cycle to limit bacterial growth - •Triple-action filter for debris, chlorine, and odor - •Quiet pump in the current Catit line [...] $39.77 Current price · checked Sep 8, 2026 ## The Short Answer The quietest fountains are"
+        },
+        {
+          "domain": "catboxlab.com",
+          "title": "Best Cat Water Fountains: Pump Life, Noise and Filter Cost - CatboxLab",
+          "url": "https://catboxlab.com/best-cat-water-fountains",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Best cat water fountains: pump life, noise and filter cost The PETKIT EverSweet 3 Pro (1.8L, stainless, a UVC wireless pump that lifts out for cleaning, $59.99 at PETKIT’s store) leads on engineering; the PETLIBRO Dockstream owns the cordless corner; the Catit Flower remains the value incumbent; and the Veken 95oz is the budget reality check at $19.99. The running-cost truth for all of them lives on the filter-cost"
+        },
+        {
+          "domain": "www.giddypets.co.uk",
+          "title": "Best Cat Water Fountains UK: Our Picks Compared",
+          "url": "https://www.giddypets.co.uk/hub/best-cat-water-fountains-uk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Cat Water Fountains UK: Our Picks Compared ## Which fountain would we choose? We have not confirmed its reservoir capacity or future filter costs. Check those before choosing it for several pets. Supplier descriptions of a quiet pump are not a measured noise comparison. ## Check delivery before deciding At this review on 22 October 2026, these four listings show estimated tracked delivery of 8–13 working days."
+        },
+        {
+          "domain": "www.wpa-pool.com",
+          "title": "12 Best Quiet Cat Water Fountains (October 2026) Reviewed",
+          "url": "https://www.wpa-pool.com/best-quiet-cat-water-fountains",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 12 Best Quiet Cat Water Fountains (October 2026) Reviewed If you are starting from scratch rather than replacing a loud unit, our broader pet water fountain roundup for cats covers capacity, filtration and cat appeal in more depth. This one is built around acoustics first, updated for 2026. [...] ## All 12 Quiet Cat Water Fountains at a Glance | Product | Specifications | Action | | --- | --- | --- | | ProductWonde"
+        }
+      ]
+    },
+    {
+      "asin": "B0H5V6KWF5",
+      "product_name": "Power Tools Roundup: 3 Picks With the Trade-Offs Stated",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Power Tools Roundup: 3 Picks With the Trade-Offs Stated",
+          "url": "https://www.honesttrove.com/2026/11/power-tools-roundup-3-picks-with-trade.html",
+          "published": "2026-11-13T09:44:19.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Best 2026 Power Tools Reviewed: Top Picks Compared",
+          "url": "https://www.youtube.com/watch?v=aHkrjTa2TCI",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best 2026 Power Tools Reviewed: Top Picks Compared • • • 💡 Find your match BLACK+DECKER 20V MAX Power Tool Combo Kit, 4-Tool Cordless: pick it if you are on a tight budget. RYOBI P1819 18V One+ Lithium Ion Combo Kit: pick it if you want simple and reliable. CRAFTSMAN V20 Power Tool Combo Kit: pick it if you want balance. Milwaukee Electric: pick it if you want extra features. DEWALT 20V MAX Cordless Drill and Impac"
+        },
+        {
+          "domain": "powertoolguide.net",
+          "title": "9 Best Power Tools of 2026",
+          "url": "https://powertoolguide.net/best-power-tools",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 9 Best Power Tools of 2026 The DEWALT 20V MAX 10-Tool Combo Kit stands out as the overall best choice, offering strong performance and a broad range of tools. For budget-conscious buyers, the RYOBI 18V One+ 6-Tool Combo Kit delivers solid value and unmatched ecosystem flexibility. If you’re focused on heavy-duty fastening, the CRAFTSMAN V20 7-Tool Cordless Set is a reliable, well-rounded option. [...] Table of Cont"
+        },
+        {
+          "domain": "www.powertoolsinsider.com",
+          "title": "Best Power Tool Brands Ranked 2026 - Power Tool Insider",
+          "url": "https://www.powertoolsinsider.com/best-power-tool-brands-2026-dewalt-milwaukee-more",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Power Tool Brand by Category Prices are what each retailer showed at the time of writing and do change. DeWalt, Bosch, Makita, EGO, Craftsman, and the Amazon-only brands above sell on Amazon. Milwaukee and Ryobi are Home Depot exclusives, so those links go there. [...] # #2 Milwaukee: Best for Professionals Where Milwaukee falls short: it’s Home Depot exclusive for first-party inventory. Third-party Amazon sel"
+        },
+        {
+          "domain": "toolrecon.com",
+          "title": "Power Tool Brands Compared: Honest Rankings for 2026 | ToolRecon",
+          "url": "https://toolrecon.com/guides/tool-brands-compared",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Power Tool Brands Compared: Honest Rankings for 2026 ## TL;DR * No single best brand — each excels in different areas. Pick based on your work, not fan loyalty. * Battery ecosystem lock-in is real — choose a platform you can grow into, not just the cheapest starter kit. * Premium — DeWalt, Milwaukee, Makita. Daily-use reliability and the broadest tool lineups. * Best value — Ryobi for homeowners, Ridgid if you valu"
+        },
+        {
+          "domain": "www.zelpio.com",
+          "title": "Best Power Tools Worth a Look in 2026: Six Picks From the Tool Aisle | Zelpio",
+          "url": "https://www.zelpio.com/blog/best-power-tools-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Power Tools Worth a Look in 2026: Six Picks From the Tool Aisle ## Introduction This listicle pulls together six products that keep coming up when sorting through what is actually worth putting in the cart: a workhorse Makita hammer drill, Milwaukee’s newer Forge batteries, a Bosch rotary hammer with a serious reputation, two Milwaukee lighting options, and a set of Bluetooth tracking tags with a mixed track r"
+        },
+        {
+          "domain": "www.tammystoolbox.com",
+          "title": "What Are the Best Power Tools in 2026?",
+          "url": "https://www.tammystoolbox.com/blog/best-power-tools-to-buy-in-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# What Are the Best Power Tools in 2026? Choosing the best power tools in 2026 means looking beyond bright displays and impressive specifications. A drill may feel balanced in the hand, yet tire you during a long series of overhead installations. A circular saw may cut quickly, but its accuracy, visibility, and dust control matter just as much. Small details count. Battery compatibility, service access, vibration, an"
+        },
+        {
+          "domain": "knowledgelib.io",
+          "title": "Best Power Tool Combo Kits 2026: 11 Compared (12 Sources) | knowledgelib.io",
+          "url": "https://knowledgelib.io/home/tools/power-tool-combo-kits/2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_OUT_OF_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Power Tool Combo Kits 2026: 11 Compared (12 Sources) ## Best Power Tool Combo Kits in the US — December 2026 We earn a commission if you buy through links on this page. It never changes our picks. | Pick | Role | Price | US availability | Channel | Status | |---|---|---|---|---|---| | Ryobi ONE+ HP Compact Brushless 6-Tool (PSBCK06K) | Alternative | Check price | Not in stock (as of 12/21/2026 06:34 UTC - Deta"
+        },
+        {
+          "domain": "www.mediahacker.org",
+          "title": "12 Best Power Tools for DIY Home Improvement 2026",
+          "url": "https://www.mediahacker.org/13445/best-power-tools-diy-home-improvement-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 12 Best Power Tools for DIY Home Improvement Projects in 2026 1. DeWalt DCD800 Drill/Driver — best overall drill for every DIY project 2. Makita XDT16Z Impact Driver — best for driving screws fast without stripping 3. Milwaukee 2730-20 Circular Saw — best for straight cuts in lumber and plywood 4. Ryobi PBLRS01B Reciprocating Saw — best budget demolition tool [...] The best power tools for DIY home improvement in 2"
+        }
+      ]
+    },
+    {
+      "asin": "B0HDJ496DX",
+      "product_name": "Cabinet Locks with Width Range: Does It Matter or Is It Marketing?",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Cabinet Locks with Width Range: Does It Matter or Is It Marketing?",
+          "url": "https://www.honesttrove.com/2026/11/cabinet-locks-with-width-range-does-it.html",
+          "published": "2026-11-14T05:42:51.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "cabinetlock.co",
+          "title": "CabinetLock Aluminum Door Lock Catalog 2026 - Website Edition",
+          "url": "https://cabinetlock.co/client-assets/cabinetlock/docs/catalog_aluminum-door-lock_en_cabinetlock_2026.pdf",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "||||CabinetLock Aluminum Door Lock Catalog 2026 - Website Edition||||Public|| |---|---|---|---|---|---|---|---|---| 2026/1/8 www.cabinetlock.co | www.cabinetlock.co www.cabinetlock.co www.cabinetlock.co 1 / 14 | [...] # www.cabinetlock.co www.cabinetlock.co www.cabinetlock.co www.cabinetlock.co www.cabinetlock.co www.cabinetlock.co 2026/1/8 CabinetLock All rights reserved 2 / 14 Shenzhen One-Carat-Dream Innovation Te"
+        },
+        {
+          "domain": "www.renxinlocks.com",
+          "title": "2026 Best Sliding Lock Suppliers for Global Buyers",
+          "url": "https://www.renxinlocks.com/blog/2026-sliding-lock-suppliers-for-global-buyers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Material and setting should guide selection. Stainless steel can help in damp or coastal conditions, while plated steel may suit dry indoor use. Check bolt travel, fastener size, and frame strength; a heavy lock on a flimsy panel is not automatically safer. For cabinets, a short bolt may be enough. For gates, look for a longer throw and a keeper that remains aligned as the wood shifts. I would not assume one lock fit"
+        },
+        {
+          "domain": "www.linkedin.com",
+          "title": "Armstrong Lock: Products, Models & UAE Buyer's Guide",
+          "url": "https://www.linkedin.com/pulse/armstrong-lock-products-models-uae-buyers-guide-safinatgroup-0gylf",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Armstrong Lock: Products, Models & UAE Buyer's Guide ## Who Makes Armstrong Locks? Armstrong Locks are manufactured by Armstrong Locks, a Taiwan-based hardware company that has been producing furniture locks and cabinet hardware since 1979. The company exhibits regularly at international hardware trade shows including Big 5 Dubai and IWF Atlanta, and distributes its products across more than 80 countries through au"
+        },
+        {
+          "domain": "vmaisi8.com",
+          "title": "Top 10 Best Adhesive Cabinet Locks in 2026 – Vmaisi Safety",
+          "url": "https://vmaisi8.com/blogs/helpful-ideas/top-10-best-adhesive-cabinet-locks",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 10 Best Adhesive Cabinet Locks in 2026 Adhesive cabinet locks matter most when a child begins crawling, pulling up, or quietly testing every cabinet door in the kitchen. Lower cabinets often hold cleaners, trash bags, dishwasher pods, tools, cosmetics, medicines, or sharp utensils, and a simple no-drill lock can add an important layer of child resistance without putting holes in your cabinets. [...] ## Best adh"
+        },
+        {
+          "domain": "pahome.com",
+          "title": "Kitchen Cabinet Distributors vs. Manufacturers | PA Home",
+          "url": "https://pahome.com/blog/kitchen-cabinet-distributors-vs-manufacturers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 1. Kitchen Cabinet Distributors vs. Manufacturers: What's the Difference? ## Key Differences at a Glance | Factor | Cabinet Distributor | Cabinet Manufacturer | |---|---|---| | Customization | Options depend on the distributor's product range and supplier network. | May offer more direct control over dimensions, materials, finishes, and specifications. | | Availability | Stocked products may be available for faster"
+        },
+        {
+          "domain": "www.makelocks.com",
+          "title": "Cabinet Lock Manufacturer, China Furniture Locks | MAKE",
+          "url": "https://www.makelocks.com/cabinet-locks.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Cabinet Locks ## Cabinet Locks Product List MAKE, a professional cabinet lock manufacturer, highlights the importance of choosing strong and durable cabinet locks designed to meet diverse needs. By providing a wide range of lock types and offering both OEM and ODM services, MAKE helps customers across industries ensure their storage systems remain secure. [...] Their wide range of cabinet locks includes designs in "
+        },
+        {
+          "domain": "static.richelieu.com",
+          "title": "LOCKS",
+          "url": "https://static.richelieu.com/documents/docsGr/101/557/2/1015572/1216604.pdf",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Drawer and Door Locks Standard Pack (12/box.) Material Material Description ||Part Number|Keyed|Finish|Thickness Material|Compatibility Material|Size| |---|---|---|---|---|---|---| | 986 Series Drawer Locks | 986KA 70 NP | Alike | Polished Nickel | 7/8\" | Any | Mounting Flange: | | (Available keyed alike or with up | 986KD 71 NP | Different | Polished Nickel | 7/8\" | Any | 1-1/2\" x 2\" wide | [...] |to 4 key changes"
+        },
+        {
+          "domain": "opentouch.sg",
+          "title": "Best Digital Lock Brands Singapore 2026 Compared | OpenTouch",
+          "url": "https://opentouch.sg/sg/blog/best-digital-lock-brands-singapore-compared",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Digital Lock Brands in Singapore (2026): Igloohome, Yale, Samsung & OpenTouch Compared ## What are the main digital lock brands in Singapore? - Yale is a long-established global lock brand with a broad range of digital and mechanical locks sold through many retailers. Its familiarity and wide model line-up are its main draw. - Samsung is an established global electronics brand whose digital door locks have bee"
+        }
+      ]
+    },
+    {
+      "asin": "B0HFBFTXBS",
+      "product_name": "Murad Retinal Resculpt Neck & Decollete Lifting Serum (1 fl oz)",
+      "verified_product_title": "Murad Retinal Resculpt Neck & Decollete Lifting Serum (1 fl oz)",
+      "posts": [
+        {
+          "title": "Murad Retinal Resculpt Neck & Decollete Lifting Serum (1 fl oz) Review: Who It Is For and Who S",
+          "url": "https://www.honesttrove.com/2026/12/murad-retinal-resculpt-neck-decollete.html",
+          "published": "2026-12-14T00:23:04.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "beauty-talk.club",
+          "title": "Murad Retinal ReSculpt Neck & Décolleté Lifting Serum: Release Date, Price & What's New",
+          "url": "https://beauty-talk.club/posts/2597-murad-retinal-resculpt-neck-decollete-lifting",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Murad Retinal ReSculpt Neck & Décolleté Lifting Serum: Release Date, Price & What's New profile photo Murad Retinal ReSculpt Neck & Décolleté Lifting Serum is a 1.0 fl oz targeted retinal serum for the neck and chest, part of Murad's Resurgence line. It costs $109 (US) and first appeared on murad.com on 16 September 2026. NewBeauty included it in its list of October 2026 beauty launches. Find more launches in our s"
+        },
+        {
+          "domain": "dermapproved.com",
+          "title": "Murad Retinal ReSculpt Neck & Décolleté Lifting Serum Review — Dermington",
+          "url": "https://dermapproved.com/products/murad-retinal-resculpt-neck-decollete-lifting-serum",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Murad Retinal ReSculpt Neck & Décolleté Lifting Serum Review The first neck-specific retinal serum from a dermatologist brand, and a well-reasoned one: retinaldehyde placed high, niacinamide fourth to keep thin skin calm, an anti-glycation antioxidant cluster and a cushioned olive base built for a sun-worn chest. It should work the way retinoids work, slowly and on texture rather than on sagging. It launched this w"
+        },
+        {
+          "domain": "www.murad.com",
+          "title": "Retinal ReSculpt Neck & Décolleté Lifting Serum – Murad Skincare",
+          "url": "https://www.murad.com/products/retinal-resculpt-neck-decollete-lifting-serum",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Retinal ReSculpt Neck & Décolleté Lifting Serum - NEW Size A targeted retinal serum designed specifically for the unique aging concerns of the neck and décolleté. It helps visibly firm and lift sagging skin, smooth wrinkles and crepiness, and support a more sculpted-looking neck and chest over time. [...] - Visibly firms and improves the look of sagging, crepey skin - Visibly smooths wrinkles and horizontal neck li"
+        },
+        {
+          "domain": "www.murad.com",
+          "title": "Create Account – Murad Skincare",
+          "url": "https://www.murad.com/account/register",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "$88 4.8 BESTSELLER FOR LINES & WRINKLES Murad Resurgence Retinol Youth Renewal Serum in a clear pump bottle with green liquid and silver accents. Retinol Youth Renewal Serum rollover image RESURGENCE ### Retinol Youth Renewal Serum 1.0 FL. OZ. $97 4.2 NEW Green cylindrical bottle with silver pump top dispenser containing serum, labeled Murad Resurgence. Retinal ReSculpt Neck & Décolleté Lifting Serum rollover image R"
+        },
+        {
+          "domain": "www.murad.com",
+          "title": "New Skincare Products | Murad Skincare",
+          "url": "https://www.murad.com/collections/new-skin-care-products",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "REDEEM POINTS FOR REWARDS ## Sign Up For Our Loyalty Program NEW Green cylindrical bottle with silver pump top dispenser containing serum, labeled Murad Resurgence. Retinal ReSculpt Neck & Décolleté Lifting Serum rollover image ### Retinal ReSculpt Neck & Décolleté Lifting Serum 1.0 FL. OZ. $109 NEW A dark green Murad supplement pouch labeled Collagen ReSculpt Skin Support, with marine collagen and vitamin A, contain"
+        },
+        {
+          "domain": "www.murad.com",
+          "title": "Our Story – Murad Skincare",
+          "url": "https://www.murad.com/murad-brand-story",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "4.2 NEW Green cylindrical bottle with silver pump top dispenser containing serum, labeled Murad Resurgence. Retinal ReSculpt Neck & Décolleté Lifting Serum rollover image RESURGENCE ### Retinal ReSculpt Neck & Décolleté Lifting Serum 1.0 FL. OZ. $109 4.8 BESTSELLER FOR BRIGHTENING"
+        },
+        {
+          "domain": "www.murad.com",
+          "title": "Retinal ReSculpt Neck + Supplement Bundle – Murad Skincare",
+          "url": "https://www.murad.com/products/retinal-resculpt-neck-supplement-bundle",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Retinal ReSculpt Neck + Supplement Bundle - Retinal ReSculpt Neck & Décolleté Lifting Serum firms and lifts sagging, crepey skin, smooths wrinkles and horizontal neck lines, and replenishes hydration for a smoother, firmer, more youthful-looking neck and décolleté in as little as 2 weeks - Collagen ReSculpt Skin Support pairs clinically studied marine collagen peptides with vitamin A to reduce wrinkle volume by up "
+        }
+      ]
+    },
+    {
+      "asin": "B0HFN3GNBJ",
+      "product_name": "Sleep Gear : 3 Picks Ranked by Real Criteria",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Sleep Gear Buying Guide: 3 Picks Ranked by Real Criteria",
+          "url": "https://www.honesttrove.com/2026/11/sleep-gear-buying-guide-3-picks-ranked.html",
+          "published": "2026-11-07T08:46:19.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.tomsguide.com",
+          "title": "The best sleep products in December 2026: The top accessories we've tested for fixing insomnia and morning fatigue | Tom's Guide",
+          "url": "https://www.tomsguide.com/wellness/sleep/the-best-sleep-products-we-have-tested",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The best sleep products in December 2026: Our 7 top-rated picks from SquishMallow, Oura, Bearaby, Eight Sleep and more Follow us One of the perks of being part of the Tom's Guide Sleep Team is getting to test out the latest in sleep health and tech. Products range from sunrise alarm clocks and pillow sprays, to vagus nerve stimulators and sleep trackers, so we've decided to compile the highest scoring products into"
+        },
+        {
+          "domain": "babygearranked.com",
+          "title": "Best Bassinets 2026: Four Picks That Clear the Federal Standard, Routed by Budget and Sleep Situation – Baby Gear Ranked",
+          "url": "https://babygearranked.com/best-bassinets-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Best Bassinets 2026: Four Picks That Clear the Federal Standard, Routed by Budget and Sleep Situation ## Quick comparison | Bassinet | Federal standard | List price (manufacturer-listed, June 2026 — verify current) | Best for | CPSC recall status (June 2026) | | --- | --- | --- | --- | --- | | HALO BassiNest Swivel Sleeper 3.0 | CPSC 16 CFR 1218 / ASTM F2194 | ~$250 | Room-sharing, C-section recovery, small bedside"
+        },
+        {
+          "domain": "bedgear.com",
+          "title": "This Year, Make the Holidays Personal: BEDGEAR’s 2026 Holiday Gift Gui",
+          "url": "https://bedgear.com/blogs/news/this-year-make-the-holidays-personal-bedgear-s-2025-holiday-gift-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# This Year, Make the Holidays Personal: BEDGEAR’s 2026 Holiday Gift Guide BEDGEAR remains the only brand engineering sleep essentials that are fit to the individual, from body type and sleep position to temperature preference. With an emphasis on breathability, airflow, and durable construction, these picks are designed to help everyone on your list sleep better and wake up ready for the year ahead. Recognized in 20"
+        },
+        {
+          "domain": "www.listful.com",
+          "title": "Best Sleep Gear for 2026",
+          "url": "https://www.listful.com/guides/wellness/sleep-gear",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Sleep Gear for 2026 ## Weighted Blanket 101: Your Guide to Finding the Perfect One in 2025 Whether you're new to the concept or seeking an upgrade, we break down everything you need to know about these cozy essentials, from understanding the benefits of deep pressure therapy to choosing the right weight, size, and material for your needs. Explore our curated selection of top-rated weighted blankets, designed t"
+        },
+        {
+          "domain": "lightsandkits.com",
+          "title": "Best Bedroom Gadgets for Better Sleep in 2026: 9 Picks | Lights & Kits",
+          "url": "https://lightsandkits.com/posts/best-bedroom-gadgets-for-better-sleep-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Best Bedroom Gadgets for Better Sleep in 2026: 9 Picks ## TL;DR: the 9 picks at a glance | Pick | Street price (Apr 2026) | Best for | Evidence quality | | --- | --- | --- | --- | | Hatch Restore 3 | $169.99 | Anyone with a phone alarm | Moderate (dawn simulation studies) | | Eight Sleep Pod 5 (replaced the Pod 4) | $2,999+ | Hot sleepers with budget | Strong (peer-reviewed sleep-study data) | | Chilipad Dock Pro ("
+        },
+        {
+          "domain": "www.sleepfoundation.org",
+          "title": "The Very Best Sleep Products of 2026 – Get Better Zzz This Year",
+          "url": "http://www.sleepfoundation.org/best-sleep-products",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# The Best Sleep Products of 2026 ## Learn More About the Best Sleep Products ### Sweet Zzz White Noise Machine $109 Best Earbuds 9.3/10Test Lab Score ### Ozlo Sleepbuds 2 Shop At Ozlo $279 Best Sleep Mask ### Manta Sleep Mask $39 Best Sleep Tracker 9.2/10Test Lab Score The Best Sleep Products of 2026 - Oura Ring 4 Ceramic image 1 ### Oura Ring 4 Ceramic $499 Wearable (ring) 5 to 8 days $6/month or $70/year Best Paja"
+        },
+        {
+          "domain": "campgearranked.com",
+          "title": "Best Sleeping Bags Under $200 (2026): Verified Weights, EN/ISO Ratings & R-Value Pairings – Camp Gear Ranked",
+          "url": "https://campgearranked.com/best-sleeping-bags-under-200-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Best Sleeping Bags Under $200 (2026): Verified Weights, EN/ISO Ratings & R-Value Pairings ## Comparison: six sub-$200 sleeping bags at a glance Weights are manufacturer-stated for the regular size; verified-weight variance typically runs +2 to +6 oz with stuff sack. Comfort ratings reflect EN/ISO 23537:2022 testing where the manufacturer publishes it (Kelty, REI Co-op, Marmot, Nemo, Mountain Hardwear). Magma 30 is "
+        },
+        {
+          "domain": "knowledgelib.io",
+          "title": "Best Smart Mattress Cooling Systems 2026: 10 Compared (7 Sources) | knowledgelib.io",
+          "url": "https://knowledgelib.io/home/sleep/smart-mattress-cooling-systems/2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Smart Mattress Cooling Systems 2026: 10 Compared (7 Sources) ## Best Smart Mattress Cooling Systems in the US — December 2026 We earn a commission if you buy through links on this page. It never changes our picks. | Pick | Role | Price | US availability | Channel | Status | |---|---|---|---|---|---| | Eight Sleep Pod 5 | Best overall | Check price | Unknown · page confirmed live Dec 17 | Eight (direct) | Check"
+        }
+      ]
+    },
+    {
+      "asin": "B0HGPRSSGT",
+      "product_name": "Runner Rug vs Area Rug: Choosing the Right Shape for Your Space",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Runner Rug vs Area Rug: Choosing the Right Shape for Your Space",
+          "url": "https://www.honesttrove.com/2026/11/runner-rug-vs-area-rug-choosing-right.html",
+          "published": "2026-11-08T08:46:02.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "lahomedecor.com",
+          "title": "Runner Rug vs. Area Rug: Sizes, Differences & Tips – Lahome",
+          "url": "https://lahomedecor.com/blogs/comparison/runner-rug-vs-area-rug",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "A runner is long and narrow, making it a natural fit for hallways, kitchen walkways, and the space beside a bed. An area rug covers a broader patch of floor, often helping bring a sofa and coffee table together or extending beyond the sides of a bed. Neither is automatically better. The right choice depends on your layout, the furniture around it, and how much floor you want covered. The Quick Decision ## Which Rug F"
+        },
+        {
+          "domain": "www.thibaultvanrenne.com",
+          "title": "How to Choose the Right Rug Size for a Room | TVR",
+          "url": "https://www.thibaultvanrenne.com/en/blog/choosing-the-right-rug-size",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Choosing the Right Rug Size for Every Room in 2026 ## What size runner do you need for a hallway? Length depends on the corridor. We weave runners to any length. 2 metres or 12 metres, the price per square metre stays the same. ## How do you place rugs in an open-plan living space? In open-plan spaces, area rugs do the work that walls used to do. A rug under the dining table defines the eating area. A different rug"
+        },
+        {
+          "domain": "wrfdesigncenter.com",
+          "title": "Area Rugs vs Runners vs Layered Rugs: What's Best for Your Space?",
+          "url": "https://wrfdesigncenter.com/blog/area-rugs-vs-runners-vs-layered-rugs-whats-best-for-your-space",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Area Rugs vs Runners vs Layered Rugs: What’s Best for Your Space Choosing between area rugs, runners, and layered rugs depends entirely on your room’s shape, function, and furniture layout. Area rugs work best for anchoring furniture in living rooms and bedrooms, runner rugs excel in hallways and narrow spaces, while layered rugs offer maximum design flexibility for complex layouts and evolving design needs. What T"
+        },
+        {
+          "domain": "www.lowes.com",
+          "title": "How to Choose the Best Area Rug",
+          "url": "https://www.lowes.com/n/buying-guide/how-to-choose-an-area-rug",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Hallway Rug Sizes A runner is an ideal solution for hallways and passageways. Make sure you have 6 inches of floor space on all sides of the runner for a comfortable fit. ## Patios and Deck Rug Sizes When selecting an outdoor rug size, choose one that’s 24 to 30 inches wider than your dining table or conversation set on all sides. If your dining table is round, consider a round rug to complement it. Conversation se"
+        },
+        {
+          "domain": "www.ruggoddess.com",
+          "title": "How to Select an Area Rug for Your Home",
+          "url": "https://www.ruggoddess.com/blog/how-to-select-an-area-rug-for-your-home",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Select an Area Rug for Your Home ## Before You Start Your Search ### Take Measurements of Your Space For example, if you need a rug for a long, narrow hallway, a runner is likely to be the ideal style, like the Kas Coral Ivory Breeze Tropical Rug. The floral pattern adds a light tropical feel to a hallway or entryway. Larger spaces give you more creative freedom to experiment with square or round rugs. Squar"
+        },
+        {
+          "domain": "sleepbloom.com",
+          "title": "What Size Area Rug To Choose: Tips For Selecting The Right Size For Every Room[Updated: May 2026]",
+          "url": "https://sleepbloom.com/what-size-area-rug",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# What Size Area Rug to Choose: Tips for Selecting the Right Size for Every Room ## What Should You Consider When Determining the Size of an Area Rug? Rug Shape: Rug shape can influence both functionality and aesthetics. Common shapes include rectangular, square, round, and runner. Each shape is suitable for different areas; for instance, round rugs work well in small dining spaces, while runners are ideal for narrow"
+        },
+        {
+          "domain": "www.vocabineer.com",
+          "title": "Different Types of Rugs with Names and Pictures",
+          "url": "https://www.vocabineer.com/types-of-rugs",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Common Types of Rugs - Area Rug — a large rug that covers part of a room and helps define a seating, dining, or bedroom area. - Runner Rug — a long, narrow rug used in hallways, kitchens, entryways, and beside beds. - Accent Rug — a small decorative rug that adds color, pattern, or texture to a space. - Shag Rug — a soft rug with long, fluffy fibers and a thick surface. - Flatweave Rug — a thin rug with a flat surf"
+        },
+        {
+          "domain": "www.matterbrothersfurniture.com",
+          "title": "How to Choose the Perfect Area Rug for Your Space",
+          "url": "https://www.matterbrothersfurniture.com/blog-2020-12-12-tips-choosing-perfect-area-rug-space.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose the Perfect Area Rug for Your Space ## Room Size, Material, and Durability Matter Other tips for choosing an area rug include understanding what constitutes standard sizing, how to measure space for an area rug, and how to place the rug in your space so that it enhances your decor. ## Common Area Rug Sizes and Shapes Area rugs tend to come in several convenient sizes: - 2′ x 3′ or 3′ x 4′ are consider"
+        }
+      ]
+    },
+    {
+      "asin": "B0HH81B8M1",
+      "product_name": "Moka Pot",
+      "verified_product_title": "The Moka Method: The Art of the Perfect Stovetop Pour: A Complete Guide to Brewing and Troubleshooting Your Moka Pot",
+      "posts": [
+        {
+          "title": "Moka Pot with Temperature Stability: Does It Matter or Is It Marketing?",
+          "url": "https://www.honesttrove.com/2026/12/moka-pot-with-temperature-stability.html",
+          "published": "2026-12-13T18:23:05.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "pourxlab.com",
+          "title": "Moka Pot Guide: How It Works, Ratio, Grind & Bitterness",
+          "url": "https://pourxlab.com/moka-pot",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Moka pot guide ## The numbers | Variable | Moka pot | For comparison | |---|---|---| | Pressure | ≈1–2 bar | espresso ≈9 bar | | Ratio (coffee : water, by mass) | ≈1:10 | filter ≈1:15–1:18 | | Strength (dissolved solids) | ≈3–4% | filter ≈1.15–1.35% | | Grind | Fine | see grind chart | | Serving size | ≈40–60 ml per \"cup\" | pots range 1–18 cups | [...] ## Troubleshooting a bitter moka - Bitter, burnt: remove from h"
+        },
+        {
+          "domain": "coffeehero.com.au",
+          "title": "Stovetop Coffee Guide: Master Moka Pot Brewing in 2026 – Coffee Hero",
+          "url": "https://coffeehero.com.au/blogs/news/the-ultimate-guide-to-stovetop-coffee-mastering-the-moka-pot",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Stovetop Coffee Guide: How to Brew Perfect Moka Pot Coffee ## The Secret to the Perfect Brew: Stovetop Coffee Beans and Grind Size * ✓ Correct grind: Coarser than espresso machine grind, but finer than plunger/pour-over * ✗ Too fine: Filter basket clogs, over-extraction creates harsh, burnt brew * ✗ Too coarse: Water shoots through too quickly, resulting in weak, watery coffee [...] ## Step-by-Step Brew Guide: How "
+        },
+        {
+          "domain": "www.brewedbarista.com",
+          "title": "Moka Pot Brewing: The Perfect Technique Guide (2026) – Brewed Barista",
+          "url": "https://www.brewedbarista.com/guides/moka-pot-perfect-brewing-technique",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Moka Pot Mastery: How to Brew It Right Every Time A properly brewed moka pot produces a concentrated, syrupy coffee with body closer to espresso than drip coffee, without needing 9 bars of pump pressure. The stovetop design only generates about 1-2 bars of steam pressure, which means the technique has to compensate for what the machine cannot do. Most home brewers get bitter, metallic-tasting results because they s"
+        },
+        {
+          "domain": "completehomebarista.com",
+          "title": "Moka Pot Brewing: Stovetop Coffee Preparation Guide",
+          "url": "https://completehomebarista.com/guides/use-moka-pot-best-coffee",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Use a Moka Pot for the Best Coffee ## Step-by-Step Moka Pot Brewing ### Step 6: Monitor and Remove Keep the lid open and watch the extraction. Coffee will emerge as a steady stream of honey-colored liquid. When the stream turns lighter and begins sputtering or bubbling, immediately remove the Moka pot from heat. The sputtering indicates steam breakthrough and over-extraction. [...] ## Troubleshooting Common "
+        },
+        {
+          "domain": "essencecoffee.ie",
+          "title": "2026 Updated Comprehensive Guide to Brewing with a Moka Pot (Step-by-Step instructions) - Essence Coffee Roasters",
+          "url": "https://essencecoffee.ie/comprehensive-guide-to-brewing-with-a-moka-pot-step-by-step-instructions",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 2026 Updated Comprehensive Guide to Brewing with a Moka Pot (Step-by-Step instructions The Moka pot is a cherished method of making coffee, particularly in Italy where it was first invented. Often referred to as a Stovetop Brewer or Bialetti, it has gained popularity around the world. In this guide, you will learn everything about this classic brewing method. Fortunately, it’s both quick and simple and you will fin"
+        },
+        {
+          "domain": "www.flypresso.com",
+          "title": "Moka Pot Guide: How to Use It, Tips & Common Mistakes",
+          "url": "https://www.flypresso.com/guides/moka-pot-guide",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Moka Pot Guide: The Art of Stovetop Espresso It works by generating steam pressure in a sealed lower chamber, forcing hot water up through a basket of ground coffee into an upper chamber. The result sits somewhere between a strong filter coffee and a true espresso — bold, rich, and with a slight body. The catch: moka pots are surprisingly unforgiving. Wrong grind size, wrong heat, or wrong technique and you end up "
+        },
+        {
+          "domain": "mycoffeeexplorer.com",
+          "title": "Moka Pot Brewing Guide: How to Make Great Stovetop Coffee | My Coffee Explorer",
+          "url": "https://mycoffeeexplorer.com/blog/moka-pot-brewing-guide-master-stovetop-espresso-at-home",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Moka Pot Brewing Guide: How to Make Great Stovetop Coffee ## Adjusting Your Brew A coffee-to-water ratio guide can help with other brewing methods. Cups on a sunny kitchen table with a pot on the stove behind For more on the culture behind stovetop coffee in Italy, see our Italian espresso culture guide. Primary sources reviewed October 9, 2026: Bialetti Moka Express manual, Bialetti support. Brewing Calculator Met"
+        },
+        {
+          "domain": "www.craftcoffeeguru.com",
+          "title": "Mastering Stovetop Espresso: The Ultimate Moka Pot Brewing Guide",
+          "url": "https://www.craftcoffeeguru.com/moka-pot-brew-guide",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Mastering Stovetop Espresso: The Ultimate Moka Pot Brewing Guide ## Tips for the Perfect Moka Pot Coffee To elevate your brew and avoid common pitfalls, keep these pointers in mind: * Season Your Pot: For a new Moka Pot, brew a few “throwaway” batches to coat the interior with coffee oils, enhancing flavor over time. * Avoid Overfilling: Filling water past the safety valve or overpacking the basket can cause excess"
+        }
+      ]
+    },
+    {
+      "asin": "B0HMW2GMZ3",
+      "product_name": "Best Budget Tech for Students: 3 Options We Would Actually Buy",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Budget Tech for Students: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-budget-tech-for-students-3-options.html",
+          "published": "2026-11-12T23:45:40.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "productbible.com",
+          "title": "Best Budget Laptops for Students 2026: 5 Picks",
+          "url": "https://productbible.com/blog/best-budget-laptops-for-students",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "For most students on a budget, the best laptop is the HP OmniBook 3 14 with a Snapdragon X, 16GB and 256GB. Students who want a Mac should get the MacBook Neo, which Apple’s education store sells for $649. Under $300, the Acer Aspire Go 15 (8GB, 1080p) is the pick. If your school runs on Google Classroom, the Acer Chromebook Plus 514 gets updates until June 2033. Before you buy any of them, check your school’s softwa"
+        },
+        {
+          "domain": "www.rosenberryrooms.com",
+          "title": "10 Best Student Laptop Deals (December 2026) Guide for Budget-Friendly Options",
+          "url": "https://www.rosenberryrooms.com/best-student-laptop-deals-2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 10 Best Student Laptop Deals (December 2026) Guide for Budget-Friendly Options ## Top Picks: Best Student Laptop Deals Right Now (December 2026) Before diving into individual reviews, here are my top three recommendations based on value, performance, and overall student needs. ### Lenovo IdeaPad 1i Touchscreen - Intel Core i5 processor - touchscreen display - 16GB RAM - 512GB SSD - perfect for most students ### Ace"
+        },
+        {
+          "domain": "www.accio.com",
+          "title": "Best Budget Friendly Gadgets for Students 2026",
+          "url": "https://www.accio.com/biz-cheap/best-budget-friendly-gadgets-for-students",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# best budget friendly gadgets for students Budget tablets and laptops are also improving each year. These gadgets help students attend online classes and professionals work from home. PCWorld 14 affordable tech gadgets I wish I had in school In addition to a laptop stand and a lightweight wireless keyboard, a portable monitor's extra screen real estate lets you easily juggle ... Listful Best Tech Products for 2026 ["
+        },
+        {
+          "domain": "askandexplore.com",
+          "title": "Best Budget Laptops for Students in 2026: Under $800 | Ask & Explore",
+          "url": "https://askandexplore.com/articles/best-budget-laptops-for-students-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Best Budget Laptops for Students: Quick Comparison Here's how the five laptops compare. | Laptop | Key specifications | US price evidence | Best for | |---|---|---|---| | Lenovo IdeaPad Slim 3i 15 (2026) | Intel Core 7 350, 16GB RAM, 512GB SSD | $629.99 promotional listing | Everyday Windows productivity | | Apple MacBook Neo (2026) | Apple A18 Pro, 8GB RAM, 256GB SSD | $699 regular; $649 education | Portable study"
+        },
+        {
+          "domain": "x.com",
+          "title": "Star Tech Ltd. on X: \"Looking for a budget-friendly student laptop? We've rounded up 7 of the best budget laptops in Bangl…\"",
+          "url": "https://x.com/startechbd/status/2135712066891825344",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- Author: @startechbd (Star Tech Ltd.) - Posted: 2026-12-23T12:20:11+00:00 - Views: 50 - Likes: 4 - Reposts: 0 - Replies: 0 - Quotes: 1 - Bookmarks: 0 - Hashtags: #StarTech #StudentLaptop - Links: - Card: Best Budget Laptops for Students in Bangladesh 2027 | Star Tech — www.startech.com.bd — Find the best budget laptops for students in Bangladesh based on type of studies. Compare RAM, display, battery and prices from"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 12 Best Budget Laptops for Students in 2026 🔥",
+          "url": "https://www.youtube.com/watch?v=CzJxGIMOjXQ",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 12 Best Budget Laptops for Students in 2026 🔥 ## Transcript Need a powerful student laptop without spending a fortune? Here are the 12 best budget laptops in 2026 that balance performance, battery life, and price. Hey students, whether you need a laptop for online classes, assignments, coding, or like gaming, this list covers the best budget options available in 2026. Let's start the countdown. Number 12, Acer "
+        },
+        {
+          "domain": "www.mtsearth.com",
+          "title": "Best Budget Laptops for Students in America",
+          "url": "http://www.mtsearth.com/2025/12/best-budget-laptops-for-students-in.html?m=1",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# 2. HP Omnibook 3 – Best for Multitasking Students [...] For students who juggle apps, the HP Omnibook 3 is a winner at $600-700. ### 3. ASUS Vivobook 16 M1605 – Sturdy Budget Pick The ASUS Vivobook 16 (2024 model, updated for 2026) is the best budget laptop for students per tests. ### 4. Acer Aspire Go 15 – Ultra-Budget Option Under $300, the Acer Aspire Go 15 (2025) is the best budget laptop for students on a shoe"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 10 Best Budget Laptops for Students in 2026 | Best Affordable Student Laptops",
+          "url": "https://www.youtube.com/watch?v=nAoN-vHj0hI",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 10 Best Budget Laptops for Students in 2026 / Best Affordable Student Laptops ✅ 2. Lenovo IdeaPad Slim 3X Copilot Plus Laptop 👉 ✅ 3. Apple 2026 MacBook Neo 13-inch Laptop 👉 ✅ 4. Dell Inspiron 15 3535 Ryzen 5 Laptop 👉 ✅ 5. Acer Aspire Go 15 Touchscreen Laptop 👉 ✅ 6. HP OmniBook 3 16-inch Touchscreen Laptop 👉 ✅ 7. Acer Chromebook Plus 514 Touchscreen Laptop 👉 ✅ 8. Lenovo IdeaPad 1 15.6-inch Laptop 👉 ✅ 9. Lenovo I"
+        }
+      ]
+    },
+    {
+      "asin": "B0HQCDLJP9",
+      "product_name": "Stud Finder for DIY Beginners: Which Specs Actually Change Anything",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Stud Finder for DIY Beginners: Which Specs Actually Change Anything",
+          "url": "https://www.honesttrove.com/2026/11/stud-finder-for-diy-beginners-which.html",
+          "published": "2026-11-12T05:48:36.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "shopping.yahoo.com",
+          "title": "The Best Stud Finders of 2026, Tested by Contractors and DIYers",
+          "url": "https://shopping.yahoo.com/home-garden/home-improvement/articles/best-stud-finders-2026-tested-130000898.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Best Stud Finders of 2026, Tested by Contractors and DIYers ## Stud Finders Comparison | Product | Type | Center or Edge Detection | Modes | |---|---|---|---| | Black+Decker BullsEye Auto Leveling Laser | Electronic | Edge | Wood studs, metal studs, live wires | | C.H. Hanson 03040 Magnetic Stud Finder | Magnetic | Not applicable | Nail detection in wood studs | [...] ## Best Overall ### Zircon MultiScanner A20"
+        },
+        {
+          "domain": "brancheqc.ca",
+          "title": "Best Stud Finder in Canada (2026): 8 Picks by Wall Type | BranchéQC",
+          "url": "https://brancheqc.ca/en/best-stud-finder-canada",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top choices Specs as stated on the manufacturers' listings; the price shows on the retailer's page. [...] Specs as stated on the manufacturers' listings; the price shows on the retailer's page. batteries are not compatible.Check price on Amazon.ca ↗Franklin Sensors ProSensor M150 [...] out: Scan depths and battery type are not stated on the listing.Check price on Amazon.ca ↗Zircon MultiScanner 740"
+        },
+        {
+          "domain": "www.bobvila.com",
+          "title": "The Best Stud Finders of 2026, Tested and Reviewed",
+          "url": "https://www.bobvila.com/reviews/best-stud-finder",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Best Stud Finders of 2026, Tested by Contractors and DIYers ## Stud Finders Comparison | Product | Type | Center or Edge Detection | Modes | | --- | --- | --- | --- | | Black+Decker BullsEye Auto Leveling Laser | Electronic | Edge | Wood studs, metal studs, live wires | | C.H. Hanson 03040 Magnetic Stud Finder | Magnetic | Not applicable | Nail detection in wood studs | [...] ## Best Overall ### Zircon MultiSca"
+        },
+        {
+          "domain": "javerton-audiences.com",
+          "title": "Best Stud Finders (2026): 4 Top Picks - Javerton Audience",
+          "url": "https://javerton-audiences.com/reviews/stud-finders",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Best Stud Finders of 2026 ## The picks in detail ### Franklin Sensors ProSensor 710 Stud Finder #### What we like - Shows the full width and center of studs at a glance - No sliding or calibration needed - Scans deeper than many basic finders - Simple to use for beginners #### Keep in mind - No live-wire detection - Can still be confused by plaster, tile and pipes [...] Bottom lineThe easiest, most intuitive st"
+        },
+        {
+          "domain": "homebaseusa.com",
+          "title": "Stud Finders | HomeBase USA",
+          "url": "https://homebaseusa.com/department/tools-10814031/measuring-and-marking-10814130/stud-finders-11504474",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Filters ### Availability * $ - $ # Stud Finders 6 results Sort Relevancy Stud Finder, 1-1/2 In. Detection Depth Dewalt Stud Finder, 1-1/2 In. Detection Depth SKU: 452170 In-Store Pickup $3799 C.H. Hanson 03040 Magnetic Stud Finder, 1 In. Detection, Black/Yellow C.H. Hanson C.H. Hanson 03040 Magnetic Stud Finder, 1 In. Detection, Black/Yellow SKU: 483980 In-Store Pickup $1699 Center-Detect Stud Finder Dewalt Center-"
+        },
+        {
+          "domain": "diyprojects.com",
+          "title": "The Best Stud Finders for Hanging Heavy Wall Projects (2026 Guide)",
+          "url": "https://diyprojects.com/best-stud-finders-hanging-heavy-shelves",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# At a Glance: The Best Stud Finders 2026 Guide - Stud finders locate the wood beams behind your drywall so shelves stay mounted instead of crashing down. - Top picks include Franklin ProSensor M210 for beginners, Bosch GMS120 for detecting wires, Zircon A200 for budget buyers, C.H. Hanson for no batteries, and Klein Tools for big projects. - Move slowly across the wall, mark both edges of the stud, find the center, "
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "How to Use a Stud Finder | DIY Tutorial",
+          "url": "https://www.youtube.com/watch?v=D0qtFIZ_fxE",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Use a Stud Finder / DIY Tutorial 1. First, find a stud finder which you can get at any local hardware store, big box home improvement store or world-dominating online marketplace. 2. Now, hold the stud finder up, place it gently against the wall and hold down the button. Different brands and models will have different configurations and features, but on the one we show you in the video, the activation button"
+        },
+        {
+          "domain": "www.pinterest.com",
+          "title": "The Best Stud Finders of 2026, Tested by Contractors and DIYers | Lazer stud finding guide, How to use a laser stud finder, Double stud",
+          "url": "https://www.pinterest.com/pin/8866530512755084",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The Best Stud Finders of 2026, Tested by Contractors and DIYers | Lazer stud finding guide, How to use a laser stud finder, Double stud Skip to content Explore When autocomplete results are available use up and down arrows to review and enter to select. Touch device users, explore by touch or with swipe gestures. Log in Sign up Read it Download image More about this Pin Explore Home Decor Board containing this Pin Tr"
+        }
+      ]
+    },
+    {
+      "asin": "B00006JN3G",
+      "product_name": "Lens Pen",
+      "verified_product_title": "Nikon 7072 Lens Pen Cleaning System, Black | Lenses",
+      "posts": [
+        {
+          "title": "Lens Pen: Judging Lint Free Wipes Against Real Use",
+          "url": "https://www.honesttrove.com/2026/11/lens-pen-judging-lint-free-wipes.html",
+          "published": "2026-11-18T01:45:33.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "bestrevie.ws",
+          "title": "Amazon.com : Nikon 7072 Lens Pen Cleaning System, Black | Lenses : Camera Cleaning Kits : Electronics",
+          "url": "https://bestrevie.ws/B00006JN3G/c9e46c5f4b9d059155b270ef9107054b86684801-MDkyMDI2?lid=116676",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# About this item ## Product Description Nikon is one of the major companies of the Mitsubishi Group. This Lens pen cleaning kit contains the perfect tools for easily removing fingerprints from lenses, filters or camera viewfinders. It contains three different lens pens that can be used on any type of lens, filter or viewfinder. The kit comes in a convenient carrying case, making it easy to take with you and use anyt"
+        },
+        {
+          "domain": "weapongenetics.com",
+          "title": "12 Best Lens Cleaners for Red Dot in 2026",
+          "url": "https://weapongenetics.com/best-lens-cleaner-for-red-dot",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 12 Best Lens Cleaners for Red Dot in 2026 ## Nikon 7072 Lens Pen Cleaning System, Black Compact and lightweight, this cleaning system is easy to carry around. It includes three lens pens, an antistatic microfiber cloth, and a carrying case. These tools make it simple to clean cameras, binoculars, telescopes, and other optical devices wherever you are. Maintenance is straightforward since the brush retracts to stay "
+        },
+        {
+          "domain": "weapongenetics.com",
+          "title": "10 Best Scope Lens Cleaners for 2026",
+          "url": "https://weapongenetics.com/best-scope-lens-cleaner",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 10 Best Scope Lens Cleaners for 2026 ## Nikon 7072 Lens Pen Cleaning System, Black The Nikon 7072 Lens Pen Cleaning System stands out for its retractable soft brush, which keeps the bristles clean and ready to use while you clean your optics. You’ll appreciate its simple, durable design that handles fingerprints, dust, and debris without fuss. This black pen works with all camera types, binoculars, and scopes, offe"
+        }
+      ]
+    },
+    {
+      "asin": "B001J4HQ76",
+      "product_name": "VEVOR Shoe Dryer Guide: PSD-011AC Specs, 4-Tube Variants & Safe Use",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "VEVOR Shoe Dryer Guide: PSD-011AC Specs, 4-Tube Variants & Safe Use",
+          "url": "https://www.honesttrove.com/2026/12/vevor-shoe-dryer-guide-psd-011ac-specs.html",
+          "published": "2026-12-08T10:22:10.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.vevor.de",
+          "title": "VEVOR Schuhtrockner elektrisch, Schuhwärmer Stiefel Trockner, tragbarer Schuhtrockner, 140 x 55 x 50 mm Stiefeltrockner, Schuhtrockner, Beseitigung von Feuchtigkeit & Schimmel, UVA-Licht | VEVOR DE",
+          "url": "https://www.vevor.de/schuhtrockner-c_13350/vevor-tragbarer-schuhtrockner-stiefeltrockner-trocknung-schwarz-orange-abs-p_010447247426",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- Artikelmodellnummer PSD-011AC - Funktion Multifunktionstrocknen - Farbe Schwarz + Orange - Leistung 6 W - Material ABS - Länge Nicht verstellbar [...] # Über diesen Artikel Artikelmodellnummer PSD-011AC Funktion Multifunktionstrocknen Farbe Schwarz + Orange Leistung 6 W Material ABS Länge Nicht verstellbar Länge des Netzkabels 1,5 m Produktabmessungen 5,5 x 2,2 x 2 Zoll (140 x 55 x 50 mm) Nettogewicht 0,6 lbs / 0,2"
+        },
+        {
+          "domain": "eur.vevor.com",
+          "title": "VEVOR Detachable 4 Tubes Shoe Dryer, Portable Boot Dryer with Timer, Boot Warmers/Dryer with Heat Blower & ABS+PP for Snow Boots, Leather Shoes, Canvas Shoes, Socks, Black & Orange | VEVOR EU",
+          "url": "https://eur.vevor.com/shoe-dryers-c_13350/vevor-detachable-4-tubes-shoe-dryer-with-heat-blower-timer-black-orange-p_010435840075",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Blower & ABS+PP for Snow Boots, Leather Shoes, Canvas Shoes, Socks, Black & Orange Top highlights - Dries 2 pairs of shoes in 1-3 hours with 360° surround airflow for thorough moisture removal. - Maintains 40°C-50°C stable temperature to prevent shoe damage while deodorizing effectively. - Made with V0-rated flame-retardant materials for safe, long-lasting use. AI Summarized from product information Specifications [."
+        },
+        {
+          "domain": "www.vevor.com",
+          "title": "VEVOR Portable Shoe Dryer – 4 Tubes, 360° Airflow, 2 Pair",
+          "url": "https://www.vevor.com/shoe-dryers-c_13350/vevor-detachable-4-tubes-shoe-dryer-with-heat-blower-timer-black-orange-p_010467832363",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# VEVOR Portable Shoe Dryer – 4 Tubes, 360° Airflow, 2 Pair Subtotal $0.00 Go to Cart Your shopping cart is empty! Sign in Register * Live Chat * Contact Us * Top"
+        },
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "PEET Original Portable Electric Boot & Shoe Dryer, Silent & Always-On | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts\n    |\n    camelcamelcamel.com",
+          "url": "https://camelcamelcamel.com/product/B001J4HQ76",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# PEET Original Portable Electric Boot & Shoe Dryer, Silent & Always-On ## Amazon Price History This is our record of Amazon price changes for PEET Original Portable Electric Boot & Shoe Dryer, Silent & Always-On (B001J4HQ76) since we began monitoring it on on Oct 31, 2009. [...] ## Product Details | | | | | | --- | --- | --- | --- | | Product group | Shoes | Category | Sports | | Manufacturer | PEET Dryer | Model | "
+        },
+        {
+          "domain": "www.vevor.com",
+          "title": "VEVOR Boot Heater Dryer |Adjustable & Fast Safe Shoe Drying",
+          "url": "https://www.vevor.com/shoe-dryers-c_13350/vevor-180-foldable-2-tube-shoe-dryer-boot-dryer-with-heat-blower-black-orange-p_010964898987",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# VEVOR Boot Heater Dryer / Adjustable & Fast Safe Shoe Drying * Shop by Categories * Image 6: office.masoutdoorLawn & Garden * Image 7: office.masoutdoorTools * Image 8: office.masoutdoorAutomotive * Image 9: office.masoutdoorOutdoor Living & Patio * Image 10: office.masoutdoorPlumbing * Image 11: office.masoutdoorAppliances * Image 12: office.masoutdoorBuilding Materials * Image 13: office.masoutdoorHeating Venting"
+        },
+        {
+          "domain": "tavily.com",
+          "title": "VEVOR",
+          "url": "https://tavily.com/knowledge/company/C2BylNGCilrB",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# VEVOR Website: www.vevor.com Industry: Retail Headquarters: Rancho Cucamonga, California, United States LinkedIn: www.linkedin.com/company/上海司顺电子商务有限公司 · 2,616 followers Description: Vevor is a Home Improvement brand that empowers Home Creators to upgrade spaces with pro-level gear at fair prices. From backyard makeovers to apartment innovations, we deliver uncompromised quality through vertical integration — combi"
+        }
+      ]
+    },
+    {
+      "asin": "B0037AMY6S",
+      "product_name": "Clothes Brush vs Clothes Line: Deciding Between Two Good Options",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Clothes Brush vs Clothes Line: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/clothes-brush-vs-clothes-line-deciding.html",
+          "published": "2026-11-07T23:44:56.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "tech.dhgate.com",
+          "title": "Lint Brush vs Clothes Brush: How to Choose the Right Tool",
+          "url": "https://tech.dhgate.com/lint-brush-vs-clothes-brush-which-one-actually-keeps-your-clothes-cleaner",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "If you are deciding between a lint brush and a clothes brush, the best choice depends less on trend and more on fabric, maintenance, and where you plan to use it. Both tools can help clothing look tidier, but they solve different problems. A lint brush is usually chosen for quick removal of lint, hair, and surface debris. A clothes brush is usually chosen for broader fabric care, especially on jackets, trousers, coat"
+        },
+        {
+          "domain": "tukatech.com",
+          "title": "The Difference Between Clothing Manufacturers and Distributors",
+          "url": "https://tukatech.com/clothing-manufacturers-and-distributor-difference",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Difference Between Clothing Manufacturers and Distributors ## How Are Clothing Manufacturers and Distributors Different From One Another? Both companies have their benefits and drawbacks, so deciding which one is right for you will depend on your specific needs. If you're looking for high-quality clothing at reasonable prices, then a manufacturer might be the better option. However, if you're looking for a wide"
+        },
+        {
+          "domain": "www.prettycleanshop.com",
+          "title": "How to Choose a Clothes Brush: Redecker Guide | Pretty Clean Shop",
+          "url": "https://www.prettycleanshop.com/blogs/making-it-easier-to-go-green/how-to-choose-a-clothes-brush-redecker-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose a Clothes Brush: Redecker Guide A clothes brush does something a lint roller can't: it removes dust, hair and pilling without adhesive, without waste, and without wearing out. Brushing a coat after each wear keeps it out of the dry cleaner, and brushing a sweater lifts the fibres back into shape rather than flattening them. [...] ## Pocket Clothes Brush The one to keep at the office or in a suitcase f"
+        },
+        {
+          "domain": "my-best.com",
+          "title": "洋服ブラシのおすすめ人気ランキング【2026年12月】 | マイベスト",
+          "url": "https://my-best.com/1780",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 洋服ブラシのおすすめ人気ランキング【2026年12月】 - 更新以下の商品に新たなクチコミが投稿されました。 - G.B.KENT & SONS｜Clothes Brush オールケア 馬毛洋服ブラシ｜OTHH1 使いやすい｜老舗メーカーのケント製ということもあり、品質がとてもいいです。シンプルで上品なデザインも魅力的だと思いました。細かいブラシの毛で細かいゴミもとってくれて、洋服についたホコリや細かな汚れを手軽にお手入れできまして、普段の衣類のお手入れに取り入れて行き… - G.B.KENT & SONS｜Clothes Brush オールケア 馬毛洋服ブラシ｜OTHH1 [...] ## 洋服ブラシは必要？正しいブラッシング方法は？ とくにウールの場合は、ブラッシングの有無で洋服の寿命に大きな差が出ます。そのため、洋服ブラシはウールコートやウールスーツにぴったりです。ベロアやカシミヤ100％の生地、ハイゲージのニットへの"
+        },
+        {
+          "domain": "www.quora.com",
+          "title": "Is it better to buy from a factory or a distributor?",
+          "url": "https://www.quora.com/Is-it-better-to-buy-from-a-factory-or-a-distributor",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "·Apr 11 I think it depends on what type product or item you want to buy and how much it will be. First of all, if the quantity is small amount then distributor will be better option. If the quantity is large than factory is the better option. Location, transportation cost those will be added to those choices. Then the types of products or items is the another factor because heavy and big items supply from factory but"
+        },
+        {
+          "domain": "www.reviewed.com",
+          "title": "Do Lint Rollers Damage Clothes? - Reviewed",
+          "url": "https://www.reviewed.com/laundry/features/are-lint-rollers-ruining-your-clothes",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Are Lint Rollers Ruining Your Clothes? ## Related content ### Kent CC2 Clothes Brush {{amazon name=\"Kent Handcrafted Clothes Brush CC2\", asin=\"B003B3YESC\", align=\"right\"}} This is the cheaper of two popular clothes brushes by Kent, the apparent gold standard in the high-end clothes care market. The CC2 is a handleless brush made of cherrywood and boasting thick black bristles. It’s designed to lift lint and hair of"
+        },
+        {
+          "domain": "www.tokopedia.com",
+          "title": "Jual Clothes Brush Murah & Terbaik - Harga Terbaru November 2026",
+          "url": "https://www.tokopedia.com/find/clothes-brush",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Download Tokopedia App Tentang TokopediaMulai Berjualan PromoTokopedia Care tokopedia-logo * Tokopedia * # Clothes Brush [...] product-image 70% video sneakpeek Vinnatsu Washing Brush Soft Clothes Brush Silicone Clothes Cleaning Tool Sikat Baju Sepatu Multifungsi Sikat Sikat Baju Lembut Silikon Plastik Rp35.898 Rp119.657 Bisa COD rating 5.0 10 terjual shop badge Vinnatsu officialKab. Tangerang product-image 47% Perma"
+        },
+        {
+          "domain": "dir.indiamart.com",
+          "title": "Clothes Brushes - Clothes Cleaning Brush Latest Price, Manufacturers & Suppliers",
+          "url": "https://dir.indiamart.com/impcat/clothes-brushes.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Medium Rectangular Executive Coat Brush, Size: 38 cm (length) Features Strong build for extended utility 4pc set 21pc set in one crtn Material Wooden Usage/Application A complete set for multipurpose cleaning use ★★★★★★★★★★3.9(2590) - Cloth BrushCloth Brush Handle Material Plastic Bristle Hardness Hard Bristle Material PET Brush Shape Oval 81% Response Rate★★★★★★★★★★4.1(270) - Flexible Cleaning Cloth BrushFlexible "
+        }
+      ]
+    },
+    {
+      "asin": "B0037LRZHA",
+      "product_name": "Sunday Riley Genes Lactic Treatment for Buyers Comparing Facial Serums: Which Specs Actually Ch",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Sunday Riley Genes Lactic Treatment for Buyers Comparing Facial Serums: Which Specs Actually Ch",
+          "url": "https://www.honesttrove.com/2026/12/sunday-riley-genes-lactic-treatment-for.html",
+          "published": "2026-12-14T10:19:50.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "shopping.yahoo.com",
+          "title": "Amazon.com: Sunday Riley Good Genes All-in-One Lactic Acid Treatment Face Serum 1.0oz : Beauty & Personal Care",
+          "url": "https://shopping.yahoo.com/rdlw?merchantId=66ea567a-c987-4c2e-a2ff-02904efde6ea&itemId=amazon_B0037LRZHA&siteId=us-lifestyle&pageId=1p-autolink&contentUuid=1bf6e839-fe3b-42a7-b41d-e14ea834220d&featureId=text-link&merchantName=Amazon&custData=eyJzb3VyY2VOYW1lIjoiV2ViLURlc2t0b3AtVmVyaXpvbiIsInN0b3JlSWQiOiI2NmVhNTY3YS1jOTg3LTRjMmUtYTJmZi0wMjkwNGVmZGU2ZWEiLCJsYW5kaW5nVXJsIjoiaHR0cHM6Ly93d3cuYW1hem9uLmNvbS9TdW5kYXktUmlsZXktR2VuZXMtTGFjdGljLVRyZWF0bWVudC9kcC9CMDAzN0xSWkhBLz90YWc9eWxlMDEtMjAiLCJjb250ZW50VXVpZCI6IjFiZjZlODM5LWZlM2ItNDJhNy1iNDFkLWUxNGVhODM0MjIwZCIsIm9yaWdpbmFsVXJsIjoiaHR0cHM6Ly93d3cuYW1hem9uLmNvbS9TdW5kYXktUmlsZXktR2VuZXMtTGFjdGljLVRyZWF0bWVudC9kcC9CMDAzN0xSWkhBLyIsImR5bmFtaWNDZW50cmFsVHJhY2tpbmdJZCI6dHJ1ZSwic2l0ZUlkIjoidXMtbGlmZXN0eWxlIiwicGFnZUlkIjoiMXAtYXV0b2xpbmsiLCJmZWF0dXJlSWQiOiJ0ZXh0LWxpbmsifQ&signature=AQAAATHEhSDRQSDzhyyuJR5t6amxZo9E6sdUS_Rk7gSUd3B7&gcReferrer=https%3A%2F%2Fwww.amazon.com%2FSunday-Riley-Genes-Lactic-Treatment%2Fdp%2FB0037LRZHA%2F",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Additional details ## Product details ### Sunday Riley Bestsellers - Product Dimensions ‏ : ‎ 1.5 x 1.5 x 4.5 inches; 1 ounces - Item model number ‏ : ‎ 1418581 - UPC ‏ : ‎ 810186570859 897061002049 - Manufacturer ‏ : ‎ Sunday Riley - ASIN ‏ : ‎ B0037LRZHA - Best Sellers Rank: #4,269 in Beauty & Personal Care (See Top 100 in Beauty & Personal Care) - #162 in Facial Serums - #162 in - Customer Reviews:"
+        },
+        {
+          "domain": "sundayriley.com",
+          "title": "Good Genes Lactic Acid Treatment | Allure Best of Beauty, Glamour Best Lactic Acid – Sunday Riley",
+          "url": "https://sundayriley.com/products/good-genes-lactic-acid-treatment",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "B Corporation VERIFIED PETA Cruelty-Free VERIFIED # Good Genes Lactic Acid Treatment ALLURE 2023 · BEST OF BEAUTY GLAMOUR 2026 · BEST OVERALL LACTIC ACID PRODUCT HARPER'S BAZAAR 2025 · BEST OVERALL LACTIC ACID SERUM Good Genes Lactic Acid Treatment by Sunday Riley is an Allure Best of Beauty winner (2023), and was named Glamour's Best Overall Lactic Acid Product (2026) and Harper's Bazaar's Best Overall Lactic Acid S"
+        }
+      ]
+    },
+    {
+      "asin": "B003OXNBYC",
+      "product_name": "Stand Mixer",
+      "verified_product_title": "KitchenAid Classic Series 4.5 Quart Tilt-Head Stand Mixer K45SS, Onyx Black | 10 Speeds, Durable Metal construction, 59 Touchpoints for Thorough Mixing, Compatible with KitchenAid Attachments",
+      "posts": [
+        {
+          "title": "Stand Mixer: Judging Easy Cleaning Against Real Use",
+          "url": "https://www.honesttrove.com/2026/11/stand-mixer-judging-easy-cleaning.html",
+          "published": "2026-11-21T01:25:31.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "lovablekitchen.com",
+          "title": "KitchenAid Classic Series 4.5 Quart Tilt-Head Stand Mixer K45SS, Onyx Black – Review 2026 - Lovable Kitchen",
+          "url": "https://lovablekitchen.com/kitchenaid-classic-series-4-5-quart-tilt-head-stand-mixer-k45ss-onyx-black-review-2026",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# KitchenAid Classic Series 4.5 Quart Tilt-Head Stand Mixer K45SS, Onyx Black ## ⚙️ Technical Specifications | | | | --- | --- | | Bowl Capacity | 4.5 Quart Stainless Steel | | Speeds | 10 Variable Speeds | | Mixing Action | 59-Point Planetary | | Body Construction | All-Metal | | Included Attachments | Flat Beater, Dough Hook, 6-Wire Whip | | Color | Onyx Black | [...] ## KitchenAid Classic K45SS Stand Mixer: Full I"
+        },
+        {
+          "domain": "www.kitchenaid.com",
+          "title": "Classic™ Series 4.5 Quart Tilt-Head Stand Mixer - Onyx Black | KitchenAid US",
+          "url": "https://www.kitchenaid.com/countertop-appliances/stand-mixers/tilt-head-stand-mixers/p.classic-series-4-5-quart-tilt-head-stand-mixer.K45SSOB.html",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Classic™ Series 4.5 Quart Tilt-Head Stand Mixer - Onyx Black ## Classic™ Series 4.5 Quart Tilt-Head Stand Mixer Whether you need 8 dozen of your signature chocolate chip cookies or several pounds of shredded chicken for Taco Tuesday, the KitchenAid® Classic Plus™ Series 4.5 Quart Tilt-Head Stand Mixer has the capacity for every occasion. This durable tilt-head stand mixer was built to last, and features 10 speeds t"
+        },
+        {
+          "domain": "names-meanings.net",
+          "title": "10 Best KitchenAid Stand Mixer Colors of 2026",
+          "url": "https://names-meanings.net/vetted/best-kitchenaid-stand-mixer-colors-2025",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Key Takeaways Best for: Beginners or those with smaller baking needs who want a durable, classic look without extra bulk.Not ideal for: Bakers routinely preparing large batches or those needing a variety of included attachments, as it offers limited capacity and accessories. - Capacity:4.5 Quart - Color:Onyx Black - Speeds:10 - Bowl Material:Stainless Steel - Touchpoints:59 - Attachments Included:Flat Beater, Dough"
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
