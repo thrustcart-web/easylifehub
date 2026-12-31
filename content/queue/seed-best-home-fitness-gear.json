@@ -100,7 +100,7 @@
     "missing visible specification table",
     "missing research-based / no-hands-on-testing transparency note",
     "hero image is not labelled as illustrative",
-    "B088P9Z562: product is not explicitly in stock (IN_STOCK_SCARCE)",
+    "B088P9Z562: product is not explicitly in stock (OUT_OF_STOCK)",
     "B097NKDLZY: product is not explicitly in stock (OUT_OF_STOCK)",
     "B0FPD47VTT: product is not explicitly in stock (AVAILABLE_DATE)",
     "product_links_verified is not true",
