@@ -1,0 +1,1461 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2026-12-31",
+  "created_at": "2026-12-31T11:16:50.769099+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 105,
+  "unique_products_found": 135,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 1,
+  "external_out_of_stock_signals": 0,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B004L1W56G",
+      "product_name": "MOSECYOU Deadbolt Lockout Device : What It Blocks and How It Works",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "MOSECYOU Deadbolt Lockout Device Review: What It Blocks and How It Works",
+          "url": "https://www.honesttrove.com/2026/11/before-you-buy-deadbolt-for-key-losing.html",
+          "published": "2026-11-16T09:43:33.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "vxb.com",
+          "title": "Deadbolt Lockout Device for Enhanced Security ✅",
+          "url": "https://vxb.com/products/deadbolt-lockout-device-with-metal-shield-keyhole",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "MOSECYOU deadbolt shield lockout device, silver metal; exterior/interior views show keyhole and thumb-turn protection. MOSECYOU deadbolt security shield with keys; silver metal lockout device blocking keyhole and thumb turn on a door # Deadbolt Lockout Device With Metal Shield Keyhole Blocker And Thumb Turn Guard For Enhanced Security Disables Deadbolts And Prevents Key Access Dual Sided Use On Exterior Or Interior S"
+        },
+        {
+          "domain": "iveise.com",
+          "title": "What Is a Deadbolt? How It Works and Why Every Exterior Door Needs One",
+          "url": "https://iveise.com/blogs/lock-basics/what-is-a-deadbolt-how-it-works-and-why-every-exterior-door-needs-one",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# What Is a Deadbolt? A deadbolt is a locking mechanism that uses a solid metal bolt to secure a door by extending it deep into the door frame or strike plate. Unlike the spring-latch found in most door knobs and lever handles, a deadbolt bolt is completely rigid — it does not move on its own and cannot be pushed back without manually operating the lock using a key, thumb-turn, or electronic input. [...] # How Does a"
+        }
+      ]
+    },
+    {
+      "asin": "B004YAVF8I",
+      "product_name": "Everyday Electronics: 3 Candidates Judged on the Same Criteria",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Everyday Electronics: 3 Candidates Judged on the Same Criteria",
+          "url": "https://www.honesttrove.com/2026/11/everyday-electronics-3-candidates.html",
+          "published": "2026-11-16T03:45:26.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "electronics.alibaba.com",
+          "title": "How to Choose an Electronic Parts Store: A 2026 Buyer’s Guide",
+          "url": "https://electronics.alibaba.com/buyingguides/how-to-choose-an-electronic-parts-store-a-practical-2026-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "If your project relies on timing-critical signals, thermal stability, or regulatory compliance (e.g., CE/UL markings), prioritize stores that publish manufacturer-authorized distributor status—not just ‘in stock’ labels. [...] # 🔧 Approaches and Differences: How Electronic Parts Stores Actually Differ - Authorized distributors (e.g., Arrow, Avnet, Digi-Key): Source directly from manufacturers; provide full traceabili"
+        },
+        {
+          "domain": "ebikebc.com",
+          "title": "Aima Mobility Canada: A New Brand With a New Distributor (2026)",
+          "url": "https://ebikebc.com/blogs/comparisons/aima-mobility-canada-a-new-brand-with-a-new-distributor",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Aima Mobility Canada: A New Brand With a New Distributor ## What \"Exclusive Distributor\" Actually Means But exclusivity also centralizes dependence. If there's only one official distributor, retailers and customers may depend on that one company for model availability, replacement electronics, warranty administration, technical bulletins, and long-term continuity of support. If the distributor scales well, that's g"
+        },
+        {
+          "domain": "everreach.blog",
+          "title": "Official Store, Authorized Seller or Gray Import? Check Before Buying Electronics – EverReach",
+          "url": "https://everreach.blog/blog/official-store-authorized-seller-gray-import-philippines",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Research reviewed: September 18, 2026. Marketplace badges, warranty terms, return periods and seller authorization can change. Before buying, verify the exact seller, model and warranty with the marketplace and manufacturer. You find the same phone, laptop, camera or appliance in three listings: an Official Store, an authorized reseller, and a seller offering what looks like the same genuine product for several thous"
+        },
+        {
+          "domain": "webserver.rilegislature.gov",
+          "title": "https://webserver.rilegislature.gov/Statutes/TITLE21/21-28.12/21-28.12-6.htm",
+          "url": "https://webserver.rilegislature.gov/Statutes/TITLE21/21-28.12/21-28.12-6.htm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Title 21 ## CHAPTER 28.12 ### R.I. Gen. Laws § 21-28.12-6 (b)Effective April 1, 2026, until December 31, 2027, each initial licensing application for a manufacturer’s, importer’s, or distributor’s license shall be accompanied by a non-refundable initial application fee of two thousand dollars ($2,000). Effective April 1, 2026, until December 31, 2027, each initial licensing application for a retailer’s license shal"
+        },
+        {
+          "domain": "www.oneday-global.com",
+          "title": "Best Consumer Electronic Products for Everyday Use | Oneday Electronics",
+          "url": "https://www.oneday-global.com/a-best-consumer-electronic-products-for-everyday-use.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Consumer Electronic Products For Everyday Use 2026-09-15 Oneday Electronics 21 Welcome to our comprehensive guide on the “Best Consumer Electronic Products for Everyday Use.” In today’s fast-paced world, the right gadgets and devices can make a remarkable difference in our daily lives, enhancing our productivity, entertainment, and overall convenience."
+        },
+        {
+          "domain": "vernanium.myshopify.com",
+          "title": "Everyday Electronics | Vernanium – Vernanium",
+          "url": "https://vernanium.myshopify.com/collections/everyday-electronics",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Everyday Electronics Wireless earbuds, portable chargers, charging stations, and car accessories. Ships across the USA. - Beats Solo 4 on-ear headphones in matte black Sale ### Beats Solo 4 On-Ear Headphones, Matte Black Beats Solo 4 On-Ear Headphones, Matte Black Sale price $99.00 Regular price $199.95 - Anker Nano 10,000mAh 30W power bank with built-in USB-C cable Sale [...] Sale price $149.00 Regular price $249."
+        },
+        {
+          "domain": "www.altftool.com",
+          "title": "Croma India 2026: Electronics, Gadgets & Appliances",
+          "url": "https://www.altftool.com/blogs/croma-2026-electronics-home-appliances-smart-gadgets-and-online-shopping-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Croma is an Indian consumer electronics and home appliances retailer operated by Infiniti Retail Limited, part of the Tata Group. Established in 2006, the company has developed a presence through physical retail stores and its online shopping platform, allowing customers to explore a broad selection of electronic products in one place. Its website features products across categories such as smartphones, laptops, tele"
+        },
+        {
+          "domain": "sdiy.info",
+          "title": "Everyday Electronics - Synth DIY Wiki",
+          "url": "https://sdiy.info/wiki/Everyday_Electronics",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Everyday Electronics Jump to search Everyday Electronics (EPE), is a UK published magazine, founded in 1971. It was originally spun-off from a sister title, Practical Electronics as a novice-level title. Until 1977, both titles had the same production and editorial team. In 1986, both titles were sold by their owner, IPC Magazines, to independent publishers. [...] Everyday Electronics was purchased by Wimborne Publ"
+        }
+      ]
+    },
+    {
+      "asin": "B0084O4LIG",
+      "product_name": "Mortar and Pestle",
+      "verified_product_title": "HIC Kitchen Mortar and Pestle Set, Solid Carrara Marble, 3.8-Inch, Spice Herb Grinder, Pill Crusher, Nut Butter Maker",
+      "posts": [
+        {
+          "title": "Mortar and Pestle for Spice Grinding: An Honest Buying Guide",
+          "url": "https://www.honesttrove.com/2026/11/mortar-and-pestle-for-spice-grinding.html",
+          "published": "2026-11-10T09:46:23.000-08:00"
+        }
+      ],
+      "external_summary": "SINGLE_EXTERNAL_IN_STOCK_SIGNAL",
+      "positive_external_domains": [
+        "www.ubuy.com.zm"
+      ],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Mini Mortar And Pestle: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/mini-mortar-and-pestle",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Best Selling Mini Mortar And Pestle: See Top Product Rankings by Sales Volume & Market Trends ## Top Selling Mini Mortar And Pestle $29.99 Price ★ 4.8 Rating 24.3K Reviews 2 IMUSA USA Small Polished Mortar and Pestle, 3.75”, Granite B07C8DMQ5X $14.96 ★4.7 (1.3K) IMUSA USA Small Polished Mortar and Pestle, 3.75”, Granite 2,000 Units Sold/mo▲ 1.2% 3 HIC Kitchen Mortar and Pestle Set, Solid Carrara Marble, 3.8-Inch, S"
+        },
+        {
+          "domain": "www.hickitchen.com",
+          "title": "Mortar & Pestles - Food Prep Equipment",
+          "url": "https://www.hickitchen.com/food-prep/mortar-and-pestle",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- HIC Kitchen Mortar And Pestle Set: Grinds spices, herbs, nuts, seeds, and grains into fine paste or powder; ideal for cooking, baking, and holistic remedies - Durable Solid Carrara Marble: Mortar measures 3.8 x 3.8-inches, pestle measures 4 x 2.5-inches; heavy stone design delivers efficient grinding power and stability [...] HIC Kitchen Mortar and Pestle Spice Herb Grinder Log In For Pricing - Multiple Culinary Us"
+        },
+        {
+          "domain": "www.tamayta.com",
+          "title": "Mortar & Pestle Marble 4\" X 2.5\" X 1.75\" | Tamayta",
+          "url": "https://www.tamayta.com/shop/01285-mortar-pestle-marble-4-x-25-x-175-71323",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# HIC Marble Mortar and Pestle Set #### Suggested Uses * Spice Blends: Grind peppercorns, cumin, or coriander for fresh seasoning. * Herb Pastes & Pestos: Crush basil, garlic, and pine nuts for homemade pesto. * Dry Rubs: Mix herbs and spices for BBQ rubs and marinades. * Nut Butters: Process nuts into smooth, creamy spreads. * Holistic Remedies: Prepare herbal medicines and pulverize pills with precision. #### Produ"
+        },
+        {
+          "domain": "www.ubuy.com.zm",
+          "title": "HIC Mushroom Mortar and Pestle Set, Solid Carrara Zambia | Ubuy",
+          "url": "https://www.ubuy.com.zm/product/2YCEY2E-hic-footed-mortar-and-pestle-set-spice-herb-grinder-solid-carrara-marble",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "View Cart & Checkout Refresh HIC Kitchen Mortar and Pestle Set, Solid Carrara Marble, 3.8-Inch, Spice Herb Grinder, Pill Crusher, Nut Butter Maker HICKitchen # HIC Kitchen Mortar and Pestle Set, Solid Carrara Marble, 3.8-Inch, Spice Herb Grinder, Pill Crusher, Nut Butter Maker Item #: 14597974 ## KWD 21 4.6 rating Write a review In stock Imported from USA store truck Add an additional item worth KWD 60 to get Free Fa"
+        },
+        {
+          "domain": "www.ubuy.com.jo",
+          "title": "HIC Kitchen Mortar and Pestle Set, Solid Carrara Jordan | Ubuy",
+          "url": "https://www.ubuy.com.jo/en/product/IVJ5N7A3Q-hic-kitchen-hic-mortar-and-pestle-set-3-8-x-4-x-3-8-inches-marble",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Added to Cart Hongkong Hongkong Switching between stores will remove products from your current cart. * Home Page * / * HIC Kitchen Mortar and Pestle Set, Solid Carrara Marble, 3.8-Inch, Spice Herb Grinder, Pill Crusher, Nut Butter Maker * Recent Search - [...] View Cart & Checkout Refresh HICKitchen # HIC Kitchen Mortar and Pestle Set, Solid Carrara Marble, 3.8-Inch, Spice Herb Grinder, Pill Crusher, Nut Butter Make"
+        }
+      ]
+    },
+    {
+      "asin": "B0092L64M6",
+      "product_name": "Best Home Fitness Gear: 3 Picks Compared Honestly",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Home Fitness Gear: 3 Picks Compared Honestly",
+          "url": "https://www.honesttrove.com/2026/11/best-home-fitness-gear-3-picks-compared.html",
+          "published": "2026-11-15T07:45:57.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Comparing the Best 5 Smart Home Fitness Gear: What to Consider",
+          "url": "https://www.youtube.com/watch?v=fZpFWjfQ12s",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Comparing the Best 5 Smart Home Fitness Gear: What to Consider In this video, we dive into the world of smart home fitness gear, showcasing the top 5 products to elevate your workout routine in 2027. Whether you're looking for compact solutions, advanced tracking, or versatility in your exercises, we have something for everyone. From portable gym systems to specialized machines, each product offers unique benefits "
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "5 Best Home Workout Gear Picks - Compared and Ranked (2026)",
+          "url": "https://www.youtube.com/watch?v=C_0I439pA2Q",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 5 Best Home Workout Gear Picks - Compared and Ranked (2026) ⭐ #4 PROIRON Yoga Ball with Sand,Self-Stable Gravity for Pregnancy,22/26/30 in ✓ Check current price and availability ✓ Compare features, reviews, and value ✓ See if it fits your needs and budget 🔗 Best price here: 🥉 #3 Womens Striped Workout Set 2 Piece Athletic Sets Double Layer Sports Bra Biker Shorts with Pockets ✓ Check current price and availability "
+        },
+        {
+          "domain": "ejiroinspire.com",
+          "title": "Best Home Gym Equipment Brands Compared: 2026 Buyer’s Guide | Ejiro Inspire",
+          "url": "https://ejiroinspire.com/blog/best-home-gym-equipment-brands-compared-2026-buyers-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top Picks at a Glance Instead of chasing hype, this 2026 buyer's guide compares three of the most trusted home gym brands—Concept2, PowerBlock, and Schwinn—through the flagship equipment that earned their reputations. Whether you want bulletproof full-body cardio, compact strength training, or smooth indoor cycling that works with the fitness apps you already use, here is how they stack up. ## Top 3 Home Gym Brands"
+        },
+        {
+          "domain": "www.hseoforum.com",
+          "title": "best 3 best durable folding treadmill 2026 – hseoforum",
+          "url": "https://www.hseoforum.com/best-3-best-durable-folding-treadmill-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# best 3 best durable folding treadmill 2026 A compact walking treadmill may suit an office, while a larger folding model may be more appropriate for regular home workouts. This comparison evaluates three available options using information published by the companies or supplied by their official product materials. The models and sellers were reviewed against practical criteria including space efficiency, intended us"
+        },
+        {
+          "domain": "www.dimdevelop.com",
+          "title": "best overall home fitness equipment brands 2026 — Top 12 – DD News Online",
+          "url": "https://www.dimdevelop.com/best-overall-home-fitness-equipment-brands-2026-top-12",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# best overall home fitness equipment brands 2026 — Top 12 - Pros / Key Features - Use Cases / Best For - 3. Gxmmat - Pros / Key Features - Use Cases / Best For - 4. Tzfit - Pros / Key Features - Use Cases / Best For - 5. Strength Warehouse USA - Pros / Key Features - Use Cases / Best For - 6. YANRE Fitness - Pros / Key Features - Use Cases / Best For - 7. Spartak’s Strength - Pros / Key Features - Use Cases / Best F"
+        },
+        {
+          "domain": "veqsport.com",
+          "title": "All-in-One Workout Equipment Worth Buying for Full-Body Training at Home",
+          "url": "https://veqsport.com/best-all-in-one-workout-equipment",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Quick Picks | Product | Best for | Worth knowing | Check price | |---|---|---|---| | Bowflex Blaze Home GymBowflex Blaze Home GymCheck Amazon | Beginners wanting a compact branded station | Blaze is a named model in a home gym line | Check Amazon | | Bowflex Revolution Home GymBowflex Revolution Home GymCheck Amazon | Buyers who want a larger multi-station frame | Revolution is a flagship-style name in the same bra"
+        },
+        {
+          "domain": "magnifyreviews.com",
+          "title": "Best Home Fitness Accessories in 2026: 5 Accessories Compared – Magnify Reviews",
+          "url": "https://magnifyreviews.com/best-home-fitness-accessories-in-2026-5-accessories-compared",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "For readers who want the short answer, the Bowflex Home Fitness Accessory, typically $99 to $129, is a strong overall choice in this group for best home fitness accessories. It offers an accessory, a good balance of price, exercise, and Bowflex performance, and a design that can be used for exercise, for home fitness, and for a user, with a Bowflex design. The Amazon Basics Accessory, typically $19 to $29, is a good "
+        },
+        {
+          "domain": "spareroomgym.com",
+          "title": "Best Smith Machine for Home Gyms (2026): 13 Picks Compared",
+          "url": "https://spareroomgym.com/best-smith-machines",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The 13 Best Smith Machines for a Home Gym (2026) ## Quick comparison | \\# | Model | Best for | Price | Basis | |---|---|---|---|---| | 1 | Force USA C20 All-In-One Trainer | overall | Premium | Spec + owner consensus | | 2 | REP Altitude Power Rack (with Smith & Functional Trainer) | all-in-one on 2 x 2-inch uprights | Premium | Spec + owner consensus | | 3 | Force USA G15 All-In-One Trainer | premium G-series | Pr"
+        }
+      ]
+    },
+    {
+      "asin": "B00BAGTNAQ",
+      "product_name": "Lint Remover vs Pet Hair Remover: Deciding Between Two Good Options",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Lint Remover vs Pet Hair Remover: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/lint-remover-vs-pet-hair-remover.html",
+          "published": "2026-11-21T03:24:09.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "us.my-best.com",
+          "title": "10 Best Pet Hair Removers of 2026 (ChomChom Roller, Dyson, and More) | mybest",
+          "url": "https://us.my-best.com/21490",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 10 Best Pet Hair Removers of 2026 (ChomChom Roller, Dyson, and More) ## How to Choose Pet Hair Removers ### Consider the Type of Remover for the Amount of Fur That’s Shed While it’s easy and inexpensive to buy the refills necessary for lint rollers, they end up creating quite a bit of waste. They also aren’t as effective at removing pet hair from tight corners or spaces due to their shape. [...] Lint removers usual"
+        },
+        {
+          "domain": "www.enchantingpets.com",
+          "title": "Best Pet Hair Remover For Clothes - 2026 Reviews - Enchanting Pets",
+          "url": "https://www.enchantingpets.com/best-pet-hair-remover-for-clothes",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Pet Hair Remover For Clothes – 2026 Reviews ## Swihauk Extra Sticky Lint Roller – 600 Sheet Pack Featuring 600 sheets with upgraded sticky formula, this lint roller is designed for efficient pet hair removal from clothes and furniture. The ergonomic handle with auto-lock ensures comfortable and easy cleaning sessions. Brellavi Pet Hair Remover Brush [...] ## Brellavi Pet Hair Remover – Self-Cleaning Brush This"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Reusable Lint Removers for Pet Hair | Black Friday 2026",
+          "url": "https://www.youtube.com/watch?v=KCcREtOGdZQ",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Reusable Lint Removers for Pet Hair / Black Friday 2026 🥉 #3 BLACK+DECKER Pet Hair Remover ✔ Check current price and availability ✔ Compare features, reviews, and value ✔ See if it fits your needs and budget 🥈 #2 NUOBUT Reusable Sticky Lint Roller 3 Pack ✔ Check current price and availability ✔ Compare features, reviews, and value ✔ See if it fits your needs and budget 🥇 #1 Lint Brush for Pet Hair ✔ Chec"
+        },
+        {
+          "domain": "strongmocha.com",
+          "title": "15 Best Pet Hair Removers for Sofas That Really Work in 2026 - StrongMocha",
+          "url": "https://strongmocha.com/vetted/best-pet-hair-removers-for-sofa",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 15 Best Pet Hair Removers for Sofas That Really Work in 2026 New Upgrade Pet Hair Removal G ✓ Reusable and eco-friendly, reducing waste ✗ May require rinsing after heavy use Pet Hair Remover ✓ Effective at removing pet hair, lint, and fuzz ✗ Requires more effort for large or heavily soiled areas ChomChom Roller Pet Hair Remov ✓ Reusable and eco-friendly, reducing waste ✗ May need multiple passes for heavy pet hair "
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Pet Hair Remover Roller vs Lint Brush Guide",
+          "url": "https://www.alibaba.com/supplier/guide/pet-hair-remover-roller-vs-lint-brush-which-cleans-couches-better.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Pet Hair Remover Roller vs Lint Brush Guide ## About Pet Hair Removal Tools for Couches Pet hair remover rollers and lint brushes are handheld tools designed to lift animal fur, dander, and loose fibers from textiles. A pet hair remover roller typically uses a sticky adhesive surface or electrostatic mechanism on a rotating drum, often featuring a self-cleaning slider. In contrast, a lint brush relies on natural br"
+        },
+        {
+          "domain": "www.galaxus.ch",
+          "title": "Top-rated Fabric shavers for 2026 on Galaxus",
+          "url": "https://www.galaxus.ch/en/s2/producttype/toplist/rating/fabric-shavers-3574",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top-rated Fabric shavers ## 2. Quick Aid Lint roller and pet hair remover The self-cleaning two-way system ensures that hair, lint, and dust are picked up much faster than with a conventional lint roller. The robust pet hair remover is environmentally friendly and ecological, as it operates without batteries, power sources, refills, adhesive tapes, or sticky paper. Pro - Picks up lots of cat hair - Removes hair in "
+        }
+      ]
+    },
+    {
+      "asin": "B00CPKH9Y8",
+      "product_name": "Before You Buy Dr. Dennis Gross Alpha Beta Extra Strength Daily Peel (60 Treatments): The Hones",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Before You Buy Dr. Dennis Gross Alpha Beta Extra Strength Daily Peel (60 Treatments): The Hones",
+          "url": "https://www.honesttrove.com/2026/12/before-you-buy-dr-dennis-gross-alpha.html",
+          "published": "2026-12-02T09:22:53.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Alpha Beta® Extra Strength Daily Peel | Dr Dennis Gross",
+          "url": "https://www.drdennisgross.com/alpha-beta-extra-strength-daily-peel/695866583011.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Alpha Beta® Extra Strength Daily Peel ## Product Options The #1 over-the-counter peel for 20+ years. Our best-selling, daily AHA/BHA peel pad transforms skin in 2 simple steps for clinical results at home. Step 1 is packed with 7 AHA/BHA acids to gently but effectively exfoliate skin for immediate radiance and refined pores while diminishing lines and wrinkles and clearing blemishes. Step 2 is fueled by 12 antioxid"
+        },
+        {
+          "domain": "drdennisgross.com",
+          "title": "Alpha Beta® Extra Strength Daily Peel | Dr Dennis Gross",
+          "url": "https://drdennisgross.com/alpha-beta-extra-strength-daily-peel/999DDG0000004.html?cgid=dark-spots",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Alpha Beta® Extra Strength Daily Peel ## Promotions Ideal for advanced skincare users or oily and acne prone skin, our best-selling, daily AHA/BHA peel transforms skin in 2 simple steps for clinical results at home. Step 1 is packed with 7 AHA/BHA acids to gently but effectively exfoliate skin for immediate radiance and refined pores while diminishing the appearance of lines, wrinkles and blemishes. [...] HOW IT WO"
+        },
+        {
+          "domain": "www.fragrancenet.com",
+          "title": "Dr Dennis Gross Alpha Beta Extra Strength Daily Peel | Free US Shipping | FragranceNet.com",
+          "url": "https://www.fragrancenet.com/skincare/dr.-dennis-gross/dr-dennis-gross/alpha-beta-extra-strength-daily-peel",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "FragranceNet.com discover beauty for all # Dr Dennis Gross Dr Dennis Gross by Dr. Dennis Gross, Alpha Beta Extra Strength Daily Peel 60 Treatments women women Item #298560 Dr Dennis Gross by Dr. Dennis Gross, Alpha Beta Extra Strength Daily Peel 60 Treatments Item #298560 ## Alpha Beta Extra Strength Daily Peel 60 Treatments retail price: $168.00 our price: $150.99 Price with Coupon:$113.24Save $54.76 (33%) Free Ship"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Limited Edition: The Alpha Beta® Peel Vault ($250 Value) | Dr Dennis Gross",
+          "url": "https://www.drdennisgross.com/limited-edition%3A-the-alpha-beta-peel-vault-%24250-value/695866596936.html?cgid=dark-spots",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Promotions * Details Dr Dennis Gross Meet Your Skin Goals. For Life.™ Give the gift of clear, radiant skin this holiday. The best selling peel vault featuring two strengths of Alpha Beta® Daily Peels to customize your routine for everyday. Universal Daily Peel helps visibly smooth texture, shrink the look of pores, and visibly reduce fine lines. Extra Strength Daily Peel helps clear complexion, reduce the look of w"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Dr. Dennis Gross Alpha Beta Peel Extra Strength Daily Peel 60 Ct. Facial Peel | eBay",
+          "url": "https://www.ebay.com/itm/256100500298?hash=item3ba0c7834a%3Ag%3A0t8AAOSwQOFeTFxs",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Alpha Beta Peel Extra Strength Daily Peel 60 Ct. Facial Peel ## Item specifics Packaging should be the same as what is found in a retail store, unless the item is handmade or was packaged by the manufacturer in non-retail packaging, such as an unprinted box or plastic bag. See the seller's listing for full details. See all condition definitionsopens in a new window or tab Size : 60 Ct Size Type : R"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Dr. Dennis Gross Skincare Alpha Beta Extra Strength Daily Peel | 60 Treatments 827138740161| eBay",
+          "url": "https://www.ebay.com/itm/306549541762",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Skincare Alpha Beta Extra Strength Daily Peel / 60 Treatments ## Item specifics New: A brand-new, unused, unopened, undamaged item in its original packaging (where packaging is applicable). Packaging should be the same as what is found in a retail store, unless the item is handmade or was packaged by the manufacturer in non-retail packaging, such as an unprinted box or plastic bag. See the seller's"
+        },
+        {
+          "domain": "www.lookfantastic.com",
+          "title": "Dr Dennis Gross Skincare Alpha Beta Extra Strength Daily Peel (Pack of 60) | LOOKFANTASTIC",
+          "url": "https://www.lookfantastic.com/p/dr-dennis-gross-skincare-alpha-beta-extra-strength-daily-peel-pack-of-60/11422035",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr Dennis Gross Skincare Alpha Beta Extra Strength Daily Peel (Pack of 60) Improve skin tone and texture with the Dr Dennis Gross Skincare Skincare Alpha Beta Extra Strength Daily Peel; a powerful, two-step treatment that works to combat common concerns, including wrinkles, dark spots and visible pores. Easy and safe to use at home, the pre-soaked facial peel pads utilise Alpha and Beta Hydroxy Acids to exfoliate s"
+        }
+      ]
+    },
+    {
+      "asin": "B00FLYWNYQ",
+      "product_name": "Instant Pot",
+      "verified_product_title": "Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker, Stainless Steel | Slow cooks, makes rice and yogurt, steams, sautés, warms and sterilizes, with an app featuring 800+ recipes.",
+      "posts": [
+        {
+          "title": "Instant Pot: An Honest Look at the Trade-Offs",
+          "url": "https://www.honesttrove.com/2026/11/instant-pot-honest-look-at-trade-offs.html",
+          "published": "2026-11-17T07:43:31.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "link.amazon",
+          "title": "Instant Pot Duo 6QT 7-in-1 Electric Pressure Cooker",
+          "url": "https://link.amazon/B0j9SnL40",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "| Brand Name | Instant Pot | |---|---| | Model Number | DUO 60 | | Manufacture Year | 2024 | | Unit Count | 6.00 Liters | | Warranty Description | 1 Year Limited Manufacturer Warranty. Register at instanthome.in/warranty-registration | | UPC | 810028585201 | | Number of Items | 1 | | Country of Origin | China | | Importer Contact Information | Frootle India Pvt Ltd | | Included Components | Instnat Pot Electric Press"
+        },
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker, Stainless Steel | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts | camelcamelcamel.com",
+          "url": "https://camelcamelcamel.com/product/B00FLYWNYQ",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker, Stainless Steel | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts ## Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker, Stainless Steel ID: 17593677 UPC: 810028585201 EAN: 0810028585201 PRODUCT GROUP: Kitchen CATEGORY: Electric Pressure Cookers MANUFACTURER: Instant Pot MODEL: DUO 60 [...] ## Amazon P"
+        },
+        {
+          "domain": "pricehistory.app",
+          "title": "Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker, Stainless Steel - Price History",
+          "url": "https://pricehistory.app/p/instant-pot-duo-6-qt-7-1-raFHHkG5",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "15th Dec 2026, 08:33 AM Price may vary by location, shipping cost, and availability. 11% Off $98.13 $109.99 Highest: $122.70 Average: $92.55 Lowest: $49.00 Offer Price Prices Lowest: - Average: - Highest: - You can check the price history of Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker, Stainless Steel here. This product's current Price in USA is $98.13. The average and highest prices are $92.55 and $122.70 r"
+        },
+        {
+          "domain": "bestrevie.ws",
+          "title": "Instant Pot Duo 6QT 7-in-1 Electric Pressure Cooker",
+          "url": "https://bestrevie.ws/B096G7XXN2/a725b4b4a642198c761f179b9ec79f3adf92548b-MDkyMDI2",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Product information ## Where did you see a lower price? Fields with an asterisk \\ are required | | | | --- | --- | | Included Components | Measuring Cup, Soup Spoon, Trivet, Stainless Steel Inner Pot, Steam Rack, Sealing Ring, Condensation Collector, User Manual | | Item Type Name | Electric Pressure Cooker | | Manufacturer Contact Information | Instant Brands LLC, Downers Grove, USA | | Manufacturer | Foshan Shund"
+        },
+        {
+          "domain": "pricehistory.app",
+          "title": "Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker, Stainless Steel - Price History",
+          "url": "https://pricehistory.app/p/instant-pot-duo-7-1-electric-pressure-raFHHkG5",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "29th Nov 2026, 08:15 PM Price may vary by location, shipping cost, and availability. 45% Off $59.99 $109.99 Highest: $122.70 Average: $92.54 Lowest: $49.00 Offer Price Prices Lowest: - Average: - Highest: - You can check the price history of Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker, Stainless Steel here. This product's current Price in USA is $59.99. The average and highest prices are $92.54 and $122.70 r"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Review Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker 2026",
+          "url": "https://www.youtube.com/watch?v=7k4ByZOIpNU&vl=pa",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Review Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker 2026 The Instant Pot Duo 6 Qt has made weeknight cooking feel far less hectic. I like how its 7-in-1 design replaces several appliances without taking over my counter. The stainless steel inner pot feels sturdy, cleans easily, and doesn’t retain odors. It cooks beans, soups, rice, and tougher cuts quickly, while the sauté setting lets me build flavor in th"
+        }
+      ]
+    },
+    {
+      "asin": "B00GSFSFF8",
+      "product_name": "Best Crafts & Hobbies for Electronics Hobbies: 3 Options We Would Actually Buy",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Crafts & Hobbies for Electronics Hobbies: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-crafts-hobbies-for-electronics.html",
+          "published": "2026-11-23T03:25:52.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.microcenter.com",
+          "title": "Best STEM & Electronics Gifts for Makers: 2026 Gift Guide",
+          "url": "https://www.microcenter.com/site/mc-news/article/best-stem-electronics-gifts.aspx",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Holiday Gift Guide 2026: The Best STEM & Electronics Gifts ## Fanttik E1 Ultra Precision Electric Screwdriver The Fanttik E1 Ultra Precision Electric Screwdriver is a great pick for anyone who regularly works with electronics and the bewildering variety of screws they use. It comes with 50 screw bits, including multiple Torx bits commonly used in electronics like iPhones. [...] ## xTool M2 Laser Cutter TL;DR - For "
+        },
+        {
+          "domain": "www.chuxin-smt.com",
+          "title": "Best PCB Pick and Place Machines: Top Brands, Reviews, and Buying Guide (2026) - S&M Co.Ltd - Intelligent Electronic Equipment Manufacturer",
+          "url": "https://www.chuxin-smt.com/best-pcb-pick-and-place-machines-top-brands-reviews-and-buying-guide-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# 1. NeoDen YY1 / NeoDen4: Best Desktop Pick and Place Machine for Prototyping These units fill a real gap. They sit at a price point most startups, educators, and hobbyists can actually afford. The NeoDen YY1 typically runs around $5,000 to $7,000, while the NeoDen4 steps up to roughly $10,000 to $14,000. Both support 0201 components, which covers the vast majority of passives you will encounter in daily work. Best "
+        },
+        {
+          "domain": "heqingele.com",
+          "title": "The 10 Best Online Stores for Hobbyist Electronic Parts in 2026",
+          "url": "https://heqingele.com/blog/best-online-stores-electronic-parts-hobbyists-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The 10 Best Online Stores for Hobbyist Electronic Parts in 2026 ## Key Takeaways * Choose online stores based on your project needs. Consider product range, prices, shipping, and customer support. * Always buy electronic parts from trusted sellers. This helps you avoid fake parts and ensures quality. * Digi-Key and Mouser offer many parts. SparkFun and Adafruit help you learn and build open-source projects. * Amazo"
+        },
+        {
+          "domain": "www.gonexthobbies.com",
+          "title": "Upcoming Beyblade X Releases 2026–2027 | Release Dates– Go Next Hobbies",
+          "url": "https://www.gonexthobbies.com/blogs/news/new-beyblade-x-releases",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Upcoming Beyblade X releases: November 2026 ## CX-20 Customize Set C Official Japanese list price: ¥6,600 (tax included). See the CX-20 breakdown Manufacturer sources: Takara Tomy Mall BX-54 and Takara Tomy Mall CX-20. Japanese manufacturer lottery-sale status does not determine availability at independent overseas retailers."
+        },
+        {
+          "domain": "www.protechtrader.com",
+          "title": "Electronics Gifts for Makers 2026: Best Picks Under $25, $50 and $150",
+          "url": "https://www.protechtrader.com/blog/electronics-gifts-for-makers-2026.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Electronics Gifts for Makers 2026: The Best Picks Under $25, $50 and $150 ## Best electronics gifts for a maker under $150 \\+ $39.99 > Quick picks by budget: > Under $25:Digital Multimeter, $15.99, or Mini Kit 1, $20.73 > Under $50:Make: Easy Electronics Kit + Book, $47.99, or the Raspberry Pi Pico Starter Kit, $25.99, for someone who likes coding > Under $150:Kit 1 Deluxe with tools, $119.99, or the TechCrate Pro "
+        },
+        {
+          "domain": "www.adafruit.com",
+          "title": "Holiday Gift Guide 2026 : Shopping Guides : Adafruit Industries, Unique & fun DIY electronics and kits",
+          "url": "https://www.adafruit.com/explore/holiday-gift-guide-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Holiday Gift Guide 2026 ## Horological Handsels (clocks, watches, clock generators) ## Tools for Tinkerers - Adafruit Si5351C 8 Channel TCXO Clock Generator - 2.5KHz-200MHz - STEMMA QT, Angled Shot of the Adafruit Si5351C 8Chan. Clock Gen. w/ STEMMA QT - 8KHz-160MHz Learn More, Adafruit Si5351C 8 Channel TCXO Clock Generator - 2.5KHz-200MHz - STEMMA QT - Adafruit PCF8523 Real Time Clock Breakout Board - STEMMA QT /"
+        },
+        {
+          "domain": "www.trustedbuyerreport.com",
+          "title": "Art, Crafts & Hobbies Buyer's Guide 2026: Shop Smarter",
+          "url": "https://www.trustedbuyerreport.com/blog/art-crafts-hobbies-buyers-guide-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Step 2: Know Who Makes What You're Buying The arts and crafts supply market contains legacy fine art brands, mass-market craft manufacturers, direct-to-consumer startups, and artisan producers — each with different quality standards, price strategies, and target audiences. Key manufacturers active in this space include Faber-Castell AG, Crayola LLC, Pentel, Arteza LLC, and Fiskars Group (Research and Markets, 2026)"
+        },
+        {
+          "domain": "www.circuitspecialists.com",
+          "title": "3D Printing Archives | Simply Smarter Circuitry Blog",
+          "url": "https://www.circuitspecialists.com/blog/category/3d-printing/feed",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Electronics Hobbyist Gifts: ElectroBoom X Circuit Specialists Electronics Kit If the tinkerer in your life is just starting out with electronics, or if their supplies are in desperate need of a refresh. Then we highly recommend the ElectroBoom x Circuit Specialists’ custom all-in-one electronics kit. Which includes a powered breadboard, multimeter, and more than 500 electronic components. [...] The kit is espe"
+        }
+      ]
+    },
+    {
+      "asin": "B00JDI2ER2",
+      "product_name": "Personal Care Shortlist: 3 Options, Trade-Offs Included",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Personal Care Shortlist: 3 Options, Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/personal-care-shortlist-3-options-trade.html",
+          "published": "2026-11-21T23:23:33.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "ukshortlists.co.uk",
+          "title": "Best Electric Shavers in the UK (2026) | UK Shortlists",
+          "url": "https://ukshortlists.co.uk/shortlists/best-electric-shavers-uk-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Back to Personal Care & Grooming UK buying shortlist # Best Electric Shavers in the UK (2026) Written by Home & Life Desk · Home and life editorial desk · Personal Care & Grooming beat · reviewed 12/04/2026 Compare electric shavers by close-shave versus beard-trimming fit, cleaning requirements, trade-offs and checkout checks before choosing a Top 4 route. Quick answer · Top 4 [...] ## Four options, with the trade-of"
+        },
+        {
+          "domain": "ukshortlists.co.uk",
+          "title": "Best LED Face Masks for Home Beauty Routines in the UK (2026) | UK Shortlists",
+          "url": "https://ukshortlists.co.uk/shortlists/best-led-face-masks-for-home-beauty-routines-uk-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best LED Face Masks for Home Beauty Routines in the UK (2026) ## Compare all four options ### Project E Beauty LED Mask Search Route Home & Life Desk: before you choose: Check the stated size, care, ingredients or compatibility details against your own needs before checkout. Decision checks: routine and care · size and compatibility · individual suitability The shortlist ## Four options, with the trade-offs visible"
+        },
+        {
+          "domain": "nexobeautylabs.com",
+          "title": "Middle East cosmetic manufacturers: 20 Sourcing Options - NEXO Beauty Labs",
+          "url": "https://nexobeautylabs.com/blog/middle-east-cosmetic-manufacturers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Cosmetic Manufacturers Comparison: The 20-Company Manufacturing Fit Map | No. | Company Name | Headquarters | Founded Year | Best For | Brief Introduction | Main Products | Key Advantages | Potential Disadvantages | Official Website | |---|---|---|---|---|---|---|---|---|---| | 3 | Al Kamal | Industrial Area 3, Sharjah, United Arab Emirates | — | Full-body care lines including foot and lip products | Sharjah custom"
+        },
+        {
+          "domain": "www.zycosmeticmfg.com",
+          "title": "Guangzhou Zhenyan Cosmetics Invites Global Beauty Buyers to the 140th Canton Fair: Discover Tailored OEM/ODM Skincare, Haircare and Body Care Solutions - Zhenyan Cosmetics Co., Ltd.",
+          "url": "https://www.zycosmeticmfg.com/the-140th-canton-fair",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Guangzhou Zhenyan Cosmetics Co., Ltd. is pleased to invite global beauty brands, importers, distributors, retailers and personal care businesses to visit our booth at the 140th China Import and Export Fair, widely known as the Canton Fair. From October 31 to November 4, 2026, our team will welcome international buyers at Hall 10.1, Booth 48, at the China Import and Export Fair Complex in Pazhou, Guangzhou, China."
+        },
+        {
+          "domain": "www.bestbuy.com",
+          "title": "Personal Care Products - Best Buy",
+          "url": "https://www.bestbuy.com/site/shop/personal-care-products",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Personal Care Products Find personal care products to support your daily grooming and hygiene routine. Explore options for hair care, oral care, and shaving, and compare features such as adjustable settings, power source, and cleaning requirements to find what fits your needs. [...] ## FAQs Personal care products include electric toothbrushes, water flossers, electric shavers, beard trimmers, hair clippers, hair dr"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "I Can't Believe These Dollar General Finds! 🎃🎄 October 2026 Shopping Tour",
+          "url": "https://www.youtube.com/watch?v=UpXhB5b9-BY&vl=en",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# I Can't Believe These Dollar General Finds! 🎃🎄 October 2026 Shopping Tour 💇 Hair Care & Personal Care Explore products from Olia, Head & Shoulders, Suave, L'Oréal, TRESemmé, African Pride, Olive Miracle, SheaMoisture, and Blue Magic. 🍬 Halloween Candy & Sweet Treats Check out Mars chocolate variety bags, Hershey's and Reese's favorites, Ferrara and Trolli gummy mixes, and Nestlé snack bars, including Butterfinger. "
+        },
+        {
+          "domain": "bangeofficialstore.com",
+          "title": "Backpack Wholesale Suppliers: Distributor vs Manufacturer",
+          "url": "https://bangeofficialstore.com/blogs/wholesale/top-rated-wholesale-backpack-brands-complete-2026-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Wholesale Backpack Brands vs Manufacturer-Direct: How to Choose (2026) ## Option 1: A distributor account with a name brand The same model in three colours, like this BANGE 8109. Colour choice is one of the first things a distributor account restricts. ## Option 2: Direct from a manufacturer Buying from the factory removes one or two layers of markup, so the unit price is lower and the margin is yours to set. You c"
+        },
+        {
+          "domain": "askandexplore.com",
+          "title": "How to Use ChatGPT Shopping Research (2026 Guide) | Ask & Explore",
+          "url": "https://askandexplore.com/articles/how-to-use-chatgpt-shopping-research",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Use ChatGPT Shopping Research: Step-by-Step ## Step 4: Compare Your Shortlisted Products Try this prompt: > Compare these products in a table. Include their exact model numbers, important specifications, advantages, disadvantages, and available prices. Explain the trade-offs based on my requirements, provide original source links, and clearly identify anything you cannot verify. This helps you compare produc"
+        }
+      ]
+    },
+    {
+      "asin": "B00OW16ZR0",
+      "product_name": "Blender vs Personal Blender: Deciding Between Two Good Options",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Blender vs Personal Blender: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/blender-vs-personal-blender-deciding.html",
+          "published": "2026-11-13T03:42:40.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.hgmelectronic.com",
+          "title": "Personal blender vs full-size blender: which one do you need?",
+          "url": "https://www.hgmelectronic.com/personal-blender-vs-full-size-blender-which-one-do-you-need",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Personal blender vs full-size blender: which one do you need? Release time: 2026-11-23 Author: HGM ### Article overview This article compares personal blenders and full-size blenders across eight critical dimensions — performance metrics, durability, cost, user complaints, scene fit, and maintenance — using 2026 test data and verified user feedback. Read sequentially for a full purchase decision framework, or jump "
+        },
+        {
+          "domain": "rankmykitchen.com",
+          "title": "Best Personal Blender 2026 – Expert Tested & Compared",
+          "url": "https://rankmykitchen.com/best-personal-blender-2026-expert-tested",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Looking for the Best Personal Blender 2026? We tested the top models to find the most powerful, durable, and worth-your-money option. Personal blenders are designed for convenience: single-serve smoothies, protein shakes, quick sauces, and small-batch prep. But power, blade quality, durability, and cleaning ease vary significantly between models. In this 2026 comparison, RankMyKitchen evaluates three best-selling opt"
+        },
+        {
+          "domain": "imsolutionrealm.com",
+          "title": "Blender Comparisons: Models, Features And Tradeoffs",
+          "url": "https://imsolutionrealm.com/blender-comparisons",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Choosing between two blenders can be difficult when their product pages emphasize similar features. Both models may promise powerful blending, simple cleaning, and versatile controls while differing in capacity, included accessories, warranty coverage, and ownership requirements. This hub brings together our side-by-side blender comparisons. Use it when you have narrowed your choices to two models, product lines, or "
+        },
+        {
+          "domain": "toksickmagazine.com",
+          "title": "15 Best Blenders for Smoothies in 2026 You’ll Love - Toksick Magazine",
+          "url": "https://toksickmagazine.com/vetted/best-blenders-for-smoothies",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 15 Best Blenders for Smoothies in 2026 You’ll Love ## Our Best Blender Picks #### Amazon Product B00OW16ZR0 As an affiliate, we earn on qualifying purchases. BLACK+DECKER Countertop Blender with Glass Jar Sangcon 1000W Portable Blender with Cups and Caps Ninja BN701 Professional Plus Blender (1400W 72oz) Ninja Professional Blender 1000W with Total Crushing ![Ninja Fit Compact Persona"
+        },
+        {
+          "domain": "www.foodnetwork.com",
+          "title": "6 Best Personal Blenders 2026 Reviewed | Food Network",
+          "url": "https://www.foodnetwork.com/how-to/packages/shopping/product-reviews/best-personal-blenders",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 6 Best Personal Blenders of 2026, Tested and Reviewed ## How to Determine What Kind of Personal Blender You Need Here are a few other things to take into account: Some models come with more than one cup; important if you have multiple people in your household who will want smoothies at the same time. Also, is this the only blender you’ll have in your kitchen? If you need your personal blender to also make items lik"
+        },
+        {
+          "domain": "homegrail.com",
+          "title": "10 Best Personal Blenders of 2026 - Top Picks, Reviews & Guide",
+          "url": "https://homegrail.com/best-personal-blenders",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 10 Best Personal Blenders in 2026 – Top Picks & Reviews Blender Blender The blender has been a staple appliance in kitchens across the planet for many years. Over time, the personal blender came onto the scene as a matter of convenience for users dedicated to a healthy lifestyle. A personal blender is a quick way to blend up a smoothie or protein shake at any time of the day for those with an on-the-go lifestyle. T"
+        },
+        {
+          "domain": "kitchenvaultpro.com",
+          "title": "Best Blenders of 2026: Top Picks & Buying Guide",
+          "url": "https://kitchenvaultpro.com/blenders",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Blenders of 2026: Top Picks & Buying Guide ## Types of Blenders ### High-Performance Blenders Don’t judge performance by wattage alone. Motor design, blade system, container shape, controls, and overall engineering all influence how a blender performs. Best for: Frequent users, serious home cooks, and demanding recipes. ### Personal Blenders Personal blenders focus on convenience and smaller portions. Many mod"
+        },
+        {
+          "domain": "kitchendemy.com",
+          "title": "Where To Buy Cheap Personal Blender: Your Budget-Friendly Guide - Kitchendemy",
+          "url": "https://kitchendemy.com/where-to-buy-cheap-personal-blender",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Where to Buy Cheap Personal Blender: Your Budget-Friendly Guide ## Comparing Personal Blender Models: Key Specifications | Feature | NutriBullet Pro | Ninja Fit | Hamilton Beach Personal Blender | Oster MyBlend | Magic Bullet | | --- | --- | --- | --- | --- | --- | | Motor Power | 900W | 700W | 175W | 250W | 250W | | Blade Type | Extractor Blades | Pro Extractor Blades | Stainless Steel | Stainless Steel | Stainles"
+        }
+      ]
+    },
+    {
+      "asin": "B0199S7IUS",
+      "product_name": "Money Belt",
+      "verified_product_title": "Alpha Keeper Hidden Money Belt for Travel Women Men, RFID Pouch, Black | 210D ripstop nylon, water resistant; 360 RFID blocking cash belt; fits passport & phone under clothes; for cruises & airports",
+      "posts": [
+        {
+          "title": "Money Belt for Business Trips: An Honest Buying Guide",
+          "url": "https://www.honesttrove.com/2026/11/money-belt-for-business-trips-honest.html",
+          "published": "2026-11-20T21:30:07.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.alpha-keeper.com",
+          "title": "Black RFID Money Belt – Hidden Travel Wallet | Alpha Keeper",
+          "url": "https://www.alpha-keeper.com/product/black-rfid-money-belt",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The Alpha Keeper money belt for travel is a hidden under clothes security pouch designed by travelers, for travelers. Whether you are navigating the crowded streets of Barcelona, boarding a cruise ship or moving through a busy airport, this RFID blocking passport holder for travel keeps your valuables organized, protected and completely out of sight. FULL 360 DEGREE RFID PROTECTION [...] At just 0.2 inches thin, this"
+        },
+        {
+          "domain": "www.alpha-keeper.com",
+          "title": "Best Money Belt for International Travel (2026)",
+          "url": "https://www.alpha-keeper.com/best-money-belt-for-international-travel-2026",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The best money belt for international travel in 2026 is a flat, RFID-blocking belt worn under clothing — like the Black RFID Travel Money Belt | Hidden Travel Gear. Look for sub-7mm thickness, sweat-resistant lining, a YKK-style zipper, and shielding tested against 13.56 MHz card frequencies. It should hold a passport, 4+ cards, and folded cash invisibly. [...] # What Actually Makes a Money Belt 'Best' in 2026 Forget"
+        },
+        {
+          "domain": "www.alpha-keeper.com",
+          "title": "Best Anti-Theft Travel Belt for 2026: Slash-Resistant, RFID-Blocking Picks",
+          "url": "https://www.alpha-keeper.com/best-anti-theft-travel-belt-rfid-2026",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The best anti-theft travel belt for 2026 is a hidden, RFID-blocking money belt worn under your clothing — not a tactical-looking cargo belt with a slot for cash. Real anti-theft protection comes from invisibility plus material durability: a flat, body-conforming pouch sewn to a soft strap, lined with RFID-blocking fabric, and built with rip-resistant nylon and a YKK or equivalent zipper that won’t fail on day three o"
+        },
+        {
+          "domain": "www.alpha-keeper.com",
+          "title": "Best Travel Wallet for International Trips 2026",
+          "url": "https://www.alpha-keeper.com/best-travel-wallet-international-trips-rfid-2026",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The best travel wallet for international trips in 2026 is an RFID-blocking option worn against your body — either a money belt under clothing or a neck wallet beneath your shirt. These physically separate your valuables from opportunists while blocking electronic skimming of contactless cards and e-passports, the two fastest-growing theft vectors abroad. [...] # The Rankings: Best RFID Travel Wallets for Internationa"
+        }
+      ]
+    },
+    {
+      "asin": "B01H2NVSG2",
+      "product_name": "Under Bed Storage or Storage Bins? The Honest Comparison",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Under Bed Storage or Storage Bins? The Honest Comparison",
+          "url": "https://www.honesttrove.com/2026/11/under-bed-storage-or-storage-bins.html",
+          "published": "2026-11-16T07:46:03.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Best Underbed Storage Bins 2026 - Maximize Your Space Efficiently",
+          "url": "https://www.youtube.com/watch?v=vPuU_HB5gys",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Best Underbed Storage Bins 2026 - Maximize Your Space Efficiently Whether you're storing seasonal clothes, extra blankets, or anything in between, these bins offer the perfect blend of convenience and design. Check out the detailed reviews to find the best fit for your needs! Our picks are based on value, reliability, ease of use and recent customer feedback. Links to every pick: #5 IRIS USA 50 Qt. Long Under"
+        },
+        {
+          "domain": "www.reviewed.com",
+          "title": "5 Best Under Bed Storage Bins of 2026 - Reviewed",
+          "url": "https://www.reviewed.com/home-outdoors/best-right-now/the-best-under-bed-storage-bins",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Best Under Bed Storage Bins of 2026 ## Sterilite Ultra Storage 66 Qt. w/ Wheels The long, thin design fit easily under beds. Sturdy materials and an inflexible shape enable holding either hard or soft items (or both), which are easily identified through the see-through plastic. Read More ### Pros - Spacious - Long design ### Cons - Lid buckles in at the center [...] ## The Rundown - Our favorite under-bed stora"
+        },
+        {
+          "domain": "www.propelrc.com",
+          "title": "12 Best Under Bed Storage Solutions (December 2026) - Expert Picks",
+          "url": "https://www.propelrc.com/best-under-bed-storage-solutions",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 12 Best Under Bed Storage Solutions (December 2026) – Expert Picks ## 1. Budding Joy 90L Under Bed Storage Containers – Best Overall Fabric Bins ## Comparing the Best Under Bed Storage Solutions in 2026 90L capacity per bag Non-Woven fabric Clear PVC window Reinforced handles Check Price on Amazon » #### + The Good - 90L large capacity - Clear window for easy identification - Reinforced handles - Sturdy fastener ##"
+        },
+        {
+          "domain": "dashem.onrender.com",
+          "title": "7 Best Beds With Under Storage in 2026 | DashEm",
+          "url": "https://dashem.onrender.com/posts/best-beds-with-under-storage",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Bed with under storage vs under-bed bins: which actually saves more space? If you already own a platform frame, you might wonder whether you really need a new bed frame with under storage or if rolling containers will do the job. The answer depends on access and room layout. Here’s the real-world difference: [...] - A dedicated bed frame with storage under usually looks cleaner and keeps contents hidden - Loose bin"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "The 5 Best Under Bed Storage Bins of 2026",
+          "url": "https://www.youtube.com/watch?v=Q7JKACknR-0",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The 5 Best Under Bed Storage Bins of 2026 ▶️ The Best Under Bed Storage Bins We recommended In This video ▶️ 5. Sterilite 4 Pack Ultra Latching Box ▶️ 4. SpaceSaver Premium Reusable Vacuum Storage Bags ▶️ 3. Container Store Long Under Bed Box ▶️ 2. NeatNestly SmartCube Under Bed Storage Bags ▶️ 1. StorageRight Under Bed Storage Containers #BestUnderBedStorageBins Disclosure : “As an Amazon Associate I earn from qua"
+        },
+        {
+          "domain": "homeorganizationguide.com",
+          "title": "Best Under-Bed Storage Solutions (2026): Tested and Ranked",
+          "url": "https://homeorganizationguide.com/best-under-bed-storage-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Under-Bed Storage Solutions (2026): Tested and Ranked The best under-bed storage solutions in 2026 are rolling lidded bins for everyday access, vacuum bags for seasonal bulk, wooden drawer systems for bedroom aesthetics, and bed risers for frames with minimal clearance. After testing 28 products across eight bedrooms over three months, our top overall pick is the Sterilite 56 Qt Wheeled Latching Box for its se"
+        },
+        {
+          "domain": "www.sleeppilot.com",
+          "title": "7 Best Under Bed Storage of 2026 - Sleep Pilot",
+          "url": "https://www.sleeppilot.com/best-under-bed-storage",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The picks below are the ones we’d slide back under our own beds. ## Our Top Picks Vailando Under Bed Storage Bins Vailando Under Bed Storage Bins TidyCorner Under Bed Storage Containers TidyCorner Under Bed Storage Containers Yecaye Under Bed Storage with Wheels Yecaye Under Bed Storage with Wheels StorageWorks Low Profile Under Bed Bin StorageWorks Low Profile Under Bed Bin ZOBER Under Bed Storage Bags ZOBER Under B"
+        },
+        {
+          "domain": "knowyourbest.com",
+          "title": "12 Best Under-Bed Storage Bins",
+          "url": "https://knowyourbest.com/best-under-bed-storage-bins",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Searching for the best under bed storage bins? The top pick for overall value is the Rubbermaid 68 Quart Storage Boxes, thanks to their durable design and easy-glide wheels. For those prioritizing versatility, the Yecaye Under Bed Storage with Wheels offers mobility and ample space, while the ZOBER 4-Pack Storage Bags excel for soft, flexible storage needs."
+        }
+      ]
+    },
+    {
+      "asin": "B01MYXBH5T",
+      "product_name": "5 Garden Tools for Watering, Pruning, and Moving Supplies",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "5 Garden Tools for Watering, Pruning, and Moving Supplies",
+          "url": "https://www.honesttrove.com/2026/11/5-garden-tools-for-watering-pruning-and.html",
+          "published": "2026-11-06T23:46:24.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Garden Tools Ranked for 2026",
+          "url": "https://www.youtube.com/watch?v=aqPD7SC_B1I",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Garden Tools Ranked for 2026 In this video, we explore the top five garden tools of 2026 that can transform your gardening experience. From effective pruning shears to innovative hydroponic systems, we've reviewed each tool's features, usability, and value for money. Whether you're a seasoned gardener or just starting, these tools are designed to make your gardening tasks easier and more enjoyable. [...] - - "
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Garden Tools Buying Guide 2026: 5 Best Picks",
+          "url": "https://www.youtube.com/watch?v=E_GdKBFbpsQ",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Garden Tools Buying Guide 2026: 5 Best Picks - Author: Product Scout - Channel: - Subscribers: 1 - Likes: 0 - Published: 2026-12-10 - View count: 9 views - Chapters: Introduction, 5 WORX 13 Amp Electric Leaf Mulcher, 4 Pocket Hose Ballistic 50 FT Expandable Garden Hose, 3 GORILLA GRIP® Extra Thick Foam Kneeling Pad, 2 Heavy Duty Gardening Tools, 1 Fiskars Bypass Pruning Shears, Final Verdict [...] ## Transcript You"
+        },
+        {
+          "domain": "bestagentyiwu.com",
+          "title": "Top 10 Garden Supplies Manufacturers in the World 2026 - Union Chance",
+          "url": "https://bestagentyiwu.com/top-garden-supplies-manufacturers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 10 Garden Supplies Manufacturers in the World 2026 Garden supplies manufacturers cover several categories, from hand tools and watering systems to outdoor power equipment. This guide profiles 10 established brands for importers, wholesalers, and retailers comparing product ranges and sourcing options. The companies are presented alphabetically rather than ranked by revenue or market share. Product availability "
+        },
+        {
+          "domain": "www.askedtheai.com",
+          "title": "Best Garden Tools to Buy in 2026: 20 Researched Picks | AskedTheAI",
+          "url": "https://www.askedtheai.com/garden-tools-essentials",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Garden Tools to Buy in 2026: 20 Researched Picks ## Quick Answer The best garden tools to buy in 2026 are: a quality trowel, bypass pruners, ergonomic cultivator, watering can, and thorn-proof gloves that protect without sacrificing dexterity. These five tools handle most gardening tasks and provide the foundation for a complete toolkit. Key Takeaways: [...] * Start with 5 basic tools: trowel, pruners, cultiva"
+        },
+        {
+          "domain": "spearheadspade.com",
+          "title": "The 12 Best Garden Tools: An Essential List for 2026",
+          "url": "https://spearheadspade.com/blogs/garden-guides/essential-garden-tools-list",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The best garden tools at a glance | Tool | What it does | Tier | Good makers | |---|---|---|---| | Garden gloves | Protect hands from thorns, blisters, and soil bacteria | Bare essential | Foxgloves, Showa, Bionic | | Watering wand or can | Gentle water where roots need it | Bare essential | Dramm, Haws | | Weeding hoe | Standing weeding, cultivating, furrowing | Full kit | Spear Head Hoe (ours), stirrup hoes | [.."
+        },
+        {
+          "domain": "garden-tools-guide.pages.dev",
+          "title": "Garden Tools & Gear Guide 2026 — Expert Picks for Every Garden",
+          "url": "https://garden-tools-guide.pages.dev",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Grow a Better Garden with the Right Tools ## Our Top Garden Tool Picks ### Grampa's Weeder Stand-Up Tool Watering ### AUTOMAN 7-Pattern Hose Nozzle Seven spray patterns from jet to mist, all with one hand. The ABS construction is lightweight but durable, and the ergonomic grip prevents hand fatigue. Fits any standard garden hose. Great for watering beds, washing cars, and cleaning patios. View on Amazon Product Ima"
+        },
+        {
+          "domain": "yardandblade.com",
+          "title": "Garden Tools: The Complete 2026 Buying Guide | yardandblade.com",
+          "url": "https://yardandblade.com/garden-tools",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Garden Tools: The Complete 2026 Buying Guide If you are buying for a new gardener, our Best Gifts for Gardeners in 2026 roundup is a quick shortcut. A practical starter setup usually covers those jobs with a trowel, pruning shears, a hose or sprinkler, and a weed puller if you have taproot weeds. If watering is your main need, start with best garden hose picks and best lawn sprinkler picks; if you want a more perma"
+        },
+        {
+          "domain": "www.gardepot.com",
+          "title": "China Garden Tools, Garden Tools Manufacturer - Gardepot",
+          "url": "https://www.gardepot.com",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "* Products + + Long Handle Tools + - Shovels - Pick Axe - Forks - Hoes - Cultivators - Post Hole Diggers - Rakes - Fruit Picker + Pruning & Trimming + - Pruners - Hedge Shears - Grass Shears - Loppers - Tapetool - Scissors + Saws & Saw Blades + - Hand Saws - Bow Saws - Folding Saws - Pruning Saws - Tree Pruners - Hacksaw Frame - Saw Blades + Garden Watering & Irrigation + - Sprayer [...] Products Catagories Products "
+        }
+      ]
+    },
+    {
+      "asin": "B073BFF65P",
+      "product_name": "Crafts & Hobbies: 3 Candidates Judged on the Same Criteria",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Crafts & Hobbies: 3 Candidates Judged on the Same Criteria",
+          "url": "https://www.honesttrove.com/2026/11/crafts-hobbies-3-candidates-judged-on.html",
+          "published": "2026-11-24T03:24:13.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "funatthefair.com",
+          "title": "HOBBIES & CRAFTS",
+          "url": "https://funatthefair.com/wp-content/uploads/2026/04/HOBBIES-and-CRAFTS-EXHIBITOR-HANDBOOK-2026.pdf",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# HOBBIES & CRAFTS [...] ## 2026 EASTERN IDAHO STATE FAIR MAP E. No items with any kind of food or candy will be accepted. F. All items must be ready to display i.e.: Framed or ready to hang or mounted securely on a piece of foam-core. No cardboard or cardstock allowed. G. Judging is done according to the merits of the entry. Only one of each 1st, 2nd and 3rd place ribbons is awarded per class. Honorable Mentions as "
+        },
+        {
+          "domain": "china-ebike.com",
+          "title": "Which E-Bikes Use the DJI Avinox MGU? Confirmed Models and System Differences | China eBike",
+          "url": "https://china-ebike.com/articles/which-e-bikes-use-dji-avinox-mgu",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Which E-Bikes Use the DJI Avinox MGU? Confirmed Models and System Differences ## Confirmed DJI Avinox MGU models: what this evidence set supports The third-party round-up used as a lead source refers to Crestline, Crussis, Olympia and Rotwild among other brands, but it is not a manufacturer source.2 Likewise, the forum material contains useful candidate names, yet forum claims cannot establish a model’s official sp"
+        },
+        {
+          "domain": "billstatus.lbo.ms.gov",
+          "title": "SS26/R462PS ~ OFFICIAL ~",
+          "url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjUvcGRmL1NCLzI4MDAtMjg5OS9TQjI4NTBQUy5wZGY",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "CATEGORIES, PRODUCT NAMES, AND FLAVORS FOR WHICH 44 CERTIFICATION FORMS HAVE BEEN SUBMITTED AND APPROVED BY THE 45 COMMISSIONER AND SHALL REQUIRE THE UPDATE OF THE DIRECTORY AT 46 LEAST MONTHLY TO ENSURE ACCURACY; TO REQUIRE THE COMMISSIONER TO 47 ESTABLISH A PROCESS TO PROVIDE MANUFACTURERS, LICENSED RETAILERS, 48 DISTRIBUTORS, AND WHOLESALERS NOTICE OF THE INITIAL PUBLICATION OF 49 THE DIRECTORY AND CHANGES MADE TO"
+        },
+        {
+          "domain": "casrai.org",
+          "title": "How to Find Wholesale Suppliers: Medical & Lab — CASRAI",
+          "url": "https://casrai.org/guides/how-to-find-wholesale-suppliers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Short answer: find candidates first, then sort them by role Finding a wholesale supplier is two jobs. The first is building a list of sellers. The second, which most guides skip, is working out what each seller actually is, because under US device rules a manufacturer, a repackager, an importer and a wholesale distributor are treated differently. [...] # Steps: how to find wholesale suppliers ## How to find a whole"
+        },
+        {
+          "domain": "www.superherotoystore.com",
+          "title": "Official vs Grey Market Diecast in India: Price, Authenticity and Warranty - www.superherotoystore.com",
+          "url": "https://www.superherotoystore.com/blogs/news/official-vs-grey-market-diecast-india",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "www.superherotoystore.com India’s Official Distributor and Retailer for Licensed Action Figures, Statues and Anime Collectibles October 16, 2026 19 min read If you have ever searched for a Mini GT, Tarmac Works, Bburago, Maisto, Tomica, or another collectible diecast model online, you may have noticed something interesting: the same model can have noticeably different prices across Indian websites. [...] Official dis"
+        },
+        {
+          "domain": "tfawards.com",
+          "title": "Awards Categories – Truck & Fleet Awards™ | 12 February 2026",
+          "url": "https://tfawards.com/awards-categories",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# We Have Changed the Nominations and Voting Process We now havemore judged awards than ever before, giving manufacturers, distributors and service providers the opportunity to present their nomination to a specially appointed judges panel across a huge selection of categories. This will ensure your winning award is selected by a panel of experts – and when you go on stage to pick it up, you’ve earned the right to ce"
+        },
+        {
+          "domain": "www.mainelegislature.org",
+          "title": "L",
+          "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP1043&item=2&snum=129",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# COMMITTEE AMENDMENT 2. Distributor. \"Distributor\" means any person, firm or corporation that sells a"
+        },
+        {
+          "domain": "magazine.como.fr",
+          "title": "Zeekr dealer France: which retailer should you choose? | Magazine Como",
+          "url": "https://magazine.como.fr/en/blog/best-zeekr-dealer",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Ranking methodology Information collected on 7 November 2026 from public official distributor pages and the Journal de l’Automobile 2025 annual brand ranking. The six selected distributors publish a Zeekr offer, including used vehicles. The first three criteria apply to each distributor across its brands, as do test drives, financing, trade-ins and servicing. Only the Zeekr offer criterion specifically requires the"
+        }
+      ]
+    },
+    {
+      "asin": "B0787KPCPX",
+      "product_name": "Slow Feeder Bowl for Apartments: Judging Noise Level Honestly",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Slow Feeder Bowl for Apartments: Judging Noise Level Honestly",
+          "url": "https://www.honesttrove.com/2026/11/slow-feeder-bowl-for-apartments-judging.html",
+          "published": "2026-11-24T23:22:33.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Slow Feeder Insert For Dog Bowl: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/slow-feeder-insert-for-dog-bowl",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Selling Slow Feeder Insert For Dog Bowl: See Top Product Rankings by Sales Volume & Market Trends Based on monthly sales analytics, our Shoppers' Top Picks highlights that ASIN B0787KPCPX currently leads the slow feeder insert for dog bowl market with 5K monthly sales, followed closely by B0CHRXXK46 with 5K monthly sales and B09Y5V3PQV with 4K monthly sales. Meanwhile, ASIN B0CHRXXK46 stands out as the fastest"
+        },
+        {
+          "domain": "devotedtodog.com",
+          "title": "Best Slow Feeder Dog Bowls: Top 10 Picks for 2026",
+          "url": "https://devotedtodog.com/best-slow-feeder-dog-bowls",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 2. Outward Hound Fun Feeder Slo Bowl: Best Drop Pattern for Large Dogs How it compares: Nearly identical to #1 (B0787KPCPX) in base design but meaningfully different in maze depth and complexity rating. The drop pattern’s extra 0.75 inches of depth earns it the “Slowest” rating versus the notch’s “Slow.” If your dog has already learned to work around the notch pattern, this is the logical upgrade. The stainless ste"
+        },
+        {
+          "domain": "www.honest-hound.com",
+          "title": "The 10 Best Slow Feeder Dog Bowls of 2026 — Honest Hound",
+          "url": "https://www.honest-hound.com/blog/best-slow-feeder-dog-bowls",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The 10 Best Slow Feeder Dog Bowls of 2026, Researched & Ranked What we do is read the people and organizations who look closely at this category — independent testers like The Spruce Pets (which says it tried more than sixty contenders to reach its own shortlist) and DogTV's own hands-on comparison, veterinary-adjacent guidance from PetMD and Preventive Vet, and the clinical detail on bloat from VCA Animal Hospital"
+        },
+        {
+          "domain": "www.wu-ftpd.org",
+          "title": "10 Best Slow Feeder Bowls for Fast Eaters (December 2026) Honest Reviews",
+          "url": "https://www.wu-ftpd.org/best-slow-feeder-bowls-for-fast-eaters",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 10 Best Slow Feeder Bowls for Fast Eaters (December 2026) Honest Reviews A slow feeder bowl is a dog dish with raised ridges, dividers or a maze pattern built into the tray that forces your dog to work for each piece of food instead of inhaling a whole meal in seconds. The ridges block the snout from reaching more than one or two pieces at a time, so the dog has to pull kibble out of the channels and chew it, which"
+        },
+        {
+          "domain": "heoupet.com",
+          "title": "Top 10 Wholesale Dog Slow Feeder Bowl Manufacturers in 2026",
+          "url": "https://heoupet.com/blog/wholesale-puppy-slow-feeder-manufacturers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Slow feeder bowls are essential for growing puppies. They prevent choking, improve digestion, and turn mealtime into a fun brain game. If you are a retailer, distributor, or pet brand looking to stock up on the best products, finding a reliable supplier is key. Here is a curated list of the top 10 wholesale slow feeder dog bowl manufacturers, featuring their company backgrounds and standout product features. [...] # "
+        },
+        {
+          "domain": "shop.bensonspet.com",
+          "title": "Ourpets Company - Slow Feed Stainless Steel Bowl – Benson's Pet Center",
+          "url": "https://shop.bensonspet.com/products/780824103001",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Ourpets Company - Slow Feed Stainless Steel Bowl Bowls are made of high quality heavy-duty stainless steel with a permanently molded rubber ring on the base that prevents the bowl from sliding across the floor and creating undesirable noise. The bowls are easy to clean and are dishwasher safe. Slow-Feed Bowls slows down eating to help prevent bloat. Slow Feed Sm Stainless Steel Bowl SKU:78082410300 Share View full "
+        },
+        {
+          "domain": "pawsomeguides.com",
+          "title": "Slow Feeder vs Puzzle Feeder vs Lick Mat (2026) · Pawsome Guides",
+          "url": "https://pawsomeguides.com/slow-feeder-vs-puzzle-feeder-vs-lick-mat-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Slow Feeder, Puzzle Feeder, or Lick Mat: Which Meal Setup Fits Your Dog? ## Side-by-side: cleanup, noise, and apartment fit ### Dishwasher-safe parts vs hand-wash grooves - Under two minutes: silicone lick mat rinsed and stood on edge; wide-mouth rubber stuffable; most slow bowls with a dedicated brush. - Five-plus minutes: Nina-style boards with sliders, Trixie bottles, lid stacks. - Fail: you skip a wash and the "
+        },
+        {
+          "domain": "www.palzandco.com",
+          "title": "Palz&Co Stainless Steel No-Skid Center Slow Feeder Bowl",
+          "url": "https://www.palzandco.com/products/stainless-steel-center-slow-feeder-bowl",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Stainless Steel Center Slow Feeder Bowls, No-Skid Base - 16oz & 32oz ## Share this product ### Use and Care Instructions Quality crafted into every single option, no matter which one you choose. Find your dog's favorite today. ## Customers who bought this item also liked. Image 8822 Flower Road, Suite 120 Dock #27, Rancho Cucamonga, CA 91730, United States © 2026, Palz&Co. All rights reserved."
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
