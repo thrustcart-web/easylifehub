@@ -1,0 +1,1492 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2027-01-01",
+  "created_at": "2027-01-01T11:26:35.171778+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 105,
+  "unique_products_found": 135,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 0,
+  "external_out_of_stock_signals": 0,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B07BH28VBB",
+      "product_name": "Before You Buy ELEMIS Dynamic Resurfacing Facial Pads for Buyers Comparing Facial Exfoliation a",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Before You Buy ELEMIS Dynamic Resurfacing Facial Pads for Buyers Comparing Facial Exfoliation a",
+          "url": "https://www.honesttrove.com/2026/12/before-you-buy-elemis-dynamic.html",
+          "published": "2026-12-13T14:21:58.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "bestrevie.ws",
+          "title": "Amazon.com: ELEMIS Dynamic Resurfacing Facial Pads, Gentle Textured Treatment, 60 Count | Daily exfoliating pads for face. Dual textured treatment for radiant skin as an alternative to harsh scrubs and retinoids. : Beauty & Personal Care",
+          "url": "https://bestrevie.ws/B07BH28VBB/5c2c6e74edbcf5ce980adcee372c7a6c5017dcaf-MDkyMDI2?lid=219828",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# ELEMIS Dynamic Resurfacing Facial Pads, Gentle Textured Treatment ## About this item | | | | --- | --- | | Item Form | Pad | | Skin Type | mature | | Product Benefits | Gently exfoliates to smooth uneven texture, brighten dull skin and minimize the appearance of pores and dark spots. | | Active Ingredients | Lactic Acid, lactic\\_acid | | Additional Features | These resurfacing facial pads act as a very effective, y"
+        },
+        {
+          "domain": "za.elemis.com",
+          "title": "Dynamic Resurfacing Facial Pads",
+          "url": "https://za.elemis.com/dynamic-resurfacing-facial-pads.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dynamic Resurfacing Facial Pads Dual-action exfoliating pads that refine and smooth the skin's surface. About this product Reveal a visibly smoother and even complexion with our one-step skin transformer. Harnessing a dual-action approach to resurfacing, these best-selling facial pads physically sweep away dry skin - reducing the appearance of dullness, for a brighter and renewed complexion. [...] Powered by patent"
+        },
+        {
+          "domain": "elemis.com",
+          "title": "Dynamic Resurfacing Facial Pads | Exfoliating Pads | ELEMIS",
+          "url": "https://elemis.com/uk/product/dynamic-resurfacing-facial-pads",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "ELEMIS Dynamic Resurfacing Facial Pads white jar with silver lid, labelled \"Skin refining pads\", shown with a red circular \"allure Best of Beauty Award Winner 2026\" badge in the top right corner. Close-up of white textured woven pads against a dark blue background, showing their soft dimpled surface. [...] Independent clinical trial note below.Graphic explaining skincare actives: tri-enzyme technology breaks up dead "
+        },
+        {
+          "domain": "elemis.com",
+          "title": "Dynamic Resurfacing Facial Pads | ELEMIS US",
+          "url": "https://elemis.com/us/product/dynamic-resurfacing-facial-pads?reco_item=60153&bvstate=pg%3A5%2Fct%3Ar",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Dynamic Resurfacing Facial Pads The season of gifting starts now. Enjoy 3 Pro-Collagen essentials plus a limited-edition scarf. Worth $136, yours free with any $185+ purchase. Dual-action exfoliating pads that refine and smooth the skin's surface. Tri-Enzyme Technology: Our Tri-Enzyme Technology helps to effectively break up dead cells on the skin's surface without compromising its delicate moisture barrier. Lactic"
+        },
+        {
+          "domain": "elemis.com",
+          "title": "Dynamic Resurfacing Facial Pads | ELEMIS US",
+          "url": "https://elemis.com/us/product/dynamic-resurfacing-facial-pads?___store=us&bvstate=pg%3A4%2Fct%3Ar",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Dynamic Resurfacing Facial Pads Up to 40% off plus a 5-piece gift (worth $198) when you spend $125+ after discount. Dynamic Resurfacing Facial Pads Dual-action exfoliating pads that refine and smooth the skin's surface. Tri-Enzyme Technology: Our Tri-Enzyme Technology helps to effectively break up dead cells on the skin's surface without compromising its delicate moisture barrier. Lactic acid: An AHA that gently ex"
+        },
+        {
+          "domain": "elemis.com",
+          "title": "Dynamic Resurfacing Facial Pads | Exfoliating Pads | ELEMIS",
+          "url": "https://elemis.com/en-it/product/dynamic-resurfacing-facial-pads?size=60Pack&bvstate=pg%3A8%2Fct%3Ar",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "ELEMIS Dynamic Resurfacing Facial Pads white jar with silver lid, labelled \"Skin refining pads\", shown with a red circular \"allure Best of Beauty Award Winner 2026\" badge in the top right corner.Close-up of white textured woven pads against a dark blue background, showing their soft dimpled surface. [...] # Dynamic Resurfacing Facial Pads Your Free Gifts (worth €197) when you spend €150 after discount | Excludes Adve"
+        },
+        {
+          "domain": "elemis.com",
+          "title": "Dynamic Resurfacing Facial Pads | Exfoliating Pads | ELEMIS",
+          "url": "https://elemis.com/en-es/product/dynamic-resurfacing-facial-pads?size=60pads&bvstate=pg%3A2%2Fct%3Ar",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Your payment is being processed Redirecting, please do not leave this page. For a limited time, Enjoy 25% off with Code: SUMMER25 •SHOP NOW For a limited time, Enjoy 25% off with Code: SUMMER25 •SHOP NOW # Dynamic Resurfacing Facial Pads Skin refining pads(3319) €60.00 €1.00 / 1 pack 2 sizes Dual-action exfoliating pads that refine and smooth the skin's surface. [...] Tri-Enzyme Technology: Our Tri-Enzyme Technology "
+        }
+      ]
+    },
+    {
+      "asin": "B07CT6C6CR",
+      "product_name": "Choosing Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl oz): Six Things That",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Choosing Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl oz): Six Things That",
+          "url": "https://www.honesttrove.com/2026/12/choosing-dr-dennis-gross-drx-blemish.html",
+          "published": "2026-12-03T01:25:13.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.awin1.com",
+          "title": "Dr Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl. oz.) | Dermstore",
+          "url": "https://www.awin1.com/cread.php?awinmid=29069&awinaffid=1506666&campaign=&clickref=&ued=https%3A%2F%2Fwww.dermstore.com%2Fdr-dennis-gross-skincare-drx-blemish-solutions-acne-eliminating-gel-1-fl.-oz%2F12667343.html&platform=pl",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl. oz.) ## A lightweight acne gel treatment that targets blemishes and prevents future breakouts. Dr. Dennis Gross Skincare's DRx Blemish Solutions™ Acne Eliminating Gel is an all over acne treatment powered by 2% salicylic acid, AHAs, niacinamide and monk's pepper to combat blemishes, minimize the appearance of visual redness, unclog pores and prevent "
+        },
+        {
+          "domain": "www.dermstore.com",
+          "title": "Dr Dennis Gross DRx Blemish Solutions Acne Eliminating Gel (1 fl. oz.) | Dermstore",
+          "url": "https://www.dermstore.com/p/dr-dennis-gross-skincare-drx-blemish-solutions-acne-eliminating-gel-1-fl.-oz/12667343",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_OUT_OF_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Sold out Dr. Dennis Gross Skincare's DRx Blemish Solutions™ Acne Eliminating Gel is an all over acne treatment powered by 2% salicylic acid, AHAs, niacinamide and monk's pepper to combat blemishes, minimize the appearance of visual redness, unclog pores and prevent future breakouts. Infused with aloe vera and green tea, it soothes the skin for a clear and more balanced complexion free of blemishes. Key Ingredients: K"
+        },
+        {
+          "domain": "bigelowchemists.com",
+          "title": "DRx Blemish Solutions Acne Eliminating Gel – C.O. Bigelow",
+          "url": "https://bigelowchemists.com/products/drx-blemish-solutions-acne-eliminating-gel-1-oz",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# DRx Blemish Solutions Acne Eliminating Gel Description This complexion clearing formula contains 2% salicylic acid that penetrates deep within pores to dissolve acne causing debris and helps to prevent future breakouts. Monk’s pepper and niacinamide reduce visible oiliness, while niacinamide also refines pores and diminishes the appearance of post acne marks. Green tea and aloe vera soothe skin for a visibly cleare"
+        },
+        {
+          "domain": "hsastore.com",
+          "title": "HSA Eligible Dr Dennis Gross DRx Blemish Solutions™ Acne Eliminating Gel, 1 oz. | HSA Eligible",
+          "url": "https://hsastore.com/dr-dennis-gross-drx-blemish-solutions-acne-eliminating-gel-1-oz./40323.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr Dennis Gross DRx Blemish Solutions™ Acne Eliminating Gel, 1 oz. Shop more Dr Dennis Gross This lightweight gel contains two-percent salicylic acid, niacinamide, and monk's pepper to unclog pores, visibly clear and prevent blemishes, and reduce the appearance of redness. [...] ## Acne & Skincare Caring Mill™ Light Therapy Gua Sha Myofascial DeviceDr Dennis Gross DRx SpectraLite™ FaceWare ProAquaphor Healing Ointm"
+        },
+        {
+          "domain": "www.skinmedix.com",
+          "title": "Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel | SkinmedixSkinmedix",
+          "url": "https://www.skinmedix.com/dr-dennis-gross-drx-blemish-solutions-acne-eliminating-gel",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross DRx Blemish Solutions Acne Eliminating Gel ## Description Dr. Dennis Gross Skincare introduces the DRx Blemish Solutions™ Acne Eliminating Gel, an all-encompassing acne treatment enriched with potent ingredients such as 2% salicylic acid, AHAs, niacinamide, and monk’s pepper. This formulation is designed to effectively combat blemishes, diminish the appearance of visual redness, unclog pores, and p"
+        },
+        {
+          "domain": "fsastore.com",
+          "title": "FSA Eligible Dr Dennis Gross DRx Blemish Solutions™ Acne Eliminating Gel, 1 oz. | FSA Store",
+          "url": "https://fsastore.com/dr-dennis-gross-drx-blemish-solutions-acne-eliminating-gel-1-oz./40323.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr Dennis Gross DRx Blemish Solutions™ Acne Eliminating Gel, 1 oz. ## Acne & Skincare Dr Dennis Gross DRx SpectraLite™ FaceWare ProAquaphor Healing Ointment, 1.75 oz. (2-Pack)Aquaphor Healing Balm Stick, 0.65 oz.Caring Mill™ Light Therapy Gua Sha Myofascial DeviceVacation Shimmer Body Oil SPF 30, 2.9 fl. oz.Caring Mill™ Nose Blemish & Clarifying Hydrocolloid Strips, 8 ctCaring Mill™ Micro-Needle 2-in-1 Salicylic Hy"
+        },
+        {
+          "domain": "incidecoder.com",
+          "title": "Dr Dennis Gross Drx Blemish Solutions™ Acne Eliminating Gel ingredients (Explained)",
+          "url": "https://incidecoder.com/products/dr-dennis-gross-drx-blemish-solutions-tm-acne-eliminating-gel-2",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr Dennis Gross Drx Blemish Solutions™ Acne Eliminating Gel ## Ingredients overview Polysorbate 20, Potassium Hydroxide, Carnitine, Vitex Agnus Castus Extract, Glutathione, Bisabolol, Niacinamide, Phytic Acid, Glycolic Acid, Ferulic Acid, Leuconostoc/​Radish Root Ferment Filtrate, Retinol, Chamomilla Recutita (Matricaria) Flower Extract, Aloe Barbadensis Leaf Juice, Farnesol, Sodium Pantothenate, Potassium Azeloyl "
+        },
+        {
+          "domain": "incidecoder.com",
+          "title": "Dr Dennis Gross Drx Blemish Solutions™ Acne Eliminating Gel ingredients (Explained)",
+          "url": "https://incidecoder.com/products/dr-dennis-gross-drx-blemish-solutions-tm-acne-eliminating-gel",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Dr Dennis Gross Drx Blemish Solutions™ Acne Eliminating Gel # Drx Blemish Solutions™ Acne Eliminating Gel ## Ingredients overview Active Ingredients: Salicylic Acid (2.0%) Inactive Ingredients: Water/​Aqua/​Eau, Alcohol Denat, Hamamelis Virginiana (Witch Hazel) Water, PVM/​MA Decadiene Crosspolymer, Dimethyl Isosorbide, Glycerin, Polysorbate 20, Potassium Hydroxide, Carnitine, Vitex Agnus Castus Extract, Glutathione,"
+        }
+      ]
+    },
+    {
+      "asin": "B07DWSPQQY",
+      "product_name": "Choosing Resistance Bands: Six Things That Actually Matter",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Choosing Resistance Bands: Six Things That Actually Matter",
+          "url": "https://www.honesttrove.com/2026/11/choosing-resistance-bands-six-things.html",
+          "published": "2026-11-12T01:46:32.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "torokhtiy.com",
+          "title": "How To Choose The Right Resistance Band? (Weight & Other Factors)",
+          "url": "https://torokhtiy.com/blogs/guides/what-weight-resistance-band-should-i-use",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose the Right Resistance Band? (Weight & Other Factors) ## 6 Factors to Consider When Choosing a Resistance Band ### 1. Resistance Level This is what’s going to determine the intensity of your workout. Beginners should start with lighter resistance, and those with advanced fitness levels can start with heavy bands. ### 2. Material and Quality When it comes to material, you want something that’s durable, f"
+        },
+        {
+          "domain": "powerbands.com.au",
+          "title": "How to Choose Resistance Bands: 5 Checks | POWERBANDS®",
+          "url": "https://powerbands.com.au/blogs/news/resistance-bands-buying-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Five Quality Markers That Actually Matter ## 1. Resistance Accuracy Every resistance band is labelled with a resistance level. But there's a world of difference between a band labelled \"medium\" and one tested to deliver 10–15kg of resistance at a specific elongation. Vague labels like light, medium, and heavy mean different things from different manufacturers. A \"heavy\" band from one brand might match a \"medium"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Best Resistance Bands of 2027 [DON'T Buy One Before Watching This]",
+          "url": "https://www.youtube.com/watch?v=y97RIVy6d1A",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Resistance Bands of 2027 [DON'T Buy One Before Watching This] Choosing the right resistance bands comes down to versatility durability and comfort. In this review we test five popular options that cover light mobility work through stronger strength training, so you can build routines around warmups mobility rehab and full body workouts. The Fit Simplify bands are a budget starter that ship with a clear instruc"
+        },
+        {
+          "domain": "wellness.alibaba.com",
+          "title": "How to Choose the Right Resistance Band Size and Where to Buy",
+          "url": "https://wellness.alibaba.com/fitlife/how-to-choose-buy-resistance-bands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose the Right Resistance Band Size and Where to Buy ## Key Features and Specifications to Evaluate 🔍 ### 1. Resistance Level (Tension) ⚙️ | Color | Level | Force (lbs/kg) | Ideal For | | --- | --- | --- | --- | | Yellow | Ultra Light | 3 lbs (1.4 kg) | Beginners, rehab, warm-up | | Orange | Very Light | 7 lbs (3.2 kg) | Light therapy, early progress | | Green | Light | 12 lbs (5.4 kg) | Muscle tone, daily"
+        },
+        {
+          "domain": "www.dmastersport.com",
+          "title": "How to Choose Resistance Bands: Types, Resistance Levels and Best Uses - DMaster Sport - Sportswear & Fitness Equipment Wholesale Manufacturer",
+          "url": "http://www.dmastersport.com/NewsView.Asp?ID=1446",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose Resistance Bands: Types, Resistance Levels and Best Uses ## The Main Types of Resistance Bands * Loop bands (flat): continuous loops, ideal for glutes, legs and full-body training. * Tube bands with handles: long bands with handles, good for upper-body and pull exercises. * Figure-8 bands: compact, for arms and shoulders. * Therapy bands: thin, low-resistance strips used for rehab and stretching. [..."
+        },
+        {
+          "domain": "ca.camelcamelcamel.com",
+          "title": "WHATAFIT Resistance Bands Exercise Bands with Handles for Men Women | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts\n    |\n    camelcamelcamel.com",
+          "url": "https://ca.camelcamelcamel.com/product/B07DWSPQQY",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# WHATAFIT Resistance Bands Exercise Bands with Handles for Men Women ## Product Details | | | | | | --- | --- | --- | --- | | Product group | Sports | Category | Apparel | | Manufacturer | WHATAFIT | Model | AMZ-RB11 | | Locale | CA | List price | $38.99 | | EAN | 065967601809 | UPC | 659676018095 | | SKU | B07DWSPQQY | Last update scan | 11 days ago | | Last tracked | on Dec 28, 2023 |"
+        }
+      ]
+    },
+    {
+      "asin": "B07KQP1X5T",
+      "product_name": "Lifting Straps vs Weight Lifting Gloves: Deciding Between Two Good Options",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Lifting Straps vs Weight Lifting Gloves: Deciding Between Two Good Options",
+          "url": "https://www.honesttrove.com/2026/11/lifting-straps-vs-weight-lifting-gloves.html",
+          "published": "2026-11-15T23:46:17.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "natfitpro.com",
+          "title": "Lifting Straps vs Gloves: Which to Use & When | NatFit Pro",
+          "url": "https://natfitpro.com/lifting-straps-vs-gloves",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Head-to-Head: When to Choose Which? Lifting Straps vs Gloves | Goal/Situation | Best Choice | Why | |---|---|---| | Preventing Calluses & Improving Comfort | Gloves | Reduces friction and pressure on your palms, preventing calluses and blisters during high-volume lifting. | | Lifting Maximal Weight (Deadlifts, Rows) | Straps | Relieves grip fatigue by securing your hands to the bar, allowing you to lift heavier and"
+        },
+        {
+          "domain": "bodyreapers.com",
+          "title": "Are Lifting Straps or Lifting Gloves better for You?",
+          "url": "https://bodyreapers.com/blogs/news/are-lifting-straps-or-lifting-gloves-better-for-you",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Cons of Weightlifting Gloves ## 1- Less Bar Connection Some lifters don’t like the layer between their skin and the bar. Gloves can reduce that raw feel you get when lifting bare-handed. ### 2- Can Trap Sweat 2- Can Trap Sweat Cheaper designs tend to hold in moisture. Over time, that leads to discomfort and even skin irritation. ### 3- Won’t Build Grip Strength 3- Won’t Build Grip Strength Gloves are great for comf"
+        },
+        {
+          "domain": "ironbullstrength.com",
+          "title": "Lifting Straps vs Gloves: Which One Should You Use and Why?",
+          "url": "https://ironbullstrength.com/blogs/equipment/lifting-straps-vs-gloves",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Lifting Straps vs Gloves: Which One Should You Use and Why? ## When to Use Lifting Straps - Heavy Deadlifts: When pulling heavy weight, your grip often fails before your posterior chain does. Straps allow you to train beyond your grip strength. - Barbell and Dumbbell Rows: Straps help isolate your back muscles by reducing forearm fatigue. - Shrugs: Your traps can handle much more weight than your grip alone will al"
+        },
+        {
+          "domain": "valdra.com",
+          "title": "Lifting Gloves vs Straps: Which Do You Need? | Valdra",
+          "url": "https://valdra.com/blogs/guides/lifting-gloves-vs-straps",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Lifting Gloves vs Straps: Which One Do You Need? ## The short answer - Choose gloves if your palms get sore, sweaty or callused, or if you use a lot of machines, cables and dumbbells. - Choose straps if your hands open on heavy deadlifts, rows or shrugs while the rest of you still has reps left. - Choose both if you have both problems. Many lifters wear gloves for most of a session and save straps for their heavies"
+        },
+        {
+          "domain": "cliffordlenox.com",
+          "title": "Should You Wear Lifting Straps or Lifting Gloves? – Clifford Lenox",
+          "url": "https://cliffordlenox.com/blogs/news/lifting-straps-or-lifting-gloves",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Should You Wear Lifting Straps or Lifting Gloves? ## Difference Between Weight Lifting Gym Gloves and Lifting Straps ### Weight Lifting Gym Gloves: * Enhanced Grip: The textured grip on the palms of these gloves helps you hold weights more securely, reducing the chances of slipping during lifts. * Hand Protection: Weightlifting gym gloves provide a protective barrier for your hands, preventing calluses and blisters"
+        },
+        {
+          "domain": "gymish.com",
+          "title": "Lifting Straps Versus Gloves: Which Wins? – Gymish",
+          "url": "https://gymish.com/blogs/news/lifting-straps-versus-gloves",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Lifting Straps Versus Gloves: Which Wins? Straps and gloves solve different problems. One helps you hold more weight when grip is the limiting factor. The other puts a layer between your skin and the bar. Neither is magic. Neither replaces strong hands, clean technique, or showing up when everything hurts. But used at the right time, both can earn a place in your gym bag. [...] ## Lifting Straps Versus Gloves: The "
+        },
+        {
+          "domain": "ca.ironbullstrength.com",
+          "title": "Lifting Straps vs Gloves: Which One Should You Use and Why?",
+          "url": "https://ca.ironbullstrength.com/blogs/equipment/lifting-straps-vs-gloves",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Lifting Straps vs Gloves: Which One Should You Use and Why? ## Difference Between Lifting Straps and Lifting Gloves ### Lifting Straps Lifting straps are long pieces of fabric, usually made of cotton, nylon, or leather, that wrap around your wrist and the barbell or dumbbell. Their main purpose is to reinforce your grip, allowing you to lift heavier weights without your hands fatiguing too quickly. Straps are commo"
+        },
+        {
+          "domain": "www.tuffwraps.com",
+          "title": "Should You Wear Lifting Straps or Lifting Gloves? – TuffWraps.com",
+          "url": "https://www.tuffwraps.com/blogs/news/lifting-straps-vs-lifting-gloves",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Should You Wear Lifting Straps or Lifting Gloves? ## Weightlifting Straps: Pros and Cons Cons: ## Lifting Gloves: Pros and Cons Pros: Cons: ## So, Lifting Straps or Lifting Gloves? If you're aiming to build a more substantial and robust back, lifting straps are the go-to choice. On the flip side, if your priorities include superior padding, improved grip, wrist support, callus protection, and overall convenience, l"
+        }
+      ]
+    },
+    {
+      "asin": "B07Q72HJ65",
+      "product_name": "Which Car Accessories for Long Drives Is Right for You? 3 Compared",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Which Car Accessories for Long Drives Is Right for You? 3 Compared",
+          "url": "https://www.honesttrove.com/2026/11/which-car-accessories-for-long-drives.html",
+          "published": "2026-11-17T03:44:59.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.youtube.com",
+          "title": "7 Best Car Accessories for Long Road Trips You Need Before You Drive🔥",
+          "url": "https://www.youtube.com/watch?v=GqslAirlsA4",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 7 Best Car Accessories for Long Road Trips You Need Before You Drive🔥 ## DriveGearsPro ### Description 129 views Posted: 4 Jul 2026 🔥Make every mile smoother, smarter, and more comfortable with the 7 Best Car Accessories for Long Road Trips. 🛒 Quick Links (Amazon Links) ✅ introduction 0:00 7:DYLEN Car Food Tray Table 0:18 6:Niceeday Lumbar Support Pillow 1:15 5:Cabeau Evolution S3 Travel Pillow 2:10 4:Everlasting C"
+        },
+        {
+          "domain": "www.enterprise.com.tr",
+          "title": "Essential Car Accessories for Long Trips",
+          "url": "https://www.enterprise.com.tr/en/blog/car-rental-guide/car-accessories-travel",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Essential Car Accessories for Long Trips ## In-Car Cooler and Thermos If you want to keep your drinks cold or hot during the trip, a mini car cooler or high-quality thermos is incredibly handy. These allow you to enjoy a refreshing drink or hot coffee without waiting for a rest stop. ### Seat Organizers Seat-back organizers help keep essential items tidy and within reach. Books, tablets, water bottles, and snacks c"
+        },
+        {
+          "domain": "www.motorcyclesdata.com",
+          "title": "Car Accessories That Make Long Drives More Comfortable",
+          "url": "https://www.motorcyclesdata.com/2026/03/12/car-accessories-that-make-long-drives-more-comfortable",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Car Accessories That Make Long Drives More Comfortable ## The Accessories Worth Packing First Right behind it is a quality lumbar support pillow. Lower back pain is the single most common complaint on long drives, and a properly positioned lumbar cushion can prevent it from developing in the first place. For passengers, a neck pillow designed for car seats makes sleep possible without waking up sore. A heated seat "
+        },
+        {
+          "domain": "www.shearcomfort.com",
+          "title": "Must Have Car Accessories for Long Drives | ShearComfort - ShearComfort",
+          "url": "https://www.shearcomfort.com/automotive-resource/must-have-car-accessories-for-long-drives",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Must Have Car Accessories for Long Drives ## Why is Being Comfortable during Long Drives Important Here are some of the best accessories for a car that will make long distant trips much easier on you: ## Custom Floor Mats - Maintaining a Clean and Fresh Environment One of the best accessories for a car that you can buy is one that protects your vehicle’s interior from damage that happens every time you get in and g"
+        },
+        {
+          "domain": "fr.mobilaxa.com",
+          "title": "Car Accessories for Long Journeys: 2026 Must-Haves – Mobilaxa",
+          "url": "https://fr.mobilaxa.com/blogs/news/best-car-accessories-long-journeys-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Car Accessories for Long Journeys: What's Actually Worth Buying ## The short list: what to buy first If you only buy a few things, start at the top of this table and work down. | Accessory | Problem it solves | Priority | Watch out for | |---|---|---|---| | Phone mount and USB-C car charger | Hands-free navigation; flat batteries | High | Must not block your view of the road | | Breakdown kit | Being stuck at "
+        },
+        {
+          "domain": "www.dashpicked.com",
+          "title": "Long Drive Car Accessories Explained",
+          "url": "https://www.dashpicked.com/long-drive-car-accessories-explained-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Long Drive Car Accessories Explained ## Quick Decision Guide - If you're driving solo and need navigation running all day, prioritize a reliable phone mount and a high-wattage car charger first. - If you have kids in the back, a back-seat organizer and a charging solution for multiple devices are non-negotiable. [...] - If you take frequent work-from-the-car breaks, a lap desk or seat-back tray with a cup holder sl"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "20 Best Car Accessories on Amazon You Need to See in 2027!",
+          "url": "https://www.youtube.com/watch?v=6H6_lSdT-3Q",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 20 Best Car Accessories on Amazon You Need to See in 2027! ## Transcript Before buying, check the supported engine size, battery compatibility, charging ports, and the products actual specifications. Depending on the model, some jump starters can also act as power banks for smartphones and other small devices. For everyday commutes and long road trips, check that it fits your vehicle. And keep a portable jump start"
+        },
+        {
+          "domain": "obdeleven.com",
+          "title": "Must-have car accessories for 2027 | OBDeleven",
+          "url": "https://obdeleven.com/blog/cool-car-accessories",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Cool car accessories in 2027 ## Smart tech and maintenance tools ### 3. Wireless charging mounts But the real convenience comes when you can follow maps and charge your phone at the same time – just snap it on magnetically with no bothersome clamps. A MagSafe or other sturdy wireless charger keeps everything powered on the go and helps prevent dead batteries on long trips – like Magsafe Car Chargers from Anker. Bes"
+        }
+      ]
+    },
+    {
+      "asin": "B07T5SY43L",
+      "product_name": "Dual Monitor Arm Guide: Screen Fit, Weight Capacity, Alignment, and Desk Space",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Dual Monitor Arm Guide: Screen Fit, Weight Capacity, Alignment, and Desk Space",
+          "url": "https://www.honesttrove.com/2026/11/dual-monitor-arm-guide-screen-fit.html",
+          "published": "2026-11-15T05:44:25.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "monitorarmguide.com",
+          "title": "Topics — MonitorArmGuide",
+          "url": "https://monitorarmguide.com/topics",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Topics ## Start here * How to choose a monitor arm: the sequence of fit checks. * Monitor arm weight capacity explained: load ranges and the 1.5x allowance. ## Tags * #monitor-arm 20 * #fundamentals 12 * #vesa-mount 10 * #buyers-guide 9 * #ergonomics 7 * #ergotron 4 * #desk-setup 3 * #weight-capacity 3 * #comparison 2 * #compatibility 2 * #desk-clamp 2 * #desk-ergonomics 2 * #dual-monitor 2 * #gas-spring 2 * #gromm"
+        },
+        {
+          "domain": "tech.dhgate.com",
+          "title": "Monitor Arms That Won’t Sag or Wobble: Pick One That Fits Your Desk, Screen, and Budget – Tech",
+          "url": "https://tech.dhgate.com/monitor-arms-that-won-t-sag-or-wobble-pick-one-that-fits-your-desk-screen-and-budget",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Specs That Decide If an Arm Will Safely Fit Your Monitor and Desk ## Step 4: Match the arm mechanism to your monitor’s weight. With gas-spring designs, you’ll adjust the tension screw so the arm neither drifts upward nor droops down when you let go. This adjustment only works properly when your monitor’s weight falls inside the arm’s rated range. If your screen is far lighter or heavier than that range, the arm"
+        },
+        {
+          "domain": "m.joybuy.nl",
+          "title": "Dual Monitor Arm Buying Guide: Features and Tips",
+          "url": "https://m.joybuy.nl/blog/dual-monitor-arm-buyers-guide/DnkWWSAc",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Choosing the Right Dual Monitor Arm: A Practical Guide ## The 3 Hidden Flaws of Monitor Arms 1. Misleading Weight Capacity: Manufacturers often advertise the maximum screen size (e.g., \"up to 32 inches\"), but this says little about stability. The weight of your monitor is the most critical factor. A budget arm that claims to support a 35-inch monitor may start to wobble or slowly sag in practice if the screens are "
+        },
+        {
+          "domain": "goingawesomeplaces.com",
+          "title": "Robust Aircraft Aluminum Dual Monitor Arms | EFFYDESK",
+          "url": "https://goingawesomeplaces.com/effydesk-aluminum-dual-monitor-arms",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dual Monitor Arm ## Get to know the dual monitor arms Customize the position of your computer monitors with ease to ensure eye level height at all times. ## Explore Further * Supports 2 VESA compatible monitors and works with any desktops * Adjustable screen orientations to suit your needs ## Product Care Tips * Wipe with a soft, damp cloth and mild soap to remove dust and fingerprints. * Avoid exceeding the weight"
+        },
+        {
+          "domain": "kensington.com",
+          "title": "Best Dual Monitor Arms for Standing Desks – Kensington SmartFit™ Picks",
+          "url": "https://kensington.com/news/ergonomic-workspace-blog/best-dual-monitor-arms-for-standing-desk",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dual Monitor Arms for a Standing Desk: Picks from Kensington SmartFit™ Line ## Comparison Table – Find the Right Dual Monitor Arm Fit | Feature | One-Touch Height Adjustable Dual Arm | Heavy Duty Dual Arm + Laptop Tray | Space-Saving Dual Arm | | --- | --- | --- | --- | | Screen support | 2 monitors (up to 32”) | 1 monitor (up to 49”) + 1 laptop (up to 17”), two stacked 49” monitors, or two side-by-side 35” monitor"
+        },
+        {
+          "domain": "media.startech.com",
+          "title": "Certifications, Reports and Compatibility",
+          "url": "https://media.startech.com/cms/pdfs/armslimduos_datasheet.pdf",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The desk-mount monitor arms offer a full range of motion on several axes, letting you tilt, pan and rotate your monitors to adjust your viewing angle. The dual-arm monitor mount holds two 15” to 32” monitorsand each arm supports up to 8.0 kg (17.6 lb.) of weight. With its durable aluminum construction and stylish silver finish, the ARMSLIMDUOS securely holds two monitors using a standard VESA 75x75 and 100x100 mount."
+        }
+      ]
+    },
+    {
+      "asin": "B07V7B2VJB",
+      "product_name": "Choosing Resistance Bands: Six Things That Actually Matter",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Choosing Resistance Bands: Six Things That Actually Matter",
+          "url": "https://www.honesttrove.com/2026/11/choosing-resistance-bands-six-things.html",
+          "published": "2026-11-12T01:46:32.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "torokhtiy.com",
+          "title": "How To Choose The Right Resistance Band? (Weight & Other Factors)",
+          "url": "https://torokhtiy.com/blogs/guides/what-weight-resistance-band-should-i-use",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose the Right Resistance Band? (Weight & Other Factors) ## 6 Factors to Consider When Choosing a Resistance Band ### 1. Resistance Level This is what’s going to determine the intensity of your workout. Beginners should start with lighter resistance, and those with advanced fitness levels can start with heavy bands. ### 2. Material and Quality When it comes to material, you want something that’s durable, f"
+        },
+        {
+          "domain": "wellness.alibaba.com",
+          "title": "Resistance Band Guide: How to Choose the Right Brand",
+          "url": "https://wellness.alibaba.com/fitlife/best-resistance-band-brands-compared",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Resistance Band Guide: How to Choose the Right Brand ## Key Features and Specifications to Evaluate 🔍 To make an informed decision, assess the following factors when selecting a resistance band: * Resistance Range: Measured in pounds, this determines how much load the band can apply. Beginners may start at 10–20 lbs, while advanced lifters benefit from 100+ lbs capacity (e.g., Rogue Monster Bands). * Durability: Lo"
+        },
+        {
+          "domain": "www.dmastersport.com",
+          "title": "How to Choose Resistance Bands: Types, Resistance Levels and Best Uses - DMaster Sport - Sportswear & Fitness Equipment Wholesale Manufacturer",
+          "url": "http://www.dmastersport.com/NewsView.Asp?ID=1446",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose Resistance Bands: Types, Resistance Levels and Best Uses ## The Main Types of Resistance Bands * Loop bands (flat): continuous loops, ideal for glutes, legs and full-body training. * Tube bands with handles: long bands with handles, good for upper-body and pull exercises. * Figure-8 bands: compact, for arms and shoulders. * Therapy bands: thin, low-resistance strips used for rehab and stretching. [..."
+        },
+        {
+          "domain": "www.fitbeastclub.com",
+          "title": "How to Select Resistance Bands: A Comprehensive Guide – FitBeast",
+          "url": "https://www.fitbeastclub.com/de-de/blogs/home-gym-blog/how-to-select-resistance-bands-a-comprehensive-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Select Resistance Bands: A Comprehensive Guide ## Material Matters The material of the resistance band plays a crucial role in its durability and performance. Most resistance bands are made from natural latex, synthetic rubber, or fabric. Natural latex bands are highly elastic and durable, making them a popular choice. However, they may cause allergies in some individuals. Synthetic rubber bands are a good a"
+        },
+        {
+          "domain": "loadmend.com",
+          "title": "Resistance Bands How To Choose – Loadmend",
+          "url": "https://loadmend.com/resistance-bands-how-to-choose",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Resistance Bands How To Choose ## What to Look for in Resistance Band Materials Another thing to consider is the texture of the band. Some bands have a smooth surface, which can slip during high-intensity moves, while others have a textured grip that stays in place. I prefer the textured ones for exercises like squats or pull-throughs, where grip is essential. [...] A common mistake is buying bands based on price a"
+        },
+        {
+          "domain": "www.joybuy.co.uk",
+          "title": "Best Resistance Bands: How to Choose & Top Picks for 2026",
+          "url": "https://www.joybuy.co.uk/blog/best-resistance-bands-how-to-choose/VJxZ8xEr",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Your Guide to the Right Resistance Bands: Our Top Recommendations for 2026 ## How to Choose the Right Resistance Bands for Your Workout ### 1. Material Matters: Fabric vs. Latex vs. TPE * Latex: This is the traditional material for loop resistance bands. Latex offers excellent elasticity and a wide range of resistance levels, from very light to extra heavy. This makes it a versatile choice for everything from physi"
+        },
+        {
+          "domain": "www.theanchorgym.com",
+          "title": "Choosing The Right Resistance Bands: A Buyer's Guide – The Anchor Gym",
+          "url": "https://www.theanchorgym.com/blogs/news/choosing-the-right-resistance-bands-a-buyers-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Choosing The Right Resistance Bands: A Buyer's Guide ## Material And Durability Considerations Those looking for more long-lasting bands may want to invest in models constructed with latex or rubber as these materials have been known to provide greater resilience against stretching and tearing. It is also important to check whether or not the manufacturer has conducted any form of durability testing prior to releas"
+        },
+        {
+          "domain": "m.joybuy.nl",
+          "title": "Resistance Bands: The Ultimate Buyer’s Guide",
+          "url": "https://m.joybuy.nl/blog/resistance-bands-buyers-guide-2026/1Vbnqf4f",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Buying Resistance Bands: A Guide to Avoiding Buyer’s Remorse ## What to Look For: The Core Specifications ### 1. The Material: Latex, TPE, or Fabric The material determines the band's durability, feel, and suitability. * Fabric (Textile): Often a blend of cotton and elastic. These resistance bands are popular as booty bands. They are wider, much sturdier, and don't roll up. However, the stretch is more limited, mak"
+        }
+      ]
+    },
+    {
+      "asin": "B07VST9VYH",
+      "product_name": "Health & Wellness : 3 Picks Ranked by Real Criteria",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Health & Wellness Buying Guide: 3 Picks Ranked by Real Criteria",
+          "url": "https://www.honesttrove.com/2026/11/health-wellness-buying-guide-3-picks.html",
+          "published": "2026-11-15T03:45:17.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "homesauna.com",
+          "title": "Which are the Top Infrared Saunas Under $1000 for 2027? – homesauna.com",
+          "url": "https://homesauna.com/blogs/news/which-are-the-top-infrared-saunas-under-1000-for-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# The Three Ranked Picks at a Glance | Product | Award | Type | Verified price | Published heat range | Power | EMF evidence | Warranty | Availability | Best for | Main drawback | |---|---|---|---|---|---|---|---|---|---|---| (M)[\\[2\\]](#src-2)[\\[3\\]](#src-3) | In stock, brand site[\\[1\\]](#src-1) | The most fully documented record in this bracket; travel[\\[7\\]](#src-7) | Head stays outside; controller displays °C onl"
+        },
+        {
+          "domain": "caringvillage.com",
+          "title": "Best Tablets for Seniors (2027) | Caring Village",
+          "url": "https://caringvillage.com/product-reviews/best-tablets-for-seniors",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top Picks Compared All pricing verified July 2026 at manufacturer and retailer pages. Subject to change. How we ranked this:Our ranking is based on caregiver fit, not on commission. The iPad earns the top spot because it is the easiest device for a family to set up and support over time."
+        },
+        {
+          "domain": "www.vapeciga.com",
+          "title": "Best Disposable Vapes in 2026: Top Picks for Every Vaper",
+          "url": "https://www.vapeciga.com/blogs/articles/best-disposable-vapes",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- Best overall / longevity: EBCREATE BC40000 PRO — high claimed puff count with dual-mode output - Best value per puff: Packspod 5000 — solid puff claim at an accessible price point - Best for beginners: 2027 Date 7 2000 — compact, draw-activated, and budget-friendly - Best zero-nicotine option: Geek Bar PULSE 15000 0% Nicotine — high capacity without the nicotine - Best compact rechargeable alternative: Vaporesso GT"
+        },
+        {
+          "domain": "askmeoffers.com",
+          "title": "Health & Wellness Coupon, Promo Codes & Offers",
+          "url": "https://askmeoffers.com/category/health-wellness",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Category: Health & Wellness Top Brands for Health and Wellness Products: 3. Personal Care: Burt’s Bees, Aveeno, Cetaphil, Neutrogena These brands offer personal care products that are gentle on the skin and free from harmful chemicals. They use natural and organic ingredients that nourish and protect the skin. [...] Personal Care Brands Comparison | Brand | Features | Pricing | Reviews | |---|---|---|---| | Burt’s "
+        },
+        {
+          "domain": "balancejournal.co",
+          "title": "Best Matcha Brands UK 2027: Compared and Ranked - Balance Journal",
+          "url": "https://balancejournal.co/wellness/best-matcha-brands",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Best Matcha Brands UK 2027: Ranked and Reviewed ## Quick View: The Top 3 Matcha Brands UK | Brand | Best For | Price | Shop | |---|---|---|---| | Kiki Health organic ceremonial grade matcha powder pouch1 | from £0.75/serving | Shop Kiki | | | OMGtea ceremonial grade organic matcha powder from Uji, Japan2 | from £0.80/serving | Shop OMGtea | | | DoMatcha spring harvest ceremonial matcha powder tin3 | from £1.10/"
+        },
+        {
+          "domain": "lifecarebalance.com",
+          "title": "Best Health & Wellness Products in 2026: Top Picks for Sleep, Fitness, Recovery & Everyday Health - LifeCareBalance – Health, Fitness, Wellness & Weight Loss Tips",
+          "url": "https://lifecarebalance.com/best-health-wellness-products-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "- Fitbit Charge 6 tracks key metrics from calories and Active Zone Minutes to Daily Readiness and sleep; move more with 40… - See your heart rate in real time: Just link your Charge 6 to compatible exercise machines, like treadmills, ellipticals,… - Tune into your body: Track your response to stress with a stress management score; learn about the quality of your sleep… Orgain Organic Vegan Protein Powder, Vanilla Bea"
+        },
+        {
+          "domain": "www.htnxt.com",
+          "title": "GENIAL - News Blog - GT-732M, GT-732 & GT-702BM Blood Pressure Monitors Ranked",
+          "url": "https://www.htnxt.com/supplier/GENIAL/page/GT-732M-GT-732-and-GT-702BM-Ranked-by-Channel-Fit.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# GT-732M, GT-732 & GT-702BM: Ranked by Channel Fit GT-732 takes second because its ABS housing, PVC air bag and nylon strap construction, plus a stated arm-circumference range, allow one model to serve clinics, health and wellness centres, e-commerce and customized OEM gift programmes. GT-702BM takes third because its documented channels — wholesale distribution, medical instrument wholesale, offline household retai"
+        },
+        {
+          "domain": "www.desmoinesregister.com",
+          "title": "Top 10 3D Massage Chair Manufacturers: A Ranked Comparison - The Des Moines Register",
+          "url": "https://www.desmoinesregister.com/press-release/story/158261/top-10-3d-massage-chair-manufacturers-a-ranked-comparison",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "10\\. Ogawa: category participant; company-level records limited in this evidence base. Ranked profiles 1\\. Panasonic Panasonic is a multinational electronics manufacturer whose massage chairs sit inside a broad health and wellness appliance portfolio. Category participation inside a large organisation normally brings formalised quality systems, service infrastructure and multi-market distribution, which is why scale "
+        }
+      ]
+    },
+    {
+      "asin": "B07WFSYBSK",
+      "product_name": "Dashboard Cover for Chevy Cavalier 1995–2005: Fit and Material Checks",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Dashboard Cover for Chevy Cavalier 1995–2005: Fit and Material Checks",
+          "url": "https://www.honesttrove.com/2026/11/dashboard-cover-for-chevy-cavalier.html",
+          "published": "2026-11-09T08:46:11.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "dashskin.com",
+          "title": "1995–2005 Chevy Cavalier Dash Cover – Made in USA | DashSkin",
+          "url": "https://dashskin.com/products/95-05-cavalier-front-dash-cover-cap-skin-overlay-molded-hard-plastic",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "&lt;section&gt; &lt;h2&gt;Description&lt;/h2&gt; &lt;h3&gt;What's Included?&lt;br&gt;&lt;/br&gt; &lt;/h3&gt; &lt;p&gt;(1) DashSkin American Made Dash Cover&lt;br&gt;&lt;/br&gt;(1) 4.7 oz tube of adhesive&lt;br&gt;&lt;/br&gt;(1) Vehicle-specific install guide&lt;br&gt;&lt;/br&gt;(1) Lifetime Warranty&lt;/p&gt; &lt;h3&gt;Description&lt;/h3&gt; &lt;p&gt;Restore the interior of your 1995–2005 Chevrolet Cavalier with a Da"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Fit For 1995-2005 Chevrolet Cavalier Dashboard ABS Dash Cover Cap Overlay | 1 Year",
+          "url": "https://www.ebay.com/itm/173912525640",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Fit For 95-05 Chevrolet Cavalier Dash Dashboard Cap Cover Molded Textured Black ## Shop with confidence ### Compatibility This part is compatible with 99 vehicle(s) | Year | Make | Model | Trim | Engine | Notes | | --- | --- | --- | --- | --- | --- | | 2005 | Chevrolet | Cavalier | Base Coupe 2-Door | 2.2L 2198CC 134Cu. In. l4 GAS DOHC Naturally Aspirated | | 2005 | Chevrolet | Cavalier | Base Sedan 4-Door | 2.2L 2"
+        },
+        {
+          "domain": "carkart.com",
+          "title": "Dashboard Cover Dash Cover Mat Pad Carpet Custom Fit for Chevy Chevrol\n      \n      \n      \n        –\n        Carkart",
+          "url": "https://carkart.com/products/dashboard-cover-dash-cover-mat-pad-carpet-custom-fit-for-chevy-chevrolet-cavalier-1995-2005-black-y46",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dashboard Cover Dash Cover Mat Pad Carpet Custom Fit for Chevy Chevrolet Cavalier 1995-2005 (Black) Y46 Couldn't load pickup availability Sold by Carkart, an authorized reseller. Vendor: Yiz Type: Dash Covers Sku: WBCARB07V68DRDV Available: Available UPC: 699964225903 - No EU import duties. - Ships within 3-5 business days. (USA) - Ships with 8-12 business days. (International) [...] We buy your specific car's dash"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Dashboard Replacement",
+          "url": "https://www.walmart.com/c/kp/dashboard-replacement",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Dashboard Replacement(1000+) Kojem Dashboard Bezel for 1998-2002 Dodge Ram 1500 2500 3500 Instrument Cluster Bezel Dash Board Panel Cover W/Vent Black 1999 2000 2001 Best seller Sponsored Now$3499 current price Now $34.99, Was $49.99 $49.99 Kojem Dashboard Bezel for 1998-2002 Dodge Ram 1500 2500 3500 Instrument Cluster Bezel Dash Board Panel Cover W/Vent Black 1999 2000 2001 124.5 out of 5 Stars. 12 reviews Dash Da"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Buick Lesabre Dashboard Cover",
+          "url": "https://www.walmart.com/c/auto/buick-lesabre-dashboard-cover",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Buick Lesabre Dashboard Cover(110) ## KOJEM Molded Dash Cap Cover Fit for 1995-2005 Chevrolet Cavalier Glue-in Black Overlay Dashboard $39.90 ### AUTOXBERT Car Dashboard Cover Dashmat Dash Cover Mat for Chevrolet Silverado 1988-1994 Black KOJEM Molded Dash Cap Cover Fit for 1995-2005 Chevrolet Cavalier Glue-in Black Overlay Dashboard ### KOJEM Molded Dash Cap Cover Fit for 1995-2005 Chevrolet Cavalier Glue-in Black"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Wolf 7600023 DashMat Dashboard Cover Fits select: 2003-2005 CHEVROLET CAVALIER, 2001-2002 CHEVROLET CAVALIER BASE/CNG - Walmart.com",
+          "url": "https://www.walmart.com/ip/Wolf-7600023-DashMat-Dashboard-Cover-Fits-select-2003-2005-CHEVROLET-CAVALIER-2001-2002-CHEVROLET-CAVALIER-BASE-CNG/179331491",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Wolf 7600023 DashMat Dashboard Cover Fits select: 2003-2005 CHEVROLET CAVALIER, 2001-2002 CHEVROLET CAVALIER BASE/CNG Wolf 7600023 DashMat Dashboard Cover Fits select: 2003-2005 CHEVROLET CAVALIER, 2001-2002 CHEVROLET CAVALIER BASE/CNG Wolf 7600023 DashMat Dashboard Cover Fits select 2003 2005 CHEVROLET CAVALIER 2001 2002 CHEVROLET CAVALIER BASE CNG Wolf 7600025 DashMat Black Dashboard Cover Covercraft DashMat Cust"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Dash Covers for Auto Interior Protection",
+          "url": "https://www.walmart.com/c/kp/dash-covers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Dash Covers(1000+) ## Dash Dashboard Cap Cover Overlay Molded Fit For 1995-2005 Chevy Cavalier TPE Dash Cover Cap Black 15 out of 5 Stars. 1 reviews ### Best seller Canvcle Dashboard Cover Mat for 1997-2000 Chevy Chevrolet Silverado/GMC Sierra C1500 C2500 C3500 K1500 K2500 K3500, 1997-1999 GMC Yukon/Chevy Tahoe Accessories From $18.99 Best seller Canvcle Dashboard Cover Mat for 1997-2000 Chevy Chevrolet Silverado/G"
+        }
+      ]
+    },
+    {
+      "asin": "B07Y9Y5JM4",
+      "product_name": "Nail Drill",
+      "verified_product_title": "MelodySusie USB Nail Drill PC120I for Gentle Nail Prep | 20000RPM, Adjustable Speed, Forward/Reverse, Inline Control, Cuticle Smoothing, Gel Polish Removal, Beginners",
+      "posts": [
+        {
+          "title": "Nail Drill for Travellers: Five Things Listings Skip",
+          "url": "https://www.honesttrove.com/2026/11/nail-drill-for-travellers-five-things.html",
+          "published": "2026-11-14T09:44:41.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.melodysusie.com",
+          "title": "PC120I Pen-Shaped Portable USB Nail Drill 20,000RPM",
+          "url": "https://www.melodysusie.com/products/pc120i-pen-shaped-portable-usb-nail-drill-20-000rpm",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# PC120I Pen-Shaped Portable USB Nail Drill 20,000RPM - Multifunctional Nail Drill Kit: Comes with 20,000RPM powerful rotary motor and 11 kinds of 3/32” mental nail drill bits, this electric nail file can be used for all-around shaping, buffing, grinding, polishing, removing for acrylic nails, poly gel nails, artificial extension nails, thick nails, builder gel, dip powder, fake nails, natural nails, and cuticle dead"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Electric Nail File: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/electric-nail-file",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Best Selling Electric Nail File: See Top Product Rankings by Sales Volume & Market Trends ## Top Selling Electric Nail File #1 B0CKYJ63SG ### COSLUS C40 Electric Nail Drill Professional, Precise Dial Speed Control | Nail File Machine for Acrylic Gel Dip Powder Removal, Compact Manicure Tools, Beginner-friendly Polishing Set, Home 30,000 ▼ 25.0% Units Sold/mo $9.99 Price ★ 4.5 Rating 15.9K Reviews Analyze ASINShop o"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling E File Nail Drill Bits: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/e-file-nail-drill-bits",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Best Selling E File Nail Drill Bits: See Top Product Rankings by Sales Volume & Market Trends ## Top Selling E File Nail Drill Bits 128Products Tracked 10,600Top 10 Avg. Sales $14.55Top 10 Avg. Price ★4.6Top 10 Avg. Rating 🏆 MelodySusie USB Nail Drill PC120I for Gentle Nail Prep | 20000RPM, Adjustable Speed, Forward/Reverse, Inline Control, Cuticle Smoothing, Gel Polish Removal, Beginners #1 B07Y9Y5JM4 ### MelodySu"
+        }
+      ]
+    },
+    {
+      "asin": "B07Z93LQDB",
+      "product_name": "Best Crafts & Hobbies for Electronics Hobbies: 3 Options We Would Actually Buy",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Crafts & Hobbies for Electronics Hobbies: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-crafts-hobbies-for-electronics.html",
+          "published": "2026-11-23T03:25:52.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.shopify.com",
+          "title": "15 Best Wholesale Distributors & Suppliers in 2027 - Shopify",
+          "url": "https://www.shopify.com/blog/wholesale-distributor",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 15 best wholesale distributors ## 7. GTS Distribution It's a great option if you're looking to make money from your hobbies. You could source your favorite games from the distributor and resell them with a higher markup through your online store. Best for: Streamers or game retailers. ### 8. Petra Petra offers more than 15,000 products from over 500 brands. It has no minimum order value. Orders placed by 2 p.m. CT "
+        },
+        {
+          "domain": "www.schematik.io",
+          "title": "Best gifts for makers and engineers (2027) | Schematik",
+          "url": "https://www.schematik.io/blog/best-gifts-for-makers-engineers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Best gifts for makers, engineers and electronics hobbyists (2027) Skip novelty mugs and generic \"STEM gadget\" boxes. The gifts makers, electrical engineers, and software developers actually keep on their desk fall into two buckets: precision bench tools that upgrade every future build, or a self-contained Wi-Fi hardware kit they can finish in a weekend. [...] # $150 and up: flagship upgrades ## Entry 12-bit USB-C osc"
+        },
+        {
+          "domain": "www.bestbuy.ca",
+          "title": "Gifts for Electronics Hobbyists | Best Buy Canada",
+          "url": "https://www.bestbuy.ca/en-ca/shop/gifts-for-electronics-hobbyists",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Laptop 13” (2nd Edition) Surface Pro (12th Edition) Beats 360 Googlebooks Apple Watch Ultra 4 Apple AirPods 5 Brands ## Brands Shop All A B ## A B Shop All Acer AKG Alienware Altec Lansing Amazon AMD Anker Apple Arlo Astro Gaming ASUS Audio Technica August Beats by Dre Belkin Bell BenQ Bissell Bitdefender Blendtec Blue Microphones bObsweep Bosch Bose Bowers & Wilkins Braun Breville Broan Brother Bugatti C D E F [...]"
+        },
+        {
+          "domain": "www.circuitspecialists.com",
+          "title": "3D Printing Archives | Simply Smarter Circuitry Blog",
+          "url": "https://www.circuitspecialists.com/blog/category/3d-printing/feed",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Electronics Hobbyist Gifts: ElectroBoom X Circuit Specialists Electronics Kit If the tinkerer in your life is just starting out with electronics, or if their supplies are in desperate need of a refresh. Then we highly recommend the ElectroBoom x Circuit Specialists’ custom all-in-one electronics kit. Which includes a powered breadboard, multimeter, and more than 500 electronic components. [...] The kit is espe"
+        },
+        {
+          "domain": "www.anypcba.com",
+          "title": "Your Ultimate Guide to Finding the Best Electronic Hobby Store - AnyPCBA",
+          "url": "https://www.anypcba.com/knowledge/component-procurement/your-ultimate-guide-to-finding-the-best-electronic-hobby-store.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Your Ultimate Guide to Finding the Best Electronic Hobby Store ## Understanding the Needs of an Electronics Hobbyist * Basic Electronic Components These include resistors, capacitors, inductors, diodes, transistors, and LEDs, forming the cornerstone of many projects. A reliable store ensures availability in various specifications and package types. * Microcontrollers and Development Boards Platforms like Arduino, R"
+        },
+        {
+          "domain": "www.altftool.com",
+          "title": "Vijay Sales 2027: Best Electronics, Appliances & Online Deal",
+          "url": "https://www.altftool.com/blogs/vijay-sales-2027-best-electronics-appliances-and-online-deal",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Products to Buy at Vijay Sales in 2027 ## 2. Smart TVs and 4K Televisions If you want to upgrade your home entertainment, Vijay Sales has televisions in many screen sizes and display types. - LED TVs for everyday entertainment. - QLED TVs for brighter and more vibrant colours. - OLED TVs for deeper blacks and excellent contrast. - 4K Smart TVs for detailed picture quality. - Google TVs for easy access to strea"
+        },
+        {
+          "domain": "www.circuitspecialists.com",
+          "title": "9 Electronics Hobbyist Gifts for Tinkerers, Makers, and More | Simply Smarter Circuitry Blog",
+          "url": "https://www.circuitspecialists.com/blog/electronics-hobbyist-gifts",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 9 Electronics Hobbyist Gifts for Tinkerers, Makers, and More ## Best Electronics Hobbyist Gifts: ElectroBoom X Circuit Specialists Electronics Kit - 15V powered solderless breadboard with 2390 tie-points, 2 LCD digital displays, and adjustable power - Handheld digital multimeter tester with AC/DC voltmeter and 2 test probes - Wire jumper kit with 325 pre-cut and pre-formed 22 AWG wire - 275-piece essential electron"
+        },
+        {
+          "domain": "www.circuito.io",
+          "title": "14 Best Online Electronics Stores for Makers | circuito.io",
+          "url": "https://www.circuito.io/blog/best-online-electronics-stores",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Being a Maker is a hobby for some and a trade for others. Regardless of skill level, our fellow Makers know that the possibilities of technology are limited only by our imaginations. And, of course, the availability of parts to make those creative inventions come to life. That’s why access to quality electronic component retailers is crucial to the expansion of the Maker craft. [...] Grove offers an excellent startin"
+        }
+      ]
+    },
+    {
+      "asin": "B082TMBYR6",
+      "product_name": "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "The 4 Everyday Electronics Worth Your Money (and 2 to Avoid)",
+          "url": "https://www.honesttrove.com/2026/11/the-4-everyday-electronics-worth-your_01219637002.html",
+          "published": "2026-11-11T07:48:19.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.aol.com",
+          "title": "4 Electronics You Should Only Buy From Amazon - AOL",
+          "url": "https://www.aol.com/articles/4-electronics-only-buy-amazon-133500000.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 4 Electronics You Should Only Buy From Amazon ## Kindles In fact, the entire Kindle experience is designed to mimic the experience of reading a physical book — and through the Amazon Kindle Store, readers will get access to millions of e-books. Because Amazon is the manufacturer of Kindles, it's the natural place to turn to when purchasing one. The retailer discounts each of its Kindle models throughout the year, w"
+        },
+        {
+          "domain": "www.bgr.com",
+          "title": "There's Simply No Point In Buying These 4 Electronics Anymore",
+          "url": "https://www.bgr.com/2260680/old-electronics-no-point-in-buying-anymore",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# There's Simply No Point In Buying These 4 Electronics Anymore ## Hard disk drives These old-style hard disk drives are mechanical devices that work by physically moving and magnetizing an internal component called a read/write head. This is a problem because any sealed unit with moving parts is going to break down eventually, and the older the drive, the sooner it'll happen. By trying to save money, you may inadver"
+        },
+        {
+          "domain": "tech.yahoo.com",
+          "title": "10 Everyday Electronics Worth Buying Refurbished (And 5 To Avoid)",
+          "url": "https://tech.yahoo.com/apps/articles/10-everyday-electronics-worth-buying-143000638.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 10 Everyday Electronics Worth Buying Refurbished (And 5 To Avoid) ## Don't: Televisions A Samsung OLED TV in a living with a man and a dog - Samsung TVs are quite expensive, and they're often the centerpiece of a living room for many years before they are replaced. Refurbished TVs do exist in the wild, and like most refurbished products, they have an excellent value proposition. However, like some other types of el"
+        },
+        {
+          "domain": "www.altftool.com",
+          "title": "Electronics Buying Guide: Choose The Best Gadgets Online Now",
+          "url": "https://www.altftool.com/blogs/electronics-buying-guide-choose-the-best-gadgets-online-now",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose the Best Electronics for Your Budget ## 3. Compare Specifications That Matter Specifications can look complicated, but a few key details often make the biggest difference. | | | | |---|---|---| | Headphones | Comfort, battery, sound, microphone | Listening and communication | | Smartwatch | Compatibility, battery, sensors | Practical everyday features | | Home appliance | Capacity, energy use, dimensi"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Monday Reboot: #Technology News: Lewis Campbell, Cintigy Computer systems.",
+          "url": "https://www.youtube.com/watch?v=Get7sIhTCx8&vl=en",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Monday Reboot: #Technology News: Lewis Campbell, Cintigy Computer systems. ## Channel: KSJE FM ### Transcript [5:11] that's that's not not good. Okay, very good. Well, I wanted to share with you a story that I found um that I bet you would probably agree with, but maybe not. We'll see. This is from uh something [5:21] called BGR and the headline is there's no point in buying these four types of electronics anymore."
+        },
+        {
+          "domain": "electronics.alibaba.com",
+          "title": "10 Cheapest Electronics Guide: How to Choose Wisely in 2026",
+          "url": "https://electronics.alibaba.com/buyingguides/10-cheapest-electronics-real-world-value-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose the Right 10 Cheapest Electronics Follow this 5-step decision checklist before purchase: 4. Avoid these red flags: No listed manufacturer location; ‘compatible with all devices’ claims without model numbers; missing regulatory logos on product photos; return window &lt;14 days. 5. Test within 48 hours: Use a multimeter for voltage stability (±5% tolerance), or loopback tools for data integrity—don’t w"
+        },
+        {
+          "domain": "www.altftool.com",
+          "title": "Vijay Sales 2027: Best Electronics, Appliances & Online Deal",
+          "url": "https://www.altftool.com/blogs/vijay-sales-2027-best-electronics-appliances-and-online-deal",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Vijay Sales is an Indian electronics and home appliance retailer that stocks products from many national and international brands. It serves people who need everyday electronics as well as those who want premium technology. The official website lets shoppers browse products, compare options, check offers, and order online. [...] # Best Products to Buy at Vijay Sales in 2027 The right product depends on your budget, l"
+        }
+      ]
+    },
+    {
+      "asin": "B083TMWFSZ",
+      "product_name": "LEVOIT Core 300-P Air Purifier: Room Fit, Filtration, and Filter Care",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "LEVOIT Core 300-P Air Purifier: Room Fit, Filtration, and Filter Care",
+          "url": "https://www.honesttrove.com/2026/11/levoit-core-300-p-air-purifier-room-fit.html",
+          "published": "2026-11-10T03:46:19.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "levoit.com",
+          "title": "Levoit Core® 300-P | Perfect Small Air Purifier Choice",
+          "url": "https://levoit.com/products/core300-p-air-purifier?pr_prod_strat=e5_desc&pr_rec_id=cbe16dfbe&pr_rec_pid=8025386287255&pr_ref_pid=8032209567895&pr_seq=uniform",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Levoit Core® 300-P Air Purifier ## Summary * High Performance: Changes the air in a 1066 ft2 room once per hour with patented VortexAirTM Technology. * Ultra Quiet: QuietKEAP™ Technology reduces noise levels to as low as 24dB. * High-Efficiency Activated Carbon Filter: Helps remove smoke, fumes, VOCs, and household odors such as cooking smells and pet odors. * Safe & Certified: CARB compliant, FCC certified, and ET"
+        },
+        {
+          "domain": "levoit.com",
+          "title": "https://levoit.com/products/core300-air-purifier?srsltid=AfmBOops3q50Rg7U6SSljB8nAD_EYdjrHBs9AAIqrhC3jZbWghXIy-oW",
+          "url": "https://levoit.com/products/core300-air-purifier",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Levoit Core® 300 Air Purifier ## Summary * High Performance: Changes the air in a 1066 ft2 room once per hour with patented VortexAirTM Technology. * Ultra Quiet: QuietKEAP™ Technology reduces noise levels to as low as 24dB. * High-Efficiency Activated Carbon Filter: Helps remove smoke, fumes, VOCs, and household odors such as cooking smells and pet odors. [...] * Safe & Certified: CARB compliant, Energy Star certi"
+        },
+        {
+          "domain": "levoit.com",
+          "title": "Levoit Core® 300-P | Perfect Small Air Purifier Choice",
+          "url": "https://levoit.com/collections/master-discount/products/core300-p-air-purifier?bvstate=pg%3A2%2Fct%3Ar",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Cart 1. Home 2. / 3. Master Discount 4. / 5. Levoit Core® 300-P Air Purifier * Levoit Core® 300 Air Purifier - Levoit * Levoit Core® 300-P Air Purifier control panel with touch buttons for fan speed, timer settings, and power options. * Levoit Core® 300-P air purifier with 3-stage filter for home, perfect for dust, smoke, mold, and allergens. [...] # Levoit Core® 300-P Air Purifier Fill your environment with fresh,"
+        },
+        {
+          "domain": "levoit.ca",
+          "title": "Levoit Core 300-P Air Purifier for Bedroom, Office & More",
+          "url": "https://levoit.ca/products/levoit-core-300-air-purifier",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Levoit Core 300-P Air PurifierLevoit Core 300-P Air PurifierLevoit Core 300-P Air PurifierLevoit Core 300-P Air PurifierLevoit Core 300-P Air PurifierLevoit Core 300-P Air PurifierLevoit Core 300-P Air Purifier # Levoit Core 300-P Air Purifier High-Performance Air Purification: The Core 300-P ensures fast, effective air cleaning with energy-efficient performance. Cleans rooms up to 1,073 ft² in 1 hour with the origin"
+        },
+        {
+          "domain": "punilog.com",
+          "title": "Small-Room Air Purifiers: Compare CADR and Room Size | Puni Guides",
+          "url": "https://punilog.com/guides/small-room-air-purifiers-for-apartments",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Compare the three models using the same 4.8-ACH figure - Levoit Core 300-P — 222 sq ft at 4.8 ACH; Levoit also lists 1,066 sq ft at 1 ACH and a general CADR of 143 CFM without naming a particle type on that page. Body: 8.7 × 8.7 × 14.2 in. The maker lists 56 W, a 2–8 hour timer, Sleep Mode, a check-filter indicator, and three-stage filtration. The retained retailer title says Core 300, White; confirm the listing's "
+        },
+        {
+          "domain": "knowyourbest.com",
+          "title": "8 Best Air Purifiers for Office Productivity in 2027 - Know Your Best",
+          "url": "https://knowyourbest.com/best-air-purifier-for-office-productivity",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The best air purifier for office productivity balances useful room coverage with quiet operation, simple upkeep, and a footprint that suits your workspace. I rank the Levoit Core 300-P as the best overall choice for a typical office, while the FreAire large-room model stands out for bigger shared spaces and the Levoit Core Mini-P for a compact desk-side setup. The main tradeoff is between broad coverage and a unit th"
+        }
+      ]
+    },
+    {
+      "asin": "B086WH19WH",
+      "product_name": "Best Power Tools for Curved Cuts: 3 Picks, Ranked by What Matters",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Power Tools for Curved Cuts: 3 Picks, Ranked by What Matters",
+          "url": "https://www.honesttrove.com/2026/11/best-power-tools-for-curved-cuts-3.html",
+          "published": "2026-11-23T05:26:04.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.propelrc.com",
+          "title": "Best Jigsaws for Curved Cuts: 8 Expert-Tested Models",
+          "url": "https://www.propelrc.com/best-jigsaws-for-curved-cuts",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Jigsaws for Curved Cuts: 8 Models Tested for Precision ## Our Top 3 Jigsaw Picks for Curved Cutting ### Bosch JS470E * › 7.0 Amp motor * › 4 orbital settings * › 500-3100 SPM * › 45 degree bevel Check Price → BEST CORDLESS ### DEWALT 20V MAX XR 4.7/5 * › Brushless motor * › 0-3200 SPM * › 3 orbital settings * › 5.3 lbs Check Price → BEST VALUE ### Bosch JS260 4.7/5 * › 6.0 Amp motor * › Low-vibration design * "
+        },
+        {
+          "domain": "www.yijiatool.com",
+          "title": "What power tool is best for cutting curves? - Blog - Yijia Import & Export",
+          "url": "https://www.yijiatool.com/blog/what-power-tool-is-best-for-cutting-curves-1325666.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Band Saw: Precision and Smoothness The main advantage of a band saw is its ability to make very precise and smooth cuts. If you're working on a project that requires high - quality curves, like making furniture or intricate wooden crafts, a band saw is your best bet. The blade on a band saw is relatively thin, which allows for tight turns and detailed cuts. [...] However, once you get the hang of it, a band saw can"
+        },
+        {
+          "domain": "toolking.com",
+          "title": "Best New Power Tools for 2027 | Milwaukee & DeWalt Guide – ToolKing.com",
+          "url": "https://toolking.com/blogs/news/best-new-power-tools-2027",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The best new power tools for 2027 are not all worth waiting for. Milwaukee's January 2027 PACKOUT split-lid rolling chest and M18 FUEL grease gun solve real daily frustrations for contractors and mechanics, while DeWalt's newer 20V MAX XR track saw and oscillating multi-tool matter most if you cut sheet goods or remodel for a living. This guide explains who each launch helps, who should skip it, and which verified in"
+        },
+        {
+          "domain": "toolengineers.com",
+          "title": "Best Jigsaw for Cutting Curves (2026): 10 Precision Picks",
+          "url": "https://toolengineers.com/best-jigsaw-for-cutting-curves",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Quick Comparison | Model | Price | Power | Speed | Curve-Cutting Strength | |---|---|---|---|---| | Makita XVJ05Z | \\[ptt\\_amazon\\_price asin=”B0CHKZNVZ3″] | 18V LXT | 800–3,000 SPM | Barrel grip + soft no-load + straight mode | | DEWALT DCS334B | \\[ptt\\_amazon\\_price asin=”B07JPFHQKG”] | 20V MAX XR | Variable | Brushless + four orbital positions + LED/blower | | Makita XVJ04Z | \\[ptt\\_amazon\\_price asin=”B0BDGQKRL"
+        },
+        {
+          "domain": "www.mediahacker.org",
+          "title": "12 Best Power Tools for DIY Home Improvement 2026",
+          "url": "https://www.mediahacker.org/13445/best-power-tools-diy-home-improvement-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 12 Best Power Tools for DIY Home Improvement Projects in 2026 The best power tools for DIY home improvement in 2026 are: 5. Milwaukee 2737-20 Jigsaw — best for curved and detail cuts 6. DeWalt DCW600B Compact Router — best for edge profiles and dados 7. DeWalt DCW210B Orbital Sander — best for finishing and surface prep 8. Ryobi P321 Brad Nailer — best for trim work without a compressor [...] ## Quick Picks | Tool "
+        },
+        {
+          "domain": "powertoolranked.com",
+          "title": "PowerToolRanked Editorial Team – Power Tool Ranked",
+          "url": "https://powertoolranked.com/author/peter",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Author: PowerToolRanked Editorial Team Bottom line: brushless is the better motor on every technical axis — efficiency, runtime, power for its size, and lifespan — and by 2026 it is the standard on all but entry-level tools. Whether it is worth paying up for still depends on how hard and how often you run the tool. For daily or heavy use the premium pays for itself; for a drill that hangs a few pictures a year, a b"
+        },
+        {
+          "domain": "construction2style.com",
+          "title": "Best Power Tools | 11 Must Have Power Tools | c2s",
+          "url": "https://construction2style.com/11-best-power-tools-you-cant-live-without",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 11 Best Power Tools You Can’t Live Without ## 6. Jigsaw Jigsaws are the best tool to cut curves, beveled edges, and tight corners that are hard to reach. All they consist of is a handle, a motor and a straight, narrow blade which moves up and down to enable the tool to make curved and intricate cuts. Although they are primarily a woodworking tool, they have different blades that can cut drywall, steel, fiberglass, "
+        },
+        {
+          "domain": "urbanwhittle.com",
+          "title": "Reviews of the Best Power Tools for DIY Enthusiasts",
+          "url": "https://urbanwhittle.com/blog/reviews-of-the-best-power-tools-for-diy-enthusiasts",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Reviews of the Best Power Tools for DIY Enthusiasts ## best power tools reviews ### What to expect in our top picks and testing methodology Expect lab-based metrics such as torque, cut speed, battery runtime, and noise. We paired those numbers with field trials on common projects like deck repairs, cabinetry, and yard work. Brands in lab picks included DeWalt, Makita, Milwaukee, Bosch, Ryobi, and Wilton. We graded "
+        }
+      ]
+    },
+    {
+      "asin": "B087767KNW",
+      "product_name": "Soldering Iron",
+      "verified_product_title": "Soldering Iron Kit, 60W Soldering Iron with 5pc Interchangeable Tips, 10-in-1 Adjustable Temperature Solder Welding Tools, Fast Heating, Electronic Repair, 110V",
+      "posts": [
+        {
+          "title": "Soldering Iron Review: What I Would Check Before Buying",
+          "url": "https://www.honesttrove.com/2026/11/soldering-iron-review-what-i-would.html",
+          "published": "2026-11-25T01:26:01.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Desoldering Kit: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/desoldering-kit",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Best Selling Desoldering Kit: See Top Product Rankings by Sales Volume & Market Trends ## Top Selling Desoldering Kit 3,900Top 10 Avg. Sales $21.32Top 10 Avg. Price ★4.5Top 10 Avg. Rating 🏆 Soldering Iron Kit, 60W Soldering Iron with 5pc Interchangeable Tips, 10-in-1 Adjustable Temperature Solder Welding Tools, Fast Heating, Electronic Repair, 110V #1 B087767KNW ### Soldering Iron Kit, 60W Soldering Iron with 5pc I"
+        },
+        {
+          "domain": "bestrevie.ws",
+          "title": "Amazon.com: Soldering Iron Kit, 60W Soldering Iron with 5pc Interchangeable Tips, 10-in-1 Adjustable Temperature Solder Welding Tools, Fast Heating, Electronic Repair, 110V : Tools & Home Improvement",
+          "url": "https://bestrevie.ws/B087767KNW/c99996cf6d37806b8f452d5fc032a87cdeffc578-MDkyMDI2?lid=126031",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "This product is compatible with outlets that support 110 volts and might require a converter when used outside of the United States. WARNING:Cancer and Reproductive Harm-www.P65Warnings.ca.gov. This soldering iron can accurately adjust the temperature and a flexible temperature range of 200℃-450℃/ 392°F-842°F. The four ventilation holes on the solder tip provide better heat dissipation than others. What's in the box?"
+        },
+        {
+          "domain": "www.newegg.com",
+          "title": "Soldering Iron Kit, 60W Soldering Iron with 5pc Interchangeable Tips, 10-in-1 Adjustable Temperature Solder Welding Tools, Fast Heating, Electronic Repair, 110V - Newegg.com",
+          "url": "https://www.newegg.com/p/0J6-04NJ-00434",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "What's in the box? 1 x 60W Soldering Iron; 5 x Soldering Iron Tips; 1 x Soldering Iron Stand; 1 x Sponge; 1 x Solder Wire; 1 x Solder Rosin Flux Paste Safe, Efficient, Quality [...] MINGQ Soldering Iron Kit is a big help in your soldering needs. Pencil style irons that is easy to use and and suitable for hobbiest use. With this multifunctional tool kit, you can repairing various electronics and circuit board, like we"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Soldering Iron Kit 60W 5 Tips Adjustable Temperature Solder Welding Tools 110V | eBay",
+          "url": "https://www.ebay.com/itm/274580135709",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Soldering Iron Kit 60W 5 Tips Adjustable Temperature Solder Welding Tools 110V ## Item specifics Batteries Required? : No Product Dimensions : 10.43 x 5.71 x 1.97 inches Material : Plastic/Metal Burner type : Ceramic Temperature Range : 200-450 Degrees Celsius Specific Uses For Product : plug and use Manufacturer : sns Item Weight : 1.76 ounces Head Style : Pencil Special Features : Heat Resistance Handles, Portabl"
+        },
+        {
+          "domain": "www.newegg.com",
+          "title": "Soldering Iron Kit, 60W Soldering Iron with 5pc Interchangeable Tips, 10-in-1 Adjustable Temperature Solder Welding Tools, Fast Heating, Electronic Repair, 110V, Green - Newegg.com",
+          "url": "https://www.newegg.com/p/0J6-04NJ-00438",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Build Tools & Resources New & Trending Offers for You Mikiomie Dire Product Images / Videos LOADING... - Professional Function DesignThis 60w 110v pencil-type soldering iron features adjustable temperatures(392 -842 /200-450 ) and thermostatic setting. In addition, our soldering iron with ON/OFF Switch, which is easy to save energy and ensure safe welding. [...] LOADING... - Must-Have Soldering Iron KitKit Includes s"
+        },
+        {
+          "domain": "www.newegg.com",
+          "title": "soldering kit | Newegg.com",
+          "url": "https://www.newegg.com/p/pl?d=soldering+kit",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# \"soldering kit\" The introduction for sponsored item ends. KEHIPI Soldering Iron Kit, 60W Upgraded Soldering Kits Adjustable Temperature Welding Tool Solder Irons Pen with On/Off Switch Use for Electrical Repairs Direct from KEHIPI KEHIPI Soldering Iron Kit, 60W Soldering Iron with 5pc Interchangeable Tips, 10-in-1 Adjustable Temperature Solder Welding Tools, Fast Heating, Electronic Repair, 110V Direct from KEHIPI "
+        },
+        {
+          "domain": "www.oasisbahamas.com",
+          "title": "Soldering Iron Kit, 60W Soldering Iron with 5pc Interchangeable Tips, 10-in-1 Adjustable Temperature Solder Welding Tools, Fast Heating, Electronic Repair, 110V — Oasis Marketplace",
+          "url": "https://www.oasisbahamas.com/p/soldering-iron-kit-60w-soldering-iron-with-5pc-interchangeab-32297",
+          "published_date": null,
+          "identity_evidence": "VERIFIED_TITLE_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Soldering Iron Kit, 60W Soldering Iron with 5pc Interchangeable Tips, 10-in-1 Adjustable Temperature Solder Welding Tools, Fast Heating, Electronic Repair, 110V Amazon # Soldering Iron Kit, 60W Soldering Iron with 5pc Interchangeable Tips, 10-in-1 Adjustable Temperature Solder Welding Tools, Fast Heating, Electronic Repair, 110V 【Professional Function Design】This 60w 110v pencil-type soldering iron features adjustabl"
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
