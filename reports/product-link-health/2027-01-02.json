@@ -1,0 +1,1492 @@
+{
+  "schema_version": 1,
+  "report_date_utc": "2027-01-02",
+  "created_at": "2027-01-02T10:36:35.480441+00:00",
+  "blog_url": "https://www.honesttrove.com",
+  "published_posts_scanned": 105,
+  "unique_products_found": 135,
+  "queries_requested": 15,
+  "queries_completed": 15,
+  "external_in_stock_signals": 0,
+  "external_out_of_stock_signals": 0,
+  "amazon_inventory_confirmations": 0,
+  "automatic_blogger_changes": 0,
+  "quota_or_api_errors": [],
+  "results": [
+    {
+      "asin": "B08DG3GT9F",
+      "product_name": "Record Cleaning Kit",
+      "verified_product_title": "EVEO Vinyl Record Cleaning Kit - 4-in-1 Premium Vinyl Record Cleaner & Vinyl Cleaning Kit with Velvet Brush, Vinyl Cleaner Liquid, Duster & Turntable Stylus Gel",
+      "posts": [
+        {
+          "title": "Record Cleaning Kit for Beginners: An Honest Buying Guide",
+          "url": "https://www.honesttrove.com/2026/11/record-cleaning-kit-for-beginners.html",
+          "published": "2026-11-21T07:23:21.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "eveo.store",
+          "title": "4-in-1 Premium Vinyl Record Cleaning Kit with Brush & Fluid | EVEO – EVEO TV",
+          "url": "https://eveo.store/products/4-1-vinyl-record-cleaning-kit",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 4-in-1 Premium Vinyl Record Cleaning Kit ## Preserve the Sound. Maintain the Groove. Trust EVEO 4-in-1 Vinyl Record Cleaning Kit. The EVEO Sound Lab 4-in-1 Vinyl Cleaning Kit is your complete solution for deep yet gentle vinyl maintenance. Housed in a sleek, protective black box, the kit includes a high-density velvet brush for surface dust, a precision stylus gel for needle care, a soft detail brush for delicate g"
+        },
+        {
+          "domain": "www.shuttergroove.com",
+          "title": "EVEO Premium Vinyl Record Cleaner Kit | ShutterGroove Shop",
+          "url": "https://www.shuttergroove.com/shop/eveo-premium-vinyl-record-cleaner-kit",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "The EVEO Premium Vinyl Record Cleaner Kit is an all-in-one solution for maintaining your vinyl collection. Featuring a soft velvet brush, cleaning liquid, stylus gel, and dusting brush, this 4-in-1 kit provides professional care for optimal sound and long-lasting records. [...] Keep your vinyl collection in pristine condition with the EVEO Premium Vinyl Record Cleaner Kit. This comprehensive 4-in-1 cleaning set inclu"
+        },
+        {
+          "domain": "www.milehighdjsupply.com",
+          "title": "EVEO Vinyl Record Cleaning Kit - 4 in1 Vinyl Record Cleaner Kit - Mile High DJ Supply",
+          "url": "https://www.milehighdjsupply.com/eveo-vinyl-record-cleaning-kit-4-in1.html",
+          "published_date": null,
+          "identity_evidence": "PRODUCT_NAME_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "At EVEO, we believe that every record deserves to be heard exactly as it was intended — clean, clear, and free of the distractions that compromise its true sound. [...] Each tool is engineered for audiophile-grade performance, working together to remove static, dirt, and micro-particles that distort playback. Whether you're spinning a rare original pressing or your favorite modern reissue, regular use helps preserve "
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Vinyl Cleaner Kit: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/vinyl-cleaner-kit",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Best Selling Vinyl Cleaner Kit: See Top Product Rankings by Sales Volume & Market Trends ## Top Selling Vinyl Cleaner Kit 3 Boundless Audio Record Cleaner Brush - Carbon Fiber Anti-Static Vinyl Brush - Record Player Accessories for Vinyl Cleaning B071DWG4C8 $14.95 ★4.6 (11.5K) Boundless Audio Record Cleaner Brush - Carbon Fiber Anti-Static Vinyl Brush - Record Player Accessories for Vinyl Cleaning 2,000 Units Sold/"
+        },
+        {
+          "domain": "eveo.store",
+          "title": "4-in-1 Vinyl Record Cleaning Kit for Deep Groove Care | EVEO – EVEO TV",
+          "url": "https://eveo.store/products/professional-vinyl-record-cleaning-kit-xl-cleaning-fluid",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Professional Vinyl Record Cleaning Kit (XL Cleaning Fluid) ## Preserve the Sound. Maintain the Groove. Trust EVEO 4-in-1 Vinyl Record Cleaning Kit. Designed for serious collectors and everyday listeners alike, the EVEO Cleaning Kit offers a simple, effective, and elegant way to honor your collection. Because great sound starts with a clean groove. FEATURES • Velvet Brush with Cleaning Fluid: Removes dust and dirt t"
+        },
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Vinyl Record Cleaner Kit: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/vinyl-record-cleaner-kit",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Best Selling Vinyl Record Cleaner Kit: See Top Product Rankings by Sales Volume & Market Trends ## Top Selling Vinyl Record Cleaner Kit 3 EVEO Vinyl Record Cleaning Kit - 4-in-1 Premium Vinyl Record Cleaner & Vinyl Cleaning Kit with Velvet Brush, Vinyl Cleaner Liquid, Duster & Turntable Stylus Gel B08DG3GT9F $19.99 ★4.7 (14.5K) EVEO Vinyl Record Cleaning Kit - 4-in-1 Premium Vinyl Record Cleaner & Vinyl Cleaning Ki"
+        }
+      ]
+    },
+    {
+      "asin": "B08NCRHNW9",
+      "product_name": "Is Dr. Dennis Gross DRx SpectraLite FaceWare Pro Worth It? What Buyers Should Know",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Is Dr. Dennis Gross DRx SpectraLite FaceWare Pro Worth It? What Buyers Should Know",
+          "url": "https://www.honesttrove.com/2026/12/is-dr-dennis-gross-drx-spectralite-dpl.html",
+          "published": "2026-12-14T14:23:42.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.cosmopolitan.com",
+          "title": "Dr. Dennis Gross LED Mask—Tested And Reviewed by Editors",
+          "url": "https://www.cosmopolitan.com/style-beauty/beauty/a60276454/dr-dennis-gross-drx-spectralite-faceware-pro-review",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Final verdict: In our beauty editors’ opinion, Dr. Dennis Gross’s SpectraLite FaceWare Pro is worth it if you’re willing to splurge on an LED mask. While our results speak for themselves, it’s important to stay consistent with the device if you want to see any meaningful results. Overall, if you’ve been wanting to get into the world of LED, Dr. Dennis Gross’s is a great option for a comfortable and quick session."
+        },
+        {
+          "domain": "wellworthitlab.com",
+          "title": "Dr. Dennis Gross FaceWare Pro review — Well Worth It Lab",
+          "url": "https://wellworthitlab.com/reviews/dr-dennis-gross-spectralite-review",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Dr. Dennis Gross FaceWare Pro review: is the three-minute LED mask worth $455? ## Why we landed on Strong Buy We’d buy the Dr. Dennis Gross SpectraLite FaceWare Pro if you want the shortest possible LED routine and both red and blue modes in one mask. We’d skip it if you want a flexible mask, a lower-cost first experiment, or a device with a published near-infrared mode. The three-minute routine is the real argumen"
+        },
+        {
+          "domain": "redlightreviews.co.uk",
+          "title": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro Review: Does It Live Up to the Hype? - Red Light Reviews",
+          "url": "https://redlightreviews.co.uk/dr-dennis-gross-drx-spectralite-faceware-pro-review-does-it-live-up-to-the-hype",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross DRx SpectraLite FaceWare Pro Review: Does It Live Up to the Hype? ## Is the Dr. Dennis Gross FaceWare Pro Worth It? In my opinion, yes, it is absolutely worth it. The key is to manage your expectations. Don’t expect overnight miracles. Instead, think of it as a long-term investment in your skin health. If you’re consistent, patient, and realistic about the results, you’ll likely be pleased with wha"
+        },
+        {
+          "domain": "www.buzzfeed.com",
+          "title": "The Dr. Dennis Gross Skincare LED Mask Is Worth It",
+          "url": "https://www.buzzfeed.com/lourdesavilauribe1/dr-dennis-gross-led-mask",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "A purchase of the Dr. Dennis Gross DRx SpectraLite FaceWare Pro light mask includes a USB charging cord, a detachable and adjustable head strap, a storage bag and user manual to get you started. Even if you aren’t a beauty or skincare fanatic, you won’t regret adding this device to your rotation. The reviews truly speak for themselves. Add it to your birthday wishlist or save up and treat yourself because you absolut"
+        },
+        {
+          "domain": "beautivara.com",
+          "title": "Dr. Dennis Gross DRx SpectraLite FaceWare Pro Beauty Device Review | Beautivara",
+          "url": "https://beautivara.com/reviews/dr-dennis-gross-drx-spectralite-faceware-pro",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Quick verdict ## Our verdict The Dr. Dennis Gross DRx SpectraLite FaceWare Pro is a specialized LED face mask, but current evidence is constrained to manufacturer-provided safety protocols and basic identification. Because independent efficacy data and third-party validation are absent from the available dossier, a recommendation for its performance cannot be established. [...] # Evidence at a Glance Dr. Dennis Gross"
+        },
+        {
+          "domain": "trendxplore.com",
+          "title": "Dr Dennis Gross FaceWare Pro Review: Worth It At 90 Days?",
+          "url": "https://trendxplore.com/dr-dennis-gross-spectralite-faceware-pro-review",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr Dennis Gross FaceWare Pro Review 2026: Our Honest Verdict After 90 Days 🏆 Our Verdict: 8.8/10 — The Dr Dennis Gross DRx SpectraLite FaceWare Pro delivers unmatched convenience with its lightning-fast 3-minute daily sessions, making it the best high-end clinical-grade LED mask for busy skincare enthusiasts willing to invest in long-term anti-aging and breakout control. 📋 At a Glance – Best For: Dual-concern adult"
+        },
+        {
+          "domain": "findingdulcinea.com",
+          "title": "3 Best Dennis Gross SpectraLite FaceWare LED Devices (January 2027) Expert Picks",
+          "url": "https://findingdulcinea.com/best-dennis-gross-spectralite-faceware-led-devices",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# 1. Dr. Dennis Gross DRx SpectraLite FaceWare Pro – Full Face LED Mask #### Pros - Visible improvement in skin texture and acne - FDA cleared for safety and efficacy - Red and blue light combination covers multiple concerns - Comfortable hands-free design - Quick 3-minute treatment sessions #### Cons - Some units report charging issues after months of use - High price point at $455 - Warranty claims can be challengi"
+        }
+      ]
+    },
+    {
+      "asin": "B08QXB9BH5",
+      "product_name": "Ninja Creami NC301",
+      "verified_product_title": "Ninja® CREAMi® 7-in-1 Ice Cream Maker, Ice Cream, Gelato and more, NC301 | Ninja CREAMi transforms frozen bases into ice cream, sorbet and milkshakes at a button touch, from healthy to indulgent.",
+      "posts": [
+        {
+          "title": "Choosing Ninja Creami NC301: Six Things That Actually Matter",
+          "url": "https://www.honesttrove.com/2026/11/choosing-ninja-creami-nc301-six-things.html",
+          "published": "2026-11-10T23:45:32.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "cc.mashable.com",
+          "title": "Amazon.com: Ninja® CREAMi® 7-in-1 Ice Cream Maker, Ice Cream, Gelato and more, NC301 | Ninja CREAMi transforms frozen bases into ice cream, sorbet and milkshakes at a button touch, from healthy to indulgent.: Home & Kitchen",
+          "url": "https://cc.mashable.com/v1/otc/03bCs1jQxEftXGkZ7A6Km1e?merchant=05kie42h3YvHwjr4G1w80Qq&url=https%3A%2F%2Fwww.amazon.com%2FNinja-NC301-placeholder-Cream-Maker%2Fdp%2FB08QXB9BH5&template=article&item=offer-title&position=55&element_label=Ninja+Creami&u=https%3A%2F%2Fmashable.com%2Farticle-route-prefix%2Flife%2Fbirthday-wish-list-gift-ideas&product_uuid=00hX4wQYY8L4h5UtlGxvBas&offer_uuid=02AOKzmGKKUggaUy4o6DyBq&object_type=article&object_uuid=03go5NTArMM4f1ZdscBVCRl",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Meet the Ninja CREAMi -- the at-home ice cream maker that transforms frozen base into smooth, creamy, scoopable frozen desserts at the touch of a button. Powered by exclusive Creamify Technology, the Ninja Creamerizer Paddle finely processes a uniformly frozen pint into a texture that rivals your favorite ice cream shop -- right from your own kitchen. [...] With 7 one-touch programs -- Ice Cream, Gelato, Sorbet, Milk"
+        },
+        {
+          "domain": "www.ubuy.com.my",
+          "title": "Ninja CREAMi 7-in-1 Ice Cream Maker, Ice Cream, Malaysia | Ubuy",
+          "url": "https://www.ubuy.com.my/en/product/1OL7ZVBCC-ninja-creami-ice-cream-maker-7-in-1-icecream-gelato-sorbet-milkshakes-mix-ins-smoothie-bowls-more-includes-1-dishwasher-safe-16-oz",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Product Details | | | |---|---| | Brand Name | Ninja | | Included Components | Motor Base with Dual-Drive Motors | | Model Name | Ninja | | Model Number | NC301 | | Recommended Uses For Product | Residential | | Item Highlight | Ninja CREAMi transforms frozen bases into ice cream, sorbet and milkshakes at a button touch, from healthy to indulgent. | | Unit Count | 1 Count | | Global Trade Identification Number | 10"
+        },
+        {
+          "domain": "www.abt.com",
+          "title": "Ninja Creami Ice Cream Maker with Creamify Technology | Abt",
+          "url": "https://www.abt.com/Ninja-CREAMi-7-in-1-Ice-Cream-Maker-in-Cloud-Silver-NC301/p/230090.html",
+          "published_date": null,
+          "identity_evidence": "MODEL_TOKEN_MATCH",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Ninja CREAMi 7-in-1 Ice Cream Maker in Cloud Silver - NC301 which ends 01/02/2027 which ends 01/02/2027 ## Create Homemade Treats with the Ninja Creami Ready to enjoy various frozen desserts from the comfort of your home? The seven-in-one Ninja Creami is an innovative tool for creating delicious treats—both sweet and savory. From ice cream to sorbet to gelato, experiment and customize a variety of recipes that ever"
+        },
+        {
+          "domain": "camelcamelcamel.com",
+          "title": "Ninja® CREAMi® 7-in-1 Ice Cream Maker, Ice Cream, Gelato and more, NC301 | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts | camelcamelcamel.com",
+          "url": "https://camelcamelcamel.com/product/B08QXB9BH5",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Ninja® CREAMi® 7-in-1 Ice Cream Maker, Ice Cream, Gelato and more, NC301 | Amazon price tracker / tracking, Amazon price history charts, Amazon price watches, Amazon price drop alerts ## Ninja® CREAMi® 7-in-1 Ice Cream Maker, Ice Cream, Gelato and more, NC301 ID: 171958378 UPC: 622356570442 EAN: 0622356570442 PRODUCT GROUP: Kitchen CATEGORY: Ice Cream Machines MANUFACTURER: Ninja MODEL: NC301 [...] ## Amazon Price Hi"
+        }
+      ]
+    },
+    {
+      "asin": "B08QZ7K289",
+      "product_name": "TV Input Lag for Gaming: What It Is and How to Reduce Delay",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "TV Input Lag for Gaming: What It Is and How to Reduce Delay",
+          "url": "https://www.honesttrove.com/2026/11/does-input-lag-matter-in-tv-honest-look.html",
+          "published": "2026-11-21T09:22:47.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "smarttvs.org",
+          "title": "How to Reduce Input Lag on a TV: Best Gaming Settings",
+          "url": "https://smarttvs.org/how-to-reduce-input-lag-gaming-tv",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# In this guide - Game Mode is the biggest single win, often the difference between a sluggish and a snappy TV. - Aim for under 30ms of input lag, with under 15ms feeling near-instant for fast games. - ALLM and VRR do different jobs: ALLM auto-switches to low latency, VRR kills tearing and stutter. - The wrong HDMI port silently caps everything: 4K/120, VRR, and ALLM need a true HDMI 2.1 port. - Motion smoothing adds"
+        },
+        {
+          "domain": "shop.haierindia.com",
+          "title": "How to Check & Reduce TV Input Lag for Gaming",
+          "url": "https://shop.haierindia.com/blog/how-to-check-reduce-tv-input-lag-gaming",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# What Is TV Input Lag and Why Does It Matter for Gaming? For example, when you press a button to accelerate in a racing game, the console processes that action and sends the updated image to your TV. The television then processes and displays the frame. The delay introduced by the television during this process is known as input lag. It is typically measured in milliseconds (ms). ### How Much Input Lag Is Acceptable"
+        },
+        {
+          "domain": "www.lagofast.com",
+          "title": "What Is Input Lag and How to Fix It",
+          "url": "https://www.lagofast.com/en/blog/input-lag",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Check to see if your TV has a \"Game Mode\" to reduce input lag by avoiding video signal processing to prevent this. Remember that the input delay is a hardware-defined individuality for every TV and monitor. This is the time it takes for the display to take in new data, process it, and then present it. It cannot be altered because it is part of the screen's circuitry. Typically, manufacturers don't promote the lag del"
+        },
+        {
+          "domain": "en.tab-tv.com",
+          "title": "Input lag in TV, Monitor, Game console | en.tab-tv.com",
+          "url": "https://en.tab-tv.com/input-lag-what-is-it-options",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# What is input Lag ## How to fix the input lag If you have a significant input delay and are uncomfortable playing, you can reduce the delay. * Check your internet connection; sometimes your internet provider has a problem checking the ping; use * Use a wired mouse if you use gaming joysticks; it is also better if they are wired. [...] * Set your monitor to maximum frame rate; if your monitor is Smart, it has Game M"
+        },
+        {
+          "domain": "meetion.com",
+          "title": "How to Fix Input Lag on Gaming TV? - Meetion",
+          "url": "https://meetion.com/how-to-fix-input-lag-on-gaming-tv.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Fix Input Lag on Gaming TV? ## What is Input Lag, and How Does It Affect Gaming? Chances are, it may make games feel slow, unresponsive, and frustrating—especially those of the speedier variety, such as racing, fighting, or shooting. That even the slightest delay can make it tougher to aim, time your jumps, or respond to enemies. The reason for this input lag is that the TV processes the video signal before "
+        },
+        {
+          "domain": "33rdsquare.com",
+          "title": "The Ultimate Guide to Fixing Input Delay on Your TV for Gaming | 33rd Square",
+          "url": "https://33rdsquare.com/the-ultimate-guide-to-fixing-input-delay-on-your-tv-for-gaming",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Ultimate Guide to Fixing Input Delay on Your TV for Gaming ## Understanding What Causes Input Lag The higher the input lag, the more sluggish and unresponsive your games will feel as you play. Lower input lag means much tighter control. ### Display Response Time One factor is your TV‘s display panel response time – how quickly the individual pixels can change color. LCD panels struggle here, often having respon"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "What Is Input Lag And Why Is Your Gaming TV Slow? - NextGen Viewing and Audio",
+          "url": "https://www.youtube.com/watch?v=ftDTm8Rxb5M",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# What Is Input Lag And Why Is Your Gaming TV Slow? - NextGen Viewing and Audio ## NextGen Viewing and Audio ### Transcript: When the TV receives a video signal, it often applies effects like noise reduction, motion smoothing, or color adjustments. These effects make movies look nice, but can add extra time before the image appears. This extra processing increases input lag, making your game feel less responsive. To "
+        },
+        {
+          "domain": "sunnyweb.org",
+          "title": "The Ultimate Guide to Fixing Input Delay on Your TV for Gaming | SunnyWeb",
+          "url": "https://sunnyweb.org/the-ultimate-guide-to-fixing-input-delay-on-your-tv-for-gaming",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Ultimate Guide to Fixing Input Delay on Your TV for Gaming ## Effective Tips to Reduce Input Lag ### Enable Game Mode Game Mode is your #1 solution for reducing input lag on modern TVs. This dedicated setting streamlines processing to focus on fast response times. For example, it will disable motion smoothing interpolation. You‘ll typically find the Game Mode option buried in your TV‘s Picture settings menu. Tu"
+        }
+      ]
+    },
+    {
+      "asin": "B09BG1H16X",
+      "product_name": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz) for Buyers Comparin",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum (1 fl oz) for Buyers Comparin",
+          "url": "https://www.honesttrove.com/2026/12/dr-dennis-gross-advanced-retinol.html",
+          "published": "2026-12-02T05:26:08.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Retinol + Ferulic Texture Renewal Serum | Dr. Dennis Gross",
+          "url": "https://www.drdennisgross.com/advanced-retinol-ferulic-texture-renewal-serum/695866572213.html?cgid=fine-lines-wrinkles",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Advanced Retinol + Ferulic Texture Renewal Serum ## Product Options Ideal for first-time retinol users, this serum features retinol, bakuchiol, rambutan, and ferulic acid that work together to help support natural collagen, smooth texture, visibly reduce blemishes and fine lines, and increase radiance without irritation. Meanwhile, powerful hydrators squalane and hyaluronic acid help prevent water loss and boost hy"
+        },
+        {
+          "domain": "www.sephora.com",
+          "title": "Advanced Retinol + Ferulic Texture Renewal Serum - Dr. Dennis Gross Skincare | Sephora",
+          "url": "https://www.sephora.com/ca/en/product/dr-dennis-gross-skincare-advanced-retinol-ferulic-texture-renewal-serum-P474826?skuId=2496412&icid2=seop_1_title",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Skincare Advanced Retinol + Ferulic Texture Renewal Serum Size: 1 oz/ 30 mL Size: 1 oz/ 30 mL Standard size ## Highlights Good for: Anti-Aging Good for: Pores Good for: Uneven Texture Good for: Acne/Blemishes Best for Oily, Combo, Normal Skin ## About the Product Item2496412 What it is: A gentle, daily texture-renewing serum powered by ingredients that promote clearer-looking skin and a visibly smo"
+        },
+        {
+          "domain": "drdennisgross.com",
+          "title": "Retinol + Ferulic Texture Renewal Serum | Dr. Dennis Gross",
+          "url": "https://drdennisgross.com/products/advanced-retinol-ferulic-overnight-texture-renewal-peel",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Advanced Retinol + Ferulic Texture Renewal Serum ## Promotions Dr Dennis Gross Meet Your Skin Goals. For Life.™ Ideal for first-time retinol users, this serum features retinol, bakuchiol, rambutan, and ferulic acid that work together to help support natural collagen, smooth texture, visibly reduce blemishes and fine lines, and increase radiance without irritation. Meanwhile, powerful hydrators squalane and hyaluron"
+        },
+        {
+          "domain": "business.walmart.com",
+          "title": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum - Walmart Business Supplies",
+          "url": "https://business.walmart.com/ip/Dr-Dennis-Gross-Advanced-Retinol-Ferulic-Texture-Renewal-Serum-1oz-30ml/1630593967",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum ## About this item * + This advanced retinol serum is gentle enough for daily use, yet effective enough to: clear blemishes, reduce pores & oil, smooth texture, and visibly correct fine lines. + Formulated with a Phyto-Retinol Blend of retinol and soothing botanicals bakuchiol, rambutan, ferulic acid to provide immediate benefits and long-term result"
+        },
+        {
+          "domain": "www.walmart.com",
+          "title": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum - Walmart.com",
+          "url": "https://www.walmart.com/ip/Dr-Dennis-Gross-Advanced-Retinol-Ferulic-Texture-Renewal-Serum-1oz-30ml/1630593967?wmlspartner=wlpa&selectedSellerId=2175",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum ## Key item features * + This advanced retinol serum is gentle enough for daily use, yet effective enough to: clear blemishes, reduce pores & oil, smooth texture, and visibly correct fine lines. + Formulated with a Phyto-Retinol Blend of retinol and soothing botanicals bakuchiol, rambutan, ferulic acid to provide immediate benefits and long-term resu"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Dr. Dennis Gross Skincare Advanced Retinol + Ferulic Texture Renewal Serum, 1 oz | eBay",
+          "url": "https://www.ebay.com/itm/285870693443",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr. Dennis Gross Skincare Advanced Retinol + Ferulic Texture Renewal Serum, 1 oz ## Item specifics Packaging should be the same as what is found in a retail store, unless the item is handmade or was packaged by the manufacturer in non-retail packaging, such as an unprinted box or plastic bag. See the seller's listing for full details. See all condition definitionsopens in a new window or tab Brand : Dr. Dennis Gros"
+        },
+        {
+          "domain": "www.drdennisgross.com",
+          "title": "Retinol + Ferulic Texture Renewal Serum | Dr. Dennis Gross",
+          "url": "https://www.drdennisgross.com/advanced-retinol-ferulic-texture-renewal-serum/695866572213.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Dr Dennis Gross Meet Your Skin Goals. For Life.™ Ideal for first-time retinol users, this serum features retinol, bakuchiol, rambutan, and ferulic acid that work together to help support natural collagen, smooth texture, visibly reduce blemishes and fine lines, and increase radiance without irritation. Meanwhile, powerful hydrators squalane and hyaluronic acid help prevent water loss and boost hydration. Lightweight "
+        }
+      ]
+    },
+    {
+      "asin": "B09BG54WLW",
+      "product_name": "Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel (7.5 fl oz) : What I Would Chec",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Dr. Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel (7.5 fl oz) Review: What I Would Chec",
+          "url": "https://www.honesttrove.com/2026/12/dr-dennis-gross-alpha-beta-pore.html",
+          "published": "2026-12-03T14:25:18.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.ebay.com",
+          "title": "Dr Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel 7.5oz | eBay",
+          "url": "https://www.ebay.com/itm/157066415198",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "Streaming nowShop exclusive items from trusted sellers ## Picture 1 of 1 Picture 1 of 1 ## Picture 1 of 1 Picture 1 of 1 Have one to sell? Sell one like this Sell something else # Dr Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel 7.5oz Fashiongoods (5073) Seller's other itemsSeller's other items US $34.00or Best Offer Condition: NewNew * Buy It Now Dr Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel 7.5oz"
+        },
+        {
+          "domain": "www.revolve.com",
+          "title": "Dr. Dennis Gross Skincare Alpha Beta Pore Perfecting Cleansing Gel | REVOLVE",
+          "url": "https://www.revolve.com/mobile/dr-dennis-gross-skincare-dr-dennis-gross-skincare-alpha-beta-pore-perfecting-cleansing-gel/dp/DDEN-WU34?d=Womens&sectionURL=%3F%3F%3F%3F%3Fhttps%3A%2F%2Fwww.revolve.com%2Fmobile%2Fmikoh-aren-sarong-in-cascade%2Fdp%2FMIKO-WQ21%2F%3Fd%3DF%26currency%3DSGD%26source%3Dgoogle%26la&srcType=dp_recs_oos",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Alpha Beta Pore Perfecting Cleansing Gel Dr. Dennis Gross Skincare Experience the refreshing sensation of jasmine, clove, and grape extract while cleansing with this non-drying, gel-to-foam formula. AHAs and BHAs visibly minimize pores, fine lines, uneven tone, and texture while farnesol aids in washing away bacteria. Ideal for all skin types and free of soap and sulfates, this cleanser leaves skin feeling soft and"
+        },
+        {
+          "domain": "themadisonapothecary.com",
+          "title": "Dr Dennis Gross Alpha Beta® Pore Perfecting Cleansing Gel , 7.5 oz | The Madison Apothecary",
+          "url": "https://themadisonapothecary.com/products/dr-dennis-gross-alpha-beta%C2%AE-pore-perfecting-cleansing-gel-7-5-oz",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr Dennis Gross Alpha Beta® Pore Perfecting Cleansing Gel , 7.5 oz A cleansing gel that exfoliates and tones with the power of hydroxy acids for a deep cleanse. Soap and sulfate free, this vegan formula works on all skin types to help minimize the look of pores while effectively removing makeup and dirt. Skin Type: Combination, Dry, Normal, Oily Ingredients : [...] Alpha Beta® acids lift away dead skin cells, while"
+        },
+        {
+          "domain": "fabufacespa.com",
+          "title": "Dr. Dennis Gross Alpha Beta® Pore Perfecting Cleansing Gel - FABU FACE SPA",
+          "url": "https://fabufacespa.com/product/dr-dennis-gross-alpha-beta-pore-perfecting-cleansing-gel",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Dr. Dennis Gross Alpha Beta® Pore Perfecting Cleansing Gel $39.00 SKU: 695866547911 Categories: Cleansers, Dr. Dennis Gross Skin Care, Skin Care * Description * Additional information * Reviews (0) [...] ## Description A cleansing gel that exfoliates and tones with the power of hydroxy acids for a deep cleanse. Soap and sulfate free, this vegan formula works on all skin types to help minimize the look of pores whil"
+        },
+        {
+          "domain": "www.nordstrom.com",
+          "title": "Dr. Dennis Gross Skincare Alpha Beta® Pore Perfecting Cleansing Gel | Nordstrom",
+          "url": "https://www.nordstrom.com/s/dr-dennis-gross-skincare-dr-dennis-gross-skincare-alpha-beta-pore-perfecting-cleansing-gel/4894499",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Alpha Beta® Pore Perfecting Cleansing Gel ## Ingredients Hydrogenated Castor Oil, Mandelic Acid, Glycolic Acid, Salix Alba (Willow) Bark Extract, Phytic Acid, Potassium Azeloyl Diglycinate, Citric Acid, Farnesol, Barosma Betulina Leaf Extract, Sodium PCA, Sodium Hyaluronate, Tremella Fuciformis (Mushroom) Extract, Aloe Barbadensis Leaf Juice, Bisabolol, Hydrolyzed Soy Protein, Camellia Sinensis Leaf Extract, Butyle"
+        },
+        {
+          "domain": "www.ebay.com",
+          "title": "Dr Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel 7.5oz | eBay",
+          "url": "https://www.ebay.com/itm/176223993586",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Dr Dennis Gross Alpha Beta Pore Perfecting Cleansing Gel 7.5oz ## Item specifics : New: A brand-new, unused, unopened, undamaged item in its original packaging (where packaging is ... New: A brand-new, unused, unopened, undamaged item in its original packaging (where packaging is applicable). Packaging should be the same as what is found in a retail store, unless the item is handmade or was packaged by the manufact"
+        },
+        {
+          "domain": "www.sephora.com",
+          "title": "Alpha Beta® AHA/BHA Daily Cleansing Gel - Dr. Dennis Gross Skincare | Sephora",
+          "url": "https://www.sephora.com/ca/en/product/dr-dennis-gross-skincare-alpha-beta-r-aha-bha-daily-cleansing-gel-P481340",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Dr. Dennis Gross Skincare Alpha Beta® AHA/BHA Daily Cleansing Gel 526 526 Ask a question| Ask a question| 31.5K Highly rated by customers for:, , $53.00or 4 payments of $13.25 with Klarna or afterpay get it for $50.35 (5% off) with Auto-Replenish Choosing a color may automatically update the product photos that are displayed to match the selected color Choosing a color may automatically update the product photos th"
+        },
+        {
+          "domain": "www.drdenniscare.com",
+          "title": "Dr. Dennis Gross Skincare – Clinical Beauty Technology for Radiant Skin,Professional Skin Care at Home - Dr. Dennis Gross Derm Skincare Store",
+          "url": "https://www.drdenniscare.com",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "## Dr Dennis Gross Alpha Beta® AHA/BHA Daily Cleansing Gel, for Skin That is Dull, Congested and Uneven Tone & Texture (7.5 Fl Oz)(7.5 Fl Oz (Pack of 1)) ~~$40.00~~ Original price was: $40.00.$24.00Current price is: $24.00. * -40% image:imageDr Dennis Gross DermInfusions Fill Repair Serum Immediately Fills Lines Plumps amp Repairs 1 oz1 Fl Oz Pack of 1 Add to cart [...] ## Dr Dennis Gross Alpha Beta® AHA/BHA Daily Cl"
+        }
+      ]
+    },
+    {
+      "asin": "B09DY7CCW5",
+      "product_name": "Best Crafts & Hobbies for Electronics Hobbies: 3 Options We Would Actually Buy",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Crafts & Hobbies for Electronics Hobbies: 3 Options We Would Actually Buy",
+          "url": "https://www.honesttrove.com/2026/11/best-crafts-hobbies-for-electronics.html",
+          "published": "2026-11-23T03:25:52.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.shopify.com",
+          "title": "15 Best Wholesale Distributors & Suppliers in 2027 - Shopify",
+          "url": "https://www.shopify.com/blog/wholesale-distributor",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 15 best wholesale distributors ## 7. GTS Distribution It's a great option if you're looking to make money from your hobbies. You could source your favorite games from the distributor and resell them with a higher markup through your online store. Best for: Streamers or game retailers. ### 8. Petra Petra offers more than 15,000 products from over 500 brands. It has no minimum order value. Orders placed by 2 p.m. CT "
+        },
+        {
+          "domain": "www.schematik.io",
+          "title": "Best gifts for makers and engineers (2027) | Schematik",
+          "url": "https://www.schematik.io/blog/best-gifts-for-makers-engineers",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "Best gifts for makers, engineers and electronics hobbyists (2027) Skip novelty mugs and generic \"STEM gadget\" boxes. The gifts makers, electrical engineers, and software developers actually keep on their desk fall into two buckets: precision bench tools that upgrade every future build, or a self-contained Wi-Fi hardware kit they can finish in a weekend. [...] # $150 and up: flagship upgrades ## Entry 12-bit USB-C osc"
+        },
+        {
+          "domain": "www.circuitspecialists.com",
+          "title": "3D Printing Archives | Simply Smarter Circuitry Blog",
+          "url": "https://www.circuitspecialists.com/blog/category/3d-printing/feed",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Electronics Hobbyist Gifts: ElectroBoom X Circuit Specialists Electronics Kit If the tinkerer in your life is just starting out with electronics, or if their supplies are in desperate need of a refresh. Then we highly recommend the ElectroBoom x Circuit Specialists’ custom all-in-one electronics kit. Which includes a powered breadboard, multimeter, and more than 500 electronic components. [...] The kit is espe"
+        },
+        {
+          "domain": "www.altftool.com",
+          "title": "Vijay Sales 2027: Best Electronics, Appliances & Online Deal",
+          "url": "https://www.altftool.com/blogs/vijay-sales-2027-best-electronics-appliances-and-online-deal",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Products to Buy at Vijay Sales in 2027 ## 2. Smart TVs and 4K Televisions If you want to upgrade your home entertainment, Vijay Sales has televisions in many screen sizes and display types. - LED TVs for everyday entertainment. - QLED TVs for brighter and more vibrant colours. - OLED TVs for deeper blacks and excellent contrast. - 4K Smart TVs for detailed picture quality. - Google TVs for easy access to strea"
+        },
+        {
+          "domain": "www.anypcba.com",
+          "title": "Your Ultimate Guide to Finding the Best Electronic Hobby Store - AnyPCBA",
+          "url": "https://www.anypcba.com/knowledge/component-procurement/your-ultimate-guide-to-finding-the-best-electronic-hobby-store.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Your Ultimate Guide to Finding the Best Electronic Hobby Store ## Understanding the Needs of an Electronics Hobbyist * Basic Electronic Components These include resistors, capacitors, inductors, diodes, transistors, and LEDs, forming the cornerstone of many projects. A reliable store ensures availability in various specifications and package types. * Microcontrollers and Development Boards Platforms like Arduino, R"
+        },
+        {
+          "domain": "www.circuitspecialists.com",
+          "title": "9 Electronics Hobbyist Gifts for Tinkerers, Makers, and More | Simply Smarter Circuitry Blog",
+          "url": "https://www.circuitspecialists.com/blog/electronics-hobbyist-gifts",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 9 Electronics Hobbyist Gifts for Tinkerers, Makers, and More ## Best Electronics Hobbyist Gifts: ElectroBoom X Circuit Specialists Electronics Kit - 15V powered solderless breadboard with 2390 tie-points, 2 LCD digital displays, and adjustable power - Handheld digital multimeter tester with AC/DC voltmeter and 2 test probes - Wire jumper kit with 325 pre-cut and pre-formed 22 AWG wire - 275-piece essential electron"
+        },
+        {
+          "domain": "www.microcenter.com",
+          "title": "Best STEM & Electronics Gifts for Makers: 2026 Gift Guide",
+          "url": "https://www.microcenter.com/site/mc-news/article/best-stem-electronics-gifts.aspx",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Holiday Gift Guide 2026: The Best STEM & Electronics Gifts ## Fanttik E1 Ultra Precision Electric Screwdriver The Fanttik E1 Ultra Precision Electric Screwdriver is a great pick for anyone who regularly works with electronics and the bewildering variety of screws they use. It comes with 50 screw bits, including multiple Torx bits commonly used in electronics like iPhones. [...] ## xTool M2 Laser Cutter TL;DR - For "
+        },
+        {
+          "domain": "note.com",
+          "title": "35 Recommended Electronics Kits: A Thorough Guide by Level, from Soldering Basics to Arduino, Raspberry Pi, and Robotics｜コトゲーム＠映画・ホビー",
+          "url": "https://note.com/coto_game/n/n8d4a618da46b?hl=en",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 4 Introductory Kits to Start Without Soldering ## 3. Sunhayato New Breadboard SAD-101 A breadboard is a prototyping board that allows you to build circuits simply by inserting the leads of components. Because specific rows are internally connected, you can build circuits using actual electronic components without soldering. Sunhayato is a domestic manufacturer that has been working with printed circuit board materi"
+        }
+      ]
+    },
+    {
+      "asin": "B09FT58QQP",
+      "product_name": "4 Everyday Electronics Picks Reviewed Against the Criteria That Matter",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "4 Everyday Electronics Picks Reviewed Against the Criteria That Matter",
+          "url": "https://www.honesttrove.com/2026/11/4-everyday-electronics-picks-reviewed.html",
+          "published": "2026-11-06T08:47:43.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "custommapposter.com",
+          "title": "Best Buy Black Friday 2026 Deals: Top Tech Picks for TVs, Phones, Laptops & More (2027)",
+          "url": "https://custommapposter.com/article/best-buy-black-friday-2026-deals-top-tech-picks-for-tvs-phones-laptops-more/16258",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Navigate Wirecutter-Approved Tech and Home Deals at Best Buy ## What the Source Material Actually Covers as the Sony WH-1000XM5, Pixel 11 Pro, Motorola Razr Fold, Motorola Razr Ultra, Anker Nano, HP OmniBook 5, Z1FC portable monitor, Keychron mechanical keyboards, Lenovo Yoga Mini, iPad Air, Amazon Kindle Scribe, Nex Playground, Backbone One, TP-Link Tapo TP25 Outdoor Plug, Amazon Echo Show 11, Ring Wired Do"
+        },
+        {
+          "domain": "www.altftool.com",
+          "title": "Electronics Buying Guide: Choose The Best Gadgets Online Now",
+          "url": "https://www.altftool.com/blogs/electronics-buying-guide-choose-the-best-gadgets-online-now",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose the Best Electronics for Your Budget ## 3. Compare Specifications That Matter Do not compare numbers in isolation. A feature is valuable only when it improves your intended experience. ### 4. Check Brand Reputation and Product Support Brand reputation can be useful when researching product quality, service availability, and software support. However, products from the same manufacturer can differ cons"
+        },
+        {
+          "domain": "hightechmedias.com",
+          "title": "Best Laptops Under $1000 in 2027: 5 Best Picks Compared",
+          "url": "https://hightechmedias.com/best-laptops-under-1000-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Best laptops under $1000 in 2027: Top 5 Value Picks Compared HP EliteBook 645 G11Business-Focused OptionFast 8-core processor for multitasking and office work HP Victus 15Gaming and Everyday ProductivitySuitable for gaming and general productivity Acer Swift Go 14Best Portable Student LaptopCompact and portable, good fit for study and productivity Prices and availability vary by configuration and retailer. Before p"
+        },
+        {
+          "domain": "www.altftool.com",
+          "title": "Vijay Sales 2027: Best Electronics, Appliances & Online Deal",
+          "url": "https://www.altftool.com/blogs/vijay-sales-2027-best-electronics-appliances-and-online-deal",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Products to Buy at Vijay Sales in 2027 ## 2. Smart TVs and 4K Televisions If you want to upgrade your home entertainment, Vijay Sales has televisions in many screen sizes and display types. - LED TVs for everyday entertainment. - QLED TVs for brighter and more vibrant colours. - OLED TVs for deeper blacks and excellent contrast. - 4K Smart TVs for detailed picture quality. - Google TVs for easy access to strea"
+        },
+        {
+          "domain": "affizor.com",
+          "title": "Best Electronics Deals of 2026: Top Picks Reviewed",
+          "url": "https://affizor.com/blog/best-electronics-deals-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Unlocking the Best Electronics Deals of 2026: Your Comprehensive Guide ## Electronics deals in 2026: Comparison Table | Pick | Best For | What To Check | Link | |---|---|---|---| | Value pick | Most buyers | Price, warranty, reviews | Compare current pricing | | Performance pick | Power users | Speed, thermals, specs | Check benchmark-style reviews | | Portable pick | Travel and daily use | Weight, battery, build |"
+        },
+        {
+          "domain": "www.techbloat.com",
+          "title": "Best iPhone 17 Cases of 2026: 5 Picks Compared",
+          "url": "https://www.techbloat.com/best-iphone-17-cases-of-2026-clear-silicone-rugged-and-premium-picks.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best iPhone 17 cases at a glance | Pick | Best for | Why choose it | Main compromise | |---|---|---|---| | Native Union Active Case | Premium everyday use | WIRED’s independently reported best overall choice | Price, availability, and fit should be checked for the exact iPhone 17 variant | | Apple Clear Case with MagSafe | Showing the phone’s finish | Official fit, built-in magnets, and documented Camera Control in"
+        },
+        {
+          "domain": "www.techonwheels.co.nz",
+          "title": "Best Laptops NZ 2026–2027: Cheap, Student & Gaming Picks",
+          "url": "https://www.techonwheels.co.nz/post/ultimate-laptop-buying-guide-nz-2025",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Laptops NZ 2026 and 2027: Buying Guide for Budget, Home, Study, Business and Gaming ## Best Laptops in NZ for 2026 and 2027 at a Glance | Best suited to | Laptop and configuration | Price | Retailer | |---|---|---|---| | Smaller everyday laptop | ASUS Vivobook 14, Core 5 120U, 16GB/256GB | NZ$1,265 | PB Tech | | Everyday value | Dell 15 DC15250, Core i5, 16GB/512GB | NZ$1,299 | Noel Leeming | | Extra storage a"
+        },
+        {
+          "domain": "www.electronics-brands.com",
+          "title": "🏆 Which Company Is Best in Electronics? 10 Top Brands - Electronics Brands",
+          "url": "https://www.electronics-brands.com/which-company-is-best-in-electronics",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 🏆 Which Company Is Best in Electronics? 10 Top Brands Shelf filled with vintage televisions and electronics Which company is best in electronics? There’s no single winner for every product: Samsung is a strong all-around choice, while Apple, Sony, LG, and others can better fits in specific categories. The smartest pick depends on what you’re buying, the exact model, and the support available where you live. [...] #"
+        }
+      ]
+    },
+    {
+      "asin": "B09GTRVJQM",
+      "product_name": "Is An Air Purifier Worth It? A Buyer's Assessment",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Is An Air Purifier Worth It? A Buyer's Assessment",
+          "url": "https://www.honesttrove.com/2026/11/is-air-purifier-worth-it-buyers.html",
+          "published": "2026-11-23T07:24:10.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "evalshare.com",
+          "title": "Best Levoit Air Purifiers 2026 — Complete Buyer's Guide",
+          "url": "https://evalshare.com/best-levoit-air-purifiers-2026-complete-buyers-guide",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Best Levoit Air Purifiers of 2026 ## Which Model Do You Need? Use Case Best Value Under $100 Core300-P · $89.99 ASIN: B07VVK39F7 · 1,073 ft² coverage Use Case For Bedrooms & Dorm Core Mini-P · $39.97 LEVOIT Core Mini-P Air Purifier — Budget Pick ASIN: B09GTRVJQM · 144 ft² · whisper-quiet Use Case Best for Quiet Sleep Core300-P · $89.99 ASIN: B07VVK39F7 · 24dB sleep mode Use Case For Home Office Core Mini-P · $39.97"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "📌 Is buying an air purifier worth it? Pros & Cons!",
+          "url": "https://www.youtube.com/watch?v=mcucJkfU5iw",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 📌 Is buying an air purifier worth it? Pros & Cons! ## The Home Handbook ### Transcript: Many models, most especially older models, generate ozone while operating and can exacerbate asthma. Thankfully, most manufacturers have stated that their newer models do not produce ozone or other reactive oxygen species. Claims like '99 percent effective' aren't completely accurate While most manufacturers state that their pro"
+        },
+        {
+          "domain": "www.iqair.com",
+          "title": "Are air purifiers worth it? | IQAir Australia",
+          "url": "https://www.iqair.com/au/newsroom/are-air-purifiers-worth-it",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Yes, air purifiers are worth it, provided the right system is matched to the right-sized space and used consistently. Air purifiers span a wide range of prices, from simple desktop models for personal spaces to advanced whole home, HVAC-based systems, and it's reasonable to want proof of value before making that kind of investment. Marketing claims for these devices aren't shy about promising dramatically cleaner air"
+        },
+        {
+          "domain": "sharecouponcode.com",
+          "title": "Best Low-Cost Air Purifiers: Sensible Picks Without Overspending on Features (December 2026)",
+          "url": "https://sharecouponcode.com/best-air-purifier-low-cost",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Our Short List of 3 1. Levoit Core Mini-P - Best for: bedrooms, dorms and home offices on a tight budget. Key specifications: 3-in-1 filter, fragrance sponge, AHAM Verifide listing, compact desktop footprint, low wattage. ASIN: B09GTRVJQM. Check the current listing on Amazon. <!--THE END--> 2. Blueair Blue Pure 411 [...] # The picks in detail ## 1. Levoit Core Mini-P 1. Levoit Core Mini-P - Best for: bedrooms, dorm"
+        },
+        {
+          "domain": "www.livemint.com",
+          "title": "Planning to buy an air purifier? 7 features that can make a real difference at home | Mint",
+          "url": "https://www.livemint.com/gadgets-and-appliances/planning-to-buy-an-air-purifier-7-features-that-can-make-a-real-difference-at-home/amp-11794987194224.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "With a claimed coverage area of up to 1,000 sq ft and 600 m³/h CADR, it also offers app control, real-time PM2.5 monitoring, voice control and intelligent purification modes. Buyers find the air purifier reliable, working well with advanced AI technology, and appreciate its value for money with amazing features at this price point. They praise its effectiveness in improving air quality, operating quietly, and being e"
+        },
+        {
+          "domain": "bestvacuumexpert.com",
+          "title": "15 Questions to Ask Before Buying an Air Purifier: Is It Worth It - Best Vacuum Expert",
+          "url": "https://bestvacuumexpert.com/vetted/best-is-an-air-purifier-worth-it",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 15 Questions to Ask Before Buying an Air Purifier: Is It Worth It Mail 0 Before buying an air purifier, I ask myself if it suits my room size, has effective filtration like True HEPA, and operates quietly enough for my space. I take into account maintenance costs, energy use, and extra features like auto modes or smart controls. Asking these questions helps me decide if the purifier offers real value. If you’re int"
+        },
+        {
+          "domain": "www.bryant.com",
+          "title": "Air Purifier Benefits: A Homeowner's Guide | Bryant",
+          "url": "https://www.bryant.com/en/us/products/air-purifiers/air-purifier-benefits",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Whether an air purifier is worth it depends on your indoor air quality goals, the space you want to address and the type of air-cleaning technology you're considering. Air purifiers also come with ongoing considerations. Filters and other components may need to be replaced periodically, and whole-home systems need to be compatible with the home's HVAC equipment. Instead of evaluating air purifiers solely on price, co"
+        }
+      ]
+    },
+    {
+      "asin": "B09N991KVT",
+      "product_name": "Paper Shredder Explained: What You Are Really Paying For",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Paper Shredder Explained: What You Are Really Paying For",
+          "url": "https://www.honesttrove.com/2026/11/paper-shredder-explained-what-you-are.html",
+          "published": "2026-11-22T03:22:45.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "wikishredder.org",
+          "title": "Shredder Power Consumption: Energy Use | WikiShredder",
+          "url": "https://wikishredder.org/learn/shredder-energy-use",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Shredder Energy Use: Power Consumption and Efficiency ## What to pick for your use | If you | Pick | Buying guide | |---|---|---| | You shred papers most days in a home office | Mid-size model with a clear duty cycle and automatic start-stop | Best Home Office Shredders in 2027: 14 Picks Compared on Specs | | You process large batches or shared-office volume | Heavy duty model with a larger motor and longer run cyc"
+        },
+        {
+          "domain": "www.cuttles.io",
+          "title": "Paper Shredder Cost: What $47 to $340 Actually Buys You",
+          "url": "https://www.cuttles.io/utilities/shredders/cost",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# What a Paper Shredder Actually Costs: Budget to Premium, Compared ## Every pick, reviewed * Amazon-exclusive with a very large ratings base * Cheapest genuinely cross-cut option here * Simple, no-frills machine What bugs me * No P-level or bin capacity stated * Amazon Basics warranty support is typically thinner than a name-brand's [...] #### Who this shredder is for You're running a small office or home workspace "
+        },
+        {
+          "domain": "www.consumerreports.org",
+          "title": "Paper Shredder Buying Guide - Consumer Reports",
+          "url": "https://www.consumerreports.org/electronics-computers/paper-shredders/buying-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Paper Shredder Buying Guide Shredders are available at different prices—from less than $100 to over $300—and vary in terms of speed, capacity, security, and noise levels. Some communities offer monthly, quarterly, or annual paper shredding services, but a personal paper shredder helps mitigate paper clutter that can accumulate. [...] ## What to Look for in a Paper Shredder Capacity: This refers to both sheet and bi"
+        },
+        {
+          "domain": "www.facebook.com",
+          "title": "Document Printer Scanner on Facebook: \"Hi guys! Kami ada jual paper shredder model ET099, ni model baru tau! Kalau korang tengah cari shred…\"",
+          "url": "https://www.facebook.com/groups/627222784090951/posts/4058148604331668",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Kami juga ada banyak lagi pilihan shredder, dari saiz kecil sampai besar. Sesuai untuk ofis, bisnes, atau guna sendiri pun boleh! Spesifikasi ET099: Shredding Capacity: Up to 25 helai kertas A4 sekali masuk Shred Size: 4x30 mm (halus dan selamat) Shred Speed: Lebih kurang 5,197 shred seminit Shredding Duration: Boleh guna tanpa henti sampai 30 minit Confidentiality Level: German Standard Level 4 (sama macam Level 5) "
+        },
+        {
+          "domain": "www.easytechjunkie.com",
+          "title": "What Should I Consider When Buying a Paper Shredder?",
+          "url": "https://www.easytechjunkie.com/what-should-i-consider-when-buying-a-paper-shredder.htm",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# What Should I Consider When Buying a Paper Shredder? A small personal paper shredder may only be only to shred one to five pieces of paper at once, and can handle around 20 uses per day before it begins to struggle. A heavy volume industrial shredder, on the other hand, can shred between 5,000-36,000 sheets of paper a day, depending on configuration. Your needs may lie somewhere in the middle; with a medium volume "
+        },
+        {
+          "domain": "www.bestbuy.com",
+          "title": "Shredder: Paper Shredders - Best Buy",
+          "url": "https://www.bestbuy.com/site/abcat0805006.c?qp=brand_facet%3DBrand~Bonsaii",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Shredders ## Featured products * Bonsaii - Paper Shredder, 3.4 Gal Wastebasket, 6-Sheet Crosscut Paper and Credit Card Shredder with Handle, Home and Office - Black * Bonsaii - 8-Sheet Strip-Cut Shredder for Home - Shredder with Overheat Protection - Capable of Shredding CDs and Credit Cards - Black * Bonsaii - 12-Sheet Cross Cut Paper Shredder - P-4 High Security, Shreds Paper - CDs 5.5 Gal Home Office Heavy Duty "
+        },
+        {
+          "domain": "www.mkateb.com",
+          "title": "Shredder Security Levels Explained: P-4 vs P-5, and Which One Your Office Actually Needs | Mkateb.com",
+          "url": "https://www.mkateb.com/blog/guides-1/shredder-security-levels-explained-p-4-vs-p-5-and-which-one-your-office-actually-needs-6",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# First: why security \"levels\" exist at all ## P-4: cross-cut — the practical standard Models we stock: | Model | Capacity | Who it's for | Price | |---|---|---|---| | Fellowes Powershred LX50 | 9 sheets per pass | Single desk, small clinic, home office | 85 JOD | | Fellowes Powershred 99Ci | 18 sheets per pass | A full department, shared daily use | 450 JOD | [...] ## Quick decision table | Your situation | Level | "
+        },
+        {
+          "domain": "www.amatoolzon.com",
+          "title": "Advanced WEN Garden Shredder Australia Solutions | Smart Equipment Guide 2027",
+          "url": "https://www.amatoolzon.com/advanced-wen-garden-shredder-solutions-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Paper Shredder, 12-Sheet Cross Cut Paper Shredder for Home Use, Security Level P-4, CD/Credit Card Shredder Machine with Overheat Protection,5.54 Gallons Wastebasket Compare 2 WEN Garden Shredder Australia products in Australia. Reviews, ratings, pros, cons and buying advice updated for January 2027."
+        }
+      ]
+    },
+    {
+      "asin": "B09Q8WBYZ4",
+      "product_name": "Before You Buy A Smart Fan for Energy Savers: Read This",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Before You Buy A Smart Fan for Energy Savers: Read This",
+          "url": "https://www.honesttrove.com/2026/11/before-you-buy-smart-fan-for-energy.html",
+          "published": "2026-11-13T05:44:55.000-08:00"
+        }
+      ],
+      "external_summary": "NO_MATCHING_EXTERNAL_SOURCE",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "atomberg.com",
+          "title": "Buyer's Guide To Choosing Right Smart Fans: Things To Keep In Mind – Atomberg",
+          "url": "https://atomberg.com/blogs/blog/buyer-s-guide-to-smart-fans",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Buyer's Guide to Smart Fans ## Choosing the Right Smart Fan Here's all you need to do to select the perfect smart fan before buying a smart fan: - Next, evaluate the room size where you plan to install the fan. A large room may require a fan with a large blade span, while a smaller room might benefit from a more compact model. - Ensure the fan's design aligns with your interior decor. - Check for compatibility with"
+        },
+        {
+          "domain": "medium.com",
+          "title": "Medium",
+          "url": "https://medium.com/@hardwoker781/best-smart-fan-in-2026-tower-and-pedestal-picks-06219393a882",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "EXTERNAL_IN_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Best Smart Fan in 2026 Tower and Pedestal Picks ## What makes a fan smart Our guide to smart heating and cooling tips covers cheaper comfort steps. Read it before you buy hardware. Then buy the fan for the room that still feels stuffy. ## Best smart fan for most bedrooms The Dreo Nomad One S costs $89.99 at the Dreo official store. It was in stock on December 22 2026. Dreo lists app control plus Alexa and Google Ho"
+        },
+        {
+          "domain": "ventinet.com",
+          "title": "EU Ecodesign Regulation 2024/1834: Requirements for Fans",
+          "url": "https://ventinet.com/knowledge-base/eu-ecodesign-regulation-2024-1834-fans",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# ErP Regulation (EU) 2024/1834: What changes for fans? ## At a glance - From 24 July 2027: additional information on performance at different rotational speeds must be available for the fans concerned. - More product information: manufacturers must provide more extensive technical data and performance information. - Repair and spare parts: additional obligations apply to the availability of spare parts and repair in"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "5 Best Ceiling Fans for Powerful Airflow in 2027 – Don't Buy a Weak Fan!",
+          "url": "https://www.youtube.com/watch?v=is8p1iXm4eY",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# 5 Best Ceiling Fans for Powerful Airflow in 2027 – Don't Buy a Weak Fan! ## Transcript But it comes with a surprising [music] catch you need to know before buying. [music] Number five, Hunter Aerodine 52 in model 51314. The Hunter Aerodine [music] 52 inch model 51314 listed at around $324 with [music] retail prices between roughly $280 and $350. [music] The Aerodine is the budget entry here and its case rests on fe"
+        },
+        {
+          "domain": "smafan.com",
+          "title": "Ceiling Fan vs AC: Do They Really Save Money? | Smafan 2026",
+          "url": "https://smafan.com/blogs/smart-home/ceiling-fan-vs-ac-save-money-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Real Wattage Comparison: Smart Fan vs Regular Fan vs Central AC | Cooling Method | Watts (operating) | Cost/hour @ $0.18/kWh | Monthly cost (8 hrs/day) | |---|---|---|---| | Standard AC-motor ceiling fan | 50–100 W | $0.009–$0.018 | $2.16–$4.32 | | Smart fan with DC motor (high) | 25–35 W | $0.0045–$0.0063 | $1.08–$1.51 | | Smart fan with DC motor (medium) | 8–15 W | $0.0014–$0.0027 | $0.34–$0.65 | [...] # The Smar"
+        },
+        {
+          "domain": "www.accio.com",
+          "title": "Smart Fan Home Assistant: Best Picks for 2025",
+          "url": "https://www.accio.com/plp/smart-fan-home-assistant",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# smart fan home assistant icon Results from 90000+ products and 14000+ suppliers ## Key considerations Unit Price : $3.75$220+ Quantity : icon icon Product attributes: Voice control compatible WiFi connectivity App remote control Adjustable wind speed Quiet operation under 30dB Smart scheduling Temperature sensor Oscillation function Energy saving mode Compatible with Alexa Select by: Best Selling MOQ < 5 Verified S"
+        },
+        {
+          "domain": "www.ndtvshopping.com",
+          "title": "Amazon Summer Appliance Fest: Features That Are Making Indians Switch To Smart Fans - NDTV Shopping",
+          "url": "https://www.ndtvshopping.com/appliances/amazon-summer-appliance-fest-features-that-are-making-indians-switch-to-smart-fans-11349744",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# India Is Switching To Smarter Air: A Sneak-Peak Inside Amazon Summer Appliance Fest ## What Makes a Fan “Smart” Today? ### 1. BLDC Motor Technology At the heart of most smart fans is a BLDC (Brushless Direct Current) motor. These motors consume significantly less power than conventional induction motors, often using up to 50-65% less electricity. The result? Lower monthly bills and a noticeably quieter operation, i"
+        },
+        {
+          "domain": "smartbuy.alibaba.com",
+          "title": "How to Choose the Best Intelligent Fan System: Expert Buying Guide 2024",
+          "url": "https://smartbuy.alibaba.com/buyingguides/ifan",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose the Best Intelligent Fan System: Expert Buying Guide 2024 ## Types and Variants ### 1. Residential Smart Fans * Pros: App integration, voice control, quiet operation (35-45 dB), compact designs * Cons: Limited airflow capacity (<3,000 CFM), minimal industrial durability ### 2. Commercial Demand-Controlled Units * Pros: High CFM (5,000-20,000), ASHRAE 62.1 compliance, robust construction * Cons: Requir"
+        }
+      ]
+    },
+    {
+      "asin": "B09S7YL4QV",
+      "product_name": "Before You Buy A Seed Starting Tray for Seed Starting: Read This",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Before You Buy A Seed Starting Tray for Seed Starting: Read This",
+          "url": "https://www.honesttrove.com/2026/11/before-you-buy-seed-starting-tray-for.html",
+          "published": "2026-11-24T01:24:52.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.asinsight.com",
+          "title": "Best Selling Microgreen Trays: Top 10 Ranked by Real Sales 2026",
+          "url": "https://www.asinsight.com/report/US/microgreen-trays",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Selling Microgreen Trays: See Top Product Rankings by Sales Volume & Market Trends Based on monthly sales analytics, our Shoppers' Top Picks highlights that ASIN B09S7YL4QV currently leads the microgreen trays market with 4K monthly sales, followed closely by B07R9S38VX with 800 monthly sales and B0CZ6LZ4V5 with 800 monthly sales. By tracking competitor sales performance and shifts in market demand, sellers ca"
+        },
+        {
+          "domain": "www.youtube.com",
+          "title": "Top 5 Seed Starting Supplies Compared in 2027",
+          "url": "https://www.youtube.com/watch?v=aNpGP1OCuq4",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 5 Seed Starting Supplies Compared in 2027 ## Transcript If you're a gardening enthusiast searching for an economical way to start your seeds, the 4-in 100ps small plastic plant nursery seed starting trays are an excellent choice. These trays cater to a wide range of users from casual home gardeners who want to grow a few herbs on their kitchen window sill to those managing larger scale plant propagation project"
+        },
+        {
+          "domain": "www.trailingpetunia.com",
+          "title": "Best Seed Starting Books & Growing Guides for 2027 – trailingpetunia.com",
+          "url": "https://www.trailingpetunia.com/blogs/news/best-seed-starting-books-digital-growing-guides-2027",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Seed Starting Books & Digital Growing Guides for 2027 ## What makes a seed-starting resource worth buying? A useful gardening reference does more than tell you to sow seeds and keep them moist. It helps you make decisions: whether a crop needs indoor starting, what conditions support germination, when seedlings need different care, and how to recognize a problem before an entire tray declines. [...] ## Seed st"
+        },
+        {
+          "domain": "www.htgsupply.com",
+          "title": "Shop Seed Starting Trays in | HTG Supply Online Store",
+          "url": "https://www.htgsupply.com/product-category/cloning-seed-starting/seed-starting-supplies/seed-starting-trays?add_to_wishlist=131166&_wpnonce=1d89e94105&add-to-cart=59128",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": false,
+          "excerpt": "# Seed Starting Trays ## Products ## Filter #### Landmark Square Plug Tray 288 Cell – 12 x 24 Inch ~~$2.99~~ Original price was: $2.99.$2.49Current price is: $2.49. View Item #### Hydrodynamics International Root Riot Starter Tray ~~$28.11~~ Original price was: $28.11.$25.89Current price is: $25.89. View Item #### Cultiwool Seed Starting Tray ~~$15.55~~ Original price was: $15.55.$14.00Current price is: $14.00. View "
+        },
+        {
+          "domain": "www.plantingtrays.com",
+          "title": "Seed Germination Trays Manufacturer",
+          "url": "https://www.plantingtrays.com/application.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# What is the best seed starting trays (best seed starter kit for gardening)? * English * русский * Français * Español * عربى * Português * Tiếng Việt * bahasa Indonesia * 中文（简体） * ไทย * Kiswahili * Nederlands * Deutsche * Türk * Italiano * Polskie * 한국어 * Қазақ * O'zbek Tel.: +86 311 8529 1950 E-mail: info@plantingtrays.com Hebei Marshine New Material Technology Co., Ltd. * Video * Certificate * FAQ [...] * Choosing"
+        },
+        {
+          "domain": "www.seed-starting-trays.com",
+          "title": "Nursery Tray Manufacturers - Wilson Garden",
+          "url": "https://www.seed-starting-trays.com/product.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "* Home> * Products> * Catalog> * FAQ> * About Us> * Contact Us> Wilson Garden * Home * Products * Catalog * FAQ * About Us * Contact Us * Customer case * Customer case [...] XD 18 cell seedling traysXD 18 cell seedling trays XD 18A cell seedling traysXD 18A cell seedling trays XD 20 cell seed traysXD 20 cell seed trays XT 20 cell plant traysXT 20 cell plant trays XQ 21 cell plug traysXQ 21 cell plug trays heavy duty "
+        }
+      ]
+    },
+    {
+      "asin": "B09S8WMJY9",
+      "product_name": "Best Automatic Cat Feeders for Busy Owners: Portion Control Without the Guesswork",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Best Automatic Cat Feeders for Busy Owners: Portion Control Without the Guesswork",
+          "url": "https://www.honesttrove.com/2026/12/best-automatic-cat-feeders-for-busy.html",
+          "published": "2026-12-26T22:12:52.420-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "peccadille.net",
+          "title": "12 Best Automatic Cat Feeders (December 2026) Tested & Reviewed",
+          "url": "https://peccadille.net/best-automatic-cat-feeders",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Top 3 Picks for Best Automatic Cat Feeders in 2026 ## ANDOLL HOME Automatic Cat Feeder Our editor’s choice goes to the PETLIBRO Granary 5G WiFi Automatic Cat Feeder (B09S8WMJY9) because it is the number one best-seller in automatic cat feeders on Amazon for good reason. It combines 5G WiFi app control, a low food sensor, up to 10 meals per day, and a 5-liter capacity that lasts most cats over a week. You can adjust"
+        },
+        {
+          "domain": "www.theconsumers.guide",
+          "title": "The Best Automatic Cat Feeders",
+          "url": "https://www.theconsumers.guide/reviews/best-automatic-cat-feeders-smart-wifi-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Best Automatic Cat Feeders Photo: PETKIT An automatic feeder solves a small problem you deal with every single day. Your cat wants breakfast at 5 a.m. You want to sleep. A feeder handles the schedule, splits a daily ration into meals your cat can actually finish, and keeps portions the same whether you're at work, stuck in traffic, or gone for the weekend. For an overweight cat, that consistency matters more th"
+        },
+        {
+          "domain": "catcaveco.com",
+          "title": "Best Automatic Cat Feeder – Cat Cave Co",
+          "url": "https://catcaveco.com/blogs/main/best-automatic-cat-feeder",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Automatic Cat Feeder ## The Best Automatic Cat Feeders Even if your cats aren’t microchipped, you can get special tags that attach to their collar so the feeder only gives them the right food. That’s not all we love about it. It also works with both wet and dry food, and can dispense just about any portion size. Key features: * Microchip identification for personalized meals * Works with wet and dry food * Pro"
+        },
+        {
+          "domain": "www.alibaba.com",
+          "title": "Best Automatic Pet Feeders With Portion Control For Overweight Cats",
+          "url": "https://www.alibaba.com/product-insights/best-automatic-pet-feeders-with-portion-control-for-overweight-cats.html",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Automatic Pet Feeders With Portion Control For Overweight Cats ## Top 5 Automatic Feeders with Precision Portion Control | Model | Portion Accuracy | Meal Scheduling | Battery Backup | Best For | | --- | --- | --- | --- | --- | | Whisker SmartFeeder Pro | ±1 gram | Up to 12 meals/day via app | Yes (4 AA) | Tech-savvy owners needing granular control | | PetSafe Healthy Portions | ±3 grams | 2–4 meals/day (manua"
+        },
+        {
+          "domain": "www.theconsumers.guide",
+          "title": "The Best Automatic Cat Feeders",
+          "url": "https://www.theconsumers.guide/reviews/best-automatic-cat-feeders-dispensers-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# The Best Automatic Cat Feeders An automatic feeder solves a small problem you deal with every single day. Your cat wants breakfast at 5 a.m. You want to sleep. A feeder handles the schedule, splits a daily ration into meals your cat can actually finish, and keeps portions the same whether you're at work, stuck in traffic, or gone for the weekend. For an overweight cat, that consistency matters more than any app fea"
+        },
+        {
+          "domain": "cybernews.com",
+          "title": "Best Automatic Cat Feeder for Your Home: Top Picks for 2026",
+          "url": "https://cybernews.com/reviews/best-automatic-cat-feeder",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best automatic cat feeder: reliable feeding solutions for busy cat owners ## 4 best automatic cat feeders compared | | | | | | | | | |---|---|---|---|---|---|---|---| | Product | Type | Capacity | Camera? | Works with | Smart features | Price | Best for | | Petlibro Granary | Smart dry-food dispenser | 5l | Yes | Dry kibble | App scheduling, portion control, alerts, remote feeding, and monitoring | Mid-level | Best"
+        },
+        {
+          "domain": "cattechadvisor.com",
+          "title": "Best Automatic Cat Feeders for Busy Owners (2026)",
+          "url": "https://cattechadvisor.com/best-automatic-cat-feeders-busy-owners",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Best Automatic Cat Feeders for Busy Owners (2026): 3 Reliable Picks Worth Considering ## Why Busy Owners Need Automated Feeding Solutions Portion control is another valuable benefit. Instead of estimating serving sizes each day, automatic feeders dispense pre-set amounts, helping owners follow feeding guidelines more accurately. This can be particularly helpful for cats that need weight management or controlled die"
+        }
+      ]
+    },
+    {
+      "asin": "B09V366BDY",
+      "product_name": "Choosing LED Strip Lights for Dark Hallways: Trade-Offs Included",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Choosing LED Strip Lights for Dark Hallways: Trade-Offs Included",
+          "url": "https://www.honesttrove.com/2026/11/choosing-led-strip-lights-for-dark.html",
+          "published": "2026-11-17T09:43:44.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.vst-lighting.com",
+          "title": "How to Choose LED Strip Lighting Set for Your Home",
+          "url": "https://www.vst-lighting.com/how-to-choose-a-led-strip-lighting-set-for-my-home",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 1. What do you want the LED strip lights to do in each room? - Safety lighting for stairs and hallways | Application Area | Main Goal | Suggested Brightness | Typical Color Temperature | |---|---|---|---| | Living room cove | Ambient | 300–800 lm/m | 2700K–3000K | | Kitchen cabinet | Task | 800–1500 lm/m | 3000K–4000K | | TV backlight | Accent | 100–400 lm/m | 2700K–6500K or RGB | | Wardrobe | Visibility | 500–1000"
+        },
+        {
+          "domain": "ca.camelcamelcamel.com",
+          "title": "Ksipze 100ft Led Strip Lights RGB Music Sync Color Changing, Led Lights with Smart App Control Remote, Led Lights for Bedroom Lighting Flexible Home Decoration | Amazon price tracker / tracking, Amazon price history charts, Amazon price wat",
+          "url": "https://ca.camelcamelcamel.com/product/B09V366BDY",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Amazon Price History This is our record of Amazon price changes for Ksipze 100ft Led Strip Lights RGB Music Sync Color Changing, Led Lights with Smart App Control Remote, Led Lights for Bedroom Lighting Flexible Home Decoration (B09V366BDY) since we began monitoring it on on Nov 08, 2024. [...] # Product Details | | | |---|---| | Product group | Ho | | Category | Tools & | | Manufacturer | KSI | | Model | ST51_ | |"
+        },
+        {
+          "domain": "www.ledlightexpert.com",
+          "title": "How To Choose LED Strip Lights For Different Spaces",
+          "url": "https://www.ledlightexpert.com/how-to-choose-led-strip-lights",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose LED Strip Lights LED strip lights should be chosen by voltage, brightness, CCT/RGB control, density, adhesive or channel mounting, driver capacity, dimming method, and location rating. A strip that looks good on a spool can fail quickly if heat, voltage drop, or moisture is ignored. [...] ## Application Decision Table | Use Case | Practical Guidance | |---|---| | Accent lighting | Lower output and goo"
+        },
+        {
+          "domain": "www.journeymanhq.com",
+          "title": "7 Best Led Night Lights For Hallways That Actually Make a Difference - Journeyman HQ",
+          "url": "https://www.journeymanhq.com/430698/best-led-night-lights-hallways",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# 7 Best Led Night Lights For Hallways That Actually Make a Difference Navigating a dark hallway in the middle of the night is a recipe for stubbed toes and disrupted sleep cycles. A well-placed light provides just enough illumination to guide your path without blinding you or waking the rest of the household. Choosing the right hardware transforms a hazardous transition zone into a safe, functional space. These seve"
+        },
+        {
+          "domain": "www.nomagicled.com",
+          "title": "10 Best LED Strip Lights for 2026?",
+          "url": "https://www.nomagicled.com/blog/best-led-strip-lights-for-2026",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Edison LED Lighting Shop # Projects Home Projects # 10 Best LED Strip Lights for 2026? Choosing the right lighting can change how a room feels, from a focused desk corner to a softly lit hallway. A Led Strip may look simple, yet brightness, color quality, adhesive strength, and power options vary widely. The best choice depends on where it will go, how often it will run, and whether you prefer app controls or a bas"
+        },
+        {
+          "domain": "www.nomagicled.com",
+          "title": "How to Choose LED Strip Lights in 2026?",
+          "url": "https://www.nomagicled.com/blog/choosing-led-strip-lights-2026-guide",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# How to Choose LED Strip Lights in 2026? A CRI of 90 or higher can be useful near food, fabrics, or makeup, though it is not the only measure of quality. Strip density affects appearance: widely spaced LEDs may create dotted reflections on glossy counters, while denser strips look smoother. A diffuser can soften those dots, but it also reduces brightness. There is no perfect choice for every room. Measuring the inst"
+        },
+        {
+          "domain": "nphis-led.com",
+          "title": "Flexible LED Strip Lights Manufacturer | Custom Solutions | NPHIS",
+          "url": "https://nphis-led.com/product-category/led-strip-light-manufacture",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# LED Strip Light Manufacturer for OEM and Commercial Projects B2B Supply ## Explore Our SMD & COB Flexible LED Strips Start with the light effect and the space available in your fixture. Each product family can contain different electrical, color and mechanical configurations. Use the selected model’s specification when comparing offers. Warm white LED strip lights arranged in overlapping loops on a dark surface, cr"
+        }
+      ]
+    },
+    {
+      "asin": "B09VPHVT2Z",
+      "product_name": "Before You Buy Anker 737 Power Bank 24K: The Honest Version",
+      "verified_product_title": "",
+      "posts": [
+        {
+          "title": "Before You Buy Anker 737 Power Bank 24K: The Honest Version",
+          "url": "https://www.honesttrove.com/2026/11/before-you-buy-anker-737-power-bank-24k.html",
+          "published": "2026-11-09T03:45:04.000-08:00"
+        }
+      ],
+      "external_summary": "IDENTITY_FOUND_NO_STOCK_SIGNAL",
+      "positive_external_domains": [],
+      "negative_external_domains": [],
+      "amazon_inventory_verified": false,
+      "automatic_replacement_allowed": false,
+      "manual_amazon_confirmation_required": true,
+      "tavily_credits_reported": 1,
+      "sources": [
+        {
+          "domain": "www.anker.com",
+          "title": "Anker 737 Power Bank PowerCore | USB Portable Charger - Anker CA",
+          "url": "https://www.anker.com/ca-fr/products/a1289",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Batterie externe Anker 737 (PowerCore 24 K) ## La marque de recharge mobile n° 1 au monde\\ * 200 millions+ 200 millions+ ### 200 millions+ Plus de 200 millions de produits vendus dans le monde * 146 Pays 146 Pays ### 146 Pays Disponible dans 146 pays * 10 ans d'innovation 10 ans d'innovation ### 10 ans d'innovation Pionnier de la technologie de charge depuis 10 ans * \\En termes de valeur des ventes au détail en 202"
+        },
+        {
+          "domain": "www.bestpricescanner.com",
+          "title": "Anker 737 Power Bank - Compare Prices",
+          "url": "https://www.bestpricescanner.com/product/B09VPHVT2Z",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "BestPriceScannerCompare prices. Save money. Anker 737 Power Bank, 140W Max 3-Port Laptop Portable Charger, 24,000mAh, Smart Display, Compatible with iPhone 16 / 15 / 14 Series, Vision Pro, Samsung, MacBook, and More Portable Power Stations # Anker 737 Power Bank byAnker Lowest Price Found $105.00 at eBay Buy at eBayCheck price on Amazon ASIN: B09VPHVT2Z•UPC: 194644098728•Category: Portable Power Stations•Manufacturer"
+        },
+        {
+          "domain": "frontdeskreview.com",
+          "title": "Anker 737 Power Bank PowerCore 24K: is it worth $109.99?",
+          "url": "https://frontdeskreview.com/product/power-banks/anker-737-powercore-24k",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Anker 737 Power Bank PowerCore 24K: price, specs & release date ## Specifications Source: anker.com (read 2026-12-14) · corroborated by amazon.com (checked 2026-12-04 by an API read of ASIN B09VPHVT2Z; the page itself was not read). ### How we checked Capacity 24000mAh (86.4Wh), 140W two-way (PD 3.1), digital display, $119.99 confirmed on anker.com product page (A1289) and Amazon official listing. Ports CONFIRMED a"
+        },
+        {
+          "domain": "de.store.anker.com",
+          "title": "Anker 737 Powerbank | 24.000mAh, 140W USB-C",
+          "url": "https://de.store.anker.com/products/a1289",
+          "published_date": null,
+          "identity_evidence": "NO_EXACT_IDENTITY_EVIDENCE",
+          "identity_confirmed": false,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "Zu Produktinformationen springen 1 / von 6 Anker # Anker 737 Powerbank (PowerCore 24K) ## Anker 737 Powerbank (PowerCore 24K) 542 Bewertungen Normaler Preis €109,99 EUR Normaler Preis Grundpreis / pro Verkaufspreis €109,99 EUR Inkl. Steuern. Versandwird beim Checkout berechnet Verfügbarkeit für Abholungen konnte nicht geladen werden [...] - STARKE BEIDSEITIGE LADELEISTUNG: Ausgestattet mit der neuesten Power Delivery"
+        },
+        {
+          "domain": "slickdeals.net",
+          "title": "Anker 737 Power Bank (PowerCore 24K) $77 + Free Shipping - 2025-07-09",
+          "url": "https://slickdeals.net/f/18444529",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": true,
+          "excerpt": "# Anker 737 Power Bank (PowerCore 24K) $77 + Free Shipping ## $77 ### $110 Product Info | | | | --- | --- | | Rating: | (4.5 out of 5 stars) | | Reviews: | 14,245 Amazon Reviews | | Manufacturer: | Anker | | Model Number: | A1289 | | Product SKU: | B09VPHVT2Z | | UPC: | 194644098728 | | ASIN: | B09VPHVT2Z | | Brand: | Anker | | Item Dimensions LxWxH: | 6.14 x 2.15 x 1.95 inches | | Item Weight: | 1.39 Pounds | | Item"
+        },
+        {
+          "domain": "epicvanlife.com",
+          "title": "Best Portable Charger for Samsung Phones, Tablets, and Laptops | Epic Van Life (2026)",
+          "url": "https://epicvanlife.com/best-portable-charger-for-samsung-phones-tablets-laptops",
+          "published_date": null,
+          "identity_evidence": "ASIN_EXACT",
+          "identity_confirmed": true,
+          "external_stock_signal": "NO_EXPLICIT_STOCK_SIGNAL",
+          "price_over_50_usd_signal": null,
+          "excerpt": "# Quick picks | Product | Best for | Key specification | ASIN | |---|---|---|---| | Anker 737 Power Bank (PowerCore 24K) | Laptop-first travel | 24,000mAh; 140W USB-C; 2 USB-C + 1 USB-A | B09VPHVT2Z | | INIU 65W Power Bank 20,000mAh | Compact laptop charging | 20,000mAh; 65W USB-C; 2 USB-C + 1 USB-A | B0CB1DTFT6 | | Anker Nano Power Bank 45W | Samsung 45W phones | 10,000mAh; 45W PPS; retractable USB-C cable | B0FKN5R"
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "third_party_stock_is_not_amazon_stock": true,
+    "amazon_pages_crawled_directly": false,
+    "automatic_special_link_replacement": false
+  }
+}
